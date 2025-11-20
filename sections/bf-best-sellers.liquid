@@ -1,0 +1,629 @@
+{%- style -%}
+.bf-best-sellers {
+  padding: 60px 20px;
+  position: relative;
+}
+
+.bf-best-sellers-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.bf-tabs-header {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.bf-tab-button {
+  background: none;
+  border: none;
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.bf-tab-button.bf-active {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+
+.bf-section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.bf-section-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  line-height: 1.2;
+}
+
+.bf-section-description {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.bf-tab-content {
+  display: none;
+}
+
+.bf-tab-content.bf-active {
+  display: block;
+}
+
+.bf-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.bf-product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.bf-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.bf-product-image-wrapper {
+  position: relative;
+  padding-top: 75%;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.bf-product-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ff6b35;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+.bf-product-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bf-product-info {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.bf-product-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+  color: #000;
+  text-decoration: none;
+  display: block;
+}
+
+.bf-product-title:hover {
+  opacity: 0.8;
+}
+
+.bf-product-variant {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 12px 0;
+}
+
+.bf-product-colors {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.bf-color-swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.bf-color-swatch:hover {
+  transform: scale(1.1);
+  border-color: #000;
+}
+
+.bf-product-availability {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.bf-in-stock {
+  color: #22c55e;
+}
+
+.bf-low-stock {
+  color: #f59e0b;
+}
+
+.bf-out-of-stock {
+  color: #ef4444;
+}
+
+.bf-product-price {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  color: #000;
+}
+
+.bf-product-price .bf-compare-price {
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 8px;
+}
+
+.bf-add-to-cart {
+  width: 100%;
+  padding: 14px 20px;
+  background: #ff6b35;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: auto;
+}
+
+.bf-add-to-cart:hover {
+  background: #ff5722;
+}
+
+.bf-add-to-cart:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.bf-empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .bf-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+  }
+
+  .bf-section-title {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 749px) {
+  .bf-best-sellers {
+    padding: 40px 15px;
+  }
+
+  .bf-tabs-header {
+    gap: 20px;
+    overflow-x: auto;
+    justify-content: flex-start;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .bf-tab-button {
+    padding: 12px 15px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .bf-section-title {
+    font-size: 28px;
+  }
+
+  .bf-section-description {
+    font-size: 14px;
+  }
+
+  .bf-products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .bf-section-title {
+    font-size: 24px;
+  }
+}
+{%- endstyle -%}
+
+<section class="bf-best-sellers" style=" color: {{ section.settings.text_color }};">
+  <div class="bf-best-sellers-container">
+    
+    {% if section.blocks.size > 0 %}
+    <div class="bf-tabs-header">
+      {% for block in section.blocks %}
+        <button 
+          class="bf-tab-button {% if forloop.first %}bf-active{% endif %}" 
+          data-tab="{{ block.id }}"
+          style="color: {{ section.settings.tab_color }};"
+          {{ block.shopify_attributes }}>
+          {{ block.settings.tab_title }}
+        </button>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="bf-section-header">
+      <h2 class="bf-section-title" style="color: {{ section.settings.heading_color }};">
+        {{ section.settings.section_title }}
+      </h2>
+      {% if section.settings.section_description != blank %}
+      <p class="bf-section-description" style="color: {{ section.settings.text_color }};">
+        {{ section.settings.section_description }}
+      </p>
+      {% endif %}
+    </div>
+
+    {% for block in section.blocks %}
+    <div class="bf-tab-content {% if forloop.first %}bf-active{% endif %}" data-content="{{ block.id }}">
+      {% assign collection = block.settings.collection %}
+      
+      {% if collection != blank and collection.products.size > 0 %}
+        <div class="bf-products-grid">
+          {% assign product_limit = block.settings.products_to_show | default: 8 %}
+          {% for product in collection.products limit: product_limit %}
+            <div class="bf-product-card">
+              <div class="bf-product-image-wrapper">
+                {% if block.settings.show_badge and product.tags contains 'limited' %}
+                  <span class="bf-product-badge" style="background: {{ section.settings.badge_bg }}; color: {{ section.settings.badge_text }};">
+                    {{ block.settings.badge_text | default: 'Limited' }}
+                  </span>
+                {% endif %}
+                
+                {% if product.featured_image %}
+                  <img 
+                    src="{{ product.featured_image | image_url: width: 600 }}"
+                    alt="{{ product.featured_image.alt | escape }}"
+                    loading="lazy"
+                    class="bf-product-image">
+                {% else %}
+                  <div class="bf-product-image" style="background: #f0f0f0;"></div>
+                {% endif %}
+              </div>
+
+              <div class="bf-product-info">
+                <a href="{{ product.url }}" class="bf-product-title">{{ product.title }}</a>
+                
+                {% if product.variants.size > 1 %}
+                  <p class="bf-product-variant">{{ product.variants.first.title }}</p>
+                {% endif %}
+
+                {% if block.settings.show_color_swatches and product.options_with_values.size > 0 %}
+                  {% for option in product.options_with_values %}
+                    {% if option.name == 'Color' or option.name == 'Colour' %}
+                      <div class="bf-product-colors">
+                        {% for value in option.values limit: 5 %}
+                          <span class="bf-color-swatch" style="background-color: {{ value | handleize }};" title="{{ value }}"></span>
+                        {% endfor %}
+                      </div>
+                    {% endif %}
+                  {% endfor %}
+                {% endif %}
+
+                {% if block.settings.show_stock_status %}
+                  <div class="bf-product-availability">
+                    {% if product.available %}
+                      {% assign total_inventory = 0 %}
+                      {% for variant in product.variants %}
+                        {% if variant.inventory_management %}
+                          {% assign total_inventory = total_inventory | plus: variant.inventory_quantity %}
+                        {% endif %}
+                      {% endfor %}
+                      
+                      {% if total_inventory > 0 and total_inventory <= 5 %}
+                        <span class="bf-low-stock">● Only {{ total_inventory }} left</span>
+                      {% else %}
+                        <span class="bf-in-stock">● In Stock</span>
+                      {% endif %}
+                    {% else %}
+                      <span class="bf-out-of-stock">● Out of Stock</span>
+                    {% endif %}
+                  </div>
+                {% endif %}
+
+                <div class="bf-product-price">
+                  {{ product.price | money }}
+                  {% if product.compare_at_price > product.price %}
+                    <span class="bf-compare-price">{{ product.compare_at_price | money }}</span>
+                  {% endif %}
+                </div>
+
+                <button 
+                  class="bf-add-to-cart"
+                  data-product-id="{{ product.variants.first.id }}"
+                  {% unless product.available %}disabled{% endunless %}
+                  style="background: {{ section.settings.button_bg }}; color: {{ section.settings.button_text }};">
+                  {% if product.available %}
+                    {{ block.settings.button_text | default: 'Add to Cart' }}
+                  {% else %}
+                    Sold Out
+                  {% endif %}
+                </button>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      {% else %}
+        <div class="bf-empty-state">
+          <p>No products found in this collection.</p>
+        </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+
+  </div>
+</section>
+
+<script>
+(function() {
+  const tabButtons = document.querySelectorAll('.bf-tab-button');
+  const tabContents = document.querySelectorAll('.bf-tab-content');
+
+  tabButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const targetTab = button.dataset.tab;
+
+      tabButtons.forEach(btn => btn.classList.remove('bf-active'));
+      tabContents.forEach(content => content.classList.remove('bf-active'));
+
+      button.classList.add('bf-active');
+      document.querySelector(`[data-content="${targetTab}"]`).classList.add('bf-active');
+    });
+  });
+
+  const addToCartButtons = document.querySelectorAll('.bf-add-to-cart');
+  addToCartButtons.forEach(button => {
+    button.addEventListener('click', async () => {
+      const variantId = button.dataset.productId;
+      const originalText = button.textContent;
+
+      button.disabled = true;
+      button.textContent = 'Adding...';
+
+      try {
+        const response = await fetch('/cart/add.js', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            items: [{
+              id: variantId,
+              quantity: 1
+            }]
+          })
+        });
+
+        if (response.ok) {
+          button.textContent = 'Added!';
+          
+          if (window.theme && window.theme.refreshCart) {
+            window.theme.refreshCart();
+          }
+          
+          setTimeout(() => {
+            button.textContent = originalText;
+            button.disabled = false;
+          }, 2000);
+        } else {
+          throw new Error('Failed to add to cart');
+        }
+      } catch (error) {
+        button.textContent = 'Error';
+        setTimeout(() => {
+          button.textContent = originalText;
+          button.disabled = false;
+        }, 2000);
+      }
+    });
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "BF Best Sellers",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Section Title",
+      "default": "Best Sellers"
+    },
+    {
+      "type": "textarea",
+      "id": "section_description",
+      "label": "Section Description",
+      "default": "Don't miss iRocks best sellers - the most wanted open-ear headphones of the month."
+    },
+    {
+      "type": "header",
+      "content": "Color Settings"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#2d1b4e"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "tab_color",
+      "label": "Tab Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "badge_bg",
+      "label": "Badge Background",
+      "default": "#ff6b35"
+    },
+    {
+      "type": "color",
+      "id": "badge_text",
+      "label": "Badge Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_bg",
+      "label": "Button Background",
+      "default": "#ff6b35"
+    },
+    {
+      "type": "color",
+      "id": "button_text",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection_tab",
+      "name": "Collection Tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tab_title",
+          "label": "Tab Title",
+          "default": "Best Sellers"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "range",
+          "id": "products_to_show",
+          "label": "Products to Show",
+          "min": 4,
+          "max": 24,
+          "step": 4,
+          "default": 8
+        },
+        {
+          "type": "checkbox",
+          "id": "show_badge",
+          "label": "Show Badge",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "badge_text",
+          "label": "Badge Text",
+          "default": "Limited"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_color_swatches",
+          "label": "Show Color Swatches",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_stock_status",
+          "label": "Show Stock Status",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Add to Cart"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "BF Best Sellers",
+      "blocks": [
+        {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Best Sellers"
+          }
+        },
+        {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Versatile"
+          }
+        },
+        {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Explore"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

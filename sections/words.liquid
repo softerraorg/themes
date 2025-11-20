@@ -1,0 +1,517 @@
+{%- comment -%}
+  sections/quickchart-word-cloud.liquid
+  Word Cloud Generator using QuickChart API with live preview
+{%- endcomment -%}
+
+<div class="word-cloud-container">
+  <h2 class="section-title">Create Your Word Cloud</h2>
+  
+  <div class="layout-container">
+    <div class="options-panel">
+      <form id="wordCloudForm" class="word-cloud-form">
+        <div class="form-group">
+          <label for="textInput">Enter your text</label>
+          <textarea 
+            id="textInput" 
+            class="form-input" 
+            rows="4" 
+            required 
+            placeholder="Enter the text you want to convert into a word cloud..."></textarea>
+        </div>
+        
+        <div class="form-group">
+          <label for="formatSelect">Image Format</label>
+          <select id="formatSelect" class="form-input">
+            <option value="svg">SVG (Sharper quality)</option>
+            <option value="png">PNG</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="backgroundColor">Background Color</label>
+          <input type="color" id="backgroundColor" value="#ffffff" class="color-input">
+          <label>
+            <input type="checkbox" id="transparentBg"> Transparent
+          </label>
+        </div>
+        
+        <div class="form-group">
+          <label for="fontSelect">Choose Font</label>
+          <select id="fontSelect" class="form-input">
+            <option value="serif">Serif</option>
+            <option value="sans-serif">Sans Serif</option>
+            <option value="monospace">Monospace</option>
+            <option value="Roboto">Roboto</option>
+            <option value="Open Sans">Open Sans</option>
+            <option value="Lato">Lato</option>
+            <option value="Montserrat">Montserrat</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="fontScale">Font Size (max)</label>
+          <input type="range" id="fontScale" min="10" max="50" value="25" class="slider">
+          <span id="fontScaleValue">25</span>
+        </div>
+        
+        <div class="form-group">
+          <label for="rotationAngle">Max Rotation Angle</label>
+          <input type="range" id="rotationAngle" min="0" max="90" value="20" class="slider">
+          <span id="rotationValue">20°</span>
+        </div>
+        
+        <div class="form-group">
+          <label>Advanced Options</label>
+          <div class="checkbox-group">
+            <label>
+              <input type="checkbox" id="removeStopwords" checked> Remove common words
+            </label>
+            <label>
+              <input type="checkbox" id="cleanWords" checked> Clean up symbols
+            </label>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="colorList">Custom Colors (comma-separated)</label>
+          <input type="text" id="colorList" class="form-input" placeholder="e.g. #ff0000, blue, rgba(0,255,0,1)">
+        </div>
+      </form>
+      
+      <div id="downloadContainer" class="download-container" style="display: none;">
+        <a id="downloadLink" class="download-button">Download Word Cloud</a>
+      </div>
+    </div>
+    
+    <div class="preview-panel">
+      <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+        <div class="spinner"></div>
+        <div>Generating your word cloud...</div>
+      </div>
+      
+      <div id="errorMessage" class="error-message" style="display: none;"></div>
+      
+      <div id="wordCloudResult" class="result-container">
+        <div id="resultImage" style="display: none;"></div>
+        <div id="placeholderText" class="placeholder-text">
+          <p>Enter some text to generate your word cloud</p>
+          <p>Preview will update automatically as you type</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .word-cloud-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+  
+  .section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .layout-container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+  }
+  
+  @media (max-width: 768px) {
+    .layout-container {
+      flex-direction: column;
+    }
+  }
+  
+  .options-panel {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .preview-panel {
+    flex: 1.5;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f9f9f9;
+  }
+  
+  .word-cloud-form {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  
+  .form-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .color-input {
+    width: 60px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    vertical-align: middle;
+    margin-right: 10px;
+  }
+  
+  .checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .checkbox-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .slider {
+    width: 100%;
+    margin-top: 8px;
+  }
+  
+  .loading-indicator {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+  
+  .spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #09f;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  .error-message {
+    color: #dc3545;
+    text-align: center;
+    padding: 10px;
+    background: #dc354510;
+    border-radius: 4px;
+    width: 100%;
+    position: absolute;
+    top: 10px;
+    z-index: 5;
+  }
+  
+  .result-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  #resultImage {
+    max-width: 100%;
+    max-height: 100%;
+    overflow: hidden;
+  }
+  
+  .placeholder-text {
+    text-align: center;
+    color: #666;
+  }
+  
+  .placeholder-text p {
+    margin: 5px 0;
+  }
+  
+  .download-container {
+    margin-top: 20px;
+  }
+  
+  .download-button {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  .download-button:hover {
+    background: #45a049;
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('wordCloudForm');
+    const loadingIndicator = document.getElementById('loadingIndicator');
+    const errorMessage = document.getElementById('errorMessage');
+    const resultImage = document.getElementById('resultImage');
+    const placeholderText = document.getElementById('placeholderText');
+    const downloadContainer = document.getElementById('downloadContainer');
+    const downloadLink = document.getElementById('downloadLink');
+    const fontScaleSlider = document.getElementById('fontScale');
+    const fontScaleValue = document.getElementById('fontScaleValue');
+    const rotationSlider = document.getElementById('rotationAngle');
+    const rotationValue = document.getElementById('rotationValue');
+    const transparentBgCheckbox = document.getElementById('transparentBg');
+    const backgroundColorInput = document.getElementById('backgroundColor');
+    const textInput = document.getElementById('textInput');
+    
+    // Collect all the input elements that should trigger updates
+    const allInputs = form.querySelectorAll('input, select, textarea');
+    
+    // Store the last generation timestamp to prevent too many requests
+    let lastGenerationTime = 0;
+    let generationTimeout = null;
+    let isFirstGeneration = true;
+    
+    // Update font scale value display
+    fontScaleSlider.addEventListener('input', function() {
+      fontScaleValue.textContent = fontScaleSlider.value;
+    });
+    
+    // Update rotation value display
+    rotationSlider.addEventListener('input', function() {
+      rotationValue.textContent = rotationSlider.value + '°';
+    });
+    
+    // Handle transparent background toggle
+    transparentBgCheckbox.addEventListener('change', function() {
+      backgroundColorInput.disabled = transparentBgCheckbox.checked;
+    });
+    
+    // Function to generate word cloud with debouncing
+    function triggerGeneration() {
+      // Clear any pending generation
+      if (generationTimeout) {
+        clearTimeout(generationTimeout);
+      }
+      
+      // Only proceed if there's text to process
+      if (!textInput.value.trim()) {
+        resultImage.style.display = 'none';
+        placeholderText.style.display = 'block';
+        downloadContainer.style.display = 'none';
+        return;
+      }
+      
+      // Set a timeout to avoid too many requests while typing
+      generationTimeout = setTimeout(() => {
+        const currentTime = Date.now();
+        
+        // Limit generation rate (at least 500ms between generations)
+        if (currentTime - lastGenerationTime > 500 || isFirstGeneration) {
+          generateWordCloud();
+          lastGenerationTime = currentTime;
+          isFirstGeneration = false;
+        }
+      }, 600); // Delay generation by 600ms after typing stops
+    }
+    
+    // Add event listeners to all form inputs
+    allInputs.forEach(input => {
+      input.addEventListener('input', triggerGeneration);
+      input.addEventListener('change', triggerGeneration);
+    });
+    
+    // Main function to generate the word cloud
+    async function generateWordCloud() {
+      const text = textInput.value.trim();
+      
+      if (!text) {
+        return;
+      }
+      
+      // Show loading state
+      loadingIndicator.style.display = 'flex';
+      errorMessage.style.display = 'none';
+      placeholderText.style.display = 'none';
+      
+      // Get form values
+      const format = document.getElementById('formatSelect').value;
+      const fontFamily = document.getElementById('fontSelect').value;
+      const fontScale = fontScaleSlider.value;
+      const rotation = rotationSlider.value;
+      const removeStopwords = document.getElementById('removeStopwords').checked;
+      const cleanWords = document.getElementById('cleanWords').checked;
+      const colorListText = document.getElementById('colorList').value;
+      const backgroundColor = transparentBgCheckbox.checked ? 'transparent' : backgroundColorInput.value;
+      
+      // Process color list if provided
+      let colors = undefined;
+      if (colorListText.trim()) {
+        try {
+          colors = colorListText.split(',').map(color => color.trim());
+        } catch (e) {
+          console.error('Error parsing color list:', e);
+        }
+      }
+      
+      // Load Google fonts if using a custom font
+      const loadGoogleFonts = ['Roboto', 'Open Sans', 'Lato', 'Montserrat'].includes(fontFamily) ? fontFamily : undefined;
+      
+      try {
+        // Build the API URL with parameters
+        let apiUrl = 'https://quickchart.io/wordcloud?';
+        const params = new URLSearchParams();
+        
+        // Add text parameter - for long text we'll use POST instead
+        if (text.length < 2000) {
+          params.append('text', text);
+        }
+        
+        // Add other parameters
+        params.append('format', format);
+        params.append('width', '800');
+        params.append('height', '800');
+        params.append('fontFamily', fontFamily);
+        if (loadGoogleFonts) {
+          params.append('loadGoogleFonts', loadGoogleFonts);
+        }
+        params.append('fontScale', fontScale);
+        params.append('backgroundColor', backgroundColor);
+        params.append('rotation', rotation);
+        params.append('removeStopwords', removeStopwords);
+        params.append('cleanWords', cleanWords);
+        if (colors) {
+          params.append('colors', JSON.stringify(colors));
+        }
+        
+        apiUrl += params.toString();
+        
+        let response;
+        
+        // Use POST for long text, GET for shorter text
+        if (text.length >= 2000) {
+          response = await fetch('https://quickchart.io/wordcloud', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              text: text,
+              format: format,
+              width: 800,
+              height: 800,
+              fontFamily: fontFamily,
+              loadGoogleFonts: loadGoogleFonts,
+              fontScale: parseInt(fontScale),
+              backgroundColor: backgroundColor,
+              rotation: parseInt(rotation),
+              removeStopwords: removeStopwords,
+              cleanWords: cleanWords,
+              colors: colors
+            })
+          });
+        } else {
+          response = await fetch(apiUrl);
+        }
+        
+        if (!response.ok) {
+          const errorText = await response.text();
+          throw new Error(`Failed with status ${response.status}: ${errorText}`);
+        }
+        
+        // Handle different response types
+        if (format === 'svg') {
+          const svgText = await response.text();
+          resultImage.innerHTML = svgText;
+          // Set the height and width to ensure it displays properly
+          const svgElement = resultImage.querySelector('svg');
+          if (svgElement) {
+            svgElement.style.maxWidth = '100%';
+            svgElement.style.height = 'auto';
+          }
+          
+          // Create download blob for SVG
+          const blob = new Blob([svgText], {type: 'image/svg+xml'});
+          const url = URL.createObjectURL(blob);
+          downloadLink.href = url;
+          downloadLink.download = 'wordcloud.svg';
+        } else {
+          // For PNG, just set the src attribute to the blob
+          const blob = await response.blob();
+          const url = URL.createObjectURL(blob);
+          resultImage.innerHTML = `<img src="${url}" alt="Word Cloud" style="max-width:100%;">`;
+          
+          downloadLink.href = url;
+          downloadLink.download = 'wordcloud.png';
+        }
+        
+        resultImage.style.display = 'block';
+        downloadContainer.style.display = 'block';
+        
+      } catch (error) {
+        console.error('Error generating word cloud:', error);
+        errorMessage.textContent = 'Error generating word cloud: ' + error.message;
+        errorMessage.style.display = 'block';
+        resultImage.style.display = 'none';
+        placeholderText.style.display = 'block';
+      } finally {
+        loadingIndicator.style.display = 'none';
+      }
+    }
+    
+    // Check for initial text when page loads
+    if (textInput.value.trim()) {
+      triggerGeneration();
+    }
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Word Cloud Generator",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Live Word Cloud Generator",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

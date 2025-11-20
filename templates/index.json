@@ -1,0 +1,189 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "word_cloud_new_bGQrFJ": {
+      "type": "word-cloud-new",
+      "disabled": true,
+      "settings": {}
+    },
+    "bf_countdown_banner_m9idjQ": {
+      "type": "bf-countdown-banner",
+      "name": "BF Countdown Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/Rectangle_346241705.jpg",
+        "bg_image_mobile": "shopify://shop_images/Rectangle_346241720.jpg",
+        "bg_color_start": "#c850c0",
+        "bg_color_end": "#ffcc70",
+        "tagline": "Spend less. Get More.",
+        "tagline_color": "#ffffff",
+        "heading_svg": "shopify://shop_images/Vector.svg",
+        "heading_small": "Up To",
+        "heading_large": "35% Off",
+        "heading_color": "#ffffff",
+        "text_color": "#ffffff",
+        "show_countdown": true,
+        "countdown_label": "Ends in",
+        "countdown_end_date": "2025-12-01",
+        "countdown_end_time": "23:59:59",
+        "timer_bg": "#ffffff4d",
+        "timer_text_color": "#ffffff",
+        "days_text": "Days",
+        "hours_text": "Hrs",
+        "minutes_text": "Mins",
+        "seconds_text": "Secs",
+        "date_range": "From 20 Novembre to 1 December",
+        "button_text": "Join Now",
+        "button_link": "",
+        "button_bg": "#ffffff",
+        "button_text_color": "#000000",
+        "product_image": "shopify://shop_images/Group_2062151962.png"
+      }
+    },
+    "bf_best_sellers_7JfcTX": {
+      "type": "bf-best-sellers",
+      "blocks": {
+        "collection_tab_bWeFNi": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Best Sellers",
+            "collection": "frontpage",
+            "products_to_show": 8,
+            "show_badge": true,
+            "badge_text": "Limited",
+            "show_color_swatches": true,
+            "show_stock_status": true,
+            "button_text": "Add to Cart"
+          }
+        },
+        "collection_tab_aReXDd": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Versatile",
+            "collection": "frontpage",
+            "products_to_show": 8,
+            "show_badge": true,
+            "badge_text": "Limited",
+            "show_color_swatches": true,
+            "show_stock_status": true,
+            "button_text": "Add to Cart"
+          }
+        },
+        "collection_tab_kmdmX6": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_title": "Explore",
+            "collection": "frontpage",
+            "products_to_show": 8,
+            "show_badge": true,
+            "badge_text": "Limited",
+            "show_color_swatches": true,
+            "show_stock_status": true,
+            "button_text": "Add to Cart"
+          }
+        }
+      },
+      "block_order": [
+        "collection_tab_bWeFNi",
+        "collection_tab_aReXDd",
+        "collection_tab_kmdmX6"
+      ],
+      "name": "BF Best Sellers",
+      "settings": {
+        "section_title": "Best Sellers",
+        "section_description": "Don't miss iRocks best sellers - the most wanted open-ear headphones of the month.",
+        "bg_color": "#2d1b4e",
+        "heading_color": "#ffffff",
+        "text_color": "#ffffff",
+        "tab_color": "#ffffff",
+        "badge_bg": "#ff6b35",
+        "badge_text": "#ffffff",
+        "button_bg": "#ff6b35",
+        "button_text": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "featured_collection",
+    "word_cloud_new_bGQrFJ",
+    "bf_countdown_banner_m9idjQ",
+    "bf_best_sellers_7JfcTX"
+  ]
+}

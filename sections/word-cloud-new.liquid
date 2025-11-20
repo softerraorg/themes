@@ -1,0 +1,374 @@
+{% comment %}
+  sections/word-cloud.liquid
+{% endcomment %}
+
+<div class="word-cloud-section" id="{{ section.id }}">
+  <div class="page-width">
+    <div class="word-cloud-grid">
+      <div id="word-cloud-container" class="word-cloud-container"></div>
+      <div class="word-cloud-controls">
+        <div class="control-group">
+          <h3>Layout Settings</h3>
+          <div class="control-item">
+            <label for="mode">Chart Mode</label>
+            <select
+              id="mode"
+              class="select-input"
+              onchange="updateWordCloud('mode', this.value)"
+            >
+              <option value="spiral">Spiral</option>
+              <option value="rectangular">Rectangular</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="scale">Scale Type</label>
+            <select
+              id="scale"
+              class="select-input"
+              onchange="updateWordCloud('scale', this.value)"
+            >
+              <option value="linear">Linear</option>
+              <option value="log">Logarithmic</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="rotation">Enable Rotation</label>
+            <input
+              type="checkbox"
+              id="rotation"
+              class="checkbox-input"
+              onchange="updateWordCloud('rotation', this.checked)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="rotationAngle">Rotation Angle: <span id="rotationAngleValue">45</span>°</label>
+            <input
+              type="range"
+              id="rotationAngle"
+              min="0"
+              max="360"
+              value="45"
+              class="range-input"
+              oninput="updateWordCloud('rotationAngle', this.value); document.getElementById('rotationAngleValue').textContent = this.value"
+            >
+          </div>
+          <div class="control-item">
+            <label for="angles">Angles</label>
+            <input
+              type="text"
+              id="angles"
+              class="text-input"
+              value="0,-30,30"
+              placeholder="e.g., 0,-30,30"
+              onchange="updateWordCloud('angles', this.value)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="textSpacing">Text Spacing: <span id="spacingValue">5</span>px</label>
+            <input
+              type="range"
+              id="textSpacing"
+              min="1"
+              max="20"
+              value="5"
+              class="range-input"
+              oninput="updateWordCloud('textSpacing', this.value); document.getElementById('spacingValue').textContent = this.value"
+            >
+          </div>
+          <div class="control-item">
+            <label for="layoutMode">Layout Mode</label>
+            <select
+              id="layoutMode"
+              class="select-input"
+              onchange="updateWordCloud('mode', this.value)"
+            >
+              <option value="spiral">Spiral</option>
+              <option value="rectangular">Rectangular</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3>Animation Settings</h3>
+          <div class="control-item">
+            <label for="animation">Enable Animation</label>
+            <input
+              type="checkbox"
+              id="animation"
+              checked
+              class="checkbox-input"
+              onchange="updateWordCloud('animation', this.checked)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="animationDuration">Animation Duration: <span id="animationDurationValue">1000</span>ms</label>
+            <input
+              type="range"
+              id="animationDuration"
+              min="100"
+              max="3000"
+              value="1000"
+              step="100"
+              class="range-input"
+              oninput="updateWordCloud('animationDuration', this.value); document.getElementById('animationDurationValue').textContent = this.value"
+            >
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3>Font Settings</h3>
+          <div class="control-item">
+            <label for="fontFamily">Font Family</label>
+            <select
+              id="fontFamily"
+              class="select-input"
+              onchange="updateWordCloud('fontFamily', this.value)"
+            >
+              <option value="Arial">Arial</option>
+              <option value="Times New Roman">Times New Roman</option>
+              <option value="Helvetica">Helvetica</option>
+              <option value="Georgia">Georgia</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="fontWeight">Font Weight</label>
+            <select
+              id="fontWeight"
+              class="select-input"
+              onchange="updateWordCloud('fontWeight', this.value)"
+            >
+              <option value="400">Normal (400)</option>
+              <option value="600">Semi Bold (600)</option>
+              <option value="700">Bold (700)</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="minFontSize">Min Font Size: <span id="minFontValue">12</span>px</label>
+            <input
+              type="range"
+              id="minFontSize"
+              min="8"
+              max="24"
+              value="12"
+              class="range-input"
+              oninput="updateWordCloud('minFontSize', this.value); document.getElementById('minFontValue').textContent = this.value"
+            >
+          </div>
+          <div class="control-item">
+            <label for="maxFontSize">Max Font Size: <span id="maxFontValue">48</span>px</label>
+            <input
+              type="range"
+              id="maxFontSize"
+              min="24"
+              max="72"
+              value="48"
+              class="range-input"
+              oninput="updateWordCloud('maxFontSize', this.value); document.getElementById('maxFontValue').textContent = this.value"
+            >
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3>Text Style Settings</h3>
+          <div class="control-item">
+            <label for="fontStyle">Font Style</label>
+            <select
+              id="fontStyle"
+              class="select-input"
+              onchange="updateWordCloud('fontStyle', this.value)"
+            >
+              <option value="normal">Normal</option>
+              <option value="italic">Italic</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="textDecoration">Text Decoration</label>
+            <select
+              id="textDecoration"
+              class="select-input"
+              onchange="updateWordCloud('textDecoration', this.value)"
+            >
+              <option value="none">None</option>
+              <option value="underline">Underline</option>
+              <option value="line-through">Line Through</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3>Tooltip Settings</h3>
+          <div class="control-item">
+            <label for="tooltipEnabled">Enable Tooltips</label>
+            <input
+              type="checkbox"
+              id="tooltipEnabled"
+              checked
+              class="checkbox-input"
+              onchange="updateWordCloud('tooltipEnabled', this.checked)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="tooltipFormat">Tooltip Format</label>
+            <select
+              id="tooltipFormat"
+              class="select-input"
+              onchange="updateWordCloud('tooltipFormat', this.value)"
+            >
+              <option value="simple">Simple (Word: Value)</option>
+              <option value="detailed">Detailed (With Category)</option>
+              <option value="percentage">Percentage</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3>Color Settings</h3>
+          <div class="control-item">
+            <label for="color1">Color 1</label>
+            <input
+              type="color"
+              id="color1"
+              value="#2c698d"
+              class="color-input"
+              onchange="updateWordCloud('color1', this.value)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="color2">Color 2</label>
+            <input
+              type="color"
+              id="color2"
+              value="#000"
+              class="color-input"
+              onchange="updateWordCloud('color2', this.value)"
+            >
+          </div>
+          <div class="control-item">
+            <label for="color3">Color 3</label>
+            <input
+              type="color"
+              id="color3"
+              value="#bae8e8"
+              class="color-input"
+              onchange="updateWordCloud('color3', this.value)"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .word-cloud-section {
+    padding: 40px 0;
+  }
+
+  .word-cloud-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+
+  .word-cloud-container {
+    width: 100%;
+    height: 500px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+  }
+
+  .word-cloud-controls {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+  }
+
+  .control-group {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .control-group:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .control-group h3 {
+    margin: 0 0 15px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .control-item {
+    margin-bottom: 15px;
+  }
+
+  .control-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .control-item label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #666;
+  }
+
+  .text-input,
+  .select-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  .range-input {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .color-input {
+    width: 50px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  /* Range input styling */
+  input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background: #ddd;
+    outline: none;
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2c698d;
+    cursor: pointer;
+  }
+
+  input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2c698d;
+    cursor: pointer;
+  }
+</style>
+<script src="https://cdn.anychart.com/releases/v8/js/anychart-base.min.js"></script>
+<script src="https://cdn.anychart.com/releases/v8/js/anychart-tag-cloud.min.js"></script>
+<script src="{{ 'custom.js' | asset_url }}" defer></script>

@@ -1,0 +1,630 @@
+
+{%- style -%}
+.BF-countdown-section {
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.BF-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.BF-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+}
+
+.BF-text-content {
+  flex: 1 1 40%;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.BF-tagline {
+  font-family: 'Alexandria', sans-serif;
+  font-size: 24px;
+  line-height: 1.1
+  font-weight: 500;
+  margin: 0 0 18px 0;
+}
+
+.BF-heading {
+  margin: 0 0 30px 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.BF-heading-small {
+  font-size: 48px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.BF-heading-large {
+  font-size: 80px;
+  font-weight: 900;
+  display: block;
+  letter-spacing: -2px;
+}
+
+.BF-heading-svg {
+  margin: 0 0 18px 0;
+}
+
+.BF-heading-svg img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.BF-countdown-wrapper {
+  margin-bottom: 18px;
+}
+
+.BF-countdown-label {
+    font-size: 16px;
+    margin: 0 0 16px 0;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.BF-countdown {
+  display: flex;
+  align-items: center;
+  gap: 8.61px;
+  margin-bottom: 20px;
+}
+
+.BF-countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  column-gap: 8px;
+  row-gap: 7px;
+}
+
+.BF-countdown-value {
+  min-width: 57px;
+  height: 61px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4.7px;
+  font-size: 24px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+  padding: 0 15px;
+}
+
+.BF-countdown-unit {
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.BF-countdown-separator {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 5px;
+  padding-bottom: 25px;
+}
+
+.BF-date-range
+ {
+    font-size: 16px;
+    margin: 0 0 18px 0;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.BF-button {
+  display: inline-block;
+  padding: 14px 52px;
+  font-size: 16px;
+  line-height: 1.25;
+  font-family: 'Alexandria', sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.BF-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.BF-images {
+  flex: 1 1 60%;
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.BF-product-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.2));
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .BF-heading-small {
+    font-size: 36px;
+  }
+  
+  .BF-heading-large {
+    font-size: 60px;
+  }
+  
+  .BF-countdown-value {
+    min-width: 50px;
+    height: 50px;
+    font-size: 24px;
+    padding: 0 10px;
+  }
+  
+  .BF-countdown-separator {
+    font-size: 22px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 749px) {
+  .BF-countdown-section {
+    padding: 40px 20px;
+    min-height: auto;
+    padding-bottom: 0px;
+  }
+  
+  .BF-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .BF-text-content {
+    max-width: 280px;
+  }
+  
+  .BF-heading-small {
+    font-size: 28px;
+  }
+  
+  .BF-heading-large {
+    font-size: 48px;
+  }
+  .BF-heading-svg {
+    margin: 0 0 12px 0;
+}
+  
+  .BF-countdown {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .BF-countdown-value {
+    min-width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+  .BF-countdown{
+    margin-bottom: 8px;
+}
+.BF-countdown-wrapper {
+    margin-bottom: 0px;
+}
+  .BF-countdown-label {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+  
+  .BF-countdown-unit {
+    font-size: 12px;
+  }
+  
+  .BF-countdown-separator {
+    font-size: 18px;
+    padding-bottom: 20px;
+  }
+  .BF-date-range {
+    font-size: 13px;
+    margin: 0 0 12px 0;
+    font-weight: 400;
+    line-height: 1.5;
+}
+  
+  .BF-images {
+    min-height: 300px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .BF-heading-small {
+    font-size: 24px;
+  }
+  
+  .BF-heading-large {
+    font-size: 36px;
+  }
+  
+  .BF-tagline {
+    font-size: 16px;
+  }
+  
+  .BF-countdown-value {
+    min-width: 40px;
+    height: 40px;
+    font-size: 18px;
+    padding: 0 8px;
+  }
+  
+  .BF-countdown-unit {
+    font-size: 11px;
+  }
+  
+  .BF-button {
+    padding: 11px 47px;
+    border-radius: 3.36px;
+    font-size: 14px;
+    line-height: 1.1;
+  }
+}
+
+
+{%- endstyle -%}
+
+<section class="BF-countdown-section" 
+  data-desktop-bg="{% if section.settings.bg_image != blank %}{{ section.settings.bg_image | image_url: width: 1920 }}{% endif %}"
+  data-mobile-bg="{% if section.settings.bg_image_mobile != blank %}{{ section.settings.bg_image_mobile | image_url: width: 800 }}{% endif %}"
+  style="{% if section.settings.bg_image != blank %}background-image: url('{{ section.settings.bg_image | image_url: width: 1920 }}');{% else %}background: linear-gradient(90deg, {{ section.settings.bg_color_start }} 0%, {{ section.settings.bg_color_end }} 100%);{% endif %}">
+  <div class="BF-container">
+    <div class="BF-content page-width">
+      <div class="BF-text-content">
+        <p class="BF-tagline" style="color: {{ section.settings.tagline_color }};">{{ section.settings.tagline }}</p>
+        {% if section.settings.heading_svg != blank %}
+          <div class="BF-heading-svg">
+            <img src="{{ section.settings.heading_svg | image_url }}" 
+                 alt="{{ section.settings.heading_svg.alt | escape }}" 
+                 loading="lazy">
+          </div>
+        {% else %}
+          <h2 class="BF-heading" style="color: {{ section.settings.heading_color }};">
+            <span class="BF-heading-small">{{ section.settings.heading_small }}</span>
+            <span class="BF-heading-large">{{ section.settings.heading_large }}</span>
+          </h2>
+        {% endif %}
+        
+        {% if section.settings.show_countdown %}
+        <div class="BF-countdown-wrapper">
+          <p class="BF-countdown-label" style="color: {{ section.settings.text_color }};">{{ section.settings.countdown_label }}</p>
+          <div class="BF-countdown" 
+               data-end-date="{{ section.settings.countdown_end_date }}" 
+               data-end-time="{{ section.settings.countdown_end_time }}">
+            <div class="BF-countdown-item">
+              <div class="BF-countdown-value" style="background: {{ section.settings.timer_bg }}; color: {{ section.settings.timer_text_color }};">
+                <span class="BF-days">00</span>
+              </div>
+              <div class="BF-countdown-unit" style="color: {{ section.settings.text_color }};">{{ section.settings.days_text }}</div>
+            </div>
+            <span class="BF-countdown-separator" style="color: {{ section.settings.text_color }};">:</span>
+            <div class="BF-countdown-item">
+              <div class="BF-countdown-value" style="background: {{ section.settings.timer_bg }}; color: {{ section.settings.timer_text_color }};">
+                <span class="BF-hours">00</span>
+              </div>
+              <div class="BF-countdown-unit" style="color: {{ section.settings.text_color }};">{{ section.settings.hours_text }}</div>
+            </div>
+            <span class="BF-countdown-separator" style="color: {{ section.settings.text_color }};">:</span>
+            <div class="BF-countdown-item">
+              <div class="BF-countdown-value" style="background: {{ section.settings.timer_bg }}; color: {{ section.settings.timer_text_color }};">
+                <span class="BF-minutes">00</span>
+              </div>
+              <div class="BF-countdown-unit" style="color: {{ section.settings.text_color }};">{{ section.settings.minutes_text }}</div>
+            </div>
+            <span class="BF-countdown-separator" style="color: {{ section.settings.text_color }};">:</span>
+            <div class="BF-countdown-item">
+              <div class="BF-countdown-value" style="background: {{ section.settings.timer_bg }}; color: {{ section.settings.timer_text_color }};">
+                <span class="BF-seconds">00</span>
+              </div>
+              <div class="BF-countdown-unit" style="color: {{ section.settings.text_color }};">{{ section.settings.seconds_text }}</div>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+        
+        <p class="BF-date-range" style="color: {{ section.settings.text_color }};">{{ section.settings.date_range }}</p>
+        
+        {% if section.settings.button_text != blank %}
+        <a href="{{ section.settings.button_link }}" class="BF-button" style="background: {{ section.settings.button_bg }}; color: {{ section.settings.button_text_color }};">
+          {{ section.settings.button_text }}
+        </a>
+        {% endif %}
+      </div>
+      
+       <div class="BF-images">
+         {% if section.settings.product_image != blank %}
+           <img src="{{ section.settings.product_image | image_url: width: 800 }}" 
+                alt="{{ section.settings.product_image.alt | escape }}" 
+                loading="lazy"
+                class="BF-product-image">
+         {% endif %}
+       </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  const countdown = document.querySelector('.BF-countdown');
+  if (countdown) {
+    const endDate = countdown.dataset.endDate;
+    const endTime = countdown.dataset.endTime || '23:59:59';
+    
+    if (endDate) {
+      const endDateTime = new Date(endDate + 'T' + endTime).getTime();
+
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = endDateTime - now;
+
+        if (distance < 0) {
+          countdown.querySelector('.BF-days').textContent = '00';
+          countdown.querySelector('.BF-hours').textContent = '00';
+          countdown.querySelector('.BF-minutes').textContent = '00';
+          countdown.querySelector('.BF-seconds').textContent = '00';
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        countdown.querySelector('.BF-days').textContent = String(days).padStart(2, '0');
+        countdown.querySelector('.BF-hours').textContent = String(hours).padStart(2, '0');
+        countdown.querySelector('.BF-minutes').textContent = String(minutes).padStart(2, '0');
+        countdown.querySelector('.BF-seconds').textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    }
+  }
+
+  // Background switcher for mobile/desktop
+  const section = document.querySelector('.BF-countdown-section');
+  if (section) {
+    const desktopBg = section.dataset.desktopBg;
+    const mobileBg = section.dataset.mobileBg;
+
+    function updateBackground() {
+      const isMobile = window.innerWidth <= 749;
+      if (isMobile && mobileBg) {
+        section.style.backgroundImage = `url('${mobileBg}')`;
+      } else if (desktopBg) {
+        section.style.backgroundImage = `url('${desktopBg}')`;
+      }
+    }
+
+    if (mobileBg) {
+      updateBackground();
+      window.addEventListener('resize', updateBackground);
+    }
+  }
+})();
+</script>
+
+{% schema %}
+{
+  "name": "BF Countdown Banner",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Background Settings"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image (Desktop)",
+      "info": "If no image is selected, gradient colors will be used"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image_mobile",
+      "label": "Background Image (Mobile)",
+      "info": "Optional - different background for mobile devices (749px and below)"
+    },
+    {
+      "type": "color",
+      "id": "bg_color_start",
+      "label": "Background Color Start (Fallback)",
+      "default": "#C850C0"
+    },
+    {
+      "type": "color",
+      "id": "bg_color_end",
+      "label": "Background Color End (Fallback)",
+      "default": "#FFCC70"
+    },
+    {
+      "type": "header",
+      "content": "Text Content"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Tagline",
+      "default": "Spend less. Get More."
+    },
+    {
+      "type": "color",
+      "id": "tagline_color",
+      "label": "Tagline Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_svg",
+      "label": "Heading SVG/Image",
+      "info": "If image is uploaded, it will be used instead of text heading"
+    },
+    {
+      "type": "text",
+      "id": "heading_small",
+      "label": "Heading Small Text (Fallback)",
+      "default": "Up To"
+    },
+    {
+      "type": "text",
+      "id": "heading_large",
+      "label": "Heading Large Text (Fallback)",
+      "default": "35% Off"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Countdown Timer"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_countdown",
+      "label": "Show Countdown Timer",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "countdown_label",
+      "label": "Countdown Label",
+      "default": "Ends in"
+    },
+    {
+      "type": "text",
+      "id": "countdown_end_date",
+      "label": "End Date (YYYY-MM-DD)",
+      "default": "2025-12-01",
+      "info": "Format: YYYY-MM-DD (e.g., 2025-12-01)"
+    },
+    {
+      "type": "text",
+      "id": "countdown_end_time",
+      "label": "End Time (HH:MM:SS)",
+      "default": "23:59:59",
+      "info": "Format: HH:MM:SS (e.g., 23:59:59)"
+    },
+    {
+      "type": "color",
+      "id": "timer_bg",
+      "label": "Timer Box Background",
+      "default": "rgba(255, 255, 255, 0.3)"
+    },
+    {
+      "type": "color",
+      "id": "timer_text_color",
+      "label": "Timer Number Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "text",
+      "id": "days_text",
+      "label": "Days Label",
+      "default": "Days"
+    },
+    {
+      "type": "text",
+      "id": "hours_text",
+      "label": "Hours Label",
+      "default": "Hrs"
+    },
+    {
+      "type": "text",
+      "id": "minutes_text",
+      "label": "Minutes Label",
+      "default": "Mins"
+    },
+    {
+      "type": "text",
+      "id": "seconds_text",
+      "label": "Seconds Label",
+      "default": "Secs"
+    },
+    {
+      "type": "text",
+      "id": "date_range",
+      "label": "Date Range Text",
+      "default": "From 20 Novembre to 1 December"
+    },
+    {
+      "type": "header",
+      "content": "Button Settings"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Join Now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "color",
+      "id": "button_bg",
+      "label": "Button Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#000000"
+    },
+     {
+       "type": "header",
+       "content": "Product Image"
+     },
+     {
+       "type": "image_picker",
+       "id": "product_image",
+       "label": "Product Image"
+     }
+  ],
+  "presets": [
+    {
+      "name": "BF Countdown Banner"
+    }
+  ]
+}
+{% endschema %}
+
