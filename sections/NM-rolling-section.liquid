@@ -1,0 +1,155 @@
+<section class="nm-rolling nm-rolling--{{ section.id }}">
+  <div class="nm-rolling__track">
+    {% for block in section.blocks %}
+      <div class="nm-rolling__item" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+      <div class="nm-rolling__dot">•</div>
+    {% endfor %}
+    <!-- duplicate twice for seamless loop -->
+    {% for block in section.blocks %}
+      <div class="nm-rolling__item">{{ block.settings.text }}</div>
+      <div class="nm-rolling__dot">•</div>
+    {% endfor %}
+    <!-- duplicate thrice for seamless loop -->
+    {% for block in section.blocks %}
+      <div class="nm-rolling__item">{{ block.settings.text }}</div>
+      <div class="nm-rolling__dot">•</div>
+    {% endfor %}
+  </div>
+</section>
+
+<style>
+  .nm-rolling--{{ section.id }} {
+    --nm-text: {{ section.settings.text_color }};
+    --nm-bg: {{ section.settings.bg_color }};
+  }
+
+  .nm-rolling {
+    background: var(--nm-bg);
+    border-block: 1px solid rgba(0,0,0,0.06);
+    overflow: hidden;
+    white-space: nowrap;
+    user-select: none;
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+
+  .nm-rolling__track {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.85rem 0;
+    animation: nm-scroll 22s linear infinite;
+    will-change: transform;
+  }
+
+  .nm-rolling:hover .nm-rolling__track { 
+    animation-play-state: paused; 
+  }
+
+  .nm-rolling__item {
+    font-weight: 700;
+    letter-spacing: .2px;
+    color: var(--nm-text);
+    font-size: clamp(14px, 2.2vw, 18px);
+  }
+
+  .nm-rolling__dot {
+    opacity: .35;
+    font-size: clamp(12px, 2vw, 16px);
+    color: var(--nm-text);
+  }
+  
+  @keyframes nm-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-33.333%); }
+}
+
+  @media (prefers-reduced-motion: reduce) {
+    .nm-rolling__track { animation: none; }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "NM Rolling Section",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#0e8a55"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text_item",
+      "name": "Text Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Your text here"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "NM Rolling Section",
+      "blocks": [
+        {
+          "type": "text_item",
+          "settings": {
+            "text": "🟢 World's First Liquid Matcha"
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "text": "Get Your Matcha Latte in 3 Seconds"
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "text": "No Jitters • Clean Energy"
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "text": "Try It Today"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

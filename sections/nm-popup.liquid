@@ -1,0 +1,632 @@
+{% comment %}
+  Premium Popup Banner Section
+  Responsive popup with full customization options
+{% endcomment %}
+{% if section.settings.enable_popup %}
+<style>
+
+  /* Popup Overlay */
+  .nm_popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    animation: nm_popup-fadeIn 0.3s ease-in-out;
+  }
+  .nm_popup-overlay.active {
+    display: flex;
+  }
+  /* Popup Container */
+  .nm_popup-container {
+    position: relative;
+    background-color: {{ section.settings.popup_background_color }};
+    border-radius: 16px;
+    max-width: {{ section.settings.popup_max_width }}px;
+    width: 90%;
+    max-height: 90vh;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: nm_popup-slideUp 0.4s ease-out;
+    display: flex;
+    flex-direction: {% if section.settings.image_position == 'left' %}row-reverse{% else %}row{% endif %};
+  }
+  /* Close Button */
+  .nm_popup-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s ease;
+    font-size: 20px;
+    line-height: 1;
+    color: #333;
+  }
+  .nm_popup-close:hover {
+    background-color: #fff;
+    transform: rotate(90deg);
+  }
+  /* Left Content Section */
+  .nm_popup-content {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  /* Logo */
+  .nm_popup-logo {
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  .nm_popup-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: flex;
+  }
+  /* Headline */
+  .nm_popup-headline {
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+  .nm_popup-headline p {
+    font-size: 1.1em;
+    margin: 0;
+    color: {{ section.settings.headline_text_color }};
+  }
+  .nm_popup-headline strong {
+    color: {{ section.settings.headline_highlighted_color }};
+    font-weight: 700;
+    font-size: 2.2em;
+  }
+  .nm_popup-headline p {
+    font-size: 1.1em;
+    margin: 10px 0 0 0;
+    color: {{ section.settings.headline_text_color }};
+  }
+  /* Newsletter Form */
+  .nm_popup-newsletter-form {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 15px;
+  }
+  .nm_popup-newsletter-form .field {
+    margin-bottom: 20px;
+  }
+
+.nm_popup-newsletter-form input[type="email"], .nm_popup-newsletter-form .field__input {
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+    outline: none !important;
+    box-shadow: none !important;
+}
+.nm_popup-newsletter-form input[type="email"]:focus,
+.nm_popup-newsletter-form .field__input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+  /* Button */
+  .nm_popup-button {
+    display: inline-block;
+    background-color: {{ section.settings.button_background_color }};
+    color: {{ section.settings.button_text_color }};
+    padding: 18px 50px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 400px;
+  }
+  .nm_popup-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    opacity: 0.9;
+  }
+  /* No Thanks Link */
+  .nm_popup-decline {
+    color: {{ section.settings.no_thanks_text_color }};
+    font-size: 0.9em;
+    cursor: pointer;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    padding: 5px;
+    transition: opacity 0.3s ease;
+  }
+  .nm_popup-decline:hover {
+    opacity: 0.7;
+  }
+  /* Right Image Section */
+  .nm_popup-image {
+    flex: 1;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex !important;
+  }
+  /* Success Message */
+  .nm_popup-success-message {
+    display: none;
+    color: #28a745;
+    font-size: 0.9em;
+    margin-top: 10px;
+  }
+  .nm_popup-success-message.visible {
+    display: block;
+  }
+  /* Animations */
+  @keyframes nm_popup-fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes nm_popup-slideUp {
+    from {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  /* Responsive Styles */
+  @media screen and (max-width: 768px) {
+    .nm_popup-container {
+      
+      max-width: 500px;
+    }
+    .nm_popup-content {
+      padding: 40px 30px 30px;
+    }
+    .nm_popup-image {
+      min-height: 250px;
+      order: -1;
+    }
+    .nm_popup-logo {
+      max-width: 140px;
+      margin-bottom: 20px;
+    }
+    .nm_popup-headline h2 {
+      font-size: 1.5em;
+    }
+    .nm_popup-headline .highlight {
+      font-size: 1.8em;
+    }
+    .nm_popup-headline p {
+      font-size: 1em;
+    }
+    .nm_popup-button {
+      padding: 15px 40px;
+      font-size: 0.95em;
+    }
+  }
+  @media screen and (max-width: 480px) {
+    .nm_popup-container {
+      flex-direction: column;
+      width: 95%;
+      max-width: 400px;
+    }
+    .nm_popup-content {
+      padding: 20px;
+    }
+    .nm_popup-image {
+      min-height: 220px;
+    }
+    .nm_popup-logo {
+      max-width: 100px;
+      margin-bottom: 15px;
+    }
+    .nm_popup-headline h2 {
+      font-size: 1.3em;
+    }
+    .nm_popup-headline strong {
+      font-size: 1.6em;
+    }
+    .nm_popup-headline p {
+      font-size: 0.9em;
+    }
+    .nm_popup-button {
+      padding: 14px 35px;
+      font-size: 0.9em;
+    }
+    .nm_popup-close {
+      width: 28px;
+      height: 28px;
+      font-size: 18px;
+      top: 12px;
+      right: 12px;
+    }
+    .nm_popup-headline {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.nm_popup-newsletter-form .field {
+    margin-bottom: 10px;
+}
+.nm_popup-newsletter-form {
+    margin-bottom: 7px;
+}
+  }
+  @media screen and (max-width: 340px) {
+    .nm_popup-container {
+      width: 98%;
+    }
+    .nm_popup-content {
+      padding: 30px 20px 20px;
+    }
+    .nm_popup-image {
+      min-height: 180px;
+    }
+    .nm_popup-logo {
+      max-width: 100px;
+      margin-bottom: 12px;
+    }
+    .nm_popup-headline h2 {
+      font-size: 1.2em;
+    }
+    .nm_popup-headline .highlight {
+      font-size: 1.4em;
+      margin: 5px 0;
+    }
+    .nm_popup-headline p {
+      font-size: 0.85em;
+    }
+    .nm_popup-button {
+      padding: 12px 30px;
+      font-size: 0.85em;
+      max-width: 100%;
+    }
+    .nm_popup-decline {
+      font-size: 0.85em;
+    }
+  }
+  .newsletter-popup,
+.shopify-section--newsletter-popup,
+[id*="newsletter-popup"],
+[class*="newsletter-popup"] {
+  display: none !important;
+}
+</style>
+<div class="nm_popup-overlay" id="nmPopup">
+  <div class="nm_popup-container">
+    <button class="nm_popup-close" id="nmClosePopup" aria-label="Close popup">&times;</button>
+    
+    <div class="nm_popup-content">
+      {% if section.settings.logo_image %}
+        <div class="nm_popup-logo">
+            {{ section.settings.logo_image | image_url: width: 300 | image_tag }}
+        </div>
+      {% endif %}
+      <div class="nm_popup-headline">
+        {{ section.settings.headline_richtext }}
+      </div>
+      
+      {% form 'customer', id: 'nmNewsletterForm', class: 'nm_popup-newsletter-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <div class="field">
+          <input
+            id="nmNewsletterEmail"
+            type="email"
+            name="contact[email]"
+            class="field__input"
+            value="{{ form.email }}"
+            aria-required="true"
+            autocorrect="off"
+            autocapitalize="off"
+            autocomplete="email"
+            {% if form.errors %}
+              autofocus
+              aria-invalid="true"
+              aria-describedby="nmNewsletterForm-error"
+            {% elsif form.posted_successfully? %}
+              aria-describedby="nmNewsletterForm-success"
+            {% endif %}
+            placeholder="{{ section.settings.input_placeholder }}"
+            required
+          >
+        </div>
+        {%- if form.errors -%}
+          <small class="nm_popup-error-message" id="nmNewsletterForm-error">
+            {{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}.
+          </small>
+        {%- endif -%}
+        <button type="submit" class="nm_popup-button" name="commit" id="nmSubscribeButton">
+          {{ section.settings.button_text }}
+        </button>
+        {%- if form.posted_successfully? -%}
+          <div class="nm_popup-success-message visible" id="nmNewsletterForm-success" tabindex="-1" autofocus>
+            {{ section.settings.success_message }}
+          </div>
+        {%- endif -%}
+      {% endform %}
+      
+      <button class="nm_popup-decline" id="nmDeclinePopup">
+        {{ section.settings.no_thanks_text }}
+      </button>
+    </div>
+    {% if section.settings.main_image %}
+      <div class="nm_popup-image" style="background-image: url('{{ section.settings.main_image | image_url: width: 500 }}');"></div>
+    {% endif %}
+  </div>
+</div>
+<script>
+  (function() {
+    const popup = document.getElementById('nmPopup');
+    const closeButton = document.getElementById('nmClosePopup');
+    const declineButton = document.getElementById('nmDeclinePopup');
+    const popupDelay = {{ section.settings.popup_delay | times: 1000 }};
+    const cookieName = 'nm_popup_shown';
+    const subscribedCookieName = 'nm_popup_subscribed';
+    const cookieDays = 0.5; // Don't show popup again for half day after closing
+    
+    // Check if customer is logged in and subscribed
+    const isSubscribed = {{ customer.accepts_marketing | default: false }};
+    
+    // Check if popup was already shown
+    function getCookie(name) {
+      const value = `; ${document.cookie}`;
+      const parts = value.split(`; ${name}=`);
+      if (parts.length === 2) return parts.pop().split(';').shift();
+    }
+    
+    function setCookie(name, value, days) {
+      const date = new Date();
+      date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+      const expires = `expires=${date.toUTCString()}`;
+      document.cookie = `${name}=${value};${expires};path=/`;
+    }
+    
+    function showPopup() {
+      // Don't show if customer is subscribed or if popup was already shown
+      if (isSubscribed || getCookie(subscribedCookieName) || getCookie(cookieName)) {
+        return;
+      }
+      
+      setTimeout(function() {
+        popup.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }, popupDelay);
+    }
+    
+    function hidePopup() {
+      popup.classList.remove('active');
+      document.body.style.overflow = '';
+      setCookie(cookieName, 'true', cookieDays);
+    }
+    
+    // Check if form was successfully submitted (page reload with success state)
+    const urlParams = new URLSearchParams(window.location.search);
+    const formSuccess = urlParams.get('customer_posted') === 'true';
+    
+    if (formSuccess) {
+      // Set permanent cookie so popup doesn't show again
+      setCookie(subscribedCookieName, 'true', 365);
+      
+      // Show popup with success message
+      popup.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      
+      // Hide popup after 5 seconds
+      setTimeout(function() {
+        hidePopup();
+      }, 5000);
+    }
+    
+    // Handle form submission
+    const newsletterForm = document.getElementById('nmNewsletterForm');
+    if (newsletterForm) {
+      newsletterForm.addEventListener('submit', function() {
+        // Set a permanent cookie when user subscribes
+        setCookie(subscribedCookieName, 'true', 365);
+      });
+    }
+    
+    // Close button
+    closeButton.addEventListener('click', hidePopup);
+    
+    // Decline button
+    declineButton.addEventListener('click', hidePopup);
+    
+    // Close on overlay click
+    popup.addEventListener('click', function(e) {
+      if (e.target === popup) {
+        hidePopup();
+      }
+    });
+    
+    // Close on ESC key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && popup.classList.contains('active')) {
+        hidePopup();
+      }
+    });
+    
+    // Initialize popup (only if not already showing success message)
+    if (!formSuccess) {
+      showPopup();
+    }
+  })();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "NM Popup Banner",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_popup",
+      "label": "Enable Popup",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "popup_delay",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "unit": "sec",
+      "label": "Popup Delay (seconds)",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "popup_max_width",
+      "min": 400,
+      "max": 1200,
+      "step": 20,
+      "unit": "px",
+      "label": "Popup Max Width",
+      "default": 680
+    },
+    {
+      "type": "header",
+      "content": "Design Settings"
+    },
+    {
+      "type": "color",
+      "id": "popup_background_color",
+      "label": "Popup Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "right"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Main Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_image",
+      "label": "Logo Image"
+    },
+    {
+      "type": "header",
+      "content": "Headline Settings"
+    },
+    {
+      "type": "richtext",
+      "id": "headline_richtext",
+      "label": "Headline",
+      "default": "<p>Subscribe to get <strong>10% OFF</strong> your first order!</p>"
+    },
+    {
+      "type": "color",
+      "id": "headline_text_color",
+      "label": "Headline Text Color",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "headline_highlighted_color",
+      "label": "Headline Highlighted Color",
+      "default": "#2B5FCC"
+    },
+    {
+      "type": "header",
+      "content": "Newsletter Form Settings"
+    },
+    {
+      "type": "text",
+      "id": "input_placeholder",
+      "label": "Email Input Placeholder",
+      "default": "Enter your email address"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Subscribe Now"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success Message",
+      "default": "Thanks for subscribing!"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button Background Color",
+      "default": "#1a1a4d"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Decline Text Settings"
+    },
+    {
+      "type": "text",
+      "id": "no_thanks_text",
+      "label": "No Thanks Text",
+      "default": "No thanks"
+    },
+    {
+      "type": "color",
+      "id": "no_thanks_text_color",
+      "label": "No Thanks Text Color",
+      "default": "#666666"
+    }
+  ],
+  "presets": [
+    {
+      "name": "NM Popup Banner"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,436 @@
+{% style %}
+  
+
+    .nm-timeline-section {
+        padding-top: {{ section.settings.padding_top_desktop }}px;
+        padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+        background: {{ section.settings.section_bg_color }};
+    }
+    .nm-timeline-dot {
+        display: block !important;
+    }
+    .nm-timeline-line {
+         display: block !important;
+    }
+
+  .nm-timeline-heading {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+
+  .nm-timeline-heading h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.2;
+    color: {{ section.settings.heading_color }};
+  }
+
+  .nm-timeline-container {
+    position: relative;
+  }
+
+  .nm-timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background-color: {{ section.settings.timeline_color }};
+    transform: translateX(-50%);
+    z-index: 1;
+  }
+
+  .nm-timeline-item {
+    position: relative;
+    margin-bottom: 46px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .nm-timeline-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .nm-timeline-dot {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 22px;
+    height: 22px;
+    background-color: {{ section.settings.dot_color }};
+    border: 3px solid #000;
+    border-radius: 50%;
+    z-index: 3;
+    box-shadow: 0 0 0 1px {{ section.settings.dot_color }};
+  }
+
+  .nm-timeline-label {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 700;
+    font-size: 18px;
+    white-space: nowrap;
+    color: {{ section.settings.heading_color }};
+    z-index: 2;
+    pointer-events: none;
+    background: white;
+    padding: 0 10px;
+  }
+
+  .nm-timeline-card {
+    flex: 0 0 45%;
+    background-color: {{ section.settings.card_bg_color }};
+    border: 2px solid {{ section.settings.card_border_color }};
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .nm-timeline-item.nm-left .nm-timeline-card {
+    margin-right: auto;
+    margin-left: 0;
+  }
+
+  .nm-timeline-item.nm-right .nm-timeline-card {
+    margin-left: auto;
+    margin-right: 0;
+  }
+
+  .nm-timeline-item.nm-left .nm-timeline-label {
+    left: calc(50% + 70px);
+  }
+
+  .nm-timeline-item.nm-right .nm-timeline-label {
+    left: calc(50% - 70px);
+  }
+
+  .nm-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .nm-card-icon {
+    font-size: 18px;
+  }
+
+  .nm-card-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .nm-card-description {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .nm-timeline-section {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .nm-timeline-container {
+      min-height: auto;
+    }
+
+    .nm-timeline-line {
+      left: 30px;
+    }
+
+    .nm-timeline-item {
+      flex-direction: column;
+      align-items: flex-start;
+      padding-left: 60px;
+      gap: 0;
+      margin-bottom: 20px;
+    }
+
+    .nm-timeline-dot {
+      left: 30px;
+      top: 0;
+      transform: translate(-50%, 0);
+    }
+
+    .nm-timeline-label {
+      position: static;
+      transform: none;
+      margin-bottom: 15px;
+      font-size: 18px;
+      padding: 0;
+    }
+
+    .nm-timeline-card {
+      flex: 1;
+      width: 100%;
+      margin: 0 !important;
+    }
+
+    .nm-timeline-item.nm-left .nm-timeline-label,
+    .nm-timeline-item.nm-right .nm-timeline-label {
+      left: auto;
+    }
+
+    .nm-timeline-heading h2 {
+      font-size: 32px;
+    }
+  }
+  @media (max-width: 500px) {
+        .nm-timeline-heading h2 {
+        font-size: 26px;
+    }
+  }
+{% endstyle %}
+
+<div class="nm-timeline-section">
+    <div class="page-width">
+  <div class="nm-timeline-heading">
+    <h2>
+      {{ section.settings.main_heading }}<br>
+      {{ section.settings.sub_heading }}
+    </h2>
+  </div>
+
+  <div class="nm-timeline-container">
+    <div class="nm-timeline-line"></div>
+    
+    {% for block in section.blocks %}
+      <div class="nm-timeline-item nm-{{ block.settings.position }}" {{ block.shopify_attributes }}>
+        <div class="nm-timeline-dot"></div>
+        <div class="nm-timeline-label">{{ block.settings.time_label }}</div>
+        
+        <div class="nm-timeline-card">
+          <div class="nm-card-header">
+            <span class="nm-card-icon">{{ block.settings.icon }}</span>
+            <h3 class="nm-card-title" style="color: {{ block.settings.title_color }}">
+              {{ block.settings.title }}
+            </h3>
+          </div>
+          <p class="nm-card-description" style="color: {{ block.settings.description_color }}">
+            {{ block.settings.description }}
+          </p>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+  </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "NM Timeline Results",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "Legendary Results,"
+    },
+    {
+      "type": "text",
+      "id": "sub_heading",
+      "label": "Sub Heading",
+      "default": "One Sip at a Time!"
+    },
+    {
+        "type": "header",
+        "content": "Color Settings",
+    },
+    {
+        "type": "color",
+        "id": "section_bg_color",
+        "label": "Section Background Color",
+        "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "timeline_color",
+      "label": "Timeline Line Color",
+      "default": "#2d2d2d"
+    },
+    {
+      "type": "color",
+      "id": "dot_color",
+      "label": "Timeline Dot Color",
+      "default": "#4a7c24"
+    },
+    {
+      "type": "color",
+      "id": "card_bg_color",
+      "label": "Card Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_border_color",
+      "label": "Card Border Color",
+      "default": "#000000"
+    },
+    {
+        "type": "header",
+        "content": "Spacing Settings",
+    },
+    {
+        "type": "range",
+        "id": "padding_top_desktop",
+        "label": "Padding Top Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_desktop",
+        "label": "Padding Bottom Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_top_mobile",
+        "label": "Padding Top Mobile",
+        "min": 0,
+        "max": 80,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_mobile",
+        "label": "Padding Bottom Mobile",
+        "min": 0,
+        "max": 80,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+  ],
+  "blocks": [
+    {
+      "type": "timeline_item",
+      "name": "Timeline Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "time_label",
+          "label": "Time Label",
+          "default": "1 Week"
+        },
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Icon (Emoji)",
+          "default": "✅",
+          "info": "Add emoji icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "First Sip, First Boost"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Feel clean, focused energy without the jitters. Your new morning ritual begins."
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "Title Color",
+          "default": "#000000"
+        },
+        {
+          "type": "color",
+          "id": "description_color",
+          "label": "Description Color",
+          "default": "#666666"
+        },
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Card Position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "right"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "NM Timeline Results",
+      "blocks": [
+        {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "1 Week",
+            "icon": "✅",
+            "title": "First Sip, First Boost",
+            "description": "Feel clean, focused energy without the jitters. Your new morning ritual begins.",
+            "position": "right"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "1 Month",
+            "icon": "😊",
+            "title": "Consistency Kicks In",
+            "description": "Notice improved mood, better digestion, and reduced cravings as your body adapts.",
+            "position": "left"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "3 Months",
+            "icon": "💪",
+            "title": "Strength & Glow",
+            "description": "Creatine starts showing results in your workouts. Your skin feels more hydrated and radiant.",
+            "position": "right"
+          }
+        },
+        {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "6+ Months",
+            "icon": "✨",
+            "title": "MILF Mode Activated",
+            "description": "You're stronger, sharper, and glowing – inside and out. This isn't just a drink, it's a lifestyle.",
+            "position": "left"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

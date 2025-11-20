@@ -1,0 +1,2060 @@
+{% comment %} 
+
+
+<style>
+  .arrae-reviews-section {
+    background-color: {{ section.settings.section_bg_color }};
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  }
+
+ .arrae-reviews-heading {
+    font-weight: 400;
+    text-align: {{ section.settings.heading_alignment }};
+    margin: 0;
+    color: {{ section.settings.heading_color }};
+    padding-bottom: 40px;
+    font-size: 48px;
+    line-height: 52.8px;
+}
+
+  .arrae-reviews-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: {{ section.settings.button_alignment }};
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .arrae-category-btn {
+    padding: 12px 40px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: {{ section.settings.btn_bg_non_avtive_color }};
+    color: {{ section.settings.btn_non_active_text_clr }};
+    border: 1px solid #000000;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    letter-spacing: normal;
+    line-height: 21px;
+  }
+
+  {% comment %} .arrae-category-btn:hover {
+    border-color: #c2410c;
+  } {% endcomment %}
+
+  .arrae-category-btn.active {
+    background-color: {{ section.settings.btn_bg_avtive_color }};
+    color: {{ section.settings.btn_active_text_clr }};
+    border-color: #000000;
+  }
+
+  .arrae-reviews-grid {
+    position: relative;
+  }
+
+  .arrae-reviews-category-content {
+    display: none;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+    animation: fadeIn 0.3s ease;
+  }
+
+  .arrae-reviews-category-content.active {
+    display: grid;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .arrae-review-card {
+    background-color: {{ section.settings.block_bg_color }};
+    padding: 24px;
+    transition: box-shadow 0.3s ease;
+  }
+
+  {% comment %} .arrae-review-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  } {% endcomment %}
+
+  .arrae-review-stars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+  }
+
+  .arrae-star-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .arrae-star-icon.full {
+    fill: {{ section.settings.stars_color }};
+  }
+
+  .arrae-star-icon.empty {
+    fill: #d1d5db;
+  }
+
+  .arrae-star-icon.half {
+    /* Gradient is defined inline */
+  }
+
+  .arrae-review-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+    color: {{ section.settings.block_heading_color }};
+    padding-bottom: 16px;
+    line-height: 36px;
+}
+
+.arrae-review-text-wrapper {
+    font-size: 20px;
+    line-height: 30px;
+    color: {{ section.settings.block_description_color }};
+    margin: 0;
+    padding-bottom: 16px;
+    max-width: 373px;
+}
+
+.arrae-review-content {
+    font-size: 20px;
+    line-height: 30px;
+    color: {{ section.settings.block_description_color }};
+    margin: 0;
+    display: inline;
+}
+
+.arrae-review-text-wrapper:not(.expanded) .arrae-review-content {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.arrae-read-more-btn {
+    background: none;
+    border: none;
+    color: #333333;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+    text-decoration: underline;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: "kefir Bold" , serif;
+}
+
+  
+
+ .arrae-author-name {
+    font-weight: 700;
+    color: {{ section.settings.author_color }};
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+ .arrae-verified-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: {{ section.settings.author_color }};
+    flex-direction: row-reverse;
+    justify-content: start;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 2px;
+}
+
+  .arrae-verified-icon {
+    width: 16px;
+    height: 16px;
+    fill: {{ section.settings.verified_icon_color }};
+  }
+
+  /* Tablet */
+  @media (min-width: 768px) {
+    .arrae-reviews-category-content {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* Desktop */
+  @media (min-width: 1024px) {
+    .arrae-reviews-category-content {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+
+  @media screen and (max-width: 768px) {
+    .arrae-reviews-heading {
+    font-size: 32px;
+    line-height: 35.2px;
+}
+.arrae-reviews-heading {
+    padding-bottom: 32px;
+}
+.arrae-category-btn {
+    font-size: 14px;
+}
+.arrae-reviews-categories {
+    margin-bottom: 32px;
+}
+.arrae-star-icon {
+    width: 14px;
+    height: 14px;
+}
+.arrae-review-stars {
+    margin-bottom: 16px;
+}
+.arrae-review-text-wrapper {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-review-content {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-read-more-btn {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-author-name {
+    font-size: 12px;
+    line-height: 18px;
+}
+.arrae-verified-badge {
+    font-size: 12px;
+    line-height: 18px;
+}
+.arrae-review-card {
+    padding: 16px;
+}
+}
+@media screen and (max-width: 600px) {
+    .arrae-reviews-section {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .arrae-reviews-categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+}
+</style>
+<div id="reviews" class="arrae-reviews-section" data-section-id="{{ section.id }}">
+  <div class="arrae-reviews-container page-width">
+    <!-- Header -->
+    <h2 class="arrae-reviews-heading">{{ section.settings.heading }}</h2>
+
+    <!-- Category Buttons -->
+    <div class="arrae-reviews-categories">
+      {% for block in section.blocks %}
+        <button 
+          class="arrae-category-btn {% if forloop.first %}active{% endif %}" 
+          data-category="{{ block.id }}"
+          type="button"
+        >
+          {{ block.settings.category_name }}
+        </button>
+      {% endfor %}
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="arrae-reviews-grid">
+      {% for block in section.blocks %}
+        <div class="arrae-reviews-category-content {% if forloop.first %}active{% endif %}" data-category-content="{{ block.id }}">
+          
+          <!-- Review 1 -->
+          <div class="arrae-review-card">
+            <div class="arrae-review-stars">
+  {% assign rating = block.settings.review1_rating %}
+  {% assign full_stars = rating | floor %}
+  {% assign has_half = rating | modulo: 1 %}
+  {% assign next_star = full_stars | plus: 1 %}
+  
+  {% for i in (1..5) %}
+    {% if i <= full_stars %}
+      <!-- Full Star -->
+      <svg class="arrae-star-icon full" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% elsif i == next_star and has_half > 0 %}
+      <!-- Half Star -->
+      <svg class="arrae-star-icon half" viewBox="0 0 20 20">
+        <defs>
+          <linearGradient id="half-1-{{ block.id }}-{{ i }}">
+            <stop offset="50%" stop-color="{{ section.settings.stars_color }}" />
+            <stop offset="50%" stop-color="#d1d5db" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#half-1-{{ block.id }}-{{ i }})" d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% else %}
+      <!-- Empty Star -->
+      <svg class="arrae-star-icon empty" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% endif %}
+  {% endfor %}
+</div>
+            <h3 class="arrae-review-title">{{ block.settings.review1_title }}</h3>
+            <div class="arrae-review-text-wrapper">
+              <p class="arrae-review-content">{{ block.settings.review1_content }}</p>
+              <button class="arrae-read-more-btn">... Read more</button>
+            </div>
+            <div class="arrae-review-author">
+              <p class="arrae-author-name">{{ block.settings.review1_author }}</p>
+              {% if block.settings.review1_verified %}
+                <span class="arrae-verified-badge">
+                  <svg class="arrae-verified-icon" viewBox="0 0 20 20">
+                    <path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm4.293 7.707l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 111.414-1.414L9 10.586l4.293-4.293a1 1 0 111.414 1.414z" />
+                  </svg>
+                  Verified Buyer
+                </span>
+              {% endif %}
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="arrae-review-card">
+            <div class="arrae-review-stars">
+  {% assign rating = block.settings.review2_rating %}
+  {% assign full_stars = rating | floor %}
+  {% assign has_half = rating | modulo: 1 %}
+  {% assign next_star = full_stars | plus: 1 %}
+  
+  {% for i in (1..5) %}
+    {% if i <= full_stars %}
+      <!-- Full Star -->
+      <svg class="arrae-star-icon full" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% elsif i == next_star and has_half > 0 %}
+      <!-- Half Star -->
+      <svg class="arrae-star-icon half" viewBox="0 0 20 20">
+        <defs>
+          <linearGradient id="half-1-{{ block.id }}-{{ i }}">
+            <stop offset="50%" stop-color="{{ section.settings.stars_color }}" />
+            <stop offset="50%" stop-color="#d1d5db" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#half-1-{{ block.id }}-{{ i }})" d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% else %}
+      <!-- Empty Star -->
+      <svg class="arrae-star-icon empty" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% endif %}
+  {% endfor %}
+</div>
+            <h3 class="arrae-review-title">{{ block.settings.review2_title }}</h3>
+            <div class="arrae-review-text-wrapper">
+              <p class="arrae-review-content">{{ block.settings.review2_content }}</p>
+              <button class="arrae-read-more-btn">... Read more</button>
+            </div>
+            <div class="arrae-review-author">
+              <p class="arrae-author-name">{{ block.settings.review2_author }}</p>
+              {% if block.settings.review2_verified %}
+                <span class="arrae-verified-badge">
+                  <svg class="arrae-verified-icon" viewBox="0 0 20 20">
+                    <path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm4.293 7.707l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 111.414-1.414L9 10.586l4.293-4.293a1 1 0 111.414 1.414z" />
+                  </svg>
+                  Verified Buyer
+                </span>
+              {% endif %}
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="arrae-review-card">
+            <div class="arrae-review-stars">
+  {% assign rating = block.settings.review3_rating %}
+  {% assign full_stars = rating | floor %}
+  {% assign has_half = rating | modulo: 1 %}
+  {% assign next_star = full_stars | plus: 1 %}
+  
+  {% for i in (1..5) %}
+    {% if i <= full_stars %}
+      <!-- Full Star -->
+      <svg class="arrae-star-icon full" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% elsif i == next_star and has_half > 0 %}
+      <!-- Half Star -->
+      <svg class="arrae-star-icon half" viewBox="0 0 20 20">
+        <defs>
+          <linearGradient id="half-2-{{ block.id }}-{{ i }}">
+            <stop offset="50%" stop-color="{{ section.settings.stars_color }}" />
+            <stop offset="50%" stop-color="#d1d5db" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#half-2-{{ block.id }}-{{ i }})" d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% else %}
+      <!-- Empty Star -->
+      <svg class="arrae-star-icon empty" viewBox="0 0 20 20">
+        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+      </svg>
+    {% endif %}
+  {% endfor %}
+</div>
+            <h3 class="arrae-review-title">{{ block.settings.review3_title }}</h3>
+            <div class="arrae-review-text-wrapper">
+              <p class="arrae-review-content">{{ block.settings.review3_content }}</p>
+              <button class="arrae-read-more-btn">... Read more</button>
+            </div>
+            <div class="arrae-review-author">
+              <p class="arrae-author-name">{{ block.settings.review3_author }}</p>
+              {% if block.settings.review3_verified %}
+                <span class="arrae-verified-badge">
+                  <svg class="arrae-verified-icon" viewBox="0 0 20 20">
+                    <path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm4.293 7.707l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 111.414-1.414L9 10.586l4.293-4.293a1 1 0 111.414 1.414z" />
+                  </svg>
+                  Verified Buyer
+                </span>
+              {% endif %}
+            </div>
+          </div>
+
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const categoryButtons = document.querySelectorAll('.arrae-category-btn');
+    const categoryContents = document.querySelectorAll('.arrae-reviews-category-content');
+
+    // Check if content is truncated and show/hide read more button
+    function checkTruncation() {
+      document.querySelectorAll('.arrae-review-text-wrapper').forEach(wrapper => {
+        const content = wrapper.querySelector('.arrae-review-content');
+        const button = wrapper.querySelector('.arrae-read-more-btn');
+        
+        // Only check if wrapper is visible and NOT expanded
+        if (wrapper.offsetParent !== null && !wrapper.classList.contains('expanded')) {
+          // Check if content is overflowing (truncated)
+          if (content.scrollHeight > content.clientHeight) {
+            button.style.display = 'inline';
+          } else {
+            button.style.display = 'none';
+          }
+        }
+      });
+    }
+
+    categoryButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const categoryId = this.getAttribute('data-category');
+
+        // Remove active class from all buttons
+        categoryButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Add active class to clicked button
+        this.classList.add('active');
+
+        // Hide all category contents
+        categoryContents.forEach(content => content.classList.remove('active'));
+
+        // Show selected category content
+        const selectedContent = document.querySelector(`[data-category-content="${categoryId}"]`);
+        if (selectedContent) {
+          selectedContent.classList.add('active');
+          
+          // Check truncation after content is visible
+          setTimeout(checkTruncation, 100);
+        }
+      });
+    });
+
+    // Run on page load
+    setTimeout(checkTruncation, 100);
+
+    // Run when window resizes
+    window.addEventListener('resize', checkTruncation);
+
+    // Read More/Less functionality
+    document.querySelectorAll('.arrae-read-more-btn').forEach(button => {
+      button.addEventListener('click', function() {
+        const wrapper = this.parentElement;
+        wrapper.classList.toggle('expanded');
+        
+        if (wrapper.classList.contains('expanded')) {
+          this.textContent = 'Read less';
+        } else {
+          this.textContent = '... Read more';
+        }
+        // Keep button always visible once user has interacted
+        this.style.display = 'inline';
+      });
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Arrae Reviews Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Join 200,000+ coffee lovers"
+    },
+    {
+      "type": "header",
+      "content": "Allignment Settings"
+    },
+    {
+  "type": "select",
+  "id": "heading_alignment",
+  "label": "Heading Allignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+{
+  "type": "select",
+  "id": "button_alignment",
+  "label": "Button alignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+    {
+        "type": "header",
+        "content": "Padding Settings"
+    },
+    {
+        "type": "range",
+        "id": "padding_top_desktop",
+        "label": "Padding Top Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_desktop",
+        "label": "Padding Bottom Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_top_mobile",
+        "label": "Padding Top Mobile",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_mobile",
+        "label": "Padding Bottom Mobile",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "header",
+        "content": "Color Settings"
+    },
+    {
+        "type": "color",
+        "id": "section_bg_color",
+        "label": "Section Background Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "heading_color",
+        "label": "Heading Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "btn_active_text_clr",
+        "label": "Button Active Text Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "btn_bg_avtive_color",
+        "label": "Button Active Background Color",
+        "default": "#c2410c"
+    },
+    {
+        "type": "color",
+        "id": "btn_non_active_text_clr",
+        "label": "Button Non Active Text Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "btn_bg_non_avtive_color",
+        "label": "Button Non Active Background Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "block_bg_color",
+        "label": "Block Background Color",
+        "default": "#f9f9f9"
+    },
+    {
+        "type": "color",
+        "id": "stars_color",
+        "label": "Stars Color",
+        "default": "#ea580c"
+    },
+    {
+        "type": "color",
+        "id": "block_heading_color",
+        "label": "Block Heading Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "block_description_color",
+        "label": "Block Description Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "author_color",
+        "label": "Author And Badge Text Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "verified_icon_color",
+        "label": "Verified Icon Color",
+        "default": "#008000"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Review Category",
+      "settings": [
+        {
+          "type": "text",
+          "id": "category_name",
+          "label": "Category Name",
+          "default": "Taste"
+        },
+        {
+          "type": "header",
+          "content": "Review 1"
+        },
+        {
+          "type": "range",
+          "id": "review1_rating",
+          "label": "Review 1 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review1_title",
+          "label": "Review 1 Title",
+          "default": "It's delicious!!"
+        },
+        {
+          "type": "textarea",
+          "id": "review1_content",
+          "label": "Review 1 Content",
+          "default": "So far so good! I just tried my first cup yesterday and it's delicious!!"
+        },
+        {
+          "type": "text",
+          "id": "review1_author",
+          "label": "Review 1 Author",
+          "default": "Julieta C."
+        },
+        {
+          "type": "checkbox",
+          "id": "review1_verified",
+          "label": "Review 1 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 2"
+        },
+        {
+          "type": "range",
+          "id": "review2_rating",
+          "label": "Review 2 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review2_title",
+          "label": "Review 2 Title",
+          "default": "Tastes good!!"
+        },
+        {
+          "type": "textarea",
+          "id": "review2_content",
+          "label": "Review 2 Content",
+          "default": "Finally! A healthy blend that tastes good!!!"
+        },
+        {
+          "type": "text",
+          "id": "review2_author",
+          "label": "Review 2 Author",
+          "default": "Judith I."
+        },
+        {
+          "type": "checkbox",
+          "id": "review2_verified",
+          "label": "Review 2 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 3"
+        },
+        {
+          "type": "range",
+          "id": "review3_rating",
+          "label": "Review 3 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review3_title",
+          "label": "Review 3 Title",
+          "default": "Easy to make and has a great taste"
+        },
+        {
+          "type": "textarea",
+          "id": "review3_content",
+          "label": "Review 3 Content",
+          "default": "As a big coffee drinker, I was not sure how much I would like mushroom coffee."
+        },
+        {
+          "type": "text",
+          "id": "review3_author",
+          "label": "Review 3 Author",
+          "default": "Lindsay H."
+        },
+        {
+          "type": "checkbox",
+          "id": "review3_verified",
+          "label": "Review 3 Verified Buyer",
+          "default": true
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Arrae Reviews Section",
+      "blocks": [
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Taste"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Focus"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Gut"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Skin"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Mood"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "vs. Coffee"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "vs. Mushroom Coffee"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} {% endcomment %}
+
+
+<style>
+  .arrae-reviews-section {
+    background-color: {{ section.settings.section_bg_color }};
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+    overflow: hidden; /* Prevent horizontal scroll */
+  }
+.arrae-reviews-container {
+    position: relative;
+    overflow: visible !important;
+}
+ .arrae-reviews-heading {
+    font-weight: 400;
+    text-align: {{ section.settings.heading_alignment }};
+    margin: 0;
+    color: {{ section.settings.heading_color }};
+    padding-bottom: 40px;
+    font-size: 48px;
+    line-height: 52.8px;
+}
+
+  .arrae-reviews-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: {{ section.settings.button_alignment }};
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .arrae-category-btn {
+    padding: 12px 40px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: {{ section.settings.btn_bg_non_avtive_color }};
+    color: {{ section.settings.btn_non_active_text_clr }};
+    border: 1px solid #000000;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    letter-spacing: normal;
+    line-height: 21px;
+  }
+
+  {% comment %} .arrae-category-btn:hover {
+    border-color: #c2410c;
+  } {% endcomment %}
+
+  .arrae-category-btn.active {
+    background-color: {{ section.settings.btn_bg_avtive_color }};
+    color: {{ section.settings.btn_active_text_clr }};
+    border-color: #000000;
+  }
+
+  .arrae-reviews-grid {
+    position: relative;
+    overflow: visible; /* Contain slider overflow */
+  }
+
+  .arrae-reviews-category-content {
+    display: none;
+    animation: fadeIn 0.3s ease;
+    position: relative;
+    overflow: visible;
+  }
+
+  .arrae-reviews-category-content.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Splide Slider Styles */
+  .arrae-reviews-slider.splide {
+    padding: 0;
+    position: relative;
+     overflow: visible;
+  }
+
+  .arrae-reviews-slider .splide__track {
+    overflow: hidden; /* Changed from visible to hidden */
+  }
+
+  .arrae-reviews-slider .splide__list {
+    display: flex;
+  }
+
+  .arrae-reviews-slider .splide__slide {
+    height: auto;
+  }
+
+  .arrae-review-card {
+    background-color: {{ section.settings.block_bg_color }};
+    padding: 24px;
+    transition: box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  {% comment %} .arrae-review-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  } {% endcomment %}
+
+  .arrae-review-stars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+  }
+
+  .arrae-star-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .arrae-star-icon.full {
+    fill: {{ section.settings.stars_color }};
+  }
+
+  .arrae-star-icon.empty {
+    fill: #d1d5db;
+  }
+
+  .arrae-star-icon.half {
+    /* Gradient is defined inline */
+  }
+
+  .arrae-review-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+    color: {{ section.settings.block_heading_color }};
+    padding-bottom: 16px;
+    line-height: 36px;
+}
+
+.arrae-review-text-wrapper {
+    font-size: 20px;
+    line-height: 30px;
+    color: {{ section.settings.block_description_color }};
+    margin: 0;
+    padding-bottom: 16px;
+    max-width: 373px;
+}
+
+.arrae-review-content {
+    font-size: 20px;
+    line-height: 30px;
+    color: {{ section.settings.block_description_color }};
+    margin: 0;
+    display: inline;
+}
+
+.arrae-review-text-wrapper:not(.expanded) .arrae-review-content {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.arrae-read-more-btn {
+    background: none;
+    border: none;
+    color: #333333;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+    text-decoration: underline;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: "kefir Bold" , serif;
+}
+
+  
+
+ .arrae-author-name {
+    font-weight: 700;
+    color: {{ section.settings.author_color }};
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+ .arrae-verified-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: {{ section.settings.author_color }};
+    flex-direction: row-reverse;
+    justify-content: start;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 2px;
+}
+
+  .arrae-verified-icon {
+    width: 16px;
+    height: 16px;
+    fill: {{ section.settings.verified_icon_color }};
+  }
+
+  /* Splide Arrow Styles */
+  .arrae-reviews-slider .splide__arrows {
+    position: static;
+  }
+
+  .arrae-reviews-slider .splide__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: {{ section.settings.btn_bg_non_avtive_color }};
+    border: 1px solid #000000;
+    opacity: 1;
+    transition: all 0.2s ease;
+    z-index: 10;
+  }
+
+  .arrae-reviews-slider .splide__arrow--prev {
+    left: -20px;
+  }
+
+  .arrae-reviews-slider .splide__arrow--next {
+    right: -20px;
+  }
+
+  .arrae-reviews-slider .splide__arrow:hover {
+    background-color: {{ section.settings.btn_bg_avtive_color }};
+  }
+
+  .arrae-reviews-slider .splide__arrow svg {
+    fill: #000000;
+  }
+
+  .arrae-reviews-slider .splide__arrow:hover svg {
+    fill: {{ section.settings.btn_active_text_clr }};
+  }
+
+  .arrae-reviews-slider .splide__arrow:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+
+  /* Tablet */
+  @media (min-width: 768px) {
+    .arrae-reviews-slider .splide__slide {
+      padding: 0 12px;
+    }
+  }
+
+  /* Desktop */
+  @media (min-width: 1024px) {
+    .arrae-reviews-slider .splide__slide {
+      padding: 0 12px;
+    }
+  }
+
+
+  @media screen and (max-width: 768px) {
+    .arrae-reviews-heading {
+    font-size: 32px;
+    line-height: 35.2px;
+}
+.arrae-reviews-heading {
+    padding-bottom: 32px;
+}
+.arrae-category-btn {
+    font-size: 14px;
+}
+.arrae-reviews-categories {
+    margin-bottom: 32px;
+}
+.arrae-star-icon {
+    width: 14px;
+    height: 14px;
+}
+.arrae-review-stars {
+    margin-bottom: 16px;
+}
+.arrae-review-text-wrapper {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-review-content {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-read-more-btn {
+    font-size: 16px;
+    line-height: 24px;
+}
+.arrae-author-name {
+    font-size: 12px;
+    line-height: 18px;
+}
+.arrae-verified-badge {
+    font-size: 12px;
+    line-height: 18px;
+}
+.arrae-review-card {
+    padding: 16px;
+}
+
+/* Mobile Arrow Position */
+.arrae-reviews-slider .splide__arrow--prev {
+    left: -30px;
+  }
+
+  .arrae-reviews-slider .splide__arrow--next {
+    right: -10px;
+  }
+  {% if section.settings.show_arrows_mobile == false %}
+    .arrae-reviews-slider .splide__arrow {
+        display: none;
+    }
+    {% endif %}
+}
+@media screen and (max-width: 600px) {
+    .arrae-reviews-section {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .arrae-reviews-categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Extra small screens - hide arrows or position inside */
+.arrae-reviews-slider .splide__arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .arrae-reviews-slider .splide__arrow--prev {
+    left: -14px;
+  }
+
+  .arrae-reviews-slider .splide__arrow--next {
+    right: -14px;
+  }
+}
+</style>
+
+<!-- Splide CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+<div id="reviews" class="arrae-reviews-section" data-section-id="{{ section.id }}">
+  <div class="arrae-reviews-container page-width">
+    <!-- Header -->
+    <h2 class="arrae-reviews-heading">{{ section.settings.heading }}</h2>
+
+    <!-- Category Buttons -->
+    <div class="arrae-reviews-categories">
+      {% for block in section.blocks %}
+        <button 
+          class="arrae-category-btn {% if forloop.first %}active{% endif %}" 
+          data-category="{{ block.id }}"
+          type="button"
+        >
+          {{ block.settings.category_name }}
+        </button>
+      {% endfor %}
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="arrae-reviews-grid">
+      {% for block in section.blocks %}
+        <div class="arrae-reviews-category-content {% if forloop.first %}active{% endif %}" data-category-content="{{ block.id }}">
+          
+          <!-- Splide Slider -->
+          <div class="splide arrae-reviews-slider" id="slider-{{ block.id }}">
+            <div class="splide__track">
+              <ul class="splide__list">
+                
+                {% for i in (1..10) %}
+  {% assign rating_key = 'review' | append: i | append: '_rating' %}
+  {% assign rating = block.settings[rating_key] %}
+  
+  {% comment %} Only show review if rating is greater than 0 {% endcomment %}
+  {% if rating > 0 %}
+    <li class="splide__slide">
+      <div class="arrae-review-card">
+        <div class="arrae-review-stars">
+          {% assign full_stars = rating | floor %}
+          {% assign has_half = rating | modulo: 1 %}
+          {% assign next_star = full_stars | plus: 1 %}
+          
+          {% for j in (1..5) %}
+            {% if j <= full_stars %}
+              <!-- Full Star -->
+              <svg class="arrae-star-icon full" viewBox="0 0 20 20">
+                <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+              </svg>
+            {% elsif j == next_star and has_half > 0 %}
+              <!-- Half Star -->
+              <svg class="arrae-star-icon half" viewBox="0 0 20 20">
+                <defs>
+                  <linearGradient id="half-{{ i }}-{{ block.id }}-{{ j }}">
+                    <stop offset="50%" stop-color="{{ section.settings.stars_color }}" />
+                    <stop offset="50%" stop-color="#d1d5db" />
+                  </linearGradient>
+                </defs>
+                <path fill="url(#half-{{ i }}-{{ block.id }}-{{ j }})" d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+              </svg>
+            {% else %}
+              <!-- Empty Star -->
+              <svg class="arrae-star-icon empty" viewBox="0 0 20 20">
+                <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+              </svg>
+            {% endif %}
+          {% endfor %}
+        </div>
+        
+        {% assign title_key = 'review' | append: i | append: '_title' %}
+        <h3 class="arrae-review-title">{{ block.settings[title_key] }}</h3>
+        
+        <div class="arrae-review-text-wrapper">
+          {% assign content_key = 'review' | append: i | append: '_content' %}
+          <p class="arrae-review-content">{{ block.settings[content_key] }}</p>
+          <button class="arrae-read-more-btn">... Read more</button>
+        </div>
+        
+        <div class="arrae-review-author">
+          {% assign author_key = 'review' | append: i | append: '_author' %}
+          <p class="arrae-author-name">{{ block.settings[author_key] }}</p>
+          {% assign verified_key = 'review' | append: i | append: '_verified' %}
+          {% if block.settings[verified_key] %}
+            <span class="arrae-verified-badge">
+              <svg class="arrae-verified-icon" viewBox="0 0 20 20">
+                <path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm4.293 7.707l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 111.414-1.414L9 10.586l4.293-4.293a1 1 0 111.414 1.414z" />
+              </svg>
+              Verified Buyer
+            </span>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endif %}
+{% endfor %}
+
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- Splide JS -->
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const categoryButtons = document.querySelectorAll('.arrae-category-btn');
+    const categoryContents = document.querySelectorAll('.arrae-reviews-category-content');
+    const splideInstances = {};
+
+    // Initialize all Splide sliders
+    document.querySelectorAll('.arrae-reviews-slider').forEach(slider => {
+      const sliderId = slider.id;
+      splideInstances[sliderId] = new Splide('#' + sliderId, {
+        type: 'loop',
+        perPage: 3,
+        perMove: 1,
+        gap: '24px',
+        pagination: false,
+        arrows: true,
+        drag: true,
+        wheel: false, // Disable wheel/scroll interaction
+        breakpoints: {
+          1024: {
+            perPage: 3,
+            gap: '24px',
+          },
+          768: {
+            perPage: 2,
+            gap: '16px',
+          },
+          600: {
+            perPage: 1,
+            gap: '16px',
+          }
+        }
+      }).mount();
+    });
+
+    // Check if content is truncated and show/hide read more button
+    function checkTruncation() {
+      document.querySelectorAll('.arrae-review-text-wrapper').forEach(wrapper => {
+        const content = wrapper.querySelector('.arrae-review-content');
+        const button = wrapper.querySelector('.arrae-read-more-btn');
+        
+        // Only check if wrapper is visible and NOT expanded
+        if (wrapper.offsetParent !== null && !wrapper.classList.contains('expanded')) {
+          // Check if content is overflowing (truncated)
+          if (content.scrollHeight > content.clientHeight) {
+            button.style.display = 'inline';
+          } else {
+            button.style.display = 'none';
+          }
+        }
+      });
+    }
+
+    categoryButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const categoryId = this.getAttribute('data-category');
+
+        // Remove active class from all buttons
+        categoryButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Add active class to clicked button
+        this.classList.add('active');
+
+        // Hide all category contents
+        categoryContents.forEach(content => content.classList.remove('active'));
+
+        // Show selected category content
+        const selectedContent = document.querySelector(`[data-category-content="${categoryId}"]`);
+        if (selectedContent) {
+          selectedContent.classList.add('active');
+          
+          // Refresh the slider for the active category
+          const activeSlider = selectedContent.querySelector('.arrae-reviews-slider');
+          if (activeSlider && splideInstances[activeSlider.id]) {
+            splideInstances[activeSlider.id].refresh();
+          }
+          
+          // Check truncation after content is visible
+          setTimeout(checkTruncation, 100);
+        }
+      });
+    });
+
+    // Run on page load
+    setTimeout(checkTruncation, 100);
+
+    // Run when window resizes
+    window.addEventListener('resize', function() {
+      checkTruncation();
+      // Refresh all sliders on resize
+      Object.values(splideInstances).forEach(instance => {
+        instance.refresh();
+      });
+    });
+
+    // Read More/Less functionality
+    document.querySelectorAll('.arrae-read-more-btn').forEach(button => {
+      button.addEventListener('click', function() {
+        const wrapper = this.parentElement;
+        wrapper.classList.toggle('expanded');
+        
+        if (wrapper.classList.contains('expanded')) {
+          this.textContent = 'Read less';
+        } else {
+          this.textContent = '... Read more';
+        }
+        // Keep button always visible once user has interacted
+        this.style.display = 'inline';
+      });
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Arrae Reviews Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Join 200,000+ coffee lovers"
+    },
+    {
+      "type": "header",
+      "content": "Allignment Settings"
+    },
+    {
+  "type": "select",
+  "id": "heading_alignment",
+  "label": "Heading Allignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+{
+  "type": "select",
+  "id": "button_alignment",
+  "label": "Button alignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+{
+    "type": "header",
+    "content": "Slider Arrow Settings"
+},
+{
+    "type": "checkbox",
+    "id": "show_arrows_mobile",
+    "label": "Show Arrows on Mobile (≤768px)",
+    "default": true
+},
+    {
+        "type": "header",
+        "content": "Padding Settings"
+    },
+    {
+        "type": "range",
+        "id": "padding_top_desktop",
+        "label": "Padding Top Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_desktop",
+        "label": "Padding Bottom Desktop",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_top_mobile",
+        "label": "Padding Top Mobile",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_mobile",
+        "label": "Padding Bottom Mobile",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "px",
+        "default": 0
+    },
+    {
+        "type": "header",
+        "content": "Color Settings"
+    },
+    {
+        "type": "color",
+        "id": "section_bg_color",
+        "label": "Section Background Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "heading_color",
+        "label": "Heading Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "btn_active_text_clr",
+        "label": "Button Active Text Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "btn_bg_avtive_color",
+        "label": "Button Active Background Color",
+        "default": "#c2410c"
+    },
+    {
+        "type": "color",
+        "id": "btn_non_active_text_clr",
+        "label": "Button Non Active Text Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "btn_bg_non_avtive_color",
+        "label": "Button Non Active Background Color",
+        "default": "#ffffff"
+    },
+    {
+        "type": "color",
+        "id": "block_bg_color",
+        "label": "Block Background Color",
+        "default": "#f9f9f9"
+    },
+    {
+        "type": "color",
+        "id": "stars_color",
+        "label": "Stars Color",
+        "default": "#ea580c"
+    },
+    {
+        "type": "color",
+        "id": "block_heading_color",
+        "label": "Block Heading Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "block_description_color",
+        "label": "Block Description Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "author_color",
+        "label": "Author And Badge Text Color",
+        "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "verified_icon_color",
+        "label": "Verified Icon Color",
+        "default": "#008000"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Review Category",
+      "settings": [
+        {
+          "type": "text",
+          "id": "category_name",
+          "label": "Category Name",
+          "default": "Taste"
+        },
+        {
+          "type": "header",
+          "content": "Review 1"
+        },
+        {
+          "type": "range",
+          "id": "review1_rating",
+          "label": "Review 1 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review1_title",
+          "label": "Review 1 Title",
+          "default": "It's delicious!!"
+        },
+        {
+          "type": "textarea",
+          "id": "review1_content",
+          "label": "Review 1 Content",
+          "default": "So far so good! I just tried my first cup yesterday and it's delicious!!"
+        },
+        {
+          "type": "text",
+          "id": "review1_author",
+          "label": "Review 1 Author",
+          "default": "Julieta C."
+        },
+        {
+          "type": "checkbox",
+          "id": "review1_verified",
+          "label": "Review 1 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 2"
+        },
+        {
+          "type": "range",
+          "id": "review2_rating",
+          "label": "Review 2 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review2_title",
+          "label": "Review 2 Title",
+          "default": "Tastes good!!"
+        },
+        {
+          "type": "textarea",
+          "id": "review2_content",
+          "label": "Review 2 Content",
+          "default": "Finally! A healthy blend that tastes good!!!"
+        },
+        {
+          "type": "text",
+          "id": "review2_author",
+          "label": "Review 2 Author",
+          "default": "Judith I."
+        },
+        {
+          "type": "checkbox",
+          "id": "review2_verified",
+          "label": "Review 2 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 3"
+        },
+        {
+          "type": "range",
+          "id": "review3_rating",
+          "label": "Review 3 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review3_title",
+          "label": "Review 3 Title",
+          "default": "Easy to make and has a great taste"
+        },
+        {
+          "type": "textarea",
+          "id": "review3_content",
+          "label": "Review 3 Content",
+          "default": "As a big coffee drinker, I was not sure how much I would like mushroom coffee."
+        },
+        {
+          "type": "text",
+          "id": "review3_author",
+          "label": "Review 3 Author",
+          "default": "Lindsay H."
+        },
+        {
+          "type": "checkbox",
+          "id": "review3_verified",
+          "label": "Review 3 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 4"
+        },
+        {
+          "type": "range",
+          "id": "review4_rating",
+          "label": "Review 4 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review4_title",
+          "label": "Review 4 Title",
+          "default": "Amazing product!"
+        },
+        {
+          "type": "textarea",
+          "id": "review4_content",
+          "label": "Review 4 Content",
+          "default": "This is an amazing product that exceeded my expectations."
+        },
+        {
+          "type": "text",
+          "id": "review4_author",
+          "label": "Review 4 Author",
+          "default": "Sarah M."
+        },
+        {
+          "type": "checkbox",
+          "id": "review4_verified",
+          "label": "Review 4 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 5"
+        },
+        {
+          "type": "range",
+          "id": "review5_rating",
+          "label": "Review 5 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review5_title",
+          "label": "Review 5 Title",
+          "default": "Highly recommend"
+        },
+        {
+          "type": "textarea",
+          "id": "review5_content",
+          "label": "Review 5 Content",
+          "default": "I highly recommend this to everyone!"
+        },
+        {
+          "type": "text",
+          "id": "review5_author",
+          "label": "Review 5 Author",
+          "default": "Michael T."
+        },
+        {
+          "type": "checkbox",
+          "id": "review5_verified",
+          "label": "Review 5 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 6"
+        },
+        {
+          "type": "range",
+          "id": "review6_rating",
+          "label": "Review 6 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review6_title",
+          "label": "Review 6 Title",
+          "default": "Great quality"
+        },
+        {
+          "type": "textarea",
+          "id": "review6_content",
+          "label": "Review 6 Content",
+          "default": "The quality is outstanding and worth every penny."
+        },
+        {
+          "type": "text",
+          "id": "review6_author",
+          "label": "Review 6 Author",
+          "default": "Emma R."
+        },
+        {
+          "type": "checkbox",
+          "id": "review6_verified",
+          "label": "Review 6 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 7"
+        },
+        {
+          "type": "range",
+          "id": "review7_rating",
+          "label": "Review 7 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review7_title",
+          "label": "Review 7 Title",
+          "default": "Love it!"
+        },
+        {
+          "type": "textarea",
+          "id": "review7_content",
+          "label": "Review 7 Content",
+          "default": "Absolutely love this product and will buy again."
+        },
+        {
+          "type": "text",
+          "id": "review7_author",
+          "label": "Review 7 Author",
+          "default": "David K."
+        },
+        {
+          "type": "checkbox",
+          "id": "review7_verified",
+          "label": "Review 7 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 8"
+        },
+        {
+          "type": "range",
+          "id": "review8_rating",
+          "label": "Review 8 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review8_title",
+          "label": "Review 8 Title",
+          "default": "Excellent choice"
+        },
+        {
+          "type": "textarea",
+          "id": "review8_content",
+          "label": "Review 8 Content",
+          "default": "Made an excellent choice with this purchase."
+        },
+        {
+          "type": "text",
+          "id": "review8_author",
+          "label": "Review 8 Author",
+          "default": "Rachel P."
+        },
+        {
+          "type": "checkbox",
+          "id": "review8_verified",
+          "label": "Review 8 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 9"
+        },
+        {
+          "type": "range",
+          "id": "review9_rating",
+          "label": "Review 9 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review9_title",
+          "label": "Review 9 Title",
+          "default": "Impressed"
+        },
+        {
+          "type": "textarea",
+          "id": "review9_content",
+          "label": "Review 9 Content",
+          "default": "Very impressed with the results I'm seeing."
+        },
+        {
+          "type": "text",
+          "id": "review9_author",
+          "label": "Review 9 Author",
+          "default": "James L."
+        },
+        {
+          "type": "checkbox",
+          "id": "review9_verified",
+          "label": "Review 9 Verified Buyer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Review 10"
+        },
+        {
+          "type": "range",
+          "id": "review10_rating",
+          "label": "Review 10 Star Rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "review10_title",
+          "label": "Review 10 Title",
+          "default": "Best purchase"
+        },
+        {
+          "type": "textarea",
+          "id": "review10_content",
+          "label": "Review 10 Content",
+          "default": "This is honestly the best purchase I've made this year."
+        },
+        {
+          "type": "text",
+          "id": "review10_author",
+          "label": "Review 10 Author",
+          "default": "Jessica W."
+        },
+        {
+          "type": "checkbox",
+          "id": "review10_verified",
+          "label": "Review 10 Verified Buyer",
+          "default": true
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Arrae Reviews Section",
+      "blocks": [
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Taste"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Focus"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Gut"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Skin"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Mood"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "vs. Coffee"
+          }
+        },
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "vs. Mushroom Coffee"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

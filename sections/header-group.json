@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_position": "middle-left",
+        "mobile_logo_position": "center",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "button_text": "TRY IT TODAY",
+        "button_link": "https://getnicetomatcha.com/#nm-featured-product",
+        "button_bg_color": "#e4b4b4",
+        "button_text_color": "#000000",
+        "support_text": "SUPPORT",
+        "support_phone": "(818) 245-5688",
+        "support_link": "tel:+18182455688",
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "enable_customer_avatar": true,
+        "margin_bottom": 0,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_W933H9": {
+          "type": "announcement",
+          "settings": {
+            "text": "Get Free Starter Kit Free With Your First Order",
+            "link": "https://getnicetomatcha.com/#nm-featured-product"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_W933H9"
+      ],
+      "settings": {
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "color_scheme": "scheme-3",
+        "show_line_separator": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "nm_popup_zr9B3r": {
+      "type": "nm-popup",
+      "name": "NM Popup Banner",
+      "settings": {
+        "enable_popup": false,
+        "popup_delay": 3,
+        "popup_max_width": 680,
+        "popup_background_color": "#ffffff",
+        "image_position": "left",
+        "main_image": "shopify://shop_images/DSC01673.jpg",
+        "headline_richtext": "<p><strong>Sip Mindfully, Live Brightly</strong><br/>Join thousands discovering focus and calm with Nice To Matcha.</p>",
+        "headline_text_color": "#333333",
+        "headline_highlighted_color": "#cddbc2",
+        "input_placeholder": "Enter your email address",
+        "button_text": "Join the Movement",
+        "success_message": "Thanks for subscribing!",
+        "button_background_color": "#e4b4b4",
+        "button_text_color": "#ffffff",
+        "no_thanks_text": "We’ll send you wellness tips and exclusive drops.",
+        "no_thanks_text_color": "#333333"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "announcement-bar",
+    "nm_popup_zr9B3r"
+  ]
+}

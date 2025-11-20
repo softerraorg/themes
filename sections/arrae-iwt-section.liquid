@@ -1,0 +1,363 @@
+
+
+{% schema %}
+{
+  "name": "arrae-iwt",
+  "settings": [
+    {
+      "type": "text",
+      "id": "iwt_heading",
+      "label": "Main Heading",
+      "default": "Women Have 70-80% Less Creatine Than Men"
+    },
+    {
+      "type": "textarea",
+      "id": "iwt_subheading",
+      "label": "Subheading Text",
+      "default": "Women actually benefit more from creatine than men and with over 2,000 clinical studies backing up creatine works, you thrive in every age."
+    },
+    {
+      "type": "image_picker",
+      "id": "iwt_image",
+      "label": "Image for Left Side"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "stat_block",
+      "name": "Stat Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "progress_no",
+          "label": "Progress Number",
+          "default": "75%"
+        },
+        {
+          "type": "range",
+          "id": "progress_percent",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "label": "Progress Percentage",
+          "default": 75
+        },
+        {
+          "type": "color",
+          "id": "progress_color",
+          "label": "Progress Bar Color",
+          "default": "#B1E965"
+        },
+        {
+          "type": "textarea",
+          "id": "stat_text",
+          "label": "Stat Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "arrae-iwt"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="arrae-iwt" id="arrae-iwt-{{ section.id }}">
+  <div class="page-width">
+    <div class="arrae-iwt-content">
+      <div class="arrae-iwt-left">
+        {{ section.settings.iwt_image | image_url: width: 1500 | image_tag }}
+      </div>
+
+      <div class="arrae-iwt-right">
+        <h2 class="arrae-iwt-heading">{{ section.settings.iwt_heading }}</h2>
+        <p class="arrae-iwt-subheading">{{ section.settings.iwt_subheading }}</p>
+
+        <div class="arrae-iwt-blocks">
+          {% for block in section.blocks %}
+            <div class="arrae-iwt-block" {{ block.shopify_attributes }}>
+              <div class="arrae-iwt-block-icon">
+                <div class="arrae-iwt-progress-bar" style="--progress: {{ block.settings.progress_percent }}%; --progress-color: {{ block.settings.progress_color }};">
+                  <p>{{ block.settings.progress_no }}</p>
+                </div>
+              </div>
+              <p class="arrae-iwt-block-text">{{ block.settings.stat_text }}</p>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .arrae-iwt {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+      background-color: #fff;
+  }
+
+  .arrae-iwt-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+  }
+
+  .arrae-iwt-left {
+      width: 100%;
+      max-width: 50%;
+      display: flex;
+      align-items: center;
+  }
+
+  .arrae-iwt-left img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+  }
+
+  .arrae-iwt-right {
+    width: 100%;
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .arrae-iwt-heading {
+      font-size: 32px;
+      font-weight: 400;
+      color: #000;
+      margin: 0;
+      line-height: 1.2;
+  }
+
+  .arrae-iwt-subheading {
+      font-size: 20px;
+      color: #333;
+      margin: 0;
+      line-height: 1.6;
+  }
+
+  .arrae-iwt-blocks {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 10px;
+  }
+
+  .arrae-iwt-block {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+  }
+
+  .arrae-iwt-block-icon {
+      flex-shrink: 0;
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .arrae-iwt-progress-bar {
+      position: relative;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 80px;
+      height: 80px;
+  }
+
+  .arrae-iwt-progress-bar::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      padding: 8px;
+      background: conic-gradient(var(--progress-color, #B1E965) var(--progress, 0%), transparent 0);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 8px), black 0);
+      mask: radial-gradient(farthest-side, transparent calc(100% - 8px), black 0);
+  }
+
+  .arrae-iwt-progress-bar p {
+      position: relative;
+      margin: 0;
+      font-weight: bold;
+      color: #000;
+      font-size: 16px;
+      text-align: center;
+  }
+
+  .arrae-iwt-block-text {
+      font-size: 18px;
+      color: #333;
+      margin: 0;
+      line-height: 1.6;
+      padding-top: 8px;
+  }
+
+  /* Desktop 1440px+ */
+  @media screen and (min-width: 1440px) {
+
+    .arrae-iwt-blocks {
+      gap: 10px;
+    }
+
+    .arrae-iwt-block-icon {
+      width: 90px;
+      height: 90px;
+    }
+
+    .arrae-iwt-progress-bar {
+      width: 90px;
+      height: 90px;
+    }
+  }
+
+  /* Tablet */
+  @media screen and (max-width: 1024px) {
+
+    .arrae-iwt-content {
+      gap: 30px;
+    }
+
+    .arrae-iwt-heading {
+      font-size: 28px;
+    }
+
+    .arrae-iwt-blocks {
+      gap: 10px;
+    }
+
+    .arrae-iwt-block-icon {
+      width: 70px;
+      height: 70px;
+    }
+
+    .arrae-iwt-progress-bar {
+      width: 70px;
+      height: 70px;
+    }
+
+    .arrae-iwt-progress-bar p {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 768px) {
+
+    .arrae-iwt {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+
+    .arrae-iwt-content {
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .arrae-iwt-left, .arrae-iwt-right {
+      max-width: 100%;
+    }
+
+    .arrae-iwt-heading {
+      font-size: 26px;
+      text-align: center;
+    }
+
+    .arrae-iwt-subheading {
+      font-size: 16px;
+      text-align: center;
+      padding: 0px 40px;
+    }
+
+   .arrae-iwt-blocks {
+      gap: 20px;
+      padding: 0px 40px;
+  }
+
+    .arrae-iwt-block-icon {
+      width: 75px;
+      height: 75px;
+    }
+
+    .arrae-iwt-progress-bar {
+      width: 75px;
+      height: 75px;
+    }
+  }
+
+  /* Small mobile */
+  @media (max-width: 480px) {
+
+   .arrae-iwt-subheading {
+      padding: 0px;
+  }
+
+    .arrae-iwt-blocks {
+      gap: 18px;
+       padding: 0px 0px;
+    }
+
+    .arrae-iwt-block-icon {
+      width: 65px;
+      height: 65px;
+    }
+
+    .arrae-iwt-progress-bar {
+      width: 65px;
+      height: 65px;
+    }
+
+    .arrae-iwt-progress-bar p {
+      font-size: 13px;
+    }
+  }
+</style>

@@ -1,0 +1,762 @@
+<style>
+
+      .te-comparison-table-wrapper.page-width{
+          padding-top: {{ section.settings.padding_top_desktop }}px;
+          padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+          padding-right: 57px;
+          padding-left: 57px;
+      }
+
+    .te-comparison-table-container {
+      display: flex;
+      width: 100%;
+  }
+  .te-first-main-heading h2 {
+    margin: 0;
+    text-align: center;
+    line-height: 34px;
+}
+
+    .te-comparison-table {
+      width: 100%;
+      background: white;
+      overflow: visible;
+    }
+    .te-comparison-table-image-container {
+      width: 50%;
+  }
+  .te-comparison-table-image-container img {
+      width: 100%;
+      height: auto;
+  }
+ .te-comparison-table-container {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+  .te-brand-header p {
+      margin: 0;
+  }
+ .te-feature-text p {
+    margin: 0;
+    line-height: 33px;
+    font-weight: 500;
+}
+
+  /* Div-based table styles */
+  .te-table-div {
+    width: 100%;
+    display: table;
+  }
+
+  .te-thead-div {
+    display: table-header-group;
+  }
+
+  .te-tbody-div {
+    display: table-row-group;
+  }
+
+  .te-tr-div {
+    display: table-row;
+  }
+
+  .te-th-div, .te-td-div {
+    display: table-cell;
+    vertical-align: middle;
+  }
+
+  /* Column widths */
+  .te-th-div:first-child,
+  .te-td-div:first-child {
+    width: 60%;
+  }
+
+  .te-th-div:nth-child(2),
+  .te-td-div:nth-child(2) {
+    width: 20%;
+    position: relative;
+  }
+
+  .te-th-div:nth-child(3),
+  .te-td-div:nth-child(3) {
+    width: 20%;
+  }
+
+  /* Header styles */
+  .te-th-div {
+    padding: 12px;
+    border-bottom: 2px solid #000000;
+    font-size: {{ section.settings.table_header_font_size_desktop }}px;
+    font-weight: 700;
+  }
+
+ .te-th-div:first-child {
+    text-align: center;
+    background: #F3EFE8;
+    border-bottom: none;
+    border-top-left-radius: 16px;
+}
+ .te-th-div:nth-child(2) {
+    padding: 10px;
+    border-top: 1px solid #8A9FB4;
+    border-left: 1px solid #8A9FB4;
+    border-right: 1px solid #8A9FB4;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom: none;
+    transform: translateY(-40px);
+}
+
+.te-th-div:nth-child(3) {
+    color: #000000;
+    text-align: center;
+    background: #F3EFE8;
+    border-bottom: none;
+    border-top-right-radius: 16px;
+}
+
+  /* Body cell styles */
+  .te-td-div {
+    padding: 20px;
+    border-bottom: 1px solid #8A9FB4;
+}
+
+  .te-td-div:first-child {
+    color: #000000;
+    font-size: {{ section.settings.feature_text_font_size_desktop }}px;
+    text-align: start;
+    background: #F3EFE8;
+
+  }
+
+ .te-td-div:nth-child(2) {
+    text-align: center;
+    border-left: 1px solid #8A9FB4;
+    border-right: 1px solid #8A9FB4;
+    border-bottom: none;
+    {% comment %} transform: translateY(-40px);
+    padding-bottom: 40px; {% endcomment %}
+     padding-bottom: 40px;
+}
+
+.te-tbody-div .te-tr-div:last-child .te-td-div {
+    border-bottom: none;
+  
+}
+
+  .te-tbody-div .te-tr-div:last-child .te-td-div:nth-child(2) {
+    {% comment %} border-bottom: 1px solid #8A9FB4;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px; {% endcomment %}
+    position: relative;
+    padding-bottom: 20px;
+  }
+
+  .te-tbody-div .te-tr-div:last-child .te-td-div:nth-child(2)::after {
+    content: '';
+    position: absolute;
+    bottom: -70px;
+    left: -1px;
+    right: -1px;
+    height: 70px;
+    background: white;
+    border-left: 1px solid #8A9FB4;
+    border-right: 1px solid #8A9FB4;
+    border-bottom: 1px solid #8A9FB4;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+  } 
+
+  .te-td-div:nth-child(3) {
+    text-align: center;
+    background: #F3EFE8;
+  }
+
+    .te-brand-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+.te-brand-header img {
+    width: 132px;
+    height: auto;
+    margin-top: -80px;
+}
+
+    .te-brand-header .te-brand-text {
+      color: #14b8a6;
+      font-size: {{ section.settings.brand_text_font_size_desktop }}px;
+      font-weight: 700;
+    }
+
+    .te-check-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 33px;
+      height: 33px;
+      border-radius: 50%;
+      background: #8A9FB4;
+    }
+
+    .te-check-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: white;
+      stroke-width: 3;
+      fill: none;
+    }
+
+    .te-cross-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 33px;
+      height: 33px;
+      border-radius: 50%;
+      background: #979797;
+    }
+
+    .te-cross-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: white;
+      stroke-width: 3;
+      fill: none;
+    }
+    .te-first-main-heading p,
+  .te-first-main-heading span {
+    display: inline;
+
+  }
+  .te-first-main-heading p {
+      font-size: {{ section.settings.main_heading_font_size_desktop }}px;
+      font-weight: 500;
+      line-height: 57.2px;
+  }
+ 
+  span.te-color-heading {
+      color: #E1662D;
+  }
+  .te-sub-heading p {
+      margin: 0;
+      font-size: {{ section.settings.sub_heading_font_size_desktop }}px;
+      color: #303030;
+      line-height: 28px;
+          padding-top: 10.85px;
+      font-weight: 400;
+          text-align: center;
+  }
+  .te-comparison-table-container {
+      padding-top: 110px;
+  }
+ .te-comparison-table-button {
+    padding-top: 30px;
+    text-align: center;
+}
+  .te-comparison-table-button a {
+    color: #fff;
+  } 
+
+
+  @media screen and (max-width: 1024px) {
+  .te-brand-header img {
+    width: 70px;
+    height: auto;
+    margin-top: -54px;
+}}
+
+    @media (max-width: 768px) {
+      .te-comparison-table-wrapper {
+          padding-top: {{ section.settings.padding_top_mobile }}px;
+          padding-bottom: {{ section.settings.padding_bottom_mobile}}px;
+      }
+
+      .te-th-div {
+        padding: 8px;
+        font-size: {{ section.settings.table_header_font_size_mobile }}px;
+      }
+
+      .te-td-div {
+        padding:8px;
+      }
+
+      .te-td-div:first-child {
+        font-size: {{ section.settings.feature_text_font_size_mobile }}px;
+      }
+
+     
+      .te-brand-header img {
+    width: 70px;
+    height: auto;
+    margin-top: -45px;
+}
+
+      .te-brand-header .te-brand-text {
+        font-size: {{ section.settings.brand_text_font_size_mobile }}px;
+      }
+
+      .te-check-icon,
+      .te-cross-icon {
+        width: 22px;
+        height: 22px;
+      }
+
+      .te-first-main-heading p {
+        font-size: {{ section.settings.main_heading_font_size_mobile }}px;
+      }
+
+      .te-sub-heading p {
+        font-size: {{ section.settings.sub_heading_font_size_mobile }}px;
+      }
+  .te-comparison-table-container {
+      flex-direction: column;
+      gap: 20px;
+  }
+  .te-comparison-table {
+      width: 100%;
+  }
+  .te-comparison-table-image-container {
+      width: 100%;
+  }
+  .te-first-main-heading p {
+      /* margin: 0; */
+      line-height: 1;
+  }
+  .te-comparison-table {
+    max-width: 100%;
+}
+    }
+
+    @media screen and (max-width: 600px) {
+      .te-first-main-heading {
+      width: 100%;
+      text-align: center;
+  }
+  .te-sub-heading {
+      text-align: center;
+  }
+  .te-td-div:first-child {
+    text-align: start;
+}
+
+  .te-check-icon, .te-cross-icon {
+    width: 18px;
+    height: 18px;
+}
+.te-check-icon svg {
+    width: 14px;
+    height: 14px;
+}
+.te-cross-icon svg {
+    width: 14px;
+    height: 14px;
+}
+  
+  }
+</style>
+
+<div class="te-comparison-table-wrapper page-width">
+  
+  <div class="te-comparison-tabel-main-heading">
+    <div class="te-first-main-heading">
+      <p>
+        {{ section.settings.heading -}}
+        <span class="te-color-heading">{{ section.settings.heading_2 }}</span
+        ><span>{{ section.settings.heading_3 }}</span>
+      </p>
+    </div>
+    <div class="te-sub-heading">
+      <p>{{ section.settings.sub_heading }}</p>
+    </div>
+  </div>
+  <div class="te-comparison-table-container">
+    <div class="te-comparison-table">
+      <div class="te-table-div">
+        <div class="te-thead-div">
+          <div class="te-tr-div">
+            <div class="te-th-div">
+              {% if section.settings.first_column_header != blank %}
+                {{ section.settings.first_column_header }}
+              {% endif %}
+            </div>
+            <div class="te-th-div">
+              <div class="te-brand-header">
+                {% if section.settings.brand_image != blank %}
+                  <img src="{{ section.settings.brand_image | img_url: 'medium' }}" alt="Brand Logo">
+                {% endif %}
+                {{ section.settings.brand_text }}
+              </div>
+            </div>
+            <div class="te-th-div">
+              <div class="te-brand-header">
+                {% if section.settings.other_column_image != blank %}
+                  <img src="{{ section.settings.other_column_image | img_url: 'medium' }}" alt="Other Brand Logo">
+                {% endif %}
+                {{ section.settings.other_column_text }}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="te-tbody-div">
+          {% for block in section.blocks %}
+            <div class="te-tr-div">
+              <div class="te-td-div">
+                <div class="te-feature-text">{{ block.settings.feature_text }}</div>
+              </div>
+              <div class="te-td-div">
+                {% if block.settings.column_1_value %}
+                  <span class="te-check-icon">
+                    <svg viewBox="0 0 24 24">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                {% else %}
+                  <span class="te-cross-icon">
+                    <svg viewBox="0 0 24 24">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                  </span>
+                {% endif %}
+              </div>
+              <div class="te-td-div">
+                {% if block.settings.column_2_value %}
+                  <span class="te-check-icon">
+                    <svg viewBox="0 0 24 24">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                {% else %}
+                  <span class="te-cross-icon">
+                    <svg viewBox="0 0 24 24">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                  </span>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% schema %}
+{
+  "name": "TE Comparison Table",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Padding Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top Desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom Desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top Mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom Mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Main Heading Settings"
+    },
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "<p>What Makes Elivara™<p>"
+    },
+    {
+      "type": "richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "<p>Better Than</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "<p>Normal Leggings?</p>"
+    },
+    {
+      "type": "range",
+      "id": "main_heading_font_size_desktop",
+      "label": "Heading Font Size (Desktop)",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 44
+    },
+    {
+      "type": "range",
+      "id": "main_heading_font_size_mobile",
+      "label": "Heading Font Size (Mobile)",
+      "min": 10,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 28
+    },
+    {
+      "type": "header",
+      "content": "Sub Heading Settings"
+    },
+    {
+      "type": "richtext",
+      "id": "sub_heading",
+      "label": "Sub Heading",
+      "default": "<p>Swellfree</p>"
+    },
+    {
+      "type": "range",
+      "id": "sub_heading_font_size_desktop",
+      "label": "Sub Heading Font Size (Desktop)",
+      "min": 10,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "sub_heading_font_size_mobile",
+      "label": "Sub Heading Font Size (Mobile)",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Table Header Settings"
+    },
+    {
+      "type": "text",
+      "id": "first_column_header",
+      "label": "First Column Header (Optional)",
+      "info": "Leave blank to keep it empty, or add text to display in the first column header"
+    },
+    {
+      "type": "image_picker",
+      "id": "brand_image",
+      "label": "Brand Image/Logo"
+    },
+    {
+      "type": "richtext",
+      "id": "brand_text",
+      "label": "Brand Text",
+      "default": "<p><strong>SWELLFREE</strong></p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "other_column_image",
+      "label": "Other Column Image/Logo"
+    },
+    {
+      "type": "text",
+      "id": "other_column_text",
+      "label": "Other Column Header",
+      "default": "OTHER",
+      "info": "Text for the third column header"
+    },
+    {
+      "type": "range",
+      "id": "table_header_font_size_desktop",
+      "label": "Table Header Font Size (Desktop)",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "table_header_font_size_mobile",
+      "label": "Table Header Font Size (Mobile)",
+      "min": 10,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "brand_text_font_size_desktop",
+      "label": "Brand Text Font Size (Desktop)",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "brand_text_font_size_mobile",
+      "label": "Brand Text Font Size (Mobile)",
+      "min": 10,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Feature Text Settings"
+    },
+    {
+      "type": "range",
+      "id": "feature_text_font_size_desktop",
+      "label": "Feature Text Font Size (Desktop)",
+      "min": 10,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "feature_text_font_size_mobile",
+      "label": "Feature Text Font Size (Mobile)",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature_row",
+      "name": "Feature Row",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "feature_text",
+          "label": "Feature Description",
+          "default": "<p><strong>Feature</strong> name</p>",
+          "info": "Use rich text editor to format your feature text"
+        },
+        {
+          "type": "checkbox",
+          "id": "column_1_value",
+          "label": "Your Brand Has This Feature",
+          "default": true,
+          "info": "Check if your brand has this feature (shows checkmark)"
+        },
+        {
+          "type": "checkbox",
+          "id": "column_2_value",
+          "label": "Other Brands Have This Feature",
+          "default": false,
+          "info": "Check if other brands have this feature (shows checkmark)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "TE Comparison Table",
+      "blocks": [
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p><strong>Rhythmic</strong> compression</p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        },
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p><strong>All-day</strong> relief</p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        },
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p>Made for <strong>lipedema legs</strong></p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        },
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p><strong>No rolling</strong> or sliding</p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        },
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p><strong>Fashion-friendly</strong> design</p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        },
+        {
+          "type": "feature_row",
+          "settings": {
+            "feature_text": "<p><strong>60-day</strong> money-back guarantee</p>",
+            "column_1_value": true,
+            "column_2_value": false
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 
+
+
+
+
+

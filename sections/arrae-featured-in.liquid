@@ -1,0 +1,530 @@
+{% style %}
+
+
+    .arrae-featured-in-main-container {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+      background: {{ section.settings.bg_color }};
+    }
+.arrae-featured-in-main-wrapper {
+    max-width: 1150px;
+}
+    .arrae-featured-in-heading-container h2 {
+      font-size: 32px;
+      font-weight: 400;
+      color: {{ section.settings.heading_color }};
+      margin: 0;
+      line-height: 1.2;
+  }
+
+    .arrae-featured-in-heading-container {
+      text-align: {{ section.settings.heading_alignment }};
+      margin-bottom: 40px;
+    }
+
+    .arrae-featured-in-logo-container {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 30px;
+      align-items: center;
+    }
+
+    .arrae-featured-in-logo-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .arrae-featured-in-logo-image {
+      max-width: {{ section.settings.logo_max_width }}px;
+      width: 100%;
+    }
+
+    .arrae-featured-in-logo-image img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Mobile Slider Styles */
+    .arrae-slider-wrapper {
+      position: relative;
+    }
+
+    .arrae-slider-controls {
+      display: none;
+    }
+
+   .arrae-slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #CDDBC2;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+  }
+
+  .arrae-slider-arrow svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .arrae-slider-arrow svg path {
+    fill: #000;
+  }
+
+.arrae-slider-arrow.next:hover,
+.arrae-slider-arrow.next:active,
+.arrae-slider-arrow.prev:hover,
+.arrae-slider-arrow.prev:active {
+  background: #CDDBC2 !important;
+}
+  
+    .arrae-slider-arrow:hover {
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .arrae-slider-arrow:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .arrae-slider-arrow.prev {
+      left: 10px;
+    }
+
+    .arrae-slider-arrow.next {
+      right: 10px;
+    }
+
+    .arrae-slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .arrae-slider-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ccc;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .arrae-slider-dot.active {
+      background: #000;
+    }
+
+
+    @media (max-width: 768px) {
+
+        .arrae-featured-in-main-container {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+      {% if section.settings.enable_mobile_slider %}
+        .arrae-featured-in-logo-container {
+          display: flex;
+          overflow-x: scroll;
+          scroll-snap-type: x mandatory;
+          scroll-behavior: smooth;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+          gap: 20px;
+        }
+
+          .arrae-featured-in-heading-container h2 {
+      font-size: 26px;
+  }
+
+        .arrae-featured-in-logo-container::-webkit-scrollbar {
+          display: none;
+        }
+
+        .arrae-featured-in-logo-wrapper {
+          flex: 0 0 calc(100% / {{ section.settings.mobile_columns }});
+          scroll-snap-align: start;
+        }
+
+        {% if section.settings.show_arrows %}
+          .arrae-slider-controls.show-arrows {
+            display: block;
+          }
+        {% endif %}
+
+        {% if section.settings.show_dots %}
+          .arrae-slider-dots.show-dots {
+            display: flex;
+          }
+        {% endif %}
+      {% else %}
+        .arrae-featured-in-logo-container {
+          grid-template-columns: repeat({{ section.settings.mobile_columns }}, 1fr);
+          gap: 20px;
+        }
+      {% endif %}
+    }
+
+   
+{% endstyle %}
+
+<div class="arrae-featured-in-main-container">
+  <div class="arrae-featured-in-main-wrapper page-width">
+    <div class="arrae-featured-in-heading-container">
+      {{ section.settings.heading }}
+    </div>
+
+    <div class="arrae-slider-wrapper">
+      {% if section.settings.enable_mobile_slider and section.settings.show_arrows %}
+        <div class="arrae-slider-controls show-arrows">
+          <button class="arrae-slider-arrow prev" aria-label="Previous slide">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              version="1.1"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="24"
+              height="24"
+              x="0"
+              y="0"
+              viewBox="0 0 48 48"
+              xml:space="preserve"
+            >
+              <g transform="matrix(-1,-1.2246467991473532e-16,1.2246467991473532e-16,-1,48,48)">
+                <path fill="#ffffff" d="m35.519 25.302-6 7a1.998 1.998 0 0 1-2.82.217 2 2 0 0 1-.218-2.82L29.651 26H14a2 2 0 0 1 0-4h15.651l-3.17-3.698a2 2 0 0 1 3.038-2.604l6 7a2 2 0 0 1 0 2.604z"/>
+              </g>
+            </svg>
+          </button>
+          <button class="arrae-slider-arrow next" aria-label="Next slide">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              version="1.1"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="24"
+              height="24"
+              x="0"
+              y="0"
+              viewBox="0 0 48 48"
+              xml:space="preserve"
+            >
+              <g>
+                <path fill="#ffffff" d="m35.519 25.302-6 7a1.998 1.998 0 0 1-2.82.217 2 2 0 0 1-.218-2.82L29.651 26H14a2 2 0 0 1 0-4h15.651l-3.17-3.698a2 2 0 0 1 3.038-2.604l6 7a2 2 0 0 1 0 2.604z"/>
+              </g>
+            </svg>
+          </button>
+        </div>
+      {% endif %}
+
+      <div class="arrae-featured-in-logo-container" data-slider-container>
+        {% for block in section.blocks %}
+          <div class="arrae-featured-in-logo-wrapper">
+            <div class="arrae-featured-in-logo-image">
+              {% if block.settings.logo != blank %}
+                {{ block.settings.logo | image_url: width: 1280 | image_tag }}
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if section.settings.enable_mobile_slider and section.settings.show_dots %}
+        <div class="arrae-slider-dots show-dots" data-slider-dots></div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% if section.settings.enable_mobile_slider %}
+  <script>
+    (function() {
+      const container = document.querySelector('[data-slider-container]');
+      const dotsContainer = document.querySelector('[data-slider-dots]');
+      const prevBtn = document.querySelector('.arrae-slider-arrow.prev');
+      const nextBtn = document.querySelector('.arrae-slider-arrow.next');
+
+      if (!container) return;
+
+      const itemsPerSlide = {{ section.settings.mobile_columns }};
+      const totalItems = {{ section.blocks.size }};
+      const totalSlides = Math.ceil(totalItems / itemsPerSlide);
+      let currentSlide = 0;
+      let sliderInitialized = false;
+
+      function isMobile() {
+        return window.innerWidth <= 768;
+      }
+
+      function createDots() {
+        if (!dotsContainer || !{{ section.settings.show_dots | json }}) return;
+
+        dotsContainer.innerHTML = '';
+
+        if (isMobile()) {
+          for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'arrae-slider-dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+          }
+        }
+      }
+
+      function goToSlide(index) {
+        if (!isMobile() || index < 0 || index >= totalSlides) return;
+
+        currentSlide = index;
+        const scrollAmount = container.scrollWidth / totalSlides * index;
+        container.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+        updateControls();
+      }
+
+      function updateControls() {
+        if (!isMobile()) return;
+
+        // Update dots
+        if (dotsContainer) {
+          const dots = dotsContainer.querySelectorAll('.arrae-slider-dot');
+          dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === currentSlide);
+          });
+        }
+
+        // Update arrows
+        if (prevBtn) prevBtn.disabled = currentSlide === 0;
+        if (nextBtn) nextBtn.disabled = currentSlide === totalSlides - 1;
+      }
+
+      function initSlider() {
+        if (isMobile() && !sliderInitialized) {
+          createDots();
+          currentSlide = 0;
+          container.scrollTo({ left: 0, behavior: 'auto' });
+          updateControls();
+          sliderInitialized = true;
+        } else if (!isMobile() && sliderInitialized) {
+          if (dotsContainer) dotsContainer.innerHTML = '';
+          container.scrollTo({ left: 0, behavior: 'auto' });
+          sliderInitialized = false;
+        }
+      }
+
+      // Arrow navigation
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          if (isMobile()) goToSlide(currentSlide - 1);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          if (isMobile()) goToSlide(currentSlide + 1);
+        });
+      }
+
+      // Sync with manual scroll
+      let scrollTimeout;
+      container.addEventListener('scroll', () => {
+        if (!isMobile()) return;
+
+        clearTimeout(scrollTimeout);
+        scrollTimeout = setTimeout(() => {
+          const scrollPosition = container.scrollLeft;
+          const slideWidth = container.scrollWidth / totalSlides;
+          const newSlide = Math.round(scrollPosition / slideWidth);
+
+          if (newSlide !== currentSlide) {
+            currentSlide = newSlide;
+            updateControls();
+          }
+        }, 100);
+      });
+
+      // Handle resize
+      let resizeTimeout;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimeout);
+        resizeTimeout = setTimeout(() => {
+          initSlider();
+        }, 250);
+      });
+
+      // Initialize on load
+      initSlider();
+    })();
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "NM Featured In",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "<h2>Featured In</h2>"
+    },
+    {
+      "type": "header",
+      "content": "Heading Alignment"
+    },
+    {
+  "type": "select",
+  "id": "heading_alignment",
+  "label": "Heading Alignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+    {
+      "type": "header",
+      "content": "Color Settings",
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#333333"
+    },
+    {
+      "type": "header",
+      "content": "Padding Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 25
+    },
+    {
+      "type": "header",
+      "content": "Logo Width"
+    },
+    {
+      "type": "range",
+      "id": "logo_max_width",
+      "label": "Logo Max Width",
+      "min": 50,
+      "max": 300,
+      "step": 10,
+      "unit": "px",
+      "default": 150
+    },
+    {
+      "type": "header",
+      "content": "Mobile Slider Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_mobile_slider",
+      "label": "Enable Mobile Slider",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "mobile_columns",
+      "label": "Mobile Columns",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 2,
+      "info": "Number of items to show per slide on mobile"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "label": "Show Navigation Arrows",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dots",
+      "label": "Show Pagination Dots",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "logo",
+      "name": "Logo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Select Your Logo"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "NM Featured In"
+    }
+  ]
+}
+{% endschema %}

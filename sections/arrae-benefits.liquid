@@ -1,0 +1,330 @@
+{% style %}
+    .arrae-benefits-main-container {
+        width: 100%;
+    }
+    .arrae-benifits-main-wrapper {
+    max-width: 1280px;
+}
+    .arrae-benifits-head-desc {
+        text-align: {{ section.settings.heading_alignment }};
+        margin-bottom: 48px;
+    }
+
+    .arrae-benifits-heading-container h2 {
+        margin: 0 0 16px 0;
+        font-size: 32px;
+        font-weight: 600;
+        color: {{ section.settings.heading_color }};
+    }
+.arrae-benifits-description-container p {
+    font-size: 20px;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+    .arrae-benifits-description-container {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .arrae-benifits-blocks-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+    }
+
+    .arrae-benifits-blocks-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        flex: 0 0 calc(16.666% - 20px);
+        max-width: calc(16.666% - 20px);
+    }
+
+    .arrae-benifits-logo-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .arrae-benifits-logo-container img,
+    .arrae-benifits-logo-container svg {
+        width: 48px;
+        height: 48px;
+        background-color: {{ section.settings.icon_bg_color }};
+        border-radius: 50%;
+        padding: 10px;
+        display: block;
+        object-fit: contain;
+    }
+
+    .arrae-benifits-logo-container .placeholder-svg {
+        fill: #ffffff;
+    }
+    .arrae-benifits-logo-text {
+    padding: 8px;
+}
+
+   .arrae-benifits-logo-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    max-width: 120px;
+    color: {{ section.settings.icon_title_color }};
+}
+
+    @media (max-width: 749px) {
+        .arrae-benefits-main-container {
+            padding-top: {{ section.settings.padding_top_mobile }}px !important;
+            padding-bottom: {{ section.settings.padding_bottom_mobile }}px !important;
+        }
+
+        .arrae-benifits-head-desc {
+            margin-bottom: 30px;
+        }
+
+        .arrae-benifits-heading-container h2 {
+            font-size: 26px;
+            margin-bottom: 12px;
+        }
+
+        .arrae-benifits-description-container {
+            font-size: 14px;
+        }
+
+        .arrae-benifits-blocks-container {
+            gap: 20px;
+        }
+
+        .arrae-benifits-blocks-wrapper {
+            flex: 0 0 calc(33.333% - 14px);
+            max-width: calc(33.333% - 14px);
+        }
+
+        .arrae-benifits-logo-text p {
+    font-size: 14px;
+    line-height: 21px;
+}
+.arrae-benifits-description-container p {
+    font-size: 16px;
+}
+    }
+
+    @media (max-width: 430px) {
+
+        .arrae-benifits-head-desc {
+            margin-bottom: 20px;
+        }
+
+        .arrae-benifits-heading-container h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .arrae-benifits-description-container {
+            font-size: 14px;
+        }
+
+        .arrae-benifits-blocks-container {
+            gap: 10px;
+        }
+
+        .arrae-benifits-logo-text {
+    padding: 2px;
+}
+
+        .arrae-benifits-blocks-wrapper {
+            flex: 0 0 calc(33.333% - 8px);
+            max-width: calc(33.333% - 8px);
+        }
+
+        .arrae-benifits-logo-text p {
+    font-size: 12px;
+    line-height: 18px;
+}
+.arrae-benifits-description-container p {
+    font-size: 14px;
+}
+    }
+  
+{% endstyle %}
+
+
+<div class="arrae-benefits-main-container" style="background-color: {{ section.settings.bg_color }}; padding-top: {{ section.settings.padding_top_desktop }}px; padding-bottom: {{ section.settings.padding_bottom_desktop }}px;">
+    <div class="arrae-benifits-main-wrapper page-width">
+        <div class="arrae-benifits-head-desc">
+            <div class="arrae-benifits-heading-container">
+                <h2>{{ section.settings.heading }}</h2>
+            </div>
+            <div class="arrae-benifits-description-container">
+                {{ section.settings.description }}
+            </div>
+        </div>
+        <div class="arrae-benifits-blocks-container">
+            {% for block in section.blocks %}
+              <div class="arrae-benifits-blocks-wrapper">
+                <div class="arrae-benifits-logo-container">
+                    {% if block.settings.logo != blank %}
+                        {{ block.settings.logo | image_url: width: 200 | image_tag }}
+                    {% else %}
+                        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                </div>
+                <div class="arrae-benifits-logo-text">
+                    <p>{{ block.settings.logo_text }}</p>
+                </div>
+              </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+
+
+{% schema %}
+{
+    "name": "Arrae Benefits",
+    "settings": [
+        {
+            "type": "inline_richtext",
+            "id": "heading",
+            "label": "Heading",
+            "default": "One change, Endless benefits"
+        },
+        {
+            "type": "richtext",
+            "id": "description",
+            "label": "Description",
+            "default": "<p>Your Description Here</p>"
+        },
+        {
+            "type": "header",
+            "content": "Alignment Settings",
+        },
+        {
+  "type": "select",
+  "id": "heading_alignment",
+  "label": "Heading alignment",
+  "options": [
+    {
+      "value": "start",
+      "label": "Start"
+    },
+    {
+      "value": "center",
+      "label": "Center"
+    },
+    {
+      "value": "end",
+      "label": "End"
+    }
+  ],
+  "default": "center"
+},
+        {
+            "type": "header",
+            "content": "Color Settings"
+        },
+        {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background Color",
+            "default": "#ffffff"
+        },
+        {
+            "type": "color",
+            "id": "heading_color",
+            "label": "Heading Color",
+            "default": "#333333"
+        },
+        {
+            "type": "color",
+            "id": "icon_bg_color",
+            "label": "Icon Background Color",
+            "default": "#333333"
+        },
+        {
+            "type": "color",
+            "id": "icon_title_color",
+            "label": "Icon Title Color",
+            "default": "#333333"
+        },
+        {
+            "type": "header",
+            "content": "Desktop Padding"
+        },
+        {
+            "type": "range",
+            "id": "padding_top_desktop",
+            "label": "Top Padding",
+            "min": 0,
+            "max": 150,
+            "step": 5,
+            "unit": "px",
+            "default": 60
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom_desktop",
+            "label": "Bottom Padding",
+            "min": 0,
+            "max": 150,
+            "step": 5,
+            "unit": "px",
+            "default": 60
+        },
+        {
+            "type": "header",
+            "content": "Mobile Padding"
+        },
+        {
+            "type": "range",
+            "id": "padding_top_mobile",
+            "label": "Top Padding",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "px",
+            "default": 40
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom_mobile",
+            "label": "Bottom Padding",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "px",
+            "default": 40
+        }
+    ],
+    "blocks": [
+        {
+            "type": "block",
+            "name": "Block",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "logo",
+                    "label": "Select Your Logo"
+                },
+                {
+                    "type": "text",
+                    "id": "logo_text",
+                    "label": "Benefit Text"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Arrae Benefits"
+        }
+    ]
+}
+{% endschema %}

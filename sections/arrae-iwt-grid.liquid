@@ -1,0 +1,438 @@
+{% schema %}
+{
+  "name": "arrae-iwt-grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "A New Way to Bulk TONE"
+    },
+    {
+      "type": "text",
+      "id": "main_subheading",
+      "label": "Main Subheading",
+      "default": "Without the Bloat or Puffiness"
+    },
+    {
+      "type": "textarea",
+      "id": "section_subheading",
+      "label": "Section Subheading",
+      "default": "Redefining creatine for women everywhere"
+    },
+    {
+      "type": "image_picker",
+      "id": "grid_image",
+      "label": "Right Side Image"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "grid_block",
+      "name": "Grid Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "block_heading",
+          "label": "Block Heading",
+          "default": "Block Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "block_text",
+          "label": "Block Text",
+          "default": "Block description text goes here."
+        },
+        {
+          "type": "header",
+          "content": "Border Settings"
+        },
+        {
+          "type": "checkbox",
+          "id": "border_top",
+          "label": "Show Top Border",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "border_right",
+          "label": "Show Right Border",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "border_bottom",
+          "label": "Show Bottom Border",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "border_left",
+          "label": "Show Left Border",
+          "default": false
+        },
+        {
+          "type": "range",
+          "id": "border_width",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "unit": "px",
+          "label": "Border Width",
+          "default": 1
+        },
+        {
+          "type": "color",
+          "id": "border_color",
+          "label": "Border Color",
+          "default": "#BBC8D4"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "arrae-iwt-grid",
+      "blocks": [
+        {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Made For Women",
+            "block_text": "Unlike traditional creatine, Tone Gummies contain Slimbiotics® designed to support lean body composition."
+          }
+        },
+        {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Gut-friendly, No Bloat",
+            "block_text": "No more tummy troubles or digestive discomfort. Tone's ginger root and postbiotic aid digestion and help prevent bloating."
+          }
+        },
+        {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Effortless, Enjoyable & Delicious",
+            "block_text": "Goodbye chalky powders, hello mixed-berry goodness! Tone is easy to add to your routine and makes working out feel like a treat."
+          }
+        },
+        {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Body Composition Glow Up",
+            "block_text": "Tone Gummies do more than just tone. Slimbiotics® improves body composition for a lean, sculpted physique."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<section class="arrae-iwt-grid" id="arrae-iwt-grid-{{ section.id }}">
+  <div class="arrae-iwt-grid-container">
+    <div class="page-width">
+    <div class="arrae-iwt-grid-header">
+      <h2 class="arrae-iwt-grid-main-heading">{{ section.settings.main_heading }}</h2>
+      <h3 class="arrae-iwt-grid-main-subheading">{{ section.settings.main_subheading }}</h3>
+      <p class="arrae-iwt-grid-section-subheading">{{ section.settings.section_subheading }}</p>
+    </div>
+    
+    <div class="arrae-iwt-grid-content">
+      <div class="arrae-iwt-grid-left">
+        <div class="arrae-iwt-grid-blocks">
+          {% for block in section.blocks %}
+            <div class="arrae-iwt-grid-block arrae-iwt-grid-block-{{ block.id }}" {{ block.shopify_attributes }}>
+              <h4 class="arrae-iwt-grid-block-heading">{{ block.settings.block_heading }}</h4>
+              <p class="arrae-iwt-grid-block-text">{{ block.settings.block_text }}</p>
+            </div>
+            <style>
+              .arrae-iwt-grid-block-{{ block.id }} {
+                {% if block.settings.border_top %}border-top: {{ block.settings.border_width }}px solid {{ block.settings.border_color }};{% endif %}
+                {% if block.settings.border_right %}border-right: {{ block.settings.border_width }}px solid {{ block.settings.border_color }};{% endif %}
+                {% if block.settings.border_bottom %}border-bottom: {{ block.settings.border_width }}px solid {{ block.settings.border_color }};{% endif %}
+                {% if block.settings.border_left %}border-left: {{ block.settings.border_width }}px solid {{ block.settings.border_color }};{% endif %}
+              }
+            </style>
+          {% endfor %}
+        </div>
+      </div>
+   
+      <div class="arrae-iwt-grid-right">
+        {% if section.settings.grid_image %}
+          {{ section.settings.grid_image | image_url: width: 1500 | image_tag }}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<style>
+.arrae-iwt-grid {
+  background-color: #fff;
+}
+
+.arrae-iwt-grid-container {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+}
+
+.arrae-iwt-grid-header {
+  margin-bottom: 40px;
+}
+
+.arrae-iwt-grid-main-heading {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+  font-family: 'Canela', serif;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.arrae-iwt-grid-main-subheading {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+  font-family: 'Canela', serif;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.arrae-iwt-grid-section-subheading {
+  font-size: 22px;
+  color: #333;
+  margin: 12px 0 0 0;
+  line-height: 1.6;
+}
+
+.arrae-iwt-grid-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+}
+
+.arrae-iwt-grid-left {
+    width: 70%;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: auto;
+}
+
+.arrae-iwt-grid-right {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrae-iwt-grid-right img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.arrae-iwt-grid-blocks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.arrae-iwt-grid-block {
+    display: flex;
+    flex-direction: column;
+    padding-right: 10px;
+    padding-bottom: 25px;
+    padding-left: 11PX;
+    padding-top: 30px;
+}
+
+.arrae-iwt-grid-block-heading {
+  font-size: 38px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.arrae-iwt-grid-block-text {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+    padding-top:10px;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  
+  .arrae-iwt-grid-content {
+    gap: 10px;
+    flex-direction: column-reverse;
+}
+  
+  .arrae-iwt-grid-left {
+    width: 100%;
+  }
+  .arrae-iwt-grid-right img {
+    width: 100%;
+    object-fit: contain;
+    border-radius: 20px;
+}
+  .arrae-iwt-grid-right {
+    width: 100%;
+ 
+}
+  
+  .arrae-iwt-grid-main-heading,
+  .arrae-iwt-grid-main-subheading {
+    font-size: 40px;
+  }
+  
+.arrae-iwt-grid-block {
+    display: flex;
+    flex-direction: column;
+    padding-right: 3px;
+    padding-bottom: 0px;
+    padding-left: 11PX;
+    padding-top: 13px;
+}
+  
+  .arrae-iwt-grid-block-heading {
+    font-size: 22px;
+  }
+  
+  .arrae-iwt-grid-block-text {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .arrae-iwt-grid-container {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+
+  .arrae-iwt-grid-blocks {
+    grid-template-columns: 1fr;
+}
+
+.arrae-iwt-grid-block {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-right: none;
+}
+
+.arrae-iwt-grid-block:nth-child(3) {
+  border-bottom: 1px solid #bbc8d4 !important;
+}
+
+.arrae-iwt-grid-block:nth-of-type(3) {
+  border-bottom: 1px solid #bbc8d4 !important;
+}
+
+
+  
+  .arrae-iwt-grid-header {
+    margin-bottom: 30px;
+  }
+  
+  .arrae-iwt-grid-main-heading,
+  .arrae-iwt-grid-main-subheading {
+    font-size: 32px;
+  }
+  
+  .arrae-iwt-grid-section-subheading {
+    font-size: 16px;
+  }
+
+  .arrae-iwt-grid-left,
+  .arrae-iwt-grid-right {
+    width: 100%;
+  }
+  
+  {% comment %} .arrae-iwt-grid-blocks {
+    grid-template-columns: 1fr;
+   
+  } {% endcomment %}
+  
+  .arrae-iwt-grid-block-heading {
+    font-size: 22px;
+  }
+  {% comment %} .arrae-iwt-grid-block {
+    border: none;
+} {% endcomment %}
+  .arrae-iwt-grid-block-text {
+    font-size: 15px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .arrae-iwt-grid-main-heading,
+  .arrae-iwt-grid-main-subheading {
+    font-size: 28px;
+  }
+  
+  .arrae-iwt-grid-section-subheading {
+    font-size: 14px;
+  }
+    {% comment %} .arrae-iwt-grid-block {
+    border: none;
+} {% endcomment %}
+  .arrae-iwt-grid-block-heading {
+    font-size: 20px;
+  }
+  
+  .arrae-iwt-grid-block-text { 
+    font-size: 14px;
+  }
+}
+</style>

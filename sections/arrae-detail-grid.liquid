@@ -1,0 +1,347 @@
+{% schema %}
+{
+  "name": "arrae-detail-grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "Inside Every Gummy"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Tone is powered by clinically-backed ingredients designed to support your fitness goals and overall wellness."
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "detail_block",
+      "name": "Detail Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "block_image",
+          "label": "Block Image"
+        },
+        {
+          "type": "text",
+          "id": "block_heading",
+          "label": "Block Heading",
+          "default": "Ingredient Name"
+        },
+        {
+          "type": "richtext",
+          "id": "block_richtext",
+          "label": "Block Rich Text Content",
+          "default": "<p><strong>What It Is:</strong> Description goes here.</p><p><strong>What It Does:</strong> Benefits go here.</p><p><strong>How It Works:</strong> Mechanism goes here.</p><p><strong>Why It's Special:</strong> Unique features go here.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "arrae-detail-grid",
+      "blocks": [
+        {
+          "type": "detail_block",
+          "settings": {
+            "block_heading": "5g of Creatine Monohydrate"
+          }
+        },
+        {
+          "type": "detail_block",
+          "settings": {
+            "block_heading": "Slimbiotics® (Postbiotic)"
+          }
+        },
+        {
+          "type": "detail_block",
+          "settings": {
+            "block_heading": "Ginger Root"
+          }
+        } 
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<section class="arrae-detail-grid" id="arrae-detail-grid-{{ section.id }}">
+  <div class="page-width">
+    <div class="arrae-detail-grid-header">
+      <h2 class="arrae-detail-grid-main-heading">{{ section.settings.main_heading }}</h2>
+      <p class="arrae-detail-grid-subheading">{{ section.settings.subheading }}</p>
+    </div>
+    
+    <div class="arrae-detail-grid-slider-wrapper">
+      <div class="arrae-detail-grid-blocks">
+        {% for block in section.blocks %}
+          <div class="arrae-detail-grid-block" {{ block.shopify_attributes }}>
+            {% if block.settings.block_image %}
+              <div class="arrae-detail-grid-block-image">
+                <div class="arrae-detail-grid-block-image-wrapper">
+                {{ block.settings.block_image | image_url: width: 1500 | image_tag }}
+                </div>
+                <h3 class="arrae-detail-grid-block-heading">{{ block.settings.block_heading }}</h3>
+              </div>
+            {% endif %}
+            
+            <div class="arrae-detail-grid-block-richtext">
+              {{ block.settings.block_richtext }}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    
+    <div class="arrae-slider-dots"></div>
+  </div>
+</section>
+
+<style>
+.arrae-detail-grid {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  background-color: #fff;
+}
+
+.arrae-detail-grid-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.arrae-detail-grid-main-heading {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.arrae-detail-grid-subheading {
+    font-size: 20px;
+    color: #333;
+    margin: 0;
+    line-height: 1.4;
+    max-width: 800px;
+    margin: 0 auto !important;
+}
+
+.arrae-detail-grid-blocks {
+  display: flex;
+  transition: transform 0.4s ease;
+  gap: 30px;
+}
+
+.arrae-detail-grid-block {
+    padding: 26px;
+    border: 1px solid #688f4f;
+    border-radius: 12px;
+    background-color: #cddbc2;
+}
+
+.arrae-detail-grid-block-image {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.arrae-detail-grid-block-image-wrapper {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+}
+
+.arrae-detail-grid-block-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.arrae-detail-grid-block-heading {
+    font-size: 26px;
+    font-weight: 400;
+    color: #000;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.arrae-detail-grid-block-richtext {
+  width: 100%;
+}
+
+.arrae-detail-grid-block-richtext p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.arrae-detail-grid-block-richtext p:last-child {
+  margin-bottom: 0;
+}
+
+.arrae-detail-grid-block-richtext strong {
+  font-weight: 600;
+  color: #000;
+}
+
+.arrae-detail-grid-block-richtext ul,
+.arrae-detail-grid-block-richtext ol {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+.arrae-detail-grid-block-richtext li {
+  font-size: 20px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Slider dots */
+.arrae-slider-dots {
+  display: none;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.arrae-slider-dot {
+  width: 40px;
+  height: 4px;
+  background-color: #d1d5db;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.arrae-slider-dot.active {
+  background-color: #000;
+}
+
+/* Mobile 768px and below - 1 slide visible */
+@media (max-width: 768px) {
+
+  .arrae-detail-grid {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+
+  .arrae-detail-grid-slider-wrapper {
+    overflow: auto;
+}
+
+.arrae-detail-grid-blocks {
+    gap: 10px;
+    width: 250%;
+    padding-bottom: 20px;
+}
+  
+  .arrae-detail-grid-header {
+    margin-bottom: 40px;
+  }
+  
+  .arrae-detail-grid-main-heading {
+    font-size: 26px;
+  }
+  
+  .arrae-detail-grid-subheading {
+    font-size: 18px;
+  }
+  
+ .arrae-detail-grid-block {
+  width: 100%;
+    padding: 20px;
+}
+  
+  .arrae-slider-dots {
+    display: flex;
+  }
+  
+  .arrae-detail-grid-block-image img {
+    max-width: 150px;
+  }
+  
+  .arrae-detail-grid-block-heading {
+    font-size: 24px;
+  }
+  
+  .arrae-detail-grid-block-richtext p,
+  .arrae-detail-grid-block-richtext li {
+    font-size: 16px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+
+  .arrae-detail-grid-block-image {
+    flex-direction: column;
+}
+
+.arrae-detail-grid-block-image-wrapper {
+    width: 100%;
+    height: 140px;
+}
+
+.arrae-detail-grid-block-image img {
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+  
+  .arrae-detail-grid-block {
+    padding: 16px;
+  }
+  
+  .arrae-detail-grid-block-heading {
+    font-size: 22px;
+  }
+  
+}
+</style>

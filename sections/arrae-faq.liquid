@@ -1,0 +1,202 @@
+{% stylesheet %}
+div#shopify-section-template--25871045591334__arrae_faq_AwVhUn {
+    background: white;
+}
+
+.arrae-faq {
+    background: #FFFFFF;
+    padding: 60px 0px;
+}
+ 
+
+.arrae-faq h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #000;
+    margin: 0;
+    margin-bottom: 50px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #d4d4d4;
+    padding: 15px 0;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.faq-question p {
+    font-size: 16px;
+    font-weight: 800;
+    color: #000;
+    flex: 1;
+    margin: 0;
+}
+
+.faq-icon {
+    width: 24px;
+    height: 24px;
+    margin-left: 20px;
+    flex-shrink: 0;
+}
+
+.faq-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #2c2c2c;
+    stroke-width: 2;
+}
+
+.plus-icon {
+    display: block;
+}
+
+.minus-icon {
+    display: none;
+}
+
+.faq-item.active .plus-icon {
+    display: none;
+}
+
+.faq-item.active .minus-icon {
+    display: block;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.faq-answer-content {
+    padding-top: 15px;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #333;
+}
+
+.faq-answer-content p {
+    margin: 0;
+} 
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+}
+
+.arrae-faq-head {
+  text-align: center;
+}
+
+.arrae-faq-head h2{
+  font-size: 32px;
+}
+
+/* Mobile padding override */
+@media screen and (max-width: 767px) {
+.arrae-faq {
+    padding: 40px 0px;
+}
+}
+{% endstylesheet %}
+
+<section class="arrae-faq">
+    <div class="page-width">
+    <div class="arrae-faq-head">
+      <h2>
+      {{ section.settings.heading }}
+      </h2>
+    </div>
+  {% for block in section.blocks %}
+    {% case block.type %}
+      {% when 'faq_item' %}
+        <div class="faq-item" {{ block.shopify_attributes }}>
+          <div class="faq-question">
+            <p>{{ block.settings.question }}</p>
+            <div class="faq-icon">
+              <svg class="plus-icon" viewBox="0 0 24 24" fill="none">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <svg class="minus-icon" viewBox="0 0 24 24" fill="none">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>{{ block.settings.answer }}</p>
+            </div>
+          </div>
+        </div>
+    {% endcase %}
+  {% endfor %}
+  </div>
+</section>
+
+{% javascript %}
+  const faqItems = document.querySelectorAll('.faq-item');
+
+  faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    
+    question.addEventListener('click', () => {
+      const isActive = item.classList.contains('active');
+      
+      faqItems.forEach(otherItem => {
+        otherItem.classList.remove('active');
+      });
+      
+      if (!isActive) {
+        item.classList.add('active');
+      }
+    });
+  });
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "FAQ Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Frequently Asked Questions"
+    },
+    
+  ],
+  "blocks": [
+    {
+      "type": "faq_item",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "Your question here?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "Answer",
+          "default": "Your answer here."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "FAQ Section"
+    }
+  ]
+}
+{% endschema %}

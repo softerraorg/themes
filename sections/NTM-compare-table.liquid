@@ -1,0 +1,619 @@
+{% schema %}
+{
+  "name": "Comparison Table",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "What Sets Tone Apart?"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "We're breaking up the boy's club for good"
+    },
+    {
+      "type": "header",
+      "content": "Featured Product (Middle Column)"
+    },
+    {
+      "type": "image_picker",
+      "id": "featured_image",
+      "label": "Featured Product Image"
+    },
+    {
+      "type": "text",
+      "id": "featured_name",
+      "label": "Featured Product Name",
+      "default": "Tone"
+    },
+    {
+      "type": "header",
+      "content": "Competitor Product (Right Column)"
+    },
+    {
+      "type": "image_picker",
+      "id": "competitor_image",
+      "label": "Competitor Product Image"
+    },
+    {
+      "type": "text",
+      "id": "competitor_name",
+      "label": "Competitor Product Name",
+      "default": "Others"
+    },
+    {
+      "type": "header",
+      "content": "Features"
+    },
+    {
+      "type": "text",
+      "id": "feature_2",
+      "label": "Feature 1",
+      "default": "Formulated for Women"
+    },
+    {
+      "type": "text",
+      "id": "feature_4",
+      "label": "Feature 2",
+      "default": "Natural Gut-friendly Formula"
+    },
+    {
+      "type": "text",
+      "id": "feature_5",
+      "label": "Feature 3",
+      "default": "No Bloating, Bulk, or Puffiness"
+    },
+    {
+      "type": "text",
+      "id": "feature_6",
+      "label": "Feature 4",
+      "default": "Easy, Delicious Gummies"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Comparison Table"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+  .ntm-table-section {
+    padding: 60px 0px;
+}
+
+  .ntm-table-heading {
+    font-size: 32px;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.ntm-table-subheading {
+    text-align: center;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+  .ntm-table-container {
+    width: 100%;
+    display: flex;
+    row-gap: 0;
+    position: relative;
+    max-width: 1200px;
+    min-width: auto;
+    align-self: auto;
+    column-gap: 0;
+    flex-basis: auto;
+    margin: 4rem auto 0;
+    min-height: 1px;
+    align-items: center;
+    flex-shrink: 0;
+    padding-top: 7rem;
+    justify-content: center;
+  }
+
+  .ntm-table-header {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+  .ntm-table-features-column {
+    width: 60%;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    max-width: 60%;
+    min-width: auto;
+    align-self: stretch;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: flex-start;
+    flex-shrink: 0;
+    padding-top: 100px;
+    flex-direction: column;
+    justify-content: center;
+    background: #cddbc2;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+  }
+
+  .ntm-table-feature-row {
+    height: 80px;
+    display: flex;
+    position: relative;
+    max-width: 100%;
+    align-items: center;
+    padding: 20px;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.ntm-table-feature-row:not(:last-child) {
+    border-bottom: 1px solid #688f4f;
+}
+
+.ntm-table-cross-cell:not(:last-child) {
+    border-bottom: 1px solid #688f4f;
+}
+
+
+
+.ntm-table-feature-text {
+    color: #333;
+    font-size: 22px;
+    text-align: left;
+    font-weight: 500;
+    line-height: 150%;
+    overflow-wrap: break-word;
+} 
+
+  .ntm-table-featured-column {
+    width: 18%;
+    display: flex;
+    row-gap: 0;
+    z-index: 1;
+    overflow: visible;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    transform: scale3d(1.1, 1.1, 1);
+    align-self: stretch;
+    column-gap: 0;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: flex-start;
+    flex-shrink: 0;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #FFFFFF;
+    border: 1px solid #688f4f;
+    border-radius: 16px;
+  }
+
+  .ntm-table-product-header {
+    height: 100px;
+    display: flex;
+    overflow: visible;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    align-self: stretch;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .ntm-table-product-image-wrapper {
+    position: relative;
+    top: -10px;
+    right: -15px;
+    max-width: 120px;
+  }
+
+  .ntm-table-product-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+.ntm-table-product-name {
+    font-family: 'Kefir Bold', serif !important;
+    color: #000;
+    font-size: 24px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+  .ntm-table-check-cell {
+    height: 80px;
+    display: flex;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    align-self: stretch;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px;
+    justify-content: center;
+  }
+
+  .ntm-table-check-icon {
+    color: #688f4f;
+    width: 30px;
+    height: 30px;
+}
+
+  .ntm-table-check-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .ntm-table-competitor-column {
+    width: 22%;
+    display: flex;
+    row-gap: 0;
+    overflow: visible;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    align-self: stretch;
+    column-gap: 0;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: flex-start;
+    flex-shrink: 0;
+    flex-direction: column;
+    justify-content: center;
+    background: #cddbc2;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+  .ntm-table-competitor-header {
+    height: 100px;
+    display: flex;
+    row-gap: 20px;
+    overflow: visible;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    align-self: stretch;
+    column-gap: 20px;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .ntm-table-competitor-image-wrapper {
+    display: flex;
+    z-index: 2;
+    max-width: 120px;
+    min-width: 0;
+    flex-basis: auto;
+    margin-top: 5px;
+    min-height: 0;
+    object-fit: cover;
+    overflow-x: auto;
+    overflow-y: hidden;
+    align-items: center;
+    flex-shrink: 0;
+    margin-bottom: -20px;
+  }
+
+  .ntm-table-cross-cell {
+    height: 80px;
+    display: flex;
+    position: relative;
+    max-width: 100%;
+    min-width: auto;
+    align-self: stretch;
+    flex-basis: auto;
+    min-height: 1px;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px;
+    justify-content: center;
+  }
+
+  .ntm-table-cross-icon {
+    color: #000;
+    width: 33px;
+    height: 33px;
+  }
+
+  .ntm-table-cross-icon svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+  @media (max-width: 1024px) {
+    .ntm-table-container {
+      padding-top: 5rem;
+    }
+
+    .ntm-table-features-column {
+      padding-top: 70px;
+    }
+
+    .ntm-table-feature-row,
+    .ntm-table-check-cell,
+    .ntm-table-cross-cell {
+      height: 70px;
+    }
+
+    .ntm-table-product-header,
+    .ntm-table-competitor-header {
+      height: 70px;
+    }
+
+    .ntm-table-competitor-image-wrapper {
+      width: 70px;
+      height: auto;
+      max-width: none;
+    }
+    .ntm-table-feature-text {
+    font-size: 16px;
+}
+.ntm-table-product-name {
+    font-size: 20px;
+}
+  }
+
+  @media (max-width: 640px) {
+    .ntm-table-container {
+      width: 100%;
+      padding-top: 4rem;
+    }
+
+    .ntm-table-features-column {
+      width: auto;
+      max-width: 50%;
+      padding-top: 70px;
+    }
+
+    .ntm-table-featured-column {
+      width: 23%;
+    }
+
+    .ntm-table-competitor-column {
+      width: 27%;
+    }
+
+    .ntm-table-product-header {
+      width: auto;
+      height: 61px;
+      padding: 15px;
+    }
+
+    .ntm-table-competitor-header {
+      height: 70px;
+      padding: 10px;
+    }
+    .ntm-table-feature-text {
+    font-size: 12px;
+}
+.ntm-table-product-name {
+    font-size: 16px;
+}
+.ntm-table-product-image-wrapper {
+    top: -25px;
+    right: 0;
+}
+
+.ntm-table-check-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.ntm-table-cross-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.ntm-table-check-cell {
+    height: 64px;
+}
+
+  }
+</style>
+
+<div class="ntm-table-section">
+<div class="page-width">
+    <div class="ntm-table-header">
+  <h2 class="ntm-table-heading">{{ section.settings.heading }}</h2>
+  <p class="ntm-table-subheading">{{ section.settings.subheading }}</p>
+    </div>
+
+  <div class="ntm-table-container">
+    <!-- Feature Labels Column -->
+    <div class="ntm-table-features-column">
+      {% comment %} <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_1 }}
+        </div>
+      </div> {% endcomment %}
+      <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_2 }}
+        </div>
+      </div>
+
+      {% comment %} <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_3 }}
+        </div>
+      </div> {% endcomment %}
+
+      <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_4 }}
+        </div>
+      </div>
+      <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_5 }}
+        </div>
+      </div>
+      <div class="ntm-table-feature-row">
+        <div class="ntm-table-feature-text">
+          {{ section.settings.feature_6 }}
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Product Column -->
+    <div class="ntm-table-featured-column">
+      <div class="ntm-table-product-header">
+        {% if section.settings.featured_image %}
+          <div class="ntm-table-product-image-wrapper">
+            {{ section.settings.featured_image | image_url: width: 1500 | image_tag: loading: 'eager', class: 'ntm-table-product-image', alt: section.settings.featured_name }}
+          </div>
+        {% endif %}
+        <div class="ntm-table-product-name">
+          {{ section.settings.featured_name }}
+        </div>
+      </div>
+      
+      {% comment %} <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div> {% endcomment %}
+      
+      <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div>
+      
+      {% comment %} <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div> {% endcomment %}
+      
+      <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div>
+      
+      <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div>
+      
+      <div class="ntm-table-check-cell">
+        <div class="ntm-table-check-icon">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Competitor Column -->
+    <div class="ntm-table-competitor-column">
+      <div class="ntm-table-competitor-header">
+        {% if section.settings.competitor_image %}
+          <div class="ntm-table-competitor-image-wrapper">
+            {{ section.settings.competitor_image | image_url: width: 240 | image_tag: loading: 'eager', class: 'ntm-table-product-image', alt: section.settings.competitor_name }}
+          </div>
+        {% endif %}
+        <div class="ntm-table-product-name">
+          {{ section.settings.competitor_name }}
+        </div>
+      </div>
+      
+      {% comment %} <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div> {% endcomment %}
+      
+      <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+      
+      {% comment %} <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div> {% endcomment %}
+      
+      <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+      
+      <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+      
+      <div class="ntm-table-cross-cell">
+        <div class="ntm-table-cross-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>

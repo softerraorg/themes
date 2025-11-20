@@ -1,0 +1,588 @@
+{%- assign heading = block.settings.heading -%}
+{%- assign video_1 = block.settings.video_1 -%}
+{%- assign video_2 = block.settings.video_2 -%}
+{%- assign video_3 = block.settings.video_3 -%}
+{%- assign video_4 = block.settings.video_4 -%}
+{%- assign video_5 = block.settings.video_5 -%}
+{%- assign video_6 = block.settings.video_6 -%}
+{%- assign video_7 = block.settings.video_7 -%}
+{%- assign video_8 = block.settings.video_8 -%}
+{%- assign fallback_image_1 = block.settings.fallback_image_1 -%}
+{%- assign fallback_image_2 = block.settings.fallback_image_2 -%}
+{%- assign fallback_image_3 = block.settings.fallback_image_3 -%}
+{%- assign fallback_image_4 = block.settings.fallback_image_4 -%}
+{%- assign fallback_image_5 = block.settings.fallback_image_5 -%}
+{%- assign fallback_image_6 = block.settings.fallback_image_6 -%}
+{%- assign fallback_image_7 = block.settings.fallback_image_7 -%}
+{%- assign fallback_image_8 = block.settings.fallback_image_8 -%}
+{%- assign show_arrows = block.settings.show_arrows -%}
+{%- assign show_dots = block.settings.show_dots -%}
+{%- assign padding_top_desktop = block.settings.padding_top_desktop -%}
+{%- assign padding_bottom_desktop = block.settings.padding_bottom_desktop -%}
+{%- assign padding_top_mobile = block.settings.padding_top_mobile -%}
+{%- assign padding_bottom_mobile = block.settings.padding_bottom_mobile -%}
+
+<div class="ntm-video-section ntm-video-section-{{ block.id }}" {{ block.shopify_attributes }}>
+  <div class="page-width ntm-page-width">
+    <div class="ntm-video-wrapper">
+      
+      {%- if heading != blank -%}
+        <div class="ntm-video-heading-wrapper">
+          <h2>{{ heading }}</h2>
+        </div>
+      {%- endif -%}
+      
+      <div class="ntm-video-sub-wrapper">
+        <div class="ntm-slider-container" data-slider-id="{{ block.id }}">
+          
+          {%- if show_arrows -%}
+            <button class="ntm-slider-arrow ntm-slider-arrow-prev" aria-label="Previous slide">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          {%- endif -%}
+          
+          <div class="ntm-video-grid-wrapper">
+            {%- if video_1 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_1.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_1 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_1 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_1.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_2 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_2.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_2 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_2 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_2.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_3 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_3.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_3 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_3 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_3.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_4 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_4.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_4 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_4 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_4.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_5 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_5.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_5 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_5 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_5.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_6 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_6.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_6 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_6 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_6.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_7 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_7.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_7 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_7 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_7.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+            
+            {%- if video_8 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <video 
+                  autoplay 
+                  muted 
+                  loop 
+                  playsinline
+                  preload="metadata"
+                >
+                  {%- for source in video_8.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              </div>
+            {%- elsif fallback_image_8 != blank -%}
+              <div class="ntm-video-item-wrapper">
+                <img src="{{ fallback_image_8 | image_url: width: 600 }}" 
+                     alt="{{ fallback_image_8.alt | escape }}"
+                     loading="lazy">
+              </div>
+            {%- endif -%}
+          </div>
+          
+          {%- if show_arrows -%}
+            <button class="ntm-slider-arrow ntm-slider-arrow-next" aria-label="Next slide">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          {%- endif -%}
+        </div>
+        
+        {%- if show_dots -%}
+          <div class="ntm-slider-dots"></div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ntm-video-section-{{ block.id }} {
+    padding-top: {{ padding_top_desktop }}px;
+    padding-bottom: {{ padding_bottom_desktop }}px;
+    margin: 0px;
+  }
+  
+  .ntm-video-section .ntm-page-width.page-width {
+    padding: 0px !important;
+  }
+  
+  @media screen and (max-width: 749px) {
+    .ntm-video-section-{{ block.id }} {
+      padding-top: {{ padding_top_mobile }}px;
+      padding-bottom: {{ padding_bottom_mobile }}px;
+    }
+  }
+  
+  .ntm-video-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .ntm-video-heading-wrapper h2 {
+    font-size: 30px;
+    font-weight: 500;
+    text-align: left;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #000;
+  }
+  
+  .ntm-slider-container {
+    position: relative;
+  }
+  
+  .ntm-video-grid-wrapper {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc(25% - 9px);
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+  }
+  
+  .ntm-video-grid-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .ntm-video-grid-wrapper.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+  
+  .ntm-video-item-wrapper {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    position: relative;
+    overflow: hidden;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+  
+  .ntm-video-item-wrapper video,
+  .ntm-video-item-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  .ntm-slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .ntm-slider-arrow:hover {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .ntm-slider-arrow:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+  
+  .ntm-slider-arrow-prev {
+    left: -15px;
+  }
+  
+  .ntm-slider-arrow-next {
+    right: -15px;
+  }
+  
+  .ntm-slider-arrow svg {
+    color: #000;
+  }
+  
+  .ntm-slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  
+  .ntm-slider-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #d1d5db;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+  }
+  
+  .ntm-slider-dot:hover {
+    background: #9ca3af;
+  }
+  
+  .ntm-slider-dot.active {
+    background: #000;
+    width: 24px;
+    border-radius: 4px;
+  }
+  
+  @media screen and (max-width: 989px) {
+    .ntm-video-heading-wrapper h2 {
+      font-size: 24px;
+    }
+    
+    .ntm-video-grid-wrapper {
+      grid-auto-columns: calc(33.333% - 8px);
+    }
+    
+    .ntm-slider-arrow {
+      width: 40px;
+      height: 40px;
+    }
+    
+    .ntm-slider-arrow-prev {
+      left: -20px;
+    }
+    
+    .ntm-slider-arrow-next {
+      right: -20px;
+    }
+  }
+  
+  @media screen and (max-width: 749px) {
+    .ntm-video-heading-wrapper h2 {
+      font-size: 20px;
+    }
+    
+    .ntm-video-grid-wrapper {
+      grid-auto-columns: calc(50% - 6px);
+      gap: 12px;
+    }
+    
+    .ntm-slider-arrow {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  (function() {
+    const sliderId = '{{ block.id }}';
+    const sliderContainer = document.querySelector(`[data-slider-id="${sliderId}"]`);
+    if (!sliderContainer) return;
+    
+    const gridWrapper = sliderContainer.querySelector('.ntm-video-grid-wrapper');
+    const prevButton = sliderContainer.querySelector('.ntm-slider-arrow-prev');
+    const nextButton = sliderContainer.querySelector('.ntm-slider-arrow-next');
+    const dotsContainer = sliderContainer.closest('.ntm-video-sub-wrapper').querySelector('.ntm-slider-dots');
+    
+    const items = Array.from(gridWrapper.querySelectorAll('.ntm-video-item-wrapper'));
+    const itemsPerPage = getItemsPerPage();
+    const totalPages = Math.ceil(items.length / itemsPerPage);
+    
+    let currentPage = 0;
+    let isDown = false;
+    let startX;
+    let scrollLeft;
+    
+    function getItemsPerPage() {
+      if (window.innerWidth <= 749) return 2;
+      if (window.innerWidth <= 989) return 3;
+      return 4;
+    }
+    
+    function createDots() {
+      if (!dotsContainer) return;
+      dotsContainer.innerHTML = '';
+      
+      for (let i = 0; i < totalPages; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'ntm-slider-dot';
+        dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
+        if (i === 0) dot.classList.add('active');
+        
+        dot.addEventListener('click', () => {
+          goToPage(i);
+        });
+        
+        dotsContainer.appendChild(dot);
+      }
+    }
+    
+    function updateDots() {
+      if (!dotsContainer) return;
+      const dots = dotsContainer.querySelectorAll('.ntm-slider-dot');
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentPage);
+      });
+    }
+    
+    function updateArrows() {
+      if (prevButton) {
+        prevButton.disabled = currentPage === 0;
+      }
+      if (nextButton) {
+        nextButton.disabled = currentPage >= totalPages - 1;
+      }
+    }
+    
+    function goToPage(page) {
+      currentPage = Math.max(0, Math.min(page, totalPages - 1));
+      const scrollAmount = currentPage * gridWrapper.offsetWidth;
+      gridWrapper.scrollTo({
+        left: scrollAmount,
+        behavior: 'smooth'
+      });
+      updateDots();
+      updateArrows();
+    }
+    
+    function handleScroll() {
+      const scrollPosition = gridWrapper.scrollLeft;
+      const pageWidth = gridWrapper.offsetWidth;
+      const newPage = Math.round(scrollPosition / pageWidth);
+      
+      if (newPage !== currentPage) {
+        currentPage = newPage;
+        updateDots();
+        updateArrows();
+      }
+    }
+    
+    // Mouse drag functionality
+    gridWrapper.addEventListener('mousedown', (e) => {
+      isDown = true;
+      gridWrapper.classList.add('is-dragging');
+      startX = e.pageX - gridWrapper.offsetLeft;
+      scrollLeft = gridWrapper.scrollLeft;
+    });
+    
+    gridWrapper.addEventListener('mouseleave', () => {
+      isDown = false;
+      gridWrapper.classList.remove('is-dragging');
+    });
+    
+    gridWrapper.addEventListener('mouseup', () => {
+      isDown = false;
+      gridWrapper.classList.remove('is-dragging');
+      
+      // Snap to nearest page
+      const scrollPosition = gridWrapper.scrollLeft;
+      const pageWidth = gridWrapper.offsetWidth;
+      const nearestPage = Math.round(scrollPosition / pageWidth);
+      goToPage(nearestPage);
+    });
+    
+    gridWrapper.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - gridWrapper.offsetLeft;
+      const walk = (x - startX) * 2;
+      gridWrapper.scrollLeft = scrollLeft - walk;
+    });
+    
+    // Arrow button functionality
+    if (prevButton) {
+      prevButton.addEventListener('click', () => {
+        goToPage(currentPage - 1);
+      });
+    }
+    
+    if (nextButton) {
+      nextButton.addEventListener('click', () => {
+        goToPage(currentPage + 1);
+      });
+    }
+    
+    // Scroll event listener
+    let scrollTimeout;
+    gridWrapper.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 100);
+    });
+    
+    // Keyboard navigation
+    sliderContainer.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') {
+        goToPage(currentPage - 1);
+      } else if (e.key === 'ArrowRight') {
+        goToPage(currentPage + 1);
+      }
+    });
+    
+    // Handle window resize
+    let resizeTimeout;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => {
+        const newItemsPerPage = getItemsPerPage();
+        if (newItemsPerPage !== itemsPerPage) {
+          location.reload();
+        }
+      }, 250);
+    });
+    
+    // Initialize
+    createDots();
+    updateArrows();
+  })();
+</script>

@@ -1,0 +1,735 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "judge_me_reviews_preview_badge_DGC7kP": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "yotpo_product_reviews_star_rating_6LgN7j": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/star-rating/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "product_reviews_89jGDn": {
+          "type": "product_reviews",
+          "disabled": true,
+          "settings": {
+            "rating": 5,
+            "review_count": 780,
+            "review_text": "reviews"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "appstle_subscription_appstle_subscription_product_page_widget_Pp4ehq": {
+          "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
+          "settings": {}
+        },
+        "subscription_widget_PGMqLk": {
+          "type": "subscription_widget",
+          "settings": {
+            "max_discount": 20,
+            "discount_3month": 20,
+            "discount_2month": 15,
+            "discount_1month": 10,
+            "delivery_heading": "Delivery Schedule:",
+            "shipping_text": "Free Shipping on US & CAN",
+            "subscribe_link": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "risk_free_AGinqm": {
+          "type": "risk_free",
+          "settings": {
+            "image": "shopify://shop_images/check-mark-circle-2-svgrepo-com.svg",
+            "text": "<p><strong>Try it risk-free for 30 days.</strong> If you're not totally in love with the product, we will refund you 100%.</p>"
+          }
+        },
+        "collapsible_tab_B74wid": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What Are The Ingredients?",
+            "icon": "none",
+            "content": "<p>Purified water, premium matcha powder, and natural gellan gum.<br/>Low Caffeine: 40mg (about a third a cup of coffee)<br/>Sugar Free Available<br/>Keto & Paleo<br/>Dairy Free<br/>Vegan<br/>Non-GMO<br/>Gluten Free</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_7wVgGc": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Liquid Matcha For You?",
+            "icon": "none",
+            "content": "<p>Whether you're a busy professional, fitness enthusiast, or matcha lover seeking convenience, our Liquid Matcha Concentrate is perfect for anyone looking for clean energy and wellness benefits.</p><ul><li>Ideal for active lifestyles</li><li>Perfect for matcha beginners and enthusiasts</li><li>Great for those avoiding coffee jitters</li><li>Supports mental clarity and focus</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_N4qejp": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where Can I Use Liquid Matcha?",
+            "icon": "none",
+            "content": "<p>Anywhere, anytime! These portable packets fit perfectly in your bag, making it easy to enjoy premium matcha wherever life takes you.</p><ul><li>At home for your morning routine</li><li>At the office for an afternoon boost</li><li>At the gym before or after workouts</li><li>While traveling for convenient energy</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_LbMyNE": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Why Is Liquid Matcha A Concentrate?",
+            "icon": "none",
+            "content": "<p>We created a liquid concentrate to eliminate the hassle of traditional matcha preparation—no whisking, no clumps, no measuring required.</p><ul><li>Instant mixing, no tools needed</li><li>Perfectly dosed every time</li><li>Mess-free and convenient</li><li>Premium quality in every packet</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_YmNQzU": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How Do I Use Liquid Matcha?",
+            "icon": "none",
+            "content": "<p>Simply tear open a packet, pour into 8-12 oz of water, milk, or your favorite beverage, stir, and enjoy!</p><ul><li>Mix with cold or hot liquids</li><li>Add to smoothies or lattes</li><li>Use daily for best results</li><li>Customize sweetness to your taste</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Gty3LV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "When Will I Feel Energized?",
+            "icon": "none",
+            "content": "<p>Many users feel increased energy and focus within minutes of their first serving. For long-term wellness benefits, consistency is key.</p><ul><li>Immediate energy boost</li><li>Enhanced focus within minutes</li><li>Sustained energy without crash</li><li>Long-term antioxidant benefits with daily use</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_ydmNqn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why Is Matcha Important For Wellness?",
+            "icon": "none",
+            "content": "<p>Matcha is packed with L-theanine and antioxidants that support calm energy, mental clarity, and overall wellness—unlike coffee, it won't leave you crashing.</p><ul><li>Rich in antioxidants for cellular health</li><li>L-theanine promotes calm focus</li><li>Supports metabolism and energy</li><li>No jitters or afternoon crash</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Wcztyj": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What Makes It Pure?",
+            "icon": "none",
+            "content": "<p>Purified water, premium matcha powder, and natural gellan gum. That's it! We keep it clean and simple with only the essentials.</p><ul><li>No artificial additives</li><li>No sugars or fillers</li><li>Ceremonial-grade matcha</li><li>Clean, minimal ingredients</li></ul>",
+            "page": ""
+          }
+        },
+        "ntm_videos_tmNeKp": {
+          "type": "ntm_videos",
+          "settings": {
+            "heading": "500,000+ Women Can't Stop Talking About Our Matcha",
+            "video_1": "shopify://files/videos/Meet Nice to Matcha Liquid Concentrate — unsweetened, premium green tea extract that makes your .mp4",
+            "video_2": "shopify://files/videos/Untitled video - Made with Clipchamp (8).mp4",
+            "video_3": "shopify://files/videos/Untitled video - Made with Clipchamp (5).mp4",
+            "video_4": "shopify://files/videos/Untitled video - Made with Clipchamp (6).mp4",
+            "padding_top_desktop": 40,
+            "padding_bottom_desktop": 0,
+            "padding_top_mobile": 20,
+            "padding_bottom_mobile": 0
+          }
+        },
+        "99dd2e0a-77f4-4a1b-81b3-711fbea117eb": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/star-rating/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "judge_me_reviews_preview_badge_DGC7kP",
+        "yotpo_product_reviews_star_rating_6LgN7j",
+        "product_reviews_89jGDn",
+        "title",
+        "description",
+        "price",
+        "99dd2e0a-77f4-4a1b-81b3-711fbea117eb",
+        "variant_picker",
+        "quantity_selector",
+        "appstle_subscription_appstle_subscription_product_page_widget_Pp4ehq",
+        "subscription_widget_PGMqLk",
+        "buy_buttons",
+        "risk_free_AGinqm",
+        "collapsible_tab_B74wid",
+        "collapsible_tab_7wVgGc",
+        "collapsible_tab_N4qejp",
+        "collapsible_tab_LbMyNE",
+        "collapsible_tab_YmNQzU",
+        "collapsible_tab_Gty3LV",
+        "collapsible_tab_ydmNqn",
+        "collapsible_tab_Wcztyj",
+        "ntm_videos_tmNeKp"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "enable_sticky_addtocart_button": true,
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "show_feature_boxes": true,
+        "feature_box_1_icon": "shopify://shop_images/svgviewer-output_6.svg",
+        "feature_box_1_text": "World's first liquid matcha",
+        "feature_box_2_icon": "shopify://shop_images/2_31ec8351-f81c-4ee8-b030-13739c11c431.svg",
+        "feature_box_2_text": "0g Sugar",
+        "feature_box_3_icon": "shopify://shop_images/svgviewer-output.svg",
+        "feature_box_3_text": "Clean ingredients",
+        "feature_box_4_icon": "shopify://shop_images/New_Project_1.svg",
+        "feature_box_4_text": "Rich in antioxidant",
+        "show_nutritional_info": true,
+        "nutritional_info_heading": "Nutritional Information",
+        "nutritional_info_image": "shopify://shop_images/Info_-_nutrition_factsd.jpg",
+        "nutritional_info_content": "<p><strong>Ingredients:</strong> Purified Water, Premium Matcha Powder, Gellan Gum (a natural stabilizer that keeps matcha suspended).</p>",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "arrae_icon_slider_cEGtVR": {
+      "type": "arrae-icon-slider",
+      "blocks": {
+        "icon_jXUKpb": {
+          "type": "icon",
+          "settings": {
+            "icon_image": "shopify://shop_images/2_31ec8351-f81c-4ee8-b030-13739c11c431.svg",
+            "text": "Zero Sugar"
+          }
+        },
+        "icon_HgR9be": {
+          "type": "icon",
+          "settings": {
+            "icon_image": "shopify://shop_images/4762105.png",
+            "text": "Metabolic Boost"
+          }
+        },
+        "icon_GYcnEe": {
+          "type": "icon",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_9.svg",
+            "text": "Rich in Antioxidant"
+          }
+        },
+        "icon_P34qkc": {
+          "type": "icon",
+          "settings": {
+            "icon_image": "shopify://shop_images/detox-svgrepo-com.svg",
+            "text": "Detoxification"
+          }
+        }
+      },
+      "block_order": [
+        "icon_jXUKpb",
+        "icon_HgR9be",
+        "icon_GYcnEe",
+        "icon_P34qkc"
+      ],
+      "name": "arrae-icon-slider",
+      "settings": {
+        "background_color": "#cddbc2",
+        "section_height": 90,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "animation_speed": 55,
+        "icon_spacing": 50,
+        "icon_size": 60,
+        "slider_direction": "left"
+      }
+    },
+    "arrae_iwt_section_miBxNy": {
+      "type": "arrae-iwt-section",
+      "blocks": {
+        "stat_block_MYbJ7J": {
+          "type": "stat_block",
+          "settings": {
+            "progress_no": "70%",
+            "progress_percent": 70,
+            "progress_color": "#688f4f",
+            "stat_text": "of regular matcha users reported enhanced focus and productivity throughout their workday."
+          }
+        },
+        "stat_block_36J9gw": {
+          "type": "stat_block",
+          "settings": {
+            "progress_no": "97%",
+            "progress_percent": 97,
+            "progress_color": "#688f4f",
+            "stat_text": "maintained steady energy levels without afternoon slumps compared to those drinking coffee."
+          }
+        }
+      },
+      "block_order": [
+        "stat_block_MYbJ7J",
+        "stat_block_36J9gw"
+      ],
+      "name": "arrae-iwt",
+      "settings": {
+        "iwt_heading": "Why Matcha Is The Ultimate Energy & Wellness Powerhouse",
+        "iwt_subheading": "Unlike coffee that spikes and crashes, matcha provides calm, sustained energy thanks to L-theanine and antioxidants, making it the smarter choice for your daily routine.",
+        "iwt_image": "shopify://shop_images/info_-_workdays.jpg",
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "arrae_slider_section_nirYCi": {
+      "type": "arrae-slider-section",
+      "blocks": {
+        "slide_G9yder": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "Matcha is just green tea.",
+            "content": "<p><strong>REALITY:</strong> Matcha is made from shade-grown tea leaves that are stone-ground into a fine powder, containing up to 137 times more antioxidants than regular green tea. Unlike steeped tea where you discard the leaves, with matcha you consume the entire leaf, giving you the full spectrum of nutrients, L-theanine for calm focus, and sustained energy without the jitters or crash that comes from coffee or regular tea.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_9rHdcN": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 2",
+            "heading": "All matcha tastes bitter and grassy.",
+            "content": "<p><strong>REALITY:</strong> High-quality, ceremonial-grade matcha has a smooth, naturally sweet flavor with umami notes—no bitterness required. The grassy, harsh taste comes from lower-grade culinary matcha or improper preparation. Our Liquid Matcha Concentrate uses premium matcha carefully formulated for a delicious, vibrant flavor that mixes instantly and tastes amazing in water, milk, or smoothies—no clumps, no bitterness, just pure matcha goodness.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_zRQC8W": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 3",
+            "heading": "Matcha is too complicated to make.",
+            "content": "<p><strong>REALITY:</strong> Traditional matcha requires whisking, sifting, and precise measurements—but that's not what Liquid Matcha Concentrate is about. With our innovative single-serve packets, there's no whisking, no clumps, and no mess. Just tear, pour, stir, and enjoy. We've eliminated the complexity while preserving all the benefits, making premium matcha accessible for your busy lifestyle, whether you're at home, work, or on the go.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_7NQEzt": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "Matcha has the same caffeine crash as coffee.",
+            "content": "<p><strong>REALITY:</strong> Matcha contains L-theanine, an amino acid that works synergistically with caffeine to provide calm, sustained energy for 4-6 hours without the jitters or crash. Unlike coffee which spikes your cortisol and leaves you depleted, matcha's unique combination promotes alert relaxation, helping you stay focused and productive throughout the day while supporting stress management and mental clarity—perfect for maintaining steady energy from morning meetings to evening workouts.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_XLiFff": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "You need hot water to properly dissolve matcha.",
+            "content": "<p><strong>REALITY:</strong> While traditional matcha ceremonies use hot water, our Liquid Matcha Concentrate is specially formulated to mix instantly in any temperature—cold, hot, or room temperature. Whether you're making an iced matcha latte, a hot morning cup, or adding it to your post-workout smoothie, our liquid concentrate dissolves perfectly every time with just a quick stir. No temperature restrictions, no clumping, just convenient matcha whenever and however you want it.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_Qpnq7K": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "Matcha is only for health fanatics.",
+            "content": "<p><strong>REALITY:</strong> Matcha is for anyone seeking better energy, focus, and wellness—from busy professionals needing sustained concentration, to fitness enthusiasts wanting clean pre-workout fuel, to parents juggling hectic schedules. You don't need to be a wellness guru to enjoy matcha's benefits. Our convenient liquid packets make it effortless to incorporate into any lifestyle, whether you're new to matcha or a longtime enthusiast looking for a simpler solution.</p>",
+            "background_color": "#cddbc2"
+          }
+        },
+        "slide_zygtR4": {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "All matcha products are created equal.",
+            "content": "<p><strong>REALITY:</strong> Quality varies dramatically in the matcha market. Many products use low-grade culinary matcha, fillers, artificial flavors, or excessive sweeteners that mask poor quality. Our Liquid Matcha Concentrate contains only premium, ceremonial-grade matcha, purified water, and natural gellan gum—nothing artificial, no fillers, no compromises. We source the finest matcha and preserve its integrity in every packet, ensuring you get authentic flavor, maximum antioxidants, and real wellness benefits in the most convenient form possible.</p>",
+            "background_color": "#cddbc2"
+          }
+        }
+      },
+      "block_order": [
+        "slide_G9yder",
+        "slide_9rHdcN",
+        "slide_zRQC8W",
+        "slide_7NQEzt",
+        "slide_XLiFff",
+        "slide_Qpnq7K",
+        "slide_zygtR4"
+      ],
+      "disabled": true,
+      "name": "Arrae Slider",
+      "settings": {
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "main_heading": "The Biggest Myths About Creatine",
+        "subheading": "Let's set the record straight"
+      }
+    },
+    "arrae_iwt_r_img_7e8zqz": {
+      "type": "arrae-iwt-r-img",
+      "name": "arrae-iwt-r-img",
+      "settings": {
+        "iwt_heading": "More Than Energy - Antioxidants to Power Your Best Life",
+        "iwt_subheading": "Matcha provides sustained energy, but its antioxidant power transforms the way your body performs and recovers. By delivering EGCG catechins, L-theanine, and polyphenols that support metabolism, mental clarity, and cellular health, Liquid Matcha helps you achieve focused energy, enhanced wellness, and long-term vitality - beyond just a caffeine boost.",
+        "iwt_richtext": "<ul><li><strong>A clinical study found that regular matcha consumption rich in EGCG catechins improved metabolic rate, fat oxidation, and antioxidant capacity over 12 weeks*</strong></li></ul>",
+        "iwt_image": "shopify://shop_images/DSC01649.jpg",
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "arrae_iwt_grid_DUbGPw": {
+      "type": "arrae-iwt-grid",
+      "blocks": {
+        "grid_block_hczd6A": {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Made For Convenience",
+            "block_text": "Unlike traditional matcha that requires whisking and precise preparation, Liquid Matcha Concentrate is designed for your on-the-go lifestyle with instant mixing and zero mess.",
+            "border_top": false,
+            "border_right": true,
+            "border_bottom": true,
+            "border_left": false,
+            "border_width": 1,
+            "border_color": "#bbc8d4"
+          }
+        },
+        "grid_block_yabUML": {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Smooth, No Clumps",
+            "block_text": "No more lumpy drinks or gritty texture. Our liquid concentrate dissolves instantly and completely for a perfectly smooth matcha experience every time.",
+            "border_top": false,
+            "border_right": false,
+            "border_bottom": true,
+            "border_left": false,
+            "border_width": 1,
+            "border_color": "#bbc8d4"
+          }
+        },
+        "grid_block_4bBNMQ": {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Clean Energy Glow Up",
+            "block_text": "Liquid Matcha does more than just energize. L-theanine and antioxidants support calm focus, mental clarity, and sustained vitality for your best performance.",
+            "border_top": false,
+            "border_right": true,
+            "border_bottom": false,
+            "border_left": false,
+            "border_width": 1,
+            "border_color": "#bbc8d4"
+          }
+        },
+        "grid_block_cXhzCK": {
+          "type": "grid_block",
+          "settings": {
+            "block_heading": "Effortless, Portable & Ready",
+            "block_text": "Tear, pour, stir—done! Each single-serve packet fits perfectly in your bag, making premium matcha accessible anywhere. No tools, no measuring, no fuss—just pure convenience for your active lifestyle.",
+            "border_top": false,
+            "border_right": false,
+            "border_bottom": false,
+            "border_left": false,
+            "border_width": 1,
+            "border_color": "#bbc8d4"
+          }
+        }
+      },
+      "block_order": [
+        "grid_block_hczd6A",
+        "grid_block_yabUML",
+        "grid_block_4bBNMQ",
+        "grid_block_cXhzCK"
+      ],
+      "disabled": true,
+      "name": "arrae-iwt-grid",
+      "settings": {
+        "main_heading": "A New Way to Enjoy Matcha",
+        "main_subheading": "Without the Clumps or Hassle",
+        "section_subheading": "Redefining matcha for busy lifestyles everywhere",
+        "grid_image": "shopify://shop_images/DSC01541_d6065b48-7471-4980-ac79-849d6254424d.jpg",
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "arrae_detail_grid_hUTYQV": {
+      "type": "arrae-detail-grid",
+      "blocks": {
+        "detail_block_YPEaa8": {
+          "type": "detail_block",
+          "settings": {
+            "block_image": "shopify://shop_images/DSC01673_1.jpg",
+            "block_heading": "Premium Matcha Powder",
+            "block_richtext": "<p><strong>What It Is:</strong> Ceremonial-grade matcha is a finely ground green tea powder packed with antioxidants, L-theanine, and natural caffeine for sustained energy.</p><p><strong>What It Does:</strong> Provides clean, focused energy, boosts metabolism, and delivers powerful antioxidants for overall wellness.</p><p><strong>How It Works:</strong> L-theanine works synergistically with natural caffeine to promote calm alertness and sustained energy without jitters or crashes, while EGCG catechins support metabolic health.</p><p><strong>Why It's Special:</strong> Our premium, shade-grown matcha contains up to 137x more antioxidants than regular green tea, delivering maximum benefits in the most convenient liquid form.</p>"
+          }
+        },
+        "detail_block_J8crkk": {
+          "type": "detail_block",
+          "settings": {
+            "block_image": "shopify://shop_images/Screenshot_2025-09-29_230458.png",
+            "block_heading": "Natural® Gellan Gum",
+            "block_richtext": "<p><strong>What It Is:</strong> A plant-based ingredient derived from fermentation that acts as a natural stabilizer and thickener.</p><p><strong>What It Does:</strong> Creates a smooth, consistent texture and helps the matcha concentrate mix perfectly every time.</p><p><strong>How It Works:</strong> Gellan gum binds the ingredients together naturally, ensuring your liquid matcha stays perfectly blended and dissolves instantly without clumping.</p><p><strong>Why It's Special:</strong> Unlike artificial additives or fillers, gellan gum is a clean, plant-based ingredient that keeps our formula simple and natural while delivering a premium mixing experience.</p>"
+          }
+        },
+        "detail_block_HLXMQ6": {
+          "type": "detail_block",
+          "settings": {
+            "block_image": "shopify://shop_images/DSC01716_1.jpg",
+            "block_heading": "Purified Water",
+            "block_richtext": "<p><strong>What It Is:</strong> Ultra-pure, filtered water that serves as the base for our liquid concentrate.</p><p><strong>What It Does:</strong> Provides a clean, neutral base that preserves the authentic matcha flavor and ensures optimal ingredient absorption.</p><p><strong>How It Works:</strong> Creates the perfect liquid medium for matcha powder, allowing for instant dissolution and maximum bioavailability of nutrients when mixed with your beverage.</p><p><strong>Why It's Special:</strong> We use only the highest quality purified water to ensure every packet delivers pure matcha taste with no impurities, just clean ingredients you can trust.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "detail_block_YPEaa8",
+        "detail_block_J8crkk",
+        "detail_block_HLXMQ6"
+      ],
+      "disabled": true,
+      "name": "arrae-detail-grid",
+      "settings": {
+        "main_heading": "What's Inside Liquid Matcha Concentrate?",
+        "subheading": "3 natural ingredients for instant energy, focus, & wellness on-the-go",
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "arrae_duration_blocks_9ipcJi": {
+      "type": "arrae-duration-blocks",
+      "blocks": {
+        "duration_block_HCTGVm": {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "Month 1",
+            "heading": "Finding Your Flow",
+            "content": "<p>As you start incorporating Liquid Matcha into your daily routine, you'll immediately notice sustained energy without the jitters or crash. Within the first few weeks, your body begins adapting to the steady supply of L-theanine and natural caffeine, helping you feel more alert and focused throughout the day. You'll experience improved mental clarity during work or study sessions, and better concentration during workouts. Many users report feeling calmer yet more productive, with energy that lasts 4-6 hours. You'll also start to appreciate the convenience—no more messy powders or time-consuming preparation, just grab-and-go matcha whenever you need it.</p>",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "duration_block_3eHDfP": {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "Month 2",
+            "heading": "Building Momentum",
+            "content": "<p>With 2 months of consistent use, the antioxidant benefits of matcha begin to compound. Your body's metabolism may show improvements as EGCG catechins work to support fat oxidation and energy utilization. You'll notice more consistent energy patterns throughout your day—no more afternoon slumps or energy crashes. Your focus and mental performance will feel sharper, and you may find yourself handling stress more effectively thanks to L-theanine's calming properties. The ritual of daily matcha becomes effortless, and you'll start seeing visible improvements in your overall wellness, vitality, and daily performance.</p>",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "duration_block_hrm9aA": {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "Months 3+",
+            "heading": "Peak Performance",
+            "content": "<p>This is where the long-term benefits of matcha truly shine. Your body is now fully benefiting from the sustained antioxidant support, helping protect cells from oxidative stress and supporting overall wellness. You've established a consistent energy foundation that keeps you performing at your best without relying on multiple cups of coffee. Mental clarity and focus are at their peak, productivity feels natural, and your metabolism is optimized. The cumulative effects of daily matcha—improved energy, better stress management, and antioxidant protection—become your new normal. You'll continue to thrive with consistent daily use, feeling energized, focused, and balanced.</p>",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "duration_block_HCTGVm",
+        "duration_block_3eHDfP",
+        "duration_block_hrm9aA"
+      ],
+      "disabled": true,
+      "name": "arrae-duration-blocks",
+      "settings": {
+        "main_heading": "Your Liquid Matcha Journey",
+        "subheading": "",
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "ntm_compare_table_b34xp4": {
+      "type": "NTM-compare-table",
+      "name": "Comparison Table",
+      "settings": {
+        "heading": "What Makes Liquid Matcha Different?",
+        "subheading": "The perfect blend of ceremonial-grade quality and modern convenience",
+        "featured_image": "shopify://shop_images/DSC01520_-_Edited.png",
+        "featured_name": "Matcha",
+        "competitor_name": "Others",
+        "feature_2": "Instant Liquid Concentrate Formula",
+        "feature_4": "Clean, Natural Ingredients",
+        "feature_5": "No Clumps, Whisking, or Mess",
+        "feature_6": "Convenient Single-Serve Packets"
+      }
+    },
+    "arrae_faq_AwVhUn": {
+      "type": "arrae-faq",
+      "blocks": {
+        "faq_item_BeD7yF": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What makes this matcha different from others?",
+            "answer": "Unlike traditional matcha powder, our liquid matcha concentrate is pre-blended and ready to use. No whisking, no clumping—just open a packet, pour, and enjoy a smooth matcha latte in seconds."
+          }
+        },
+        "faq_item_cnxbwC": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What ingredients are in your liquid matcha?",
+            "answer": "We keep it clean and simple: purified water, premium ceremonial-grade matcha powder, and gellan gum (a natural stabilizer to keep the matcha suspended). No added sugars, artificial flavors, or fillers."
+          }
+        },
+        "faq_item_GrmzqK": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How much caffeine is in one packet?",
+            "answer": "Each packet contains about 40–50mg of natural caffeine—roughly half a cup of coffee. It is also rich in Antioxidants & L-Theanine. This provides steady, focused energy without the jitters or crash you might get from coffee."
+          }
+        },
+        "faq_item_fah6Pj": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How do I use the packets?",
+            "answer": "It’s easy. Just pour one packet into milk, or your favorite milk alternative. Then, Stir or shake, and your creamy, refreshing matcha latte is ready instantly—at home, at work, or on the go."
+          }
+        },
+        "faq_item_xz4BKe": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How many servings are in each box?",
+            "answer": "Each box comes with 30 convenient single-serve packets. That’s a month’s supply of delicious, energizing matcha you can take anywhere."
+          }
+        },
+        "faq_item_6xVxnT": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Why choose liquid matcha over traditional matcha powder?",
+            "answer": "Our liquid matcha concentrate makes enjoying authentic matcha effortless. No whisking, no lumps, no mess—just smooth, perfectly mixed matcha every single time. It’s the most convenient way to enjoy all the health benefits of matcha in seconds."
+          }
+        },
+        "faq_item_ejWbjy": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Can I return if I don’t love it?",
+            "answer": "Yes! We stand behind our product 100%. If you’re not completely satisfied, just reach out within 30 days and we’ll make it right with a replacement or refund."
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_BeD7yF",
+        "faq_item_cnxbwC",
+        "faq_item_GrmzqK",
+        "faq_item_fah6Pj",
+        "faq_item_xz4BKe",
+        "faq_item_6xVxnT",
+        "faq_item_ejWbjy"
+      ],
+      "name": "ARRAE-FAQ Section",
+      "settings": {
+        "heading": "Frequently Asked Questions"
+      }
+    },
+    "1759490851cf22fdb1": {
+      "type": "apps",
+      "blocks": {
+        "yotpo_product_reviews_reviews_XTacVX": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/reviews/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{ product }}"
+          }
+        }
+      },
+      "block_order": [
+        "yotpo_product_reviews_reviews_XTacVX"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "arrae_icon_slider_cEGtVR",
+    "arrae_iwt_section_miBxNy",
+    "arrae_slider_section_nirYCi",
+    "arrae_iwt_r_img_7e8zqz",
+    "arrae_iwt_grid_DUbGPw",
+    "arrae_detail_grid_hUTYQV",
+    "arrae_duration_blocks_9ipcJi",
+    "ntm_compare_table_b34xp4",
+    "arrae_faq_AwVhUn",
+    "1759490851cf22fdb1"
+  ]
+}

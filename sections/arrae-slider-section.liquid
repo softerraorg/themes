@@ -1,0 +1,455 @@
+{% schema %}
+{
+  "name": "Arrae Slider",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top (Desktop)",
+      "min": 0, "max": 160, "step": 10, "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom (Desktop)",
+      "min": 0, "max": 160, "step": 10, "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0, "max": 160, "step": 10, "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0, "max": 160, "step": 10, "unit": "px",
+      "default": 40
+    },
+
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "The Biggest Myths About Creatine"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Let's set the record straight"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag_text",
+          "label": "Tag Text",
+          "default": "MYTH 1"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Creatine is only for men."
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content",
+          "default": "<p><strong>REALITY:</strong> Women have about 75% less creatine than men, with levels dropping even lower during menopause or cycles. Tone bridges the gap by supporting lean muscle, improving recovery, and preventing muscle loss, helping women maintain strength, performance, and a toned physique at every stage, especially during hormonal shifts.</p>"
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Background Color",
+          "default": "#f3efe8"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Arrae Slider",
+      "blocks": [
+        {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "Creatine is only for men.",
+            "content": "<p><strong>REALITY:</strong> Women have about 75% less creatine than men, with levels dropping even lower during menopause or cycles. Tone bridges the gap by supporting lean muscle, improving recovery, and preventing muscle loss, helping women maintain strength, performance, and a toned physique at every stage, especially during hormonal shifts.</p>"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 2",
+            "heading": "Creatine = bulky muscles.",
+            "content": "<p><strong>REALITY:</strong> Bulking requires very specific training and excess calories, but that's not what Tone is about. With pure creatine and a body-sculpting postbiotic, Tone works with your natural potential to optimize composition and deliver a lean, defined look—without the bulk, bloating, or unwanted side effects of low-quality creatines.</p>"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "tag_text": "MYTH 3",
+            "heading": "Creatine makes you bloated.",
+            "content": "<p><strong>REALITY:</strong> Tone draws water into muscles—not your skin. Bloating or puffiness often happens with other creatines full of excess sodium. Tone stands apart as the purest form of creatine and gut-friendly ginger, leaving you feeling light, strong, and free from unnecessary water retention, making it perfect for your active lifestyle.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+.arrae-slider {
+    width: 100%;
+    /* Desktop paddings from settings */
+    padding: {{ section.settings.padding_top_desktop }}px 20px {{ section.settings.padding_bottom_desktop }}px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+@media (max-width: 768px){
+  /* Mobile paddings from settings */
+  .arrae-slider{
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+}
+
+.arrae-slider__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.arrae-slider__main-heading {
+  font-size: 32px;
+  font-weight: 300;
+  margin: 0px;
+  font-family: serif;
+  letter-spacing: 0.5px;
+}
+
+.arrae-slider__subheading {
+    font-size: 20px;
+    line-height: 1;
+    font-weight: 300;
+    color: #666;
+    margin: 0;
+    padding-top: 15px;
+}
+
+.arrae-slider__container {
+  position: relative;
+}
+.arrae-slider__track {
+  display: flex;
+  transition: transform 0.5s ease;
+  padding-left: 27px;
+}
+
+.arrae-slider__slide {
+  min-width: calc(100% / 2.85) !important;
+  padding: 20px 17px;
+  width: 5;
+}
+
+@media (max-width: 1024px) {
+  .arrae-slider__slide {
+    min-width: calc(100% / 1.5) !important;
+    padding: 20px 17px;
+    width: 5;
+  }
+}
+
+.arrae-slider__slide-inner {
+  padding: 20px 20px;
+  border-radius: 18px;
+  height: 100%;
+}
+
+.arrae-slider__tag {
+    display: inline-block;
+    background: #688f4f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.arrae-slider__heading {
+  font-size: 24px;
+  font-weight: 300;
+  padding: 0px 0 14px 0;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #130e37;
+  margin-top: 0px;
+}
+
+.arrae-slider__divider {
+  width: 100%;
+  height: 1px;
+  background: #D4C9BE;
+  margin-bottom: 25px;
+}
+
+.arrae-slider__content {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.arrae-slider__content p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.arrae-slider__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.arrae-slider__dot {
+  width: 63px;
+  height: 4px;
+  background: #D4C9BE;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  padding: 0;
+}
+
+.arrae-slider__dot.active {
+    background: #688f4f;
+}
+
+@media (max-width: 600px) {
+.arrae-slider__heading {
+    font-size: 22px;
+}
+
+  .arrae-slider__slide-inner {
+    padding: 20px 20px;
+    border-radius: 18px;
+    height: 100%;
+  }
+  .arrae-slider__header {
+    margin-bottom: 20px;
+}
+  .arrae-slider__track {
+    display: flex;
+    transition: transform 0.5s ease;
+    padding-left: 0px;
+  }
+  .arrae-slider__slide {
+    min-width: calc(100% / 1) !important;
+    padding: 20px 17px;
+    border-radius: 8px;
+  }
+  .arrae-slider__main-heading {
+    font-size: 26px;
+  }
+  .arrae-slider__subheading {
+    font-size: 18px;
+  }
+}
+@media (max-width: 400px) {
+  .arrae-slider__slide-inner {
+    padding: 20px 20px;
+    border-radius: 18px;
+    height: 100%;
+  }
+  .arrae-slider__track {
+    display: flex;
+    transition: transform 0.5s ease;
+    padding-left: 0px;
+  }
+  .arrae-slider__slide {
+    min-width: calc(100% / 1) !important;
+    padding: 20px 17px;
+    border-radius: 8px;
+  }
+
+ .arrae-slider__subheading {
+    font-size: 20px;
+    font-weight: 300;
+    color: #666;
+    margin: 0;
+    padding-top: 2px; 
+}
+}
+</style>
+
+<div class="arrae-slider">
+  <div class="arrae-slider__header">
+    <h2 class="arrae-slider__main-heading">{{ section.settings.main_heading }}</h2>
+    <p class="arrae-slider__subheading">{{ section.settings.subheading }}</p>
+  </div>
+
+  <div class="arrae-slider__container" id="arraeSliderContainer">
+    <div class="arrae-slider__track" id="arraeSliderTrack">
+      {% for block in section.blocks %}
+        <div class="arrae-slider__slide" {{ block.shopify_attributes }}>
+          <div class="arrae-slider__slide-inner" style="background-color: {{ block.settings.background_color }};">
+            <span class="arrae-slider__tag">{{ block.settings.tag_text }}</span>
+            <h3 class="arrae-slider__heading">{{ block.settings.heading }}</h3>
+            <div class="arrae-slider__divider"></div>
+            <div class="arrae-slider__content">
+              {{ block.settings.content }}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="arrae-slider__dots">
+    {% for block in section.blocks %}
+      <button class="arrae-slider__dot {% if forloop.first %}active{% endif %}" 
+              data-slide="{{ forloop.index0 }}"
+              aria-label="Go to slide {{ forloop.index }}"></button>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const container = document.getElementById('arraeSliderContainer');
+    const track = document.getElementById('arraeSliderTrack');
+    const dots = document.querySelectorAll('.arrae-slider__dot');
+    const slides = document.querySelectorAll('.arrae-slider__slide');
+    let currentSlide = 0;
+    
+    function getSlidesToShow() {
+      const width = window.innerWidth;
+      if (width < 768) return 1;
+      if (width < 1440) return 1.5;
+      return 3;
+    }
+    
+    let slidesToShow = getSlidesToShow();
+    
+    // Drag functionality
+    let isDragging = false;
+    let startPos = 0;
+    let currentTranslate = 0;
+
+    function updateSlider(index) {
+      currentSlide = Math.max(0, Math.min(index, slides.length - 1));
+      
+      const width = window.innerWidth;
+      let slidePercentage;
+      
+      if (width < 768) {
+        slidePercentage = 100;
+      } else if (width < 1440) {
+        slidePercentage = 66.66;
+      } else {
+        slidePercentage = 33.33;
+      }
+      
+      track.style.transform = `translateX(-${currentSlide * slidePercentage}%)`;
+      
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+      });
+    }
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        updateSlider(index);
+      });
+    });
+
+    function touchStart(event) {
+      if (window.innerWidth >= 1440) return;
+      
+      isDragging = true;
+      startPos = getPositionX(event);
+      track.classList.add('dragging');
+      container.style.cursor = 'grabbing';
+      
+      if (event.type === 'touchstart') {
+        event.preventDefault();
+      }
+    }
+
+    function touchMove(event) {
+      if (!isDragging) return;
+      
+      const currentPosition = getPositionX(event);
+      const diff = currentPosition - startPos;
+      const slideWidth = container.offsetWidth;
+      
+      currentTranslate = (-currentSlide * slideWidth) + diff;
+      track.style.transform = `translateX(${currentTranslate}px)`;
+    }
+
+    function touchEnd() {
+      if (!isDragging) return;
+      
+      isDragging = false;
+      track.classList.remove('dragging');
+      container.style.cursor = 'grab';
+      
+      const slideWidth = container.offsetWidth;
+      const movedBy = currentTranslate - (-currentSlide * slideWidth);
+      
+      const threshold = Math.min(50, slideWidth * 0.2);
+      
+      if (movedBy < -threshold && currentSlide < slides.length - 1) {
+        currentSlide += 1;
+      } else if (movedBy > threshold && currentSlide > 0) {
+        currentSlide -= 1;
+      }
+      
+      updateSlider(currentSlide);
+    }
+
+    function getPositionX(event) {
+      return event.type.includes('mouse') ? event.pageX : event.touches[0].clientX;
+    }
+
+    container.addEventListener('touchstart', touchStart, { passive: false });
+    container.addEventListener('touchmove', touchMove, { passive: true });
+    container.addEventListener('touchend', touchEnd);
+    
+    container.addEventListener('mousedown', touchStart);
+    container.addEventListener('mousemove', touchMove);
+    container.addEventListener('mouseup', touchEnd);
+    container.addEventListener('mouseleave', () => {
+      if (isDragging) touchEnd();
+    });
+
+    window.addEventListener('resize', () => {
+      const oldSlidesToShow = slidesToShow;
+      slidesToShow = getSlidesToShow();
+      
+      if (oldSlidesToShow !== slidesToShow) {
+        currentSlide = 0;
+        currentTranslate = 0;
+        updateSlider(0);
+      }
+    });
+  });
+</script>

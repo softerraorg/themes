@@ -1,0 +1,492 @@
+{{ 'component-newsletter.css' | asset_url | stylesheet_tag }}
+{{ 'newsletter-section.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .newsletter-popup-overlay-{{ section.id }} {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .newsletter-popup-overlay-{{ section.id }}.active {
+    display: flex;
+  }
+
+  .newsletter-popup-container-{{ section.id }} {
+    background: white;
+    max-width: 800px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    border-radius: 8px;
+    animation: popupSlideIn 0.3s ease-out;
+  }
+
+  @keyframes popupSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .newsletter-popup-close-{{ section.id }} {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    transition: transform 0.2s ease;
+  }
+
+  .newsletter-popup-close-{{ section.id }}:hover {
+    transform: rotate(90deg);
+  }
+
+  .newsletter-popup-content-{{ section.id }} {
+    padding: 60px 40px 50px;
+  }
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .newsletter-popup-content-{{ section.id }} {
+      padding: 50px 25px 40px;
+    }
+    
+    .newsletter-popup-container-{{ section.id }} {
+      width: 95%;
+    }
+  }
+
+  .newsletter-popup-{{ section.id }} .newsletter {
+    padding: 0;
+  }
+
+  .newsletter-popup-{{ section.id }} .newsletter__wrapper {
+    padding: 0;
+    background: transparent;
+  }
+
+  .newsletter-popup-{{ section.id }} .newsletter-form__field-wrapper {
+    margin-top: 2rem;
+  }
+{%- endstyle -%}
+
+<div class="newsletter-popup-overlay-{{ section.id }}" 
+     id="newsletter-popup-{{ section.id }}"
+     data-popup-delay="{{ section.settings.popup_delay }}"
+     data-popup-frequency="{{ section.settings.popup_frequency }}"
+     data-show-on-exit="{{ section.settings.show_on_exit }}">
+  
+  <div class="newsletter-popup-container-{{ section.id }}">
+    <button class="newsletter-popup-close-{{ section.id }}" 
+            aria-label="{{ 'accessibility.close' | t }}"
+            type="button">
+      ×
+    </button>
+    
+    <div class="newsletter-popup-content-{{ section.id }} newsletter-popup-{{ section.id }}">
+      <div class="newsletter center">
+        <div class="newsletter__wrapper color-{{ section.settings.color_scheme }} gradient content-container isolate section-{{ section.id }}-padding">
+          
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              
+              {%- when '@app' -%}
+                {% render block %}
+              
+              {%- when 'heading' -%}
+                <h2
+                  class="inline-richtext {{ block.settings.heading_size }}"
+                  {{ block.shopify_attributes }}
+                >
+                  {{ block.settings.heading }}
+                </h2>
+              
+              {%- when 'paragraph' -%}
+                <div
+                  class="newsletter__subheading rte"
+                  {{ block.shopify_attributes }}
+                >
+                  {{ block.settings.text }}
+                </div>
+              
+              {%- when 'email_form' -%}
+                <div {{ block.shopify_attributes }}>
+                  {% form 'customer', class: 'newsletter-form' %}
+                    <input type="hidden" name="contact[tags]" value="newsletter,popup-signup">
+                    
+                    <div class="newsletter-form__field-wrapper">
+                      <div class="field">
+                        <input
+                          id="NewsletterForm--popup-{{ section.id }}"
+                          type="email"
+                          name="contact[email]"
+                          class="field__input"
+                          value="{{ form.email }}"
+                          aria-required="true"
+                          autocorrect="off"
+                          autocapitalize="off"
+                          autocomplete="email"
+                          {% if form.errors %}
+                            autofocus
+                            aria-invalid="true"
+                            aria-describedby="Newsletter-error--popup-{{ section.id }}"
+                          {% elsif form.posted_successfully? %}
+                            aria-describedby="Newsletter-success--popup-{{ section.id }}"
+                          {% endif %}
+                          placeholder="{{ 'newsletter.label' | t }}"
+                          required
+                        >
+                        <label class="field__label" for="NewsletterForm--popup-{{ section.id }}">
+                          {{ 'newsletter.label' | t }}
+                        </label>
+                        <button
+                          type="submit"
+                          class="newsletter-form__button field__button"
+                          name="commit"
+                          id="Subscribe-popup-{{ section.id }}"
+                          aria-label="{{ 'newsletter.button_label' | t }}"
+                        >
+                          <span class="svg-wrapper">
+                            {{- 'icon-arrow.svg' | inline_asset_content -}}
+                          </span>
+                        </button>
+                      </div>
+                      
+                      {%- if form.errors -%}
+                        <small class="newsletter-form__message form__message" id="Newsletter-error--popup-{{ section.id }}">
+                          <span class="svg-wrapper">
+                            {{- 'icon-error.svg' | inline_asset_content -}}
+                          </span>
+                          {{- form.errors.translated_fields.email | capitalize }}
+                          {{ form.errors.messages.email -}}
+                        </small>
+                      {%- endif -%}
+                    </div>
+                    
+                    {%- if form.posted_successfully? -%}
+                      <h3
+                        class="newsletter-form__message newsletter-form__message--success form__message"
+                        id="Newsletter-success--popup-{{ section.id }}"
+                        tabindex="-1"
+                        autofocus
+                      >
+                        <span class="svg-wrapper">
+                          {{- 'icon-success.svg' | inline_asset_content -}}
+                        </span>
+                        {{- 'newsletter.success' | t }}
+                      </h3>
+                    {%- endif -%}
+                  {% endform %}
+                </div>
+              
+            {%- endcase -%}
+          {%- endfor -%}
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const sectionId = '{{ section.id }}';
+  const popup = document.getElementById('newsletter-popup-' + sectionId);
+  const overlay = document.querySelector('.newsletter-popup-overlay-' + sectionId);
+  const closeBtn = document.querySelector('.newsletter-popup-close-' + sectionId);
+  const delay = parseInt(popup.dataset.popupDelay) * 1000;
+  const frequency = popup.dataset.popupFrequency;
+  const showOnExit = popup.dataset.showOnExit === 'true';
+  
+  const storageKey = 'newsletter-popup-shown-' + sectionId;
+  const subscribedKey = 'newsletter-popup-subscribed-' + sectionId;
+  
+  let popupShown = false;
+  let exitIntentTriggered = false;
+
+  function showPopup() {
+    if (!popupShown && shouldShowPopup()) {
+      overlay.classList.add('active');
+      popupShown = true;
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function closePopup() {
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    savePopupState();
+  }
+
+  function savePopupState() {
+    if (frequency === 'once') {
+      localStorage.setItem(storageKey, 'true');
+    }
+  }
+
+  function shouldShowPopup() {
+    switch(frequency) {
+      case 'once':
+        if (localStorage.getItem(subscribedKey) === 'true') {
+          return false;
+        }
+        return !localStorage.getItem(storageKey);
+      case 'always':
+        return true;
+      default:
+        return true;
+    }
+  }
+
+  closeBtn.addEventListener('click', closePopup);
+  
+  overlay.addEventListener('click', function(e) {
+    if (e.target === overlay) {
+      closePopup();
+    }
+  });
+  
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && overlay.classList.contains('active')) {
+      closePopup();
+    }
+  });
+
+  if (showOnExit) {
+    document.addEventListener('mouseleave', function(e) {
+      if (e.clientY <= 0 && !exitIntentTriggered && !popupShown) {
+        exitIntentTriggered = true;
+        showPopup();
+      }
+    });
+  }
+
+  if (delay > 0 && !showOnExit) {
+    setTimeout(showPopup, delay);
+  } else if (delay === 0 && !showOnExit) {
+    showPopup();
+  }
+
+  // Check if form was successfully submitted
+  const successMsg = document.getElementById('Newsletter-success--popup-' + sectionId);
+  if (successMsg) {
+    localStorage.setItem(subscribedKey, 'true');
+    // Auto-open popup to show success message
+    showPopup();
+    // Auto-close after 3 seconds and redirect to clean URL
+    setTimeout(function() {
+      closePopup();
+      // Remove query params from URL to prevent success message on refresh
+      if (window.history.replaceState) {
+        const cleanUrl = window.location.pathname;
+        window.history.replaceState({}, document.title, cleanUrl);
+      }
+    }, 3000);
+  }
+});
+</script>
+
+{% schema %}
+{
+  "name": "Newsletter Popup",
+  "tag": "section",
+  "class": "section newsletter-popup-section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Display a newsletter signup popup to visitors. The popup won't show again after successful subscription."
+    },
+    {
+      "type": "header",
+      "content": "Popup Behavior"
+    },
+    {
+      "type": "range",
+      "id": "popup_delay",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "sec",
+      "label": "Delay before showing",
+      "default": 5,
+      "info": "How long to wait before showing the popup (0 for immediate)"
+    },
+    {
+      "type": "select",
+      "id": "popup_frequency",
+      "label": "Show frequency",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once per visitor"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once",
+      "info": "How often to show the popup to the same visitor"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_on_exit",
+      "label": "Show on exit intent",
+      "default": false,
+      "info": "Show popup when user moves cursor to leave the page (overrides delay setting)"
+    },
+    {
+      "type": "header",
+      "content": "Design"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "t:sections.newsletter.blocks.heading.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "default": "Subscribe & Save 10%",
+          "label": "t:sections.newsletter.blocks.heading.settings.heading.label"
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "options": [
+            {
+              "value": "h2",
+              "label": "t:sections.all.heading_size.options__1.label"
+            },
+            {
+              "value": "h1",
+              "label": "t:sections.all.heading_size.options__2.label"
+            },
+            {
+              "value": "h0",
+              "label": "t:sections.all.heading_size.options__3.label"
+            },
+            {
+              "value": "hxl",
+              "label": "t:sections.all.heading_size.options__4.label"
+            },
+            {
+              "value": "hxxl",
+              "label": "t:sections.all.heading_size.options__5.label"
+            }
+          ],
+          "default": "h1",
+          "label": "t:sections.all.heading_size.label"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "name": "t:sections.newsletter.blocks.paragraph.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "default": "<p>Be the first to know about new collections and exclusive offers.</p>",
+          "label": "t:sections.newsletter.blocks.paragraph.settings.paragraph.label"
+        }
+      ]
+    },
+    {
+      "type": "email_form",
+      "name": "t:sections.newsletter.blocks.email_form.name",
+      "limit": 1
+    },
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Newsletter Popup",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "paragraph"
+        },
+        {
+          "type": "email_form"
+        }
+      ]
+    }
+  ],
+  "limit": 1
+}
+{% endschema %}
+

@@ -1,0 +1,1343 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reclaim Energy & Focus — Without the Jitters",
+            "heading_size": "h1"
+          }
+        },
+        "text_w3F8Kr": {
+          "type": "text",
+          "settings": {
+            "text": "Delicious coffee with functional ingredients to support mental clarity, calm energy, gut health, stress and beyond.*",
+            "text_style": "body"
+          }
+        },
+        "buttons_fmUWdh": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Shop Now",
+            "button_link_1": "https://getnicetomatcha.com/#nm-featured-product",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text_w3F8Kr",
+        "buttons_fmUWdh"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/plus-pdp-hero_5b86c230-4957-4354-b7bb-67ae61cd15fa.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-7f4bf44b-32e8-4c0b-b6d0-051895e1a9ae",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_banner_RGMftk": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_RrXLth": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_MFxGB4": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_VxcQQK": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_RrXLth",
+        "text_MFxGB4",
+        "buttons_VxcQQK"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/image_9.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "arrae_featured_in_andEHU": {
+      "type": "arrae-featured-in",
+      "blocks": {
+        "logo_WFc3RP": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/NM-logo-540-2x.png"
+          }
+        },
+        "logo_iXarEm": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/BF-logo-540-2x.png"
+          }
+        },
+        "logo_RHdeQt": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/Wired-Press-logo-540-2x_79dfc730-430f-4b9c-819c-ee92a6dc0d8c.png"
+          }
+        },
+        "logo_hqEBQ9": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/Coffee_talk-Press-logo-540-2x.png"
+          }
+        },
+        "logo_8BLrMN": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/featured_bon_apetit.png"
+          }
+        }
+      },
+      "block_order": [
+        "logo_WFc3RP",
+        "logo_iXarEm",
+        "logo_RHdeQt",
+        "logo_hqEBQ9",
+        "logo_8BLrMN"
+      ],
+      "disabled": true,
+      "name": "NM Featured In",
+      "settings": {
+        "heading": "<h2>Featured In</h2>",
+        "heading_alignment": "center",
+        "bg_color": "#ffffff",
+        "heading_color": "#333333",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "padding_top_mobile": 25,
+        "padding_bottom_mobile": 25,
+        "logo_max_width": 190,
+        "enable_mobile_slider": true,
+        "mobile_columns": 1,
+        "show_arrows": true,
+        "show_dots": true
+      }
+    },
+    "nm_rolling_section_fnVLCb": {
+      "type": "NM-rolling-section",
+      "blocks": {
+        "text_item_pEphdU": {
+          "type": "text_item",
+          "settings": {
+            "text": "🟢 World's First Liquid Matcha"
+          }
+        },
+        "text_item_FeQXbg": {
+          "type": "text_item",
+          "settings": {
+            "text": "Get Your Matcha Latte in 3 Seconds"
+          }
+        },
+        "text_item_d9idiP": {
+          "type": "text_item",
+          "settings": {
+            "text": "No Jitters • Clean Energy"
+          }
+        },
+        "text_item_WCzPRn": {
+          "type": "text_item",
+          "settings": {
+            "text": "Try It Today"
+          }
+        }
+      },
+      "block_order": [
+        "text_item_pEphdU",
+        "text_item_FeQXbg",
+        "text_item_d9idiP",
+        "text_item_WCzPRn"
+      ],
+      "name": "NM Rolling Section",
+      "settings": {
+        "bg_color": "#ffffff",
+        "text_color": "#688f4f",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "arrae_benefits_Xxjh67": {
+      "type": "arrae-benefits",
+      "blocks": {
+        "block_BgFYzt": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-lightning-new.svg",
+            "logo_text": "Non-Jittery Energy*"
+          }
+        },
+        "block_WBr6Tq": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-vector-new.svg",
+            "logo_text": "Gut Health & Digestion*"
+          }
+        },
+        "block_CgiwRm": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-lotus-new.svg",
+            "logo_text": "Stress & Mood Support*"
+          }
+        },
+        "block_Rbec4g": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-glitter-new.svg",
+            "logo_text": "Skin, Hair & Joint Health*"
+          }
+        },
+        "block_ynLjyB": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-arrow-new.svg",
+            "logo_text": "Focus & Clarity*"
+          }
+        },
+        "block_tmitmn": {
+          "type": "block",
+          "settings": {
+            "logo": "shopify://shop_images/plus-firstaid-new.svg",
+            "logo_text": "Immunity Support*"
+          }
+        }
+      },
+      "block_order": [
+        "block_BgFYzt",
+        "block_WBr6Tq",
+        "block_CgiwRm",
+        "block_Rbec4g",
+        "block_ynLjyB",
+        "block_tmitmn"
+      ],
+      "name": "Arrae Benefits",
+      "settings": {
+        "heading": "One change, Endless benefits",
+        "description": "",
+        "heading_alignment": "center",
+        "bg_color": "#f5f5f5",
+        "heading_color": "#333333",
+        "icon_bg_color": "#333333",
+        "icon_title_color": "#333333",
+        "padding_top_desktop": 50,
+        "padding_bottom_desktop": 50,
+        "padding_top_mobile": 25,
+        "padding_bottom_mobile": 25
+      }
+    },
+    "nm_featured_prod_CTyUyb": {
+      "type": "nm-featured-prod",
+      "blocks": {
+        "text_hp7DqP": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "product_reviews_pYrMKb": {
+          "type": "product_reviews",
+          "disabled": true,
+          "settings": {
+            "rating": 5,
+            "review_count": 780,
+            "review_text": "reviews"
+          }
+        },
+        "reviews_stars_and_text_GrVj9d": {
+          "type": "reviews_stars_and_text",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "reviews_stars_text": "1292+ Reviews"
+          }
+        },
+        "title_d8CjVt": {
+          "type": "title",
+          "settings": {}
+        },
+        "estimated_arrival_jnkzED": {
+          "type": "estimated_arrival",
+          "settings": {
+            "text_color": "#2e7d9f"
+          }
+        },
+        "description_PLbcw7": {
+          "type": "description",
+          "settings": {}
+        },
+        "best_deal_banner_gchWHk": {
+          "type": "best_deal_banner",
+          "settings": {
+            "icon": "",
+            "highlight_text": "Limited Time:",
+            "description_text": "Free Starter Kit included with your first order",
+            "background_color": "#e4b4b4",
+            "text_color": "#e4b4b4"
+          }
+        },
+        "variant_picker_iqm84b": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "variant_picker_heading": "Choose Your Preference"
+          }
+        },
+        "buy_buttons_cHEtLG": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "refill_icon_text_NRwfMi": {
+          "type": "refill_icon_text",
+          "settings": {
+            "icon": "shopify://shop_images/pihvn38ooukmhj5uiwz.svg",
+            "double_price_text": "$78",
+            "single_price_text": "$39",
+            "text_before_price": "Refills every 4 weeks at",
+            "text_after_price": "",
+            "adjust_cancel_text": "| Adjust or cancel anytime"
+          }
+        },
+        "quantity_selector_DgPYFQ": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "free_order_m6KT6k": {
+          "type": "free_order",
+          "settings": {
+            "free_order_heading": "Free Starter Kit with 1st Order, which includes",
+            "free_order_image_one": "shopify://shop_images/recipe-svgrepo-com_3.svg",
+            "free_order_frst_image_text": "Mactha Recipe",
+            "free_order_image_two": "shopify://shop_images/shipping-fast-solid-svgrepo-com.png",
+            "free_order_scnd_image_text": "Free Shipping",
+            "free_order_image_third": "shopify://shop_images/refund-svgrepo-com.png",
+            "free_order_thrd_image_text": "Refund Guaranty"
+          }
+        },
+        "risk_free_CNBNXL": {
+          "type": "risk_free",
+          "settings": {
+            "image": "shopify://shop_images/svgviewer-output_2.svg",
+            "text": "<p><strong>Try it risk-free for 30 days.</strong> If you're not totally in love with the product, we will refund you 100%.</p>"
+          }
+        },
+        "collapsible_tab_aR4Cgg": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What Are The Ingredients?",
+            "icon": "none",
+            "content": "<p>Purified water, premium matcha powder, and natural gellan gum.<br/>Low Caffeine: 40mg (about a third a cup of coffee)<br/>Sugar Free Available<br/>Keto & Paleo<br/>Dairy Free<br/>Vegan<br/>Non-GMO<br/>Gluten Free</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_t7p3rQ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Liquid Matcha For You?",
+            "icon": "none",
+            "content": "<p>Whether you're a busy professional, fitness enthusiast, or matcha lover seeking convenience, our Liquid Matcha Concentrate is perfect for anyone looking for clean energy and wellness benefits.</p><ul><li>Ideal for active lifestyles</li><li>Perfect for matcha beginners and enthusiasts</li><li>Great for those avoiding coffee jitters</li><li>Supports mental clarity and focus</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Qd6D4h": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where Can I Use Liquid Matcha?",
+            "icon": "none",
+            "content": "<p>Anywhere, anytime! These portable packets fit perfectly in your bag, making it easy to enjoy premium matcha wherever life takes you.</p><ul><li>At home for your morning routine</li><li>At the office for an afternoon boost</li><li>At the gym before or after workouts</li><li>While traveling for convenient energy</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_ktzwNf": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why Is Liquid Matcha A Concentrate?",
+            "icon": "none",
+            "content": "<p>We created a liquid concentrate to eliminate the hassle of traditional matcha preparation—no whisking, no clumps, no measuring required.</p><ul><li>Instant mixing, no tools needed</li><li>Perfectly dosed every time</li><li>Mess-free and convenient</li><li>Premium quality in every packet</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_BKdtzh": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How Do I Use Liquid Matcha?",
+            "icon": "none",
+            "content": "<p>Simply tear open a packet, pour into 8-12 oz of water, milk, or your favorite beverage, stir, and enjoy!</p><ul><li>Mix with cold or hot liquids</li><li>Add to smoothies or lattes</li><li>Use daily for best results</li><li>Customize sweetness to your taste</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_JiCyTz": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "When Will I Feel Energized?",
+            "icon": "none",
+            "content": "<p>Many users feel increased energy and focus within minutes of their first serving. For long-term wellness benefits, consistency is key.</p><ul><li>Immediate energy boost</li><li>Enhanced focus within minutes</li><li>Sustained energy without crash</li><li>Long-term antioxidant benefits with daily use</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_9BDdyA": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why Is Matcha Important For Wellness?",
+            "icon": "none",
+            "content": "<p>Matcha is packed with L-theanine and antioxidants that support calm energy, mental clarity, and overall wellness—unlike coffee, it won't leave you crashing.</p><ul><li>Rich in antioxidants for cellular health</li><li>L-theanine promotes calm focus</li><li>Supports metabolism and energy</li><li>No jitters or afternoon crash</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_GWPD9j": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What Makes It Pure?",
+            "icon": "none",
+            "content": "<p>Purified water, premium matcha powder, and natural gellan gum. That's it! We keep it clean and simple with only the essentials.</p><ul><li>No artificial additives</li><li>No sugars or fillers</li><li>Ceremonial-grade matcha</li><li>Clean, minimal ingredients</li></ul>",
+            "page": ""
+          }
+        },
+        "ntm_videos_QenaTx": {
+          "type": "ntm_videos",
+          "settings": {
+            "heading": "500,000+ Women Can't Stop Talking About Our Matcha",
+            "video_1": "shopify://files/videos/Meet Nice to Matcha Liquid Concentrate — unsweetened, premium green tea extract that makes your .mp4",
+            "video_2": "shopify://files/videos/Untitled video - Made with Clipchamp (8).mp4",
+            "video_3": "shopify://files/videos/Untitled video - Made with Clipchamp (5).mp4",
+            "video_4": "shopify://files/videos/Untitled video - Made with Clipchamp (6).mp4",
+            "video_5": "shopify://files/videos/🍵 Starting the day with calm energy has never been easier!Thanks to Nice To Matcha’s premium Ja.mp4",
+            "video_6": "shopify://files/videos/A matcha latte is a matcha-flavoured variant of the latte which can be served either hot or cold (1).mp4",
+            "video_7": "shopify://files/videos/get.mp4",
+            "video_8": "shopify://files/videos/1737163701531_wid_Njc4YjAzYjVkOGVkNzAwMDNmMTQxMWUy_h264c_h264q6clip.mp4",
+            "show_arrows": true,
+            "show_dots": true,
+            "padding_top_desktop": 40,
+            "padding_bottom_desktop": 0,
+            "padding_top_mobile": 20,
+            "padding_bottom_mobile": 0
+          }
+        }
+      },
+      "block_order": [
+        "text_hp7DqP",
+        "product_reviews_pYrMKb",
+        "reviews_stars_and_text_GrVj9d",
+        "title_d8CjVt",
+        "estimated_arrival_jnkzED",
+        "description_PLbcw7",
+        "best_deal_banner_gchWHk",
+        "variant_picker_iqm84b",
+        "buy_buttons_cHEtLG",
+        "refill_icon_text_NRwfMi",
+        "quantity_selector_DgPYFQ",
+        "free_order_m6KT6k",
+        "risk_free_CNBNXL",
+        "collapsible_tab_aR4Cgg",
+        "collapsible_tab_t7p3rQ",
+        "collapsible_tab_Qd6D4h",
+        "collapsible_tab_ktzwNf",
+        "collapsible_tab_BKdtzh",
+        "collapsible_tab_JiCyTz",
+        "collapsible_tab_9BDdyA",
+        "collapsible_tab_GWPD9j",
+        "ntm_videos_QenaTx"
+      ],
+      "name": "NM Featured Product",
+      "settings": {
+        "product": "liquid-matcha-concentrate",
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "enable_sticky_addtocart_button": false,
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "show_feature_boxes": true,
+        "feature_box_1_icon": "shopify://shop_images/svgviewer-output_6.svg",
+        "feature_box_1_text": "World's first liquid matcha",
+        "feature_box_2_icon": "shopify://shop_images/2_31ec8351-f81c-4ee8-b030-13739c11c431.svg",
+        "feature_box_2_text": "0g Sugar",
+        "feature_box_3_icon": "shopify://shop_images/svgviewer-output.svg",
+        "feature_box_3_text": "Clean ingredients",
+        "feature_box_4_icon": "shopify://shop_images/New_Project_1.svg",
+        "feature_box_4_text": "Rich in antioxidant",
+        "show_nutritional_info": true,
+        "nutritional_info_heading": "Nutritional Information",
+        "nutritional_info_image": "shopify://shop_images/Info_-_nutrition_factsd.jpg",
+        "nutritional_info_content": "<p><strong>Ingredients:</strong> Purified Water, Premium Matcha Powder, Gellan Gum (a natural stabilizer that keeps matcha suspended).</p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "multicolumn_BfRYcc": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_pwtNQ8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/shipping-box-01-svgrepo-com.svg",
+            "title": "Express delivery",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gVj78P": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/cashback-ui-web-svgrepo-com.svg",
+            "title": "30 Day Free Returns",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_RQ6Nig": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/support-svgrepo-com.svg",
+            "title": "24/7 Customer Support",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_4fmqyV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/payment-card-svgrepo-com.svg",
+            "title": "Fast payment methods",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_pwtNQ8",
+        "column_gVj78P",
+        "column_RQ6Nig",
+        "column_4fmqyV"
+      ],
+      "disabled": true,
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "square",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "color_scheme": "scheme-b8f366b2-b351-43d4-b546-6b4b5307858f",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "arrae_featured_collection_jMMKq7": {
+      "type": "arrae-featured-collection",
+      "name": "Arrae Features Section",
+      "settings": {
+        "main_image": "shopify://shop_images/DSC01541_6d548fb5-7cf4-4d9e-b47e-54f17222ebcf.jpg",
+        "image_width": "large",
+        "background_color": "#ffffff",
+        "heaidng_text_color": "#000000",
+        "description_text_color": "#000000",
+        "icon_bg_color": "#000000",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "icon_1": "shopify://shop_images/plus-lightning-new.svg",
+        "heading_1": "Incredibly Convenient",
+        "description_1": "Add 1 packet to any milk, plant milk or coconut water for matcha latte.",
+        "icon_2": "shopify://shop_images/plus-vector-new.svg",
+        "heading_2": "Ultra-affordable",
+        "description_2": "Costs less than K-cups and store-brought matcha.",
+        "icon_3": "shopify://shop_images/plus-glitter-new.svg",
+        "heading_3": "Ethically Sourced",
+        "description_3": "Committed to help foster sustainble farming.",
+        "icon_4": "shopify://shop_images/plus-lotus-new.svg",
+        "heading_4": "Extended Freshness",
+        "description_4": "Stays fresh for months.",
+        "icon_5": "shopify://shop_images/plus-firstaid-new.svg",
+        "heading_5": "Ultra-versatile",
+        "description_5": "Any style of matcha latte in seconds and can be used in baking your matcha treats as well.",
+        "icon_6": "shopify://shop_images/plus-arrow-new.svg",
+        "heading_6": "Non-jittery Energy",
+        "description_6": "Our antioxidant-rich matcha helps to provide clam and steady enery without jitters."
+      }
+    },
+    "nm_comparison_table_BiHRb6": {
+      "type": "nm-comparison-table",
+      "blocks": {
+        "product_column_4HWBdN": {
+          "type": "product_column",
+          "settings": {
+            "column_title": "Our Liquid Matcha",
+            "column_image": "shopify://shop_images/DSC01673_1_d6aa6d31-c490-4629-a4b7-ad5eb5ed2b19.jpg",
+            "column_bg_color": "#e4b4b4",
+            "feature_1_value": "true",
+            "feature_1_custom": "",
+            "feature_2_value": "true",
+            "feature_2_custom": "",
+            "feature_3_value": "true",
+            "feature_3_custom": "",
+            "feature_4_value": "true",
+            "feature_4_custom": "",
+            "feature_5_value": "true",
+            "feature_5_custom": "",
+            "feature_6_value": "true",
+            "feature_6_custom": "",
+            "feature_7_value": "true",
+            "feature_7_custom": "",
+            "feature_8_value": "false",
+            "feature_8_custom": "",
+            "feature_9_value": "false",
+            "feature_9_custom": "",
+            "feature_10_value": "false",
+            "feature_10_custom": ""
+          }
+        },
+        "product_column_KHqzTK": {
+          "type": "product_column",
+          "settings": {
+            "column_title": "Matcha Powder",
+            "column_image": "shopify://shop_images/11390fab-b6a9-42aa-961c-7f217af19ac4.png",
+            "column_bg_color": "#ffffff",
+            "feature_1_value": "true",
+            "feature_1_custom": "",
+            "feature_2_value": "false",
+            "feature_2_custom": "",
+            "feature_3_value": "false",
+            "feature_3_custom": "",
+            "feature_4_value": "false",
+            "feature_4_custom": "",
+            "feature_5_value": "false",
+            "feature_5_custom": "",
+            "feature_6_value": "false",
+            "feature_6_custom": "",
+            "feature_7_value": "false",
+            "feature_7_custom": "",
+            "feature_8_value": "false",
+            "feature_8_custom": "",
+            "feature_9_value": "false",
+            "feature_9_custom": "",
+            "feature_10_value": "false",
+            "feature_10_custom": ""
+          }
+        },
+        "product_column_RPVKA8": {
+          "type": "product_column",
+          "settings": {
+            "column_title": "Store Purchased Matcha",
+            "column_image": "shopify://shop_images/image_-_2025-11-19T194156.080-removebg-preview_1.png",
+            "column_bg_color": "#ffffff",
+            "feature_1_value": "false",
+            "feature_1_custom": "",
+            "feature_2_value": "true",
+            "feature_2_custom": "",
+            "feature_3_value": "false",
+            "feature_3_custom": "",
+            "feature_4_value": "false",
+            "feature_4_custom": "",
+            "feature_5_value": "false",
+            "feature_5_custom": "",
+            "feature_6_value": "false",
+            "feature_6_custom": "",
+            "feature_7_value": "false",
+            "feature_7_custom": "",
+            "feature_8_value": "false",
+            "feature_8_custom": "",
+            "feature_9_value": "false",
+            "feature_9_custom": "",
+            "feature_10_value": "false",
+            "feature_10_custom": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_column_4HWBdN",
+        "product_column_KHqzTK",
+        "product_column_RPVKA8"
+      ],
+      "name": "NM Comparison Table",
+      "settings": {
+        "heading": "Your energy upgrade",
+        "subheading": "",
+        "padding_top_desktop": 105,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "background_color": "#ffffff",
+        "heading_color": "#000000",
+        "text_color": "#333333",
+        "feature_column_bg": "#ffffff",
+        "feature_column_title": "",
+        "feature_1": "Clean Ingredients",
+        "feature_2": "No Clumps, Whisking or Mess",
+        "feature_3": "Ready in 3 Seconds",
+        "feature_4": "1 dollar per serving",
+        "feature_5": "Travel Ready",
+        "feature_6": "Consistent taste",
+        "feature_7": "",
+        "feature_8": "",
+        "feature_9": "",
+        "feature_10": "",
+        "show_cta": false,
+        "cta_text": "Shop Now",
+        "cta_link": "",
+        "cta_bg_color": "#000000",
+        "cta_text_color": "#ffffff"
+      }
+    },
+    "nm_guarantee_banner_BibXfx": {
+      "type": "nm-guarantee-banner",
+      "name": "NM Guarantee Banner",
+      "settings": {
+        "show_icon": true,
+        "icon_svg": "",
+        "heading": "30-Day Money Back Guarantee",
+        "description": "If you don't love it, you get your money back on your first order.",
+        "background_color": "#cddbc2",
+        "icon_color": "#000000",
+        "heading_color": "#000000",
+        "description_color": "#000000",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "content_gap": 16,
+        "icon_size": 42,
+        "icon_size_mobile": 28,
+        "heading_font_size": 24,
+        "heading_font_size_mobile": 18,
+        "heading_font_weight": "600",
+        "description_font_size": 16,
+        "description_font_size_mobile": 14,
+        "description_font_weight": "400",
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 24,
+        "content_gap_mobile": 12,
+        "mobile_layout": "row"
+      }
+    },
+    "nm_timeline_result_q8dTHw": {
+      "type": "nm-timeline-result",
+      "blocks": {
+        "timeline_item_PXeT3V": {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "At 1 Week",
+            "icon": "✨",
+            "title": "Calm Energy Unlocked",
+            "description": "Your body starts adjusting to slow-release caffeine",
+            "title_color": "#000000",
+            "description_color": "#000000",
+            "position": "right"
+          }
+        },
+        "timeline_item_9ckUMX": {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "At 1 Month",
+            "icon": "⚖️",
+            "title": "Balance Restored",
+            "description": "Your mood feels steadier, digestion improves, and your skin starts to look more balanced and less puffy.",
+            "title_color": "#000000",
+            "description_color": "#000000",
+            "position": "left"
+          }
+        },
+        "timeline_item_bRamQk": {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "At 3 Month",
+            "icon": "🌟",
+            "title": "Radiance From Within",
+            "description": "Your skin glows with better hydration and clarity, thanks to matcha’s antioxidants and L-theanine. You feel grounded, energized, and confident—inside and out.",
+            "title_color": "#000000",
+            "description_color": "#000000",
+            "position": "right"
+          }
+        },
+        "timeline_item_jw9N8A": {
+          "type": "timeline_item",
+          "settings": {
+            "time_label": "6+ Months",
+            "icon": "💫",
+            "title": " Matcha Lifestyle Mode",
+            "description": "You’re more focused, your energy’s stable, and your complexion? Naturally radiant.",
+            "title_color": "#000000",
+            "description_color": "#000000",
+            "position": "left"
+          }
+        }
+      },
+      "block_order": [
+        "timeline_item_PXeT3V",
+        "timeline_item_9ckUMX",
+        "timeline_item_bRamQk",
+        "timeline_item_jw9N8A"
+      ],
+      "name": "NM Timeline Results",
+      "settings": {
+        "main_heading": "Transform Your Day,",
+        "sub_heading": "One Boost at a Time!",
+        "section_bg_color": "#ffffff",
+        "heading_color": "#000000",
+        "timeline_color": "#000000",
+        "dot_color": "#688f4f",
+        "card_bg_color": "#e4b4b4",
+        "card_border_color": "#000000",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 24
+      }
+    },
+    "arrae_reviews_q3c3Xc": {
+      "type": "arrae-reviews",
+      "blocks": {
+        "category_RAJP6j": {
+          "type": "category",
+          "settings": {
+            "category_name": "Flavor",
+            "review1_rating": 5,
+            "review1_title": "Best used in mixed matcha drinks",
+            "review1_content": "Excellent in taste, its flavor is super tasty.",
+            "review1_author": "Red.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Great energy boost",
+            "review2_content": "Gives a nice steady energy without the crash. I drink one packet before work and it keeps me focused for hours.",
+            "review2_author": "Eric B.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "Quick, tasty, and healthy",
+            "review3_content": "I’m obsessed! I mix it with oat milk for the perfect matcha latte. The convenience of the liquid",
+            "review3_author": "Lauren D.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": "Great product",
+            "review4_content": "This is a really nice matcha. I don’t live close to a Whole Foods, so am glad I can order it online.",
+            "review4_author": "BJJ.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": "Good flavor and quality!",
+            "review5_content": "I highly recommend this to everyone!",
+            "review5_author": "GIL.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Good taste",
+            "review6_content": "My daughter recommended I try Matcha, so I ordered this brand because it's organic. I like it - but I do find if I am not using my frothing \"whip\" it can be clumpy.",
+            "review6_author": "CeCe.",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": " I Love Matcha",
+            "review7_content": "I liked this and it was more economical than my other brand. I love Matcha",
+            "review7_author": "Kavin D.",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "",
+            "review8_content": "",
+            "review8_author": "",
+            "review8_verified": false,
+            "review9_rating": 0,
+            "review9_title": "",
+            "review9_content": "",
+            "review9_author": "",
+            "review9_verified": false,
+            "review10_rating": 0,
+            "review10_title": "",
+            "review10_content": "",
+            "review10_author": "",
+            "review10_verified": false
+          }
+        },
+        "category_B7yjh4": {
+          "type": "category",
+          "settings": {
+            "category_name": "Focus",
+            "review1_rating": 4.5,
+            "review1_title": "Smooth Matcha Flavor at a Fantastic Value",
+            "review1_content": "Nice to Matcha Liquid Concentrate delivers a clean, authentic matcha taste with impressive convenience and value. Each serving costs less than a dollar, which makes it an affordable way to enjoy quality matcha daily. The liquid format mixes effortlessly into water or milk, creating a smooth, vibrant drink without any clumping or bitterness. The flavor is balanced — earthy and slightly sweet, just like a freshly whisked matcha latte. It’s also great for adding a natural energy boost to smoothies or iced drinks. For anyone who enjoys matcha but doesn’t want the hassle of traditional prep, this concentrate is a smart and budget-friendly choice.",
+            "review1_author": "South Bayscott.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Game changer for busy mornings!",
+            "review2_content": "I love how quick and easy this is — just pour and mix! The flavor is smooth and rich without any bitterness. Definitely my new go-to for matcha lattes at home. Retry",
+            "review2_author": "Emily R.",
+            "review2_verified": true,
+            "review3_rating": 4.5,
+            "review3_title": "Smooth taste, zero hassle",
+            "review3_content": "This liquid matcha concentrate saves me so much time. No more whisking or clumping, just pure, clean matcha flavor in seconds. Highly recommend!",
+            "review3_author": "Jason K.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": "Matcha",
+            "review4_content": "My daughter loves matcha tea. This is a good quality brand. So good for you. Dissolves easy in water",
+            "review4_author": "Maria B.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": "Good quality for price!",
+            "review5_content": "I was looking for a matcha to make lattes since buying it at the cafe was adding up to my wallet. I always trust 365 wholefoods for their products so I purchased this one. I use it in smoothies, soymilk lattes and just water! I don't have the special whisk to make it but my blender works just fine!",
+            "review5_author": "Coaster K.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": " Yum",
+            "review6_content": "Great starter or everyday matcha. Delicious and easy to make at home",
+            "review6_author": "Al-Gal",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": "Good Matcha!",
+            "review7_content": "I am not a matcha connoisseur, but I was regularly buying a more expensive brand and decided to get this when I saw it on sale. This is just as good and comes with way more matcha for the price! It has a mild, slightly nutty taste and it goes really well with steamed vanilla almond milk!",
+            "review7_author": "Jessica B.",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 0,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 0,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        },
+        "category_r8wYac": {
+          "type": "category",
+          "settings": {
+            "category_name": "Mood",
+            "review1_rating": 5,
+            "review1_title": "Best matcha I’ve tried",
+            "review1_content": "The flavor is rich and authentic, not too bitter like other brands. I love that it has zero sugar — perfect for keto!",
+            "review1_author": "Kevin L.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Great flavor and value",
+            "review2_content": "The 3-month subscription is a great deal. The matcha is vibrant, smooth, and gives a nice energy boost without the crash.",
+            "review2_author": "Daniel P.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "So easy to use!",
+            "review3_content": "I was skeptical about a “liquid” matcha, but it’s amazing. Tastes authentic, mixes perfectly with milk or water, and the packets are super convenient for travel.",
+            "review3_author": "Mia T.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": "Great product!!",
+            "review4_content": "Excellent color and flavor, it even mixed in to cold water so easily zero clumps. Love this stuff",
+            "review4_author": "Samantha P.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": " Part of my morning routine",
+            "review5_content": "So delicious taste! Smooth and easy to prepare! No need to buy in coffee shops, this one taste much better. And not over sweet at all.",
+            "review5_author": "Elizabeth B.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Great buy.",
+            "review6_content": "good taste, good price.\nI mix it in a milk frother with \"barista\" oat milk. it always comes out great.",
+            "review6_author": "Gabriel",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": " Good matcha for price",
+            "review7_content": "This is a pretty good matcha for the price, and organic too! It's our \"daily drinker.\" We save the expensive stuff for more special occasions, but this matcha does the job.",
+            "review7_author": "Kate D.",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 0,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 0,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        },
+        "category_rmijwg": {
+          "type": "category",
+          "settings": {
+            "category_name": "Gut",
+            "review1_rating": 5,
+            "review1_title": "Mediocre matcha",
+            "review1_content": "This Matcha is a touch above mediocre at best. There is no floral flavors, and the actual matcha has muted flavors. With a 6oz cup of milk, I added 2 packets. The flavor is similar to higher grade culinary matcha. All this being said it is very convenient to have matcha that is already in liquid form. Also, there is something to say about this not being bitter. It's easy to add to some milk and have instant matcha latte. I just wish that the quality of the matcha was better.",
+            "review1_author": "Tobi.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Perfect Morning Solution!",
+            "review2_content": "No more clumpy matcha! These packets are so convenient and taste amazing. Clean energy without jitters. I'm obsessed!",
+            "review2_author": "Sarah M.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "Delicious and refreshing!",
+            "review3_content": "This matcha is so smooth and vibrant. I drink it every morning over ice, and it gives me clean energy all day without the jitters.",
+            "review3_author": "Natalia M.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": " I would buy again",
+            "review4_content": "Good price point but don't expect the flavor of ceremonial matcha",
+            "review4_author": "Paps T.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": " Best matcha",
+            "review5_content": "I love this matcha it tastes so good and fresh it’s easy to blend and the texture is perfect. The price is also why I totally recommend this.",
+            "review5_author": "Mena",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Great flavor",
+            "review6_content": "I wasn’t sure about buying this because I didn’t want to get a whole matcha kit but this stuff is super easy to use. Tastes better than Starbucks and blends super easy, it has a silky texture and the quality is good.",
+            "review6_author": "Cory Weiss",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": "Tastes great",
+            "review7_content": "Easy to use and tastes great",
+            "review7_author": "Catherine",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 0,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 0,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        },
+        "category_byhxxa": {
+          "type": "category",
+          "settings": {
+            "category_name": "Skin",
+            "review1_rating": 5,
+            "review1_title": "Surprisingly Good - Will be a continuous client",
+            "review1_content": "So I'll admit that while I like Matcha Lattes, I like the sugary basic kind that you get at those well known coffee shops. This was really easy to make, and since its liquid, I didn't have to worry about clumping. I made a 2 packets with 1 1/3 cup 2% cold milk, and ended up adding about 2 tablespoons of sweetened condensed milk, and its delicious. I think this would also go really well with sweetened vanilla almond/oat milk, and probably wouldn't need to add much extra sweetener. The packets are a thick material, so I might actually start traveling with these and won't have to worry about it bursting easily. Tearing them was still easy. I will be a regular purchaser",
+            "review1_author": "Becca G.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Very convenient, but doesn't really compare to high quality matcha",
+            "review2_content": "For a super quick and dirty matcha latte, these are totally fine, if a bit expensive for what they are. I appreciate not having to break out the whisk and bowl for the proper stuff. That being said, while it isn't bad per se, it has a weaker, different flavor than my typical high quality matcha. It's hard to describe, but it isn't really the same. If you're not picky about matcha, you'll likely enjoy these. The packs were mostly consistient, but I did get one where the water had seperated out leaving behind a matcha goop. Not sure what that was about, but I'd recommend shaking each vigorously before pouring.",
+            "review2_author": "Evan.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "Quite Tasty Time Saver",
+            "review3_content": "I really want sure what to expect with this, but figured I’d give it a try. I tried it first with regular milk and one packet- it was good and the flavor was fairly present. I ended up adding a second packet and that really ramped up the flavor. I think with moo milk you’d be okay with one packet unless you want a much stronger flavor. I tried it with some almond milk next and found that one packet was very light in flavor. I put in a second packet and it was just right. Both version were served over ice, cold, and had an added stevia sweetened vanilla bean sweetener added for taste. The picture in the cup is with the almond milk. These made it pretty easy to have some matcha without getting out the whole tea set and saved a lot of time.",
+            "review3_author": "T.H.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": "It's pretty good",
+            "review4_content": "The flavor isn't as rich and developed as most matchas I've had, but it's pretty tasty still.",
+            "review4_author": "kat",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": "Very high quality",
+            "review5_content": "Love this product.",
+            "review5_author": "Jack S.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Pleased, fine powder.",
+            "review6_content": "Not sweet at all. Many brands add sugar. Just used a creamer and it was perfect",
+            "review6_author": "Daniel L.",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": "Just what I needed",
+            "review7_content": "Good quality, low price, organic. Makes great iced Matcha!",
+            "review7_author": "Kim Zuber",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 0,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 0,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        },
+        "category_wPpD7a": {
+          "type": "category",
+          "settings": {
+            "category_name": "VS. Coffee",
+            "review1_rating": 5,
+            "review1_title": "Easy to mix matcha",
+            "review1_content": "This is matcha concentrate is in liquid form instead of powder. Making it easier to be mixed into cold liquid as it won't clump up. This concentrate is unsweetened and labeled vegan & clean – No sugar, no fillers, no junk, Keto-friendly and gluten-free. This is a very portable and convenient way to drink matcha but I feel the taste is a bit weak. Maybe I should go less than 2/3 cup of milk next time.",
+            "review1_author": "RT.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Delicious and easy matcha concentrate, can take on the go",
+            "review2_content": "I love these liquid matcha concentrate sachets. They are delicious and easy to make. I also love that it is unsweetened, so they’re low calorie and low carb. The instructions say to mix 1 sachet with 1/3-2/3 cup of milk, but I like a nice 16 oz cup of coffee or tea in the morning. So I mixed 2 sachets with some water, a little of my usual unsweetened creamer, a scoop of my powdered collagen and a teaspoon or two of allulose just in case it was bitter. Yum! It was so delicious!!! I frothed it up with my frother to make sure the collagen mixed in and it was foamy and creamy and smooth. I suspect I don’t even need the allulose. They gave me the calm energy that I expect from matcha. I love that they mix easily with water and the sachets are nice and strong so I can take them on the go without worry of tearing and spilling in my bag. Love, love, love this matcha concentrate. I wish I could give 10 stars!",
+            "review2_author": "ECC.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "Best used in mixed matcha drinks",
+            "review3_content": "This matcha has a slightly unusual taste compared to ceremonial grade, but it mixes easily and works perfectly in milk teas and shakes. Convenient and quick to use.",
+            "review3_author": "Emma R.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": "Great Value Matcha",
+            "review4_content": "Has a nice flavor & great value for the price. Try mixing into hot water with a milk frother to ensure smooth texture. Not as high quality as pricier matchas, but works great for lattes.",
+            "review4_author": "Surah S.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": "Best Matcha",
+            "review5_content": "I have bought matcha from Japan mostly. And almost only ceremonial grade ones, because the culinary ones in US are just a joke. Especially the one in thrive market, taste like dirt. This matcha is the best grade possible you can find in the market with THIS CHEAP PRICE. It's very comparable to a lot of ceremonial grade labelled ones.",
+            "review5_author": "Elijah M.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Delicious!",
+            "review6_content": "Easy to blend with a tiny whisk! Also this bag has plenty of servings, enough to have a cup each day and bake with it in the same month. Gives me pep, without the",
+            "review6_author": "Grace",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": "Loving this matcha powder",
+            "review7_content": "It was my first time doing an at home matcha tea. I felt so in love with this powder. Its taste is amazing.",
+            "review7_author": "Andrea Castillo",
+            "review7_verified": true,
+            "review8_rating": 0,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 0,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 0,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        },
+        "category_8pagkY": {
+          "type": "category",
+          "settings": {
+            "category_name": "VS. Matcha Powder",
+            "review1_rating": 5,
+            "review1_title": "Great energy boost",
+            "review1_content": "Gives a steady energy lift without a crash. I drink one packet before work, and it keeps me focused for hours.",
+            "review1_author": "Julieta C.",
+            "review1_verified": true,
+            "review2_rating": 5,
+            "review2_title": "Quick, tasty, and healthy",
+            "review2_content": "I mix it with oat milk for a perfect matcha latte. Smooth, flavorful, and very convenient for my busy mornings.",
+            "review2_author": "Judith I.",
+            "review2_verified": true,
+            "review3_rating": 5,
+            "review3_title": "Easy to make and has a great taste",
+            "review3_content": "Perfect for everyday use. The matcha dissolves easily, tastes delicious, and is great for quick drinks on the go.",
+            "review3_author": "Lindsay H.",
+            "review3_verified": true,
+            "review4_rating": 5,
+            "review4_title": " This taste nice",
+            "review4_content": "I have tried many kinds of Macha powder in a similar price range. This product is the best in this range.",
+            "review4_author": "Klaus M.",
+            "review4_verified": true,
+            "review5_rating": 5,
+            "review5_title": "Delicious and so worth it!",
+            "review5_content": "Perfect for my matcha latte with oat milk! Great flavor and great value for money (70 servings)!",
+            "review5_author": "Rebecah M.",
+            "review5_verified": true,
+            "review6_rating": 5,
+            "review6_title": "Great product",
+            "review6_content": "Great taste! Saves me a trip to a coffee shop. Love that it has no sugar in it.",
+            "review6_author": "Damon S.",
+            "review6_verified": true,
+            "review7_rating": 5,
+            "review7_title": "Rich green tea flavor",
+            "review7_content": "Delicious, rich green tea flavor. Good value for the money.",
+            "review7_author": "K. Nai S.",
+            "review7_verified": true,
+            "review8_rating": 5,
+            "review8_title": "Excellent choice",
+            "review8_content": "Made an excellent choice with this purchase.",
+            "review8_author": "Rachel P.",
+            "review8_verified": true,
+            "review9_rating": 5,
+            "review9_title": "Impressed",
+            "review9_content": "Very impressed with the results I'm seeing.",
+            "review9_author": "James L.",
+            "review9_verified": true,
+            "review10_rating": 5,
+            "review10_title": "Best purchase",
+            "review10_content": "This is honestly the best purchase I've made this year.",
+            "review10_author": "Jessica W.",
+            "review10_verified": true
+          }
+        }
+      },
+      "block_order": [
+        "category_RAJP6j",
+        "category_B7yjh4",
+        "category_r8wYac",
+        "category_rmijwg",
+        "category_byhxxa",
+        "category_wPpD7a",
+        "category_8pagkY"
+      ],
+      "name": "Arrae Reviews Section",
+      "settings": {
+        "heading": "Join 1292+ Matcha Lovers",
+        "heading_alignment": "center",
+        "button_alignment": "center",
+        "show_arrows_mobile": false,
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "section_bg_color": "#ffffff",
+        "heading_color": "#333333",
+        "btn_active_text_clr": "#ffffff",
+        "btn_bg_avtive_color": "#cddbc2",
+        "btn_non_active_text_clr": "#333333",
+        "btn_bg_non_avtive_color": "#ffffff",
+        "block_bg_color": "#f5f5f5",
+        "stars_color": "#e4b4b4",
+        "block_heading_color": "#333333",
+        "block_description_color": "#333333",
+        "author_color": "#333333",
+        "verified_icon_color": "#008000"
+      }
+    },
+    "newsletter_HU4QLg": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_g6Xb6J": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_U3EiEC": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_gh9M9h": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_g6Xb6J",
+        "paragraph_U3EiEC",
+        "email_form_gh9M9h"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "image_banner_RGMftk",
+    "arrae_featured_in_andEHU",
+    "nm_rolling_section_fnVLCb",
+    "arrae_benefits_Xxjh67",
+    "nm_featured_prod_CTyUyb",
+    "multicolumn_BfRYcc",
+    "arrae_featured_collection_jMMKq7",
+    "nm_comparison_table_BiHRb6",
+    "nm_guarantee_banner_BibXfx",
+    "nm_timeline_result_q8dTHw",
+    "arrae_reviews_q3c3Xc",
+    "newsletter_HU4QLg"
+  ]
+}

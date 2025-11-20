@@ -1,0 +1,767 @@
+{% style %}
+  
+
+.arrae-features-section {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.arrae-features-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 40px;
+  align-items: center;
+  justify-items: center;
+  position: relative;
+}
+
+/* Left and Right Feature Columns */
+.arrae-features-left,
+.arrae-features-right {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  max-width: 350px;
+}
+
+/* Individual Feature Item */
+.arrae-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  text-align: left;
+}
+
+.arrae-features-left .arrae-feature-item {
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.arrae-features-right .arrae-feature-item {
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+/* Icon Wrapper */
+.arrae-icon-wrapper {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: {{ section.settings.icon_bg_color }};
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.arrae-icon {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Feature Content */
+.arrae-feature-content {
+  flex: 1;
+}
+
+.arrae-features-left .arrae-feature-content {
+  text-align: right;
+  order: -1;
+}
+
+.arrae-features-right .arrae-feature-content {
+  text-align: left;
+}
+
+.arrae-heading {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+  color: {{ section.settings.heaidng_text_color }};
+}
+
+.arrae-description {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.85;
+  color: {{ section.settings.description_text_color }};
+}
+
+/* Center Image Container */
+.arrae-center-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+}
+
+/* Image Width Options */
+.arrae-center-image.arrae-image-width-natural {
+  max-width: 600px;
+}
+
+.arrae-center-image.arrae-image-width-large {
+  max-width: 500px;
+}
+
+.arrae-center-image.arrae-image-width-medium {
+  max-width: 400px;
+}
+
+.arrae-center-image.arrae-image-width-small {
+  max-width: 300px;
+}
+
+.arrae-main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.arrae-placeholder-image {
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.arrae-placeholder-svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+}
+
+/* Positioned Icons on Image - Desktop Only */
+.arrae-positioned-icons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.arrae-icon-position {
+  position: absolute;
+  pointer-events: auto;
+}
+
+/* Left side icon positions */
+.arrae-icon-pos-1 {
+  top: 15%;
+  left: -30px;
+}
+
+.arrae-icon-pos-2 {
+  top: 45%;
+  left: -30px;
+}
+
+.arrae-icon-pos-3 {
+  bottom: 15%;
+  left: -30px;
+}
+
+/* Right side icon positions */
+.arrae-icon-pos-4 {
+  top: 15%;
+  right: -30px;
+}
+
+.arrae-icon-pos-5 {
+  top: 45%;
+  right: -30px;
+}
+
+.arrae-icon-pos-6 {
+  bottom: 15%;
+  right: -30px;
+}
+
+/* Hide inline icons on desktop */
+.arrae-inline-icon {
+  display: none;
+}
+
+/* Tablet/Mobile Styles - Changed breakpoint from 1024px to 989px */
+@media screen and (max-width: 989px) {
+  .arrae-features-wrapper {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .arrae-features-left,
+  .arrae-features-right {
+    max-width: 100%;
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .arrae-center-image {
+    order: 1;
+    max-width: 500px;
+  }
+
+  /* Reset image width options for mobile */
+  .arrae-center-image.arrae-image-width-natural,
+  .arrae-center-image.arrae-image-width-large,
+  .arrae-center-image.arrae-image-width-medium,
+  .arrae-center-image.arrae-image-width-small {
+    max-width: 100%;
+  }
+
+  /* Hide positioned icons on mobile */
+  .arrae-positioned-icons {
+    display: none;
+  }
+
+  /* Show inline icons on mobile */
+  .arrae-inline-icon {
+    display: flex;
+  }
+
+  .arrae-features-left .arrae-feature-item,
+  .arrae-features-right .arrae-feature-item {
+    flex-direction: row;
+    justify-content: flex-start;
+    max-width: 50%;
+    width: 100%;
+  }
+
+  .arrae-features-left .arrae-feature-content,
+  .arrae-features-right .arrae-feature-content {
+    text-align: left;
+    order: 0;
+  }
+
+  .arrae-feature-item {
+    gap: 20px;
+  }
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 768px) {
+  .arrae-features-section {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+
+  .arrae-features-wrapper {
+    gap: 40px;
+  }
+
+  .arrae-features-left,
+  .arrae-features-right {
+    gap: 30px;
+  }
+
+  .arrae-center-image,
+  .arrae-center-image.arrae-image-width-natural,
+  .arrae-center-image.arrae-image-width-large,
+  .arrae-center-image.arrae-image-width-medium,
+  .arrae-center-image.arrae-image-width-small {
+    max-width: 100%;
+  }
+
+  .arrae-heading {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .arrae-description {
+    font-size: 13px;
+  }
+
+  .arrae-icon-wrapper {
+    width: 50px;
+    height: 50px;
+  }
+
+  .arrae-feature-item {
+    gap: 15px;
+  }
+}
+
+/* Small Mobile Styles */
+@media screen and (max-width: 480px) {
+ 
+
+  .arrae-features-wrapper {
+    gap: 30px;
+  }
+
+  .arrae-features-left,
+  .arrae-features-right {
+    gap: 25px;
+  }
+
+  .arrae-heading {
+    font-size: 15px;
+  }
+
+  .arrae-description {
+    font-size: 12px;
+  }
+
+  .arrae-icon-wrapper {
+    width: 45px;
+    height: 45px;
+  }
+  .arrae-features-left .arrae-feature-item, .arrae-features-right .arrae-feature-item {
+    max-width: 300px;
+    margin: 0 auto;
+}
+}
+
+{% endstyle %}
+
+<section class="arrae-features-section" style="background-color: {{ section.settings.background_color }};">
+  <div class="arrae-container page-width">
+    <div class="arrae-features-wrapper">
+      
+      {%- comment -%} Left Side Text Content {%- endcomment -%}
+      <div class="arrae-features-left">
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_1 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_1 | image_url: width: 60 }}" alt="{{ section.settings.heading_1 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_1 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_1 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_1 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_1 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_2 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_2 | image_url: width: 60 }}" alt="{{ section.settings.heading_2 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_2 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_2 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_2 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_2 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_3 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_3 | image_url: width: 60 }}" alt="{{ section.settings.heading_3 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_3 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_3 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_3 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_3 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+
+      {%- comment -%} Center Main Image with Positioned Icons {%- endcomment -%}
+      <div class="arrae-center-image arrae-image-width-{{ section.settings.image_width }}">
+        {%- if section.settings.main_image != blank -%}
+          <img src="{{ section.settings.main_image | image_url: width: 600 }}" 
+               srcset="{{ section.settings.main_image | image_url: width: 400 }} 400w,
+                       {{ section.settings.main_image | image_url: width: 600 }} 600w,
+                       {{ section.settings.main_image | image_url: width: 800 }} 800w"
+               sizes="(max-width: 768px) 100vw, (max-width: 989px) 50vw, 600px"
+               alt="Product Features" 
+               class="arrae-main-image" 
+               loading="lazy">
+        {%- else -%}
+          <div class="arrae-placeholder-image">
+            {{ 'product-1' | placeholder_svg_tag: 'arrae-placeholder-svg' }}
+          </div>
+        {%- endif -%}
+
+        {%- comment -%} Positioned Icons Overlay - Desktop Only {%- endcomment -%}
+        <div class="arrae-positioned-icons">
+          {%- if section.settings.icon_1 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-1">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_1 | image_url: width: 60 }}" alt="{{ section.settings.heading_1 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.icon_2 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-2">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_2 | image_url: width: 60 }}" alt="{{ section.settings.heading_2 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.icon_3 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-3">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_3 | image_url: width: 60 }}" alt="{{ section.settings.heading_3 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.icon_4 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-4">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_4 | image_url: width: 60 }}" alt="{{ section.settings.heading_4 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.icon_5 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-5">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_5 | image_url: width: 60 }}" alt="{{ section.settings.heading_5 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.icon_6 != blank -%}
+            <div class="arrae-icon-position arrae-icon-pos-6">
+              <div class="arrae-icon-wrapper">
+                <img src="{{ section.settings.icon_6 | image_url: width: 60 }}" alt="{{ section.settings.heading_6 }}" class="arrae-icon" loading="lazy">
+              </div>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+
+      {%- comment -%} Right Side Text Content {%- endcomment -%}
+      <div class="arrae-features-right">
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_4 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_4 | image_url: width: 60 }}" alt="{{ section.settings.heading_4 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_4 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_4 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_4 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_4 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_5 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_5 | image_url: width: 60 }}" alt="{{ section.settings.heading_5 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_5 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_5 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_5 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_5 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <div class="arrae-feature-item">
+          {%- comment -%} Icon for Mobile Only {%- endcomment -%}
+          {%- if section.settings.icon_6 != blank -%}
+            <div class="arrae-icon-wrapper arrae-inline-icon">
+              <img src="{{ section.settings.icon_6 | image_url: width: 60 }}" alt="{{ section.settings.heading_6 }}" class="arrae-icon" loading="lazy">
+            </div>
+          {%- endif -%}
+          <div class="arrae-feature-content">
+            {%- if section.settings.heading_6 != blank -%}
+              <h3 class="arrae-heading">{{ section.settings.heading_6 }}</h3>
+            {%- endif -%}
+            {%- if section.settings.description_6 != blank -%}
+              <p class="arrae-description">{{ section.settings.description_6 }}</p>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Arrae Features Section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Main Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Main Center Image"
+    },
+    {
+      "type": "select",
+      "id": "image_width",
+      "label": "Image Width",
+      "options": [
+        {
+          "value": "natural",
+          "label": "Natural (Original Size)"
+        },
+        {
+          "value": "large",
+          "label": "Large (500px)"
+        },
+        {
+          "value": "medium",
+          "label": "Medium (400px)"
+        },
+        {
+          "value": "small",
+          "label": "Small (300px)"
+        }
+      ],
+      "default": "natural",
+      "info": "Adjust the width of the main center image"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heaidng_text_color",
+      "label": "Heading Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "description_text_color",
+      "label": "Description Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "icon_bg_color",
+      "label": "Icon Background Color",
+      "default": "#000000"
+    },
+    {
+        "type": "header",
+        "content": "Spacing Setting"
+    },
+    {
+        "type": "range",
+        "id": "padding_top_desktop",
+        "label": "Padding Top Desktop",
+        "min": 0,
+        "max": 100,
+        "unit": "px",
+        "step": 1,
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_desktop",
+        "label": "Padding Bottom Desktop",
+        "min": 0,
+        "max": 100,
+        "unit": "px",
+        "step": 1,
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_top_mobile",
+        "label": "Padding Top mobile",
+        "min": 0,
+        "max": 80,
+        "unit": "px",
+        "step": 1,
+        "default": 0
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_mobile",
+        "label": "Padding Bottom mobile",
+        "min": 0,
+        "max": 80,
+        "unit": "px",
+        "step": 1,
+        "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Feature 1 (Top Left)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_1",
+      "label": "Icon 1"
+    },
+    {
+      "type": "text",
+      "id": "heading_1",
+      "label": "Heading 1",
+      "default": "Incredibly Convenient"
+    },
+    {
+      "type": "textarea",
+      "id": "description_1",
+      "label": "Description 1",
+      "default": "Add 1-2 teaspoons of Javvy to water or milk for drinks in seconds."
+    },
+    {
+      "type": "header",
+      "content": "Feature 2 (Middle Left)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_2",
+      "label": "Icon 2"
+    },
+    {
+      "type": "text",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Ultra-affordable"
+    },
+    {
+      "type": "textarea",
+      "id": "description_2",
+      "label": "Description 2",
+      "default": "Javvy costs less than K-cups, drip, and store-bought coffee!"
+    },
+    {
+      "type": "header",
+      "content": "Feature 3 (Bottom Left)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_3",
+      "label": "Icon 3"
+    },
+    {
+      "type": "text",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Flavorful Variety"
+    },
+    {
+      "type": "textarea",
+      "id": "description_3",
+      "label": "Description 3",
+      "default": "Rich, bold flavors that cater to every coffee lover's preference."
+    },
+    {
+      "type": "header",
+      "content": "Feature 4 (Top Right)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_4",
+      "label": "Icon 4"
+    },
+    {
+      "type": "text",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Ultra-versatile"
+    },
+    {
+      "type": "textarea",
+      "id": "description_4",
+      "label": "Description 4",
+      "default": "Any style of coffee you crave in seconds (hot or cold)."
+    },
+    {
+      "type": "header",
+      "content": "Feature 5 (Middle Right)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_5",
+      "label": "Icon 5"
+    },
+    {
+      "type": "text",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Ethically Sourced"
+    },
+    {
+      "type": "textarea",
+      "id": "description_5",
+      "label": "Description 5",
+      "default": "Committed to regenerative farming practices and ethical labor."
+    },
+    {
+      "type": "header",
+      "content": "Feature 6 (Bottom Right)"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_6",
+      "label": "Icon 6"
+    },
+    {
+      "type": "text",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Extended Freshness"
+    },
+    {
+      "type": "textarea",
+      "id": "description_6",
+      "label": "Description 6",
+      "default": "Stays fresh for months, always ready to enjoy."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Arrae Features Section"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,728 @@
+/* Subscription Widget Styles */
+.product__info-container .custom-subscription-wrapper {
+  background: #FFF;
+  border-radius: 15px;
+  border: 1px solid #3a3a3a;
+  padding: 32px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0px;
+}
+
+/* Purchase Type Section */
+.product__info-container .purchase-type-section {
+  /* margin-bottom: 24px; */
+}
+
+.product__info-container .purchase-heading {
+  font-size: 26px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.purchase-type-section {
+    width: 100%;
+}
+
+.product__info-container .purchase-options {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+}
+
+.product__info-container .purchase-option {
+  display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border: 1px solid #000;
+    transition: all .2s ease;
+    border-radius: 12px;
+    cursor: pointer;
+    flex: 1;
+    position: relative;
+    background: #fff;
+    height: 55px;
+}
+
+.product__info-container .purchase-option:hover {
+    background-color: #cddbc282;
+}
+
+.product__info-container .purchase-option input[type="radio"]:checked + .option-content {
+  color: #333;
+}
+
+.product__info-container .purchase-option input[type="radio"]:checked {
+  background-color: #f3efe8;
+  border-color: #404040;
+}
+
+.product__info-container .purchase-option:has(input[type=radio]:checked) {
+    background: #cddbc2;
+    border-color: #404040;
+}
+
+.product__info-container .purchase-option input[type="radio"] {
+  display: none;
+}
+
+.product__info-container .purchase-option input[type=radio]:checked+.option-content:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M20 6L9 17L4 12' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: 16px 16px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.product__info-container .purchase-option .option-content::before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: 2px solid #404040;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product__info-container .option-content {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  position: relative;
+  padding-left: 30px;
+  align-items: center;
+}
+
+.product__info-container .option-text {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.product__info-container .save-badge {
+    color: #fff;
+    background: #688f4f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 120%;
+    padding: 4px 8px;
+    border-radius: 8px;
+    height: 28px;
+}
+
+/* Delivery Schedule Section */
+.product__info-container .delivery-schedule-section {
+  display: block !important;
+  visibility: visible !important;
+  width: 100%;
+}
+
+
+.product__info-container .delivery-heading {
+    font-size: 26px;
+    font-weight: 500;
+    margin: 28px 0 22px;
+    letter-spacing: -1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    margin: 15px 0 15px;
+}
+
+.product__info-container .shipping-icon {
+  font-size: 16px;
+}
+
+.product__info-container .shipping-text {
+  font-size: 16px;
+    color: #333;
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.2;
+    letter-spacing: normal;
+}
+
+.product__info-container .delivery-options {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.product__info-container .delivery-option {
+  display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #3a3a3a;
+    border-radius: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    gap: 10px;
+    position: relative;
+    background: #fff;
+    height: 105px;
+}
+
+.product__info-container .delivery-option:hover {
+  border-color: #999;
+}
+
+.product__info-container .delivery-option input[type="radio"] {
+  display: none;
+}
+
+.product__info-container .delivery-option input[type=radio]:checked+.delivery-content .delivery-title .radio-circle:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M20 6L9 17L4 12' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: 70%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.product__info-container .delivery-option input[type="radio"]:checked + .delivery-content .delivery-title .radio-circle {
+  background: #000;
+  border-color: #000;
+}
+
+.product__info-container .delivery-option:has(input[type=radio]:checked) {
+    background: #cddbc2;
+    border-color: #404040;
+}
+
+.product__info-container .delivery-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.product__info-container .delivery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.delivery-header-sub {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.product__info-container .delivery-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.product__info-container .radio-circle {
+  width: 24px;
+    height: 24px;
+    border: 2px solid #404040;
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.product__info-container .delivery-name {
+  font-size: 18px;
+    font-weight: 600;
+  flex: 1;
+  letter-spacing: normal;
+}
+
+.product__info-container .save-amount {
+    font-weight: 400;
+    font-size: 16px;
+    border: 1px solid #f3efe8;
+    padding: 4px 8px;
+    border-radius: 8px;
+    line-height: 1.2;
+    color: #fff;
+    background: #688f4f;
+    flex-shrink: 0;
+    margin-left: auto;
+    letter-spacing: normal;
+}
+
+.product__info-container .price-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.product__info-container .current-price {
+  font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: normal;
+}
+
+.product__info-container .original-price {
+  font-size: 16px;
+  color: #3a3a3a;
+  font-weight: 400;
+  text-decoration: line-through;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+.product__info-container .original-monthly {
+  text-decoration: line-through;
+}
+
+/* Buy button compare price strikethrough */
+.product__info-container .compare-price-strike {
+  text-decoration: line-through;
+}
+
+.product__info-container .delivery-description {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+.product__info-container .why-subscribe {
+  text-align: center;
+  margin: 20px 0;
+} 
+
+.product__info-container .why-subscribe a {
+  color: #333;
+    text-decoration: underline;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: normal;
+}
+
+.product__info-container .why-subscribe a:hover {
+  color: #1565c0;
+}
+
+.frequency-benefits {
+    width: 100%;
+}
+
+.frequency-list_component {
+  padding-left: 15px;
+  padding-right: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  list-style: none;
+  max-width: 512px;
+}
+.frequency-list_item {
+    align-items: flex-start;
+    display: flex;
+}
+
+.frequency-list_item-wrapper {
+    color: #010101;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 0;
+    line-height: 1.45;
+    display: flex;
+}
+
+.frequency-benefits svg {
+    justify-content: center;
+    align-items: center;
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+    display: flex;
+}
+
+.frequency-benefits .p-12 {
+    font-size: 14px;
+    color: #000;
+}
+
+@media screen and (max-width: 1400px) {
+  .product__info-container .custom-subscription-wrapper {
+    padding: 32px;
+}
+.product__info-container .option-text {
+    font-size: 14px;
+}
+.product__info-container .save-badge {
+    font-size: 12px;
+}
+.product__info-container .purchase-option .option-content:before {
+    width: 20px;
+    height: 20px;
+}
+.product__info-container .save-amount {
+    font-size: 14px;
+}
+}
+
+@media screen and (max-width: 480px) {
+    .frequency-list_component {
+    flex-direction: column;
+    padding-left: 26px;
+    padding-right: 26px;
+    display: flex;
+    list-style: none;
+}
+
+.frequency-list_item {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.frequency-list_item-wrapper.padding-left {
+    max-width: 170px;
+    padding-left: 0;
+}
+
+.frequency-benefits svg {
+    width: 12px;
+    height: 12px;
+    margin-top: 0;
+    margin-right: 4px;
+}
+
+.frequency-benefits .p-12 {
+    font-size: 10px;
+}
+
+}
+
+@media screen and (max-width: 380px) {
+.frequency-list_component {
+    padding: 0;
+}
+}
+
+
+/* Subscription Perks Popup */
+.product__info-container .subscription-perks-popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+.product__info-container .subscription-perks-popup.show {
+  display: flex;
+}
+
+.product__info-container .subscription-perks-content {
+  /* background: #fff; */
+  border-radius: 12px;
+  padding: 0px;
+  width: 100%;
+    height: 100%;
+    max-width: 800px;
+    max-height: 450px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.product__info-container .subscription-perks-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-size: 32px;
+  cursor: pointer;
+  color: #333;
+  z-index: 10000;
+  font-weight: 700;
+  line-height: 1;
+  padding: 15px;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product__info-container .subscription-perks-image {
+  max-width: 800px;
+    max-height: 450px;
+    border-radius: 8px;
+    width: 100%;
+    height: 100%;
+}
+
+.product__info-container .product__info-container .product-form {
+  margin: 18px 0 0;
+}
+
+.product__info-container .product-form__buttons {
+  max-width: 512px;
+}
+
+.product__info-container .product-form__submit {
+  font-size: 22px;
+  line-height: 1.4;
+  box-shadow: 0 4px 10px #00000026;
+  height: 50px;
+  text-transform: capitalize;
+  background: #000;
+  letter-spacing: normal;
+  min-height: 80px;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.product__info-container .product-form__buttons button:after {
+  box-shadow: unset;
+}
+.product__info-container .product-form__buttons .button:not([disabled]):hover:after {
+  box-shadow: unset;
+}
+/* Add to Cart Button */
+.product__info-container .custom-add-to-cart {
+  width: 100%;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Cardinal Fruit Medium", serif;
+  margin-top: 16px;
+}
+
+.product__info-container .custom-add-to-cart:hover {
+  background: #555;
+}
+
+.product__info-container .button-text {
+  margin-right: 8px;
+}
+
+.product__info-container .button-price {
+  font-weight: 600;
+}
+
+.product__info-container .button-compare {
+  color: #ccc;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* Price Display Toggle */
+.product__info-container .subscription-display {
+  display: block;
+}
+
+.product__info-container .onetime-display {
+  display: none;
+}
+
+.product__info-container .subscription-save {
+  display: inline-block;
+}
+
+/* Percentage Display */
+.product__info-container .save-percentage {
+  font-size: 0.9em;
+  font-weight: normal;
+  color: #666;
+  margin-left: 4px;
+}
+
+@media (max-width: 1200px) {
+  .product__info-container .custom-subscription-wrapper {
+    padding: 20px;
+}
+
+.product__info-container .purchase-heading {
+    font-size: 24px;
+}
+
+.product__info-container .purchase-options {
+    gap: 10px;
+}
+
+.product__info-container .purchase-option {
+    height: auto;
+}
+
+.product__info-container .option-text {
+    font-size: 16px;
+}
+
+.product__info-container .save-badge {
+    height: auto;
+    font-size: 12px;
+}
+
+.product__info-container .purchase-option .option-content:before {
+    width: 20px;
+    height: 20px;
+}
+
+.product__info-container .delivery-heading {
+    font-size: 24px;
+    margin: 15px 0 15px;
+}
+
+.product__info-container .delivery-option {
+    height: auto;
+    padding: 8px 16px;
+}
+
+.delivery-header-sub {
+    gap: 5px;
+}
+
+.product__info-container .radio-circle {
+    width: 20px;
+    height: 20px;
+}
+
+.product__info-container .delivery-name {
+    font-size: 16px;
+}
+
+.product__info-container .save-amount {
+    font-size: 12px;
+}
+
+.product__info-container .delivery-description {
+    font-size: 14px;
+}
+
+.product__info-container .why-subscribe {
+    margin: 15px 0;
+}
+
+.product__info-container .product-form__submit {
+    font-size: 20px;
+}
+
+.product__info-container .option-content {
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 989px) {
+  .product__info-container .custom-subscription-wrapper {
+    padding: 16px;
+  }
+  .product__info-container .purchase-type-section {
+    width: 100%;
+}
+.product__info-container .subscription-perks-content {
+  max-width: 500px;
+}
+.product__info-container .subscription-perks-image {
+  max-width: 500px;
+}
+  .product__info-container .purchase-options {
+    display: flex;
+    flex-direction: column;
+  }
+  .product__info-container .purchase-heading {
+    font-size: 20px;
+  }
+  .product__info-container .option-text {
+    font-size: 16px;
+  }
+  .product__info-container .save-badge {
+    font-size: 14px;
+  }
+  .product__info-container .delivery-heading {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .product__info-container .shipping-text {
+    font-size: 14px;
+  }
+  
+  .product__info-container .delivery-header {
+    /* flex-direction: column; */
+    gap: 10px;
+  }
+  .product__info-container .delivery-name {
+    font-size: 16px;
+  }
+  .product__info-container .delivery-description {
+    font-size: 15px;
+    line-height: 1.2;
+  }
+  .product__info-container .save-amount {
+   font-size: 14px;
+  }
+  .product__info-container .current-price {
+    font-size: 14px;
+  }
+  .product__info-container .original-price {
+    font-size: 14px;
+  }
+  .product__info-container .product-form__submit {
+   font-size: 16px;
+  }
+  .product__info-container .price-display {
+    align-items: flex-start;
+  }
+  
+  .product__info-container .delivery-title {
+    flex-wrap: wrap;
+    gap: 0px;
+    column-gap: 10px;
+  }
+  
+  .product__info-container .save-amount {
+    margin-left: 0;
+  }
+}
+

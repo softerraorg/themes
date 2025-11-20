@@ -1,0 +1,282 @@
+{% schema %}
+{
+  "name": "arrae-duration-blocks",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "The Biggest Myths About Creatine"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Let's set the record straight"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "duration_block",
+      "name": "Duration Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag_text",
+          "label": "Tag Text",
+          "default": "MYTH 1"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Creatine is only for men."
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content",
+          "default": "<p><strong>REALITY:</strong> Women have about 75% less creatine than men, with levels dropping even lower during menopause or cycles. Tone bridges the gap by supporting lean muscle, improving recovery, and preventing muscle loss, helping women maintain strength, performance, and a toned physique at every stage, especially during hormonal shifts.</p>"
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Background Color",
+          "default": "#f3efe8"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "arrae-duration-blocks",
+      "blocks": [
+        {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "MYTH 1",
+            "heading": "Creatine is only for men.",
+            "content": "<p><strong>REALITY:</strong> Women have about 75% less creatine than men, with levels dropping even lower during menopause or cycles. Tone bridges the gap by supporting lean muscle, improving recovery, and preventing muscle loss, helping women maintain strength, performance, and a toned physique at every stage, especially during hormonal shifts.</p>"
+          }
+        },
+        {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "MYTH 2",
+            "heading": "Creatine = bulky muscles.",
+            "content": "<p><strong>REALITY:</strong> Bulking requires very specific training and excess calories, but that's not what Tone is about. With pure creatine and a body-sculpting postbiotic, Tone works with your natural potential to optimize composition and deliver a lean, defined look—without the bulk, bloating, or unwanted side effects of low-quality creatines.</p>"
+          }
+        },
+        {
+          "type": "duration_block",
+          "settings": {
+            "tag_text": "MYTH 3",
+            "heading": "Creatine makes you bloated.",
+            "content": "<p><strong>REALITY:</strong> Tone draws water into muscles—not your skin. Bloating or puffiness often happens with other creatines full of excess sodium. Tone stands apart as the purest form of creatine and gut-friendly ginger, leaving you feeling light, strong, and free from unnecessary water retention, making it perfect for your active lifestyle.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<section class="arrae-duration-blocks" id="arrae-duration-blocks-{{ section.id }}">
+  <div class="page-width">
+    <div class="arrae-duration-blocks-header">
+      <h2 class="arrae-duration-blocks-main-heading">{{ section.settings.main_heading }}</h2>
+      <p class="arrae-duration-blocks-subheading">{{ section.settings.subheading }}</p>
+    </div>
+
+    <div class="arrae-duration-blocks-grid">
+      {% for block in section.blocks %}
+        <div class="arrae-duration-blocks-block" {{ block.shopify_attributes }}>
+          <div class="arrae-duration-blocks-block-inner" style="background-color: {{ block.settings.background_color }};">
+            <span class="arrae-duration-blocks-tag">{{ block.settings.tag_text }}</span>
+            <h3 class="arrae-duration-blocks-heading">{{ block.settings.heading }}</h3>
+            <div class="arrae-duration-blocks-content">
+              {{ block.settings.content }}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+.arrae-duration-blocks {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  background: #FFFFFF;
+}
+
+.arrae-duration-blocks-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.arrae-duration-blocks-main-heading {
+  font-size: 32px;
+  font-weight: 300;
+  margin: 0 0 10px 0;
+  letter-spacing: 0.5px;
+  color: #000;
+}
+
+.arrae-duration-blocks-subheading {
+  font-size: 18px;
+  font-weight: 300;
+  color: #666;
+  margin: 0;
+}
+
+.arrae-duration-blocks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.arrae-duration-blocks-block {
+  width: 100%;
+}
+
+.arrae-duration-blocks-block-inner {
+
+  border-radius: 18px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.arrae-duration-blocks-tag {
+    background: #688f4f;
+    color: white;
+    padding: 5px 18px;
+    border-radius: 20px;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 600;
+    margin-bottom: 15px;
+    max-width: max-content;
+}
+
+.arrae-duration-blocks-heading {
+    font-size: 22px;
+    font-weight: 300;
+    color: #000;
+    margin: 0;
+}
+
+.arrae-duration-blocks-content {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.arrae-duration-blocks-content p:last-child {
+  margin-bottom: 0;
+} 
+
+.arrae-duration-blocks-content strong {
+  font-weight: 600;
+  color: #000;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+
+ .arrae-duration-blocks-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+  
+  .arrae-duration-blocks-main-heading {
+    font-size: 36px;
+  }
+  
+  .arrae-duration-blocks-subheading {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .arrae-duration-blocks {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  
+  .arrae-duration-blocks-header {
+    margin-bottom: 40px;
+  }
+  
+  .arrae-duration-blocks-main-heading {
+    font-size: 26px;
+  }
+
+  .arrae-duration-blocks-tag {
+    font-size: 16px;
+}
+  
+  .arrae-duration-blocks-subheading {
+    font-size: 16px;
+  }
+  
+  .arrae-duration-blocks-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.arrae-duration-blocks-block-inner {
+    padding: 0 15px;
+}
+  
+  .arrae-duration-blocks-heading {
+    font-size: 20px;
+  }
+  
+}
+
+</style>

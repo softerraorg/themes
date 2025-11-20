@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand_information_rRXHGH": {
+          "type": "brand_information",
+          "settings": {
+            "show_description": false,
+            "show_social": true,
+            "desktop_width": 20
+          }
+        },
+        "disclaimer_7imbMW": {
+          "type": "disclaimer",
+          "settings": {
+            "heading": "",
+            "fda_text": "<p>*These statements have not been evaluated by the Food & Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>",
+            "study_text": "<p>† The benefits described are based on studies of the individual ingredients. However, these studies were conducted on populations that may differ from your own, and did not test our specific blend. As a result, the effects you experience may vary. Since every body is unique, we recommend consulting with your doctor to better understand how this blend might work for you.</p>",
+            "offer_text": "<p>** Offer valid for new subscribers only.</p>",
+            "show_policy_links": true,
+            "show_terms": true,
+            "show_refund": true,
+            "show_privacy": true,
+            "show_cookies": true,
+            "cookie_url": "shopify://pages/cookie-policy",
+            "show_do_not_sell": true,
+            "show_accessibility": true,
+            "accessibility_url": "shopify://pages/accessibility",
+            "show_faq": true,
+            "faq_url": "",
+            "desktop_width": 55
+          }
+        },
+        "link_list_AaPm6L": {
+          "type": "link_list",
+          "disabled": true,
+          "settings": {
+            "heading": "Quick links",
+            "menu": "main-menu",
+            "desktop_width": 0
+          }
+        },
+        "link_list_PmpmbY": {
+          "type": "link_list",
+          "disabled": true,
+          "settings": {
+            "heading": "Policies",
+            "menu": "footer-menu-1",
+            "desktop_width": 0
+          }
+        },
+        "link_list_8w767U": {
+          "type": "link_list",
+          "disabled": true,
+          "settings": {
+            "heading": "Search",
+            "menu": "footer",
+            "desktop_width": 0
+          }
+        },
+        "spacer_LPPFJa": {
+          "type": "spacer",
+          "settings": {
+            "desktop_width": 20
+          }
+        }
+      },
+      "block_order": [
+        "brand_information_rRXHGH",
+        "disclaimer_7imbMW",
+        "link_list_AaPm6L",
+        "link_list_PmpmbY",
+        "link_list_8w767U",
+        "spacer_LPPFJa"
+      ],
+      "settings": {
+        "color_scheme": "scheme-b8f366b2-b351-43d4-b546-6b4b5307858f",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": false,
+        "show_social": false,
+        "enable_country_selector": false,
+        "show_bottom_content": false,
+        "enable_language_selector": false,
+        "payment_enable": false,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
