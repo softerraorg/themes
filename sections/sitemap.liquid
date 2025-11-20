@@ -1,0 +1,394 @@
+<div class="sitemap grid-uniform ">  
+  {% if section.settings.sitemap_products_enable %}
+  <div class="grid-item">    
+    <h2>Produits</h2>
+    <ul>
+      {% paginate collections.all.products by 2000 %}
+      {% for product in collections.all.products %}
+      {% if product.collections.size < 2000 %}
+      <li>{{ product.title | link_to: product.url }}</li>
+      {% endif %}
+      {% endfor %}
+      {% endpaginate %}
+    </ul>
+  </div>
+  {% endif %}
+  {% if section.settings.sitemap_collections_enable %}
+  <div class="grid-item">
+    <h2>Collections</h2>
+    <ul>
+      {% for collection in collections %}      
+      <li>{{ collection.title | link_to: collection.url }}</li>     
+      {% endfor %}
+
+    </ul>
+  </div>
+  {% endif %}
+  {% if section.settings.sitemap_blog_enable %}
+  <div class="grid-item">
+    <h2>Blog(s)</h2>    
+    
+    {% assign blog_handles = section.settings.sitemap_blog_name | split: ";" %}       
+
+    {% for blog_handle in blog_handles %}
+      
+      <h3 class="h4" style="text-transform:initial;">{{ blog_handle }}</h3>
+      <ul>
+      {% for article in blogs[blog_handle].articles limit: 2000 %}
+      <li>{{ article.title | link_to: article.url }}</li> 
+      {% endfor %} 
+      </ul>
+    {% endfor %}     
+  </div> 
+  {% endif %}
+</div>
+
+
+<style>
+  .sitemap .grid-item {
+    margin-bottom:25px;
+  }
+  .sitemap .grid-item ul {
+    margin-bottom:20px;
+  }
+  @media screen and (min-width: 768px) { 
+    .sitemap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-gap: 10px;
+      grid-auto-rows: minmax(100px, auto);
+      margin-bottom:25px;
+    }
+  }
+
+  {%- if section.settings.use_custom_h2_styling -%}
+  .sitemap .grid-item h2 {
+    {%- if section.settings.custom_h2_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_h2_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_h2_font_size }}px !important;
+    font-weight: {{ section.settings.custom_h2_font_weight }} !important;
+    text-transform: {{ section.settings.custom_h2_text_transform }} !important;
+    {%- if section.settings.custom_h2_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_h2_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+  {%- if section.settings.use_custom_h3_styling -%}
+  .sitemap .grid-item h3 {
+    {%- if section.settings.custom_h3_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_h3_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_h3_font_size }}px !important;
+    font-weight: {{ section.settings.custom_h3_font_weight }} !important;
+    text-transform: {{ section.settings.custom_h3_text_transform }} !important;
+    {%- if section.settings.custom_h3_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_h3_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+  @media screen and (max-width: 767px) {
+    {%- if section.settings.use_custom_h2_styling and section.settings.custom_h2_font_size_mb != blank -%}
+    .sitemap .grid-item h2 {
+      font-size: {{ section.settings.custom_h2_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+
+    {%- if section.settings.use_custom_h3_styling and section.settings.custom_h3_font_size_mb != blank -%}
+    .sitemap .grid-item h3 {
+      font-size: {{ section.settings.custom_h3_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+  }
+</style>
+
+{% schema %}
+  {
+    "name": {
+    "fr": "Plan du site",
+    "es": "SITEMAP",
+    "en": "SITEMAP"
+  },
+    "settings": [
+    {
+      "type": "checkbox",
+      "id": "sitemap_products_enable",
+      "label": {
+        "fr": "Activer la liste des produits",
+        "es": "Activer la liste des produits",
+        "en": "Activate list of products"
+      },
+      "default" : true
+    },
+  {
+      "type": "checkbox",
+      "id": "sitemap_collections_enable",
+      "label": {
+        "fr": "Activer la liste des collections",
+        "es": "Activer la liste des collections",
+        "en": "Activate list of collections"
+      },
+      "default" : true
+    },
+    {
+      "type": "checkbox",
+      "id": "sitemap_blog_enable",
+      "label": {
+        "fr": "Activer la liste des blogs et articles",
+        "es": "Activer la liste des blogs et articles",
+        "en": "Activate list of blogs and articles"
+      },
+      "default" : true
+    },
+    {
+      "type": "text",
+      "id": "sitemap_blog_name",
+      "label": "blog à lister",
+      "info": "nom de votre blog dans l'url par defaut 'news' - si vous en avez plusieurs, séparez les par un ;",
+      "default": "news"
+    },
+    {
+      "type": "header",
+      "content": "Custom Typography - H2 Headings"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_h2_styling",
+      "label": "Use Custom Text Styling for H2",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_font_size",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 24,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_font_weight",
+      "label": "Font Weight",
+      "default": "600",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_font_size_mb",
+      "min": 10,
+      "max": 40,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 20,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "header",
+      "content": "Custom Typography - H3 Headings"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_h3_styling",
+      "label": "Use Custom Text Styling for H3",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_h3_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h3_font_size",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 18,
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h3_font_weight",
+      "label": "Font Weight",
+      "default": "500",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h3_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h3_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h3_font_size_mb",
+      "min": 10,
+      "max": 35,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 16,
+      "visible_if": "{{ section.settings.use_custom_h3_styling == true }}"
+    }
+  ]
+  }
+{% endschema %}

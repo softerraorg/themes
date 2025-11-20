@@ -1,0 +1,160 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "898b9c63-12dc-423f-8895-71a68f0f3281": {
+      "type": "line",
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-fluid",
+        "mg": ",,-20px,",
+        "mg_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "e4b8bd99-8018-40dd-80e1-b4b56076e5cb": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "e4b8bd99-8018-40dd-80e1-b4b56076e5cb"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-center",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "b8a3859b-0923-43d7-a6b1-be06ab1e7524": {
+      "type": "top_heading",
+      "blocks": {
+        "template--17909233287472__b8a3859b-0923-43d7-a6b1-be06ab1e7524-16756165221f49f6bc-0": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "Formulaire de contact"
+          }
+        }
+      },
+      "block_order": [
+        "template--17909233287472__b8a3859b-0923-43d7-a6b1-be06ab1e7524-16756165221f49f6bc-0"
+      ],
+      "settings": {
+        "design_heading": "3",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,30px",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "1648884254eae8e0bd": {
+      "type": "contact-form",
+      "blocks": {
+        "1648884254cd155bea-1": {
+          "type": "bl_info",
+          "settings": {
+            "heading": "BIENVENUE SUR NOTRE PAGE DE CONTACT",
+            "text": "Nous sommes heureux de vous aider en répondant à toutes les questions ou les préoccupations que vous pourriez avoir.<br><br>\n\nNous sommes à votre disposition pour vous aider à trouver le produit parfait pour vous, à résoudre tout problème technique ou à répondre à toutes question que vous pourriez avoir sur votre commande.<br><br>\nN'hésitez pas à nous contacter via le formulaire ci-contre et nous vous répondrons dans les plus brefs délais.\n<br><br>\n\nVous avez la possibilité de nous contacter via le chat en ligne, en cliquant sur le pop-up \"Besoin d'aide\". Ou vous pouvez nous contacter directement par mail sur : contact@luxarmonie.com\n<br><br>\n\n\nMerci pour votre confiance !"
+          }
+        },
+        "1648884254cd155bea-0": {
+          "type": "bl_form",
+          "settings": {
+            "heading": "NOUS CONTACTER",
+            "enable_phone": true,
+            "enable_full_btn": true,
+            "button_style": "default",
+            "btn_size": "extra-medium",
+            "btn_cl": "custom1"
+          }
+        }
+      },
+      "block_order": [
+        "1648884254cd155bea-1",
+        "1648884254cd155bea-0"
+      ],
+      "settings": {
+        "enable_map": false,
+        "map": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.8939060848147!2d144.81158271584684!3d-37.74563313792195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65fa6debeb781%3A0xe1d23f5d1759961e!2s184%20Main%20Rd%20E%2C%20St%20Albans%20VIC%203021%2C%20%C3%9Ac!5e0!3m2!1svi!2s!4v1618277125252!5m2!1svi!2s\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "disabled": true,
+      "settings": {
+        "enable_drawer": true,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "898b9c63-12dc-423f-8895-71a68f0f3281",
+    "heading",
+    "b8a3859b-0923-43d7-a6b1-be06ab1e7524",
+    "1648884254eae8e0bd",
+    "sidebar-page",
+    "main"
+  ]
+}

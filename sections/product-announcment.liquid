@@ -1,0 +1,51 @@
+<div id="product_announcment" class="shopify-section">
+  <section class="custom-liquid--container">
+    <div class="rte" data-rte="">
+      <div class="banner-offre" style="background:#a98977;padding:5px; color:#FFFFFF;">
+        {% if section.settings.content1 != blank %}
+          {{ section.settings.content1 }}
+        {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <style>
+    #product_announcment .rte p
+    {margin-top: 2px;
+     margin-bottom: 2px;
+     font-size: 13px;
+    }
+
+    #product_announcment .banner-offre
+    {display: flex;
+     flex-direction: row;
+     justify-content: center
+     ; align-items: center;
+     gap: 5px;}
+    #product_announcment .rte img
+    {margin: 0px;
+     margin-right: 2px;
+    }
+  </style>
+</div>
+
+{% schema %}
+{
+  "name": "Product Announcment",
+  "settings": [
+
+    {
+  "type": "richtext",
+  "id": "content1",
+  "label": "Announcment"
+}
+  ],
+  "presets": [
+    {
+      "name": "Product Announcment",
+      "settings": {
+      }
+    }
+  ]
+}
+{% endschema %}

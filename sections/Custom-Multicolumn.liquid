@@ -1,0 +1,275 @@
+<div class="LM-custom-multicolumn" style="background: {{ section.settings.body_bg }}">
+        <div class="t4s-container">
+            <div class="LM-multi-section-wrapper">
+              {% for block in section.blocks %}
+                <div class="LM-multi-card">
+                    <div class="LM-multi-inner">
+                      {% if block.settings.image != blank %}
+                        <div class="LM-multi-img">
+                            {{ block.settings.image | image_url: width: 1500 | image_tag }}
+                        </div>
+                      {% else %} {% endif %}
+                        <div class="LM-multi-titl">
+                            <h4>{{ block.settings.title }}</h4>
+                        </div>
+                        <div class="LM-multi-content">
+                            {{ block.settings.content }}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+<style>
+  .LM-custom-multicolumn {
+    padding: 40px 0px;
+}
+  .LM-multi-section-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 40px;
+}
+
+.LM-multi-img {
+    width: 90px;
+    height: 90px;
+}
+
+  .LM-multi-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+  .LM-multi-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.LM-multi-titl h4 {
+    text-align: center;
+    font-size: 20px;
+    line-height: 23px;
+    padding: 10px 0px;
+    margin: 0px;
+}
+
+  {%- if section.settings.use_custom_h4_styling -%}
+  .LM-multi-titl h4 {
+    {%- if section.settings.custom_h4_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_h4_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_h4_font_size }}px !important;
+    font-weight: {{ section.settings.custom_h4_font_weight }} !important;
+    text-transform: {{ section.settings.custom_h4_text_transform }} !important;
+    {%- if section.settings.custom_h4_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_h4_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+
+  .LM-multi-content p {
+    margin: 0px;
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: normal;
+    line-height: 21px;
+    font-weight: 400;
+     color: #fff;
+}
+
+  @media screen and (max-width: 768px) {
+  .LM-multi-section-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 20px;
+}
+    .LM-multi-img {
+    width: 50px;
+    height: 50px;
+}
+    .LM-multi-titl h4 {
+    font-size: 18px;
+    line-height: 21px;
+}
+
+    {%- if section.settings.use_custom_h4_styling and section.settings.custom_h4_font_size_mb != blank -%}
+    .LM-multi-titl h4 {
+      font-size: {{ section.settings.custom_h4_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+  .LM-multi-content p {
+    font-size: 12px;
+    line-height: 18px;
+}
+}
+</style>
+
+{% schema %}
+{
+  "name": "Custom Multicolumn",
+  "settings": [
+    {
+  "type": "color",
+  "id": "body_bg",
+  "label": "Section Background Color",
+  "default": "#000000"
+},
+{
+      "type": "header",
+      "content": "Custom Typography"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_h4_styling",
+      "label": "Use Custom Text Styling",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_h4_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h4_font_size",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 20,
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h4_font_weight",
+      "label": "Font Weight",
+      "default": "400",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h4_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h4_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h4_font_size_mb",
+      "min": 10,
+      "max": 40,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 18,
+      "visible_if": "{{ section.settings.use_custom_h4_styling == true }}"
+    }
+
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Enter Title Here"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Multicolumn",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

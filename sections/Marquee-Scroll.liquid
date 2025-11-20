@@ -1,0 +1,142 @@
+<div class="marquee-container">
+  <div class="marquee-scroller">
+    {% for i in (1..9) %}
+      {% assign image_id = 'image_' | append: i %}
+      {% assign text_id = 'text_' | append: i %}
+      {% if section.settings[image_id] != blank %}
+        <div class="image-container">
+          <div class="dot"><span></span></div>
+          <div class="mar-imgs"><img src="{{ section.settings[image_id] | img_url: '50x' }}" alt=""></div>
+          <div class="mar-txt">
+            <p>{{ section.settings[text_id] }}</p>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+    <!-- Duplicate the set of images for a seamless loop -->
+    {% for i in (1..9) %}
+      {% assign image_id = 'image_' | append: i %}
+      {% assign text_id = 'text_' | append: i %}
+      {% if section.settings[image_id] != blank %}
+        <div class="image-container">
+          <div class="dot"><span></span></div>
+          <div class="mar-imgs"><img src="{{ section.settings[image_id] | img_url: '50x' }}" alt=""></div>
+          <div class="mar-txt">
+            <p>{{ section.settings[text_id] }}</p>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "marquee-scroll",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "Image 1"
+    },
+    {
+      "type": "text",
+      "id": "text_1",
+      "label": "Text for Image 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Image 2"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text for Image 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_3",
+      "label": "Image 3"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text for Image 3"
+    }
+  ],
+   "presets": [
+    {
+      "name": "marquee-scroll"
+    }
+  ]
+}
+{% endschema %}
+<style>
+  .marquee-container {
+    overflow-x: hidden;
+    width: 100%;
+    background: #F4F4f4;
+        padding: 20px 0;
+  }
+  .marquee-scroller {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: max-content;
+      animation: marquee 16s linear infinite;
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+    .mar-imgs{
+      width: 25px;
+      height: 25px;
+    }
+  .mar-imgs img {
+      width: 100%;
+    height:100%
+  }
+  .image-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+  .mar-txt p {
+      width: 100%;
+      text-align: center;
+      font-size: 1.1em;
+      font-weight: 300;
+    color: #000;
+      margin: 0;
+  }
+  .dot span {
+      display: inline-block;
+      height: 5px;
+      width: 5px;
+      background-color: black;
+      border-radius: 50%;
+      margin-left: 30px;
+      margin-right: 20px;
+  }
+    @media screen and (max-width: 992px) {
+        .mar-imgs{
+      width: 20px;
+      height: 20px;
+    }
+      .dot span {
+      height: 4px;
+      width: 4px;
+      border-radius: 50%;
+      margin-left: 10px;
+      margin-right: 10px;
+  }
+      .image-container {
+      gap: 5px;
+      }
+
+    .mar-txt p {
+      font-size: 15.4px;
+  }
+    }
+</style>

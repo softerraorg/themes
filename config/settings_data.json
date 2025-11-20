@@ -1,0 +1,3580 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "purchase_code": "Ecom Evolution",
+    "general_layout": "custom",
+    "body_bg": "rgba(0,0,0,0)",
+    "body_bg_image": "shopify://shop_images/Background-Image_1950x_de95ac1e-c6be-4b9e-98f7-414c8457fda3.jpg",
+    "home_keywords": "",
+    "shop_author": "Luxarmonie",
+    "global_acc": "",
+    "use_rtl": "3",
+    "platform_email": "1",
+    "klaviyo_list_id": "",
+    "ajax_klaviyo": true,
+    "ajax_mailChimp": false,
+    "timezone": "Europe/Paris",
+    "header_design": "inline",
+    "logo_svg": "",
+    "logo": "shopify://shop_images/LUXARMONIE.png",
+    "logo_width": 90,
+    "logos": "shopify://shop_images/LUXARMONIE.png",
+    "logos_width": 110,
+    "logo_mb": "shopify://shop_images/LUXARMONIE.png",
+    "logo_mb_width": 90,
+    "logo_tr_svg": "",
+    "logo_tr": "shopify://shop_images/LUXARMONIE_White.png",
+    "logo_tr_width": 125,
+    "mobile_nav_type": "1",
+    "only_icon": false,
+    "heading_color": "#000000",
+    "text_color": "#000000",
+    "accent_color": "#000000",
+    "secondary_color": "#000000",
+    "border_color": "#252424",
+    "border_primary_color": "#333",
+    "price_primary": "#000000",
+    "link_color": "#000000",
+    "link_color_hover": "#333333",
+    "btn_bg": "#222222",
+    "cl_lazyload": "#000000",
+    "bg_lazyload": "#f5f5f5",
+    "use_cus_lz": false,
+    "bg_tooltip": "#a98977",
+    "sw_primary": "#000000",
+    "sw_secondary": "#252424",
+    "font_source": "1",
+    "fnt_fm_sp1": "inter_n7",
+    "fnt_fm_sp2": "inter_n4",
+    "fnt_fm_sp3": "questrial_n4",
+    "fnt_fm_gg1": "",
+    "fnt_fm_gg2": "",
+    "fnt_fm_gg3": "",
+    "bd_ffamily": "2",
+    "bd_fsize": 14,
+    "bd_fweight": 400,
+    "bd_lheight": 1.6,
+    "bd_lspacing": 0,
+    "hd_ffamily": "1",
+    "fs_h1": 37,
+    "fs_h2": 29,
+    "fs_h3": 23,
+    "fs_h4": 18,
+    "fs_h5": 17,
+    "fs_h6": 15,
+    "hd_fweight": 600,
+    "hd_lheight": 1.3,
+    "hd_lspacing": 0,
+    "enable_advanced_typography": true,
+    "adv_primary_font": "inter_n7",
+    "adv_secondary_font": "inter_n4",
+    "adv_h1_size": 116,
+    "adv_h2_size": 112,
+    "adv_h3_size": 116,
+    "adv_h4_size": 80,
+    "adv_h5_size": 120,
+    "adv_h6_size": 120,
+    "adv_heading_line_height": 100,
+    "adv_heading_font_weight": "700",
+    "adv_primary_case": "none",
+    "adv_primary_letter_spacing": "-0.04",
+    "adv_secondary_letter_spacing": -2,
+    "adv_global_title_size": "h4",
+    "adv_body_font": "secondary",
+    "adv_body_letter_spacing": "-0.03",
+    "adv_body_line_height": 140,
+    "adv_prices_font": "primary",
+    "adv_breadcrumbs_font": "primary",
+    "adv_drawers_font_size_heading": "h4",
+    "adv_h1_size_mobile": 122,
+    "adv_h4_size_mobile": 100,
+    "adv_h5_size_mobile": 120,
+    "atc_ajax_enable": true,
+    "only_price_varies_stock": false,
+    "wishlist_mode": "1",
+    "enable_compe": false,
+    "app_review": "3",
+    "badge_shape": "1",
+    "use_sale_badge": false,
+    "label_sale_style": "2",
+    "use_new_badge": false,
+    "use_soldout_badge": true,
+    "use_preorder_badge": true,
+    "use_custom_badge": true,
+    "sale_badge_color": "#a98977",
+    "new_badge_color": "#244631",
+    "color_ck": "Noir, blanc,Modèle,",
+    "use_link_vendor": false,
+    "price_varies_style": "2",
+    "within_cat": false,
+    "enable_quickview": false,
+    "type_qv": "1",
+    "enable_quickshop": true,
+    "enable_rating": false,
+    "enable_atc": true,
+    "show_qty": false,
+    "pr_border_style": "1",
+    "enable_pr_color": false,
+    "swatch_color_style": "2",
+    "swatch_item_style": "1",
+    "show_color_type": "1",
+    "sw_limit": true,
+    "sw_num": 3,
+    "sw_click": "1",
+    "enable_pr_size": true,
+    "pr_size_pos": "1",
+    "show_size_type": "1",
+    "size_ck": "taille, tailles",
+    "enable_eff_img1": true,
+    "enable_shadow_round_img": true,
+    "enable_pr_ellipsis": true,
+    "show_first_media": true,
+    "use_change_variant_by_img": true,
+    "enable_his": false,
+    "use_incoming_mess": true,
+    "cart_ajax_enable": true,
+    "min_qty": "0",
+    "edit_item": "0",
+    "after_action_atc": "3",
+    "cart_type": "drawer",
+    "free_ship_pr": "",
+    "enable_confetti": false,
+    "enable_shipbar": false,
+    "des_shipbar": "15",
+    "gift_wrap_pr": "applique-murale-minimaliste-ambiance-apaisante-led-pendulum",
+    "lr_enable": false,
+    "use_privacy_policy": false,
+    "privacy_policy_link": "politique-de-confidentialite",
+    "login_side": true,
+    "growave_social_login": false,
+    "filter_type_search": true,
+    "only_search_prs": true,
+    "show_search_suggest": true,
+    "search_prs_suggest": "best-sellers",
+    "show_search_hotkey": true,
+    "list_hotkey": "Applique murale, lampadaire, suspensions...",
+    "currency_code_enabled": false,
+    "auto_currency": true,
+    "currency_type": "1",
+    "flag_currency": true,
+    "size_currency": "md",
+    "round_currency": false,
+    "notify_currency": false,
+    "mess_currency": "Tous les frais sont facturés en [original_currency]. Bien que le contenu de votre panier soit actuellement affiché en [current_currency], la caisse utilisera [original_currency] au taux de change le plus récent.",
+    "colors_css": true,
+    "custom_css_t4s": true,
+    "global_css": ".t4s-socials-style-4 a, .t4s-footer .t4s-socials-style-4 a {\n    border: solid 0px;\n    color: var(--t4s-light-color);\n    border-color: var(--border-color);\n    background-color: #232323;\n}\n\n.t4s-socials a {\n    \n    color: #FFF; }\n\n.type_mn_link2>a:not(:hover) {\n    color: #4B4F54;\n}\n\n.t4s-mb__menu .t4s-sub-menu li>a, .t4s-mb__menu>li>a {\n  \n    color: #000;\n    \n}\n\n.t4s-lb_nav_mb {\n   font-weight: 600;\nfont-size: 10px;\n}\n\n.t4s-shipping-list.t4s-shipping-icon-large .t4s-shipping .t4s-shipping-icon-img, .t4s-shipping-list.t4s-shipping-icon-circle.t4s-shipping-icon-small .t4s-shipping .t4s-shipping-icon {\n    width: 90px;\n    height: 90px;\n}\n\n.t4s-type__drop>.t4s-sub-menu a {\n    border-bottom: 1px solid #ececec;\n    border-radius: 5px;\n}\n\n\n.t4s-btn-effect-shadow {\n  transition: all 0.4s ease-in-out;\n  box-shadow: 6px 6px 0px 0px #244631;\n}\n\n.t4s-pr-style6 .t4s-product-btns a {\n  padding: 0 25px;\n  min-width: 136px;\n  transition: all 0.4s ease-in-out;\n  box-shadow: 6px 6px #244631;\n}\n\n.t4s_lb_nav {\n    margin-top: -18px;\n}\n\n.t4s-nav__ul>li> a {\n    color: var(--h-text-color);\n    padding: 0px 17.5px; }",
+    "desktop_css": ".t4s-col-lg-3 {\n    flex: 0 0 auto;\n    width: 25%;\n    border-left: 1px solid #2d2d2d;\n    border-right: 1px solid #2d2d2d;\n}\n\n.t4s-col-lg-1 {\n    flex: 0 0 auto;\n    width: 2%;\n}\n\n.t4s-header__logo img {\n  \n    padding-bottom: 0px; }\n\n.t4s-header-layout_logo_left .t4s-col-group_btns {\n    min-width: 0%;\n}",
+    "tablet_mobile_css": "",
+    "tablet_css": ".t4s-col-lg-3 {\n    flex: 0 0 auto;\n    width: 25%;\n    border-left: 1px solid #2d2d2d;\n    border-right: 1px solid #2d2d2d;\n}\n\n.t4s-col-lg-1 {\n    flex: 0 0 auto;\n    width: 2%;\n}",
+    "mobile_css": "#shopify-section-footer .t4s-col-lg-3 {\n    flex: 0 0 auto;\n    width: 100%;\n    border-left: 0px solid #2d2d2d;\n    border-right: 0px solid #2d2d2d;\n}",
+    "t4s_custom_js": false,
+    "share_facebook": false,
+    "share_twitter": false,
+    "share_pinterest": false,
+    "share_tumblr": false,
+    "share_email": false,
+    "share_telegram": false,
+    "share_whatsapp": false,
+    "social_facebook_link": "",
+    "social_twitter_link": "",
+    "social_instagram_link": "",
+    "social_dribbble_link": "",
+    "social_linkedin_link": "",
+    "social_pinterest_link": "",
+    "social_tumblr_link": "",
+    "social_snapchat_link": "",
+    "social_youtube_link": "",
+    "social_vimeo_link": "",
+    "social_behance_link": "",
+    "social_soundcloud_link": "",
+    "social_tiktok_link": "",
+    "favicon": "shopify://shop_images/PNG_96x96_ccf0c5ea-02b2-4f54-b189-5d3e55810d1b.png",
+    "favicon_apple": "shopify://shop_images/PNG_180x180_edaf9ddb-929d-43cd-abed-9a68aa0bcfb7.png",
+    "checkout_logo_image": "shopify://shop_images/Une_question_Contactez-nous_7b9f680b-4a7a-4f46-858a-9de4e0580be9.png",
+    "checkout_logo_position": "left",
+    "checkout_logo_size": "large",
+    "checkout_body_background_color": "#ffffff",
+    "checkout_input_background_color_mode": "transparent",
+    "checkout_sidebar_background_color": "#fafafa",
+    "checkout_heading_font": "Lato",
+    "checkout_body_font": "Raleway",
+    "checkout_accent_color": "#a98977",
+    "checkout_button_color": "#a98977",
+    "pr_btn_round": 40,
+    "sections": {
+      "title_config": {
+        "type": "title_config",
+        "blocks": {
+          "title_config-0": {
+            "type": "title",
+            "settings": {
+              "color": "#333333",
+              "family": "2",
+              "size": 34,
+              "weight": 500,
+              "lh": 0,
+              "ls": 5.6,
+              "space": 0,
+              "size_mb": 24,
+              "lh_mb": 0,
+              "ls_mb": 2.5,
+              "space_mb": 10
+            }
+          },
+          "title_config-1": {
+            "type": "subtitle",
+            "settings": {
+              "italic": false,
+              "color": "#333333",
+              "family": "2",
+              "size": 14,
+              "weight": 400,
+              "lh": 0,
+              "ls": 1.5,
+              "space": 0,
+              "size_mb": 13,
+              "lh_mb": 0,
+              "ls_mb": 2,
+              "space_mb": 0
+            }
+          }
+        },
+        "block_order": [
+          "title_config-0",
+          "title_config-1"
+        ],
+        "settings": {
+          "design_heading": "14",
+          "heading_align": "t4s-text-center",
+          "top_heading": "BEST SELLER",
+          "icon_heading": "las la-gem",
+          "top_subheading": "Top sale in this week",
+          "tophead_mb": 30
+        }
+      },
+      "announcement-bar": {
+        "type": "announcement-bar",
+        "blocks": {
+          "announcement-bar-0": {
+            "type": "announcement",
+            "disabled": true,
+            "settings": {
+              "link": "shopify://collections/all",
+              "content": "<p><strong>BLACK FRIDAY</strong> : -30% avec le code <em><strong>BFRIDAY30</strong></em></p>",
+              "countdown": "2022/04/19",
+              "txt_day": "days",
+              "dayx": 0
+            }
+          },
+          "announcement_9AaTfQ": {
+            "type": "announcement",
+            "disabled": true,
+            "settings": {
+              "link": "",
+              "content": "<p><strong>BLACK FRIDAY</strong> : -30% avec le code <em><strong>BFRIDAY30</strong></em></p>",
+              "countdown": "2022/04/19",
+              "txt_day": "days",
+              "dayx": 0
+            }
+          }
+        },
+        "block_order": [
+          "announcement-bar-0",
+          "announcement_9AaTfQ"
+        ],
+        "custom_css": [],
+        "settings": {
+          "show_announcement": false,
+          "effect": "0",
+          "au_time": 3.5,
+          "height": 41,
+          "fontsize": 13,
+          "cl": "#ffffff",
+          "bg": "#000000",
+          "bg_op": 100,
+          "close": "0",
+          "cl_btn": "#ffffff",
+          "version": "2",
+          "date": 0
+        }
+      },
+      "top-bar": {
+        "type": "top-bar",
+        "blocks": {
+          "a266f087-0867-4d31-9266-1cdfcafcee27": {
+            "type": "html",
+            "settings": {
+              "html": "",
+              "hide": true,
+              "text_align": "end",
+              "col": "3"
+            }
+          },
+          "0f20a537-f83c-464b-a4ec-50f7c5cb05d7": {
+            "type": "text",
+            "settings": {
+              "text": "<p>OFFRE DU MOMENT :<strong> LIVRAISON OFFERTE</strong></p>",
+              "countdown": "2022/04/19",
+              "txt_day": "days",
+              "dayx": 0,
+              "effect": "1",
+              "au_time": 3.5,
+              "fw_bold": 600,
+              "cl_a": "#ffffff",
+              "cl_bold": "#ffffff",
+              "cl_a_tr": "#ffffff",
+              "cl_bold_tr": "#ec0101",
+              "hide": false,
+              "text_align": "center",
+              "col": "6"
+            }
+          },
+          "cur_pELVxH": {
+            "type": "cur",
+            "disabled": true,
+            "settings": {
+              "show_currency": true,
+              "show_language": true,
+              "use_location": true,
+              "txt_location": "Location",
+              "url_location": "",
+              "open_link": "_self",
+              "hide": true,
+              "text_align": "center",
+              "col": "3"
+            }
+          }
+        },
+        "block_order": [
+          "a266f087-0867-4d31-9266-1cdfcafcee27",
+          "0f20a537-f83c-464b-a4ec-50f7c5cb05d7",
+          "cur_pELVxH"
+        ],
+        "settings": {
+          "show_topbar": false,
+          "topbar_transparent": false,
+          "height": 41,
+          "fontsize": 13,
+          "cl": "#ffffff",
+          "cl_a_hover": "#ffffff",
+          "bg": "#222222",
+          "bg_op": 100,
+          "show_border": false,
+          "bd_cl": "#000000",
+          "cl_tr": "#ffffff",
+          "cl_a_hover_tr": "#f5b78f",
+          "bg_tr": "#000000",
+          "bg_op_tr": 10,
+          "show_border_tr": false,
+          "bd_cl_tr": "#b3b3b3"
+        }
+      },
+      "pr_item_config": {
+        "type": "pr_item_config",
+        "blocks": {
+          "pr_item_config-0": {
+            "type": "1",
+            "settings": {
+              "heading": "Product desgin 01",
+              "addtocart_color": "#000000",
+              "addtocart_color_hover": "#222222",
+              "quickview_color": "#000000",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "rgba(0,0,0,0)",
+              "wishlist_color_hover": "rgba(0,0,0,0)",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "size_list_color": "#ffffff"
+            }
+          },
+          "pr_item_config-1": {
+            "type": "2",
+            "settings": {
+              "heading": "Product desgin 02",
+              "addtocart_color": "#ffffff",
+              "addtocart_color_hover": "#222222",
+              "quickview_color": "#ffffff",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "#ffffff",
+              "wishlist_color_hover": "#222222",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "size_list_color": "#ffffff"
+            }
+          },
+          "2d440fe4-21d6-435e-80f4-4566e558d149": {
+            "type": "3",
+            "settings": {
+              "heading": "Product desgin 03",
+              "addtocart_color": "#ffffff",
+              "addtocart_color_hover": "#222222",
+              "quickview_color": "#ffffff",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "#ffffff",
+              "wishlist_color_hover": "#222222",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "size_list_color": "#ffffff"
+            }
+          },
+          "5ffde619-43c1-4298-a7b5-e084f4ac9a6f": {
+            "type": "4",
+            "settings": {
+              "heading": "Product desgin 04",
+              "addtocart_color": "#ffffff",
+              "addtocart_color_hover": "#222222",
+              "quickview_color": "#ffffff",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "#ffffff",
+              "wishlist_color_hover": "#222222",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "pr_btn_round": 0,
+              "size_list_color": "#ffffff"
+            }
+          },
+          "6aaf3ad4-6cce-439a-8b6e-bbc9ecb76afb": {
+            "type": "5",
+            "settings": {
+              "heading": "Product desgin 05",
+              "addtocart_color": "#ffffff",
+              "addtocart_color_hover": "#222222",
+              "quickview_color": "#ffffff",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "#ffffff",
+              "wishlist_color_hover": "#222222",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "size_list_color": "#ffffff"
+            }
+          },
+          "cfa92121-b4a8-4f0a-839e-71732cb04a38": {
+            "type": "6",
+            "settings": {
+              "heading": "Product desgin 06",
+              "atc_style": "default",
+              "addtocart_color": "#232323",
+              "addtocart_color_hover": "#232323",
+              "quickview_color": "#ffffff",
+              "quickview_color_hover": "#222222",
+              "wishlist_color": "#ffffff",
+              "wishlist_color_hover": "#222222",
+              "wishlist_color_active": "#e81e63",
+              "compare_color": "#ffffff",
+              "compare_color_hover": "#222222",
+              "size_list_color": "#ffffff"
+            }
+          }
+        },
+        "block_order": [
+          "pr_item_config-0",
+          "pr_item_config-1",
+          "2d440fe4-21d6-435e-80f4-4566e558d149",
+          "5ffde619-43c1-4298-a7b5-e084f4ac9a6f",
+          "6aaf3ad4-6cce-439a-8b6e-bbc9ecb76afb",
+          "cfa92121-b4a8-4f0a-839e-71732cb04a38"
+        ],
+        "custom_css": [],
+        "settings": {
+          "txt_tr_pr": "uppercase",
+          "fnt_df_pr": "2",
+          "size_pr": 11.5,
+          "fw_pr": 400,
+          "lh_pr": 0,
+          "ls_pr": 0.3,
+          "size_price_pr": 13.5,
+          "fw_price_pr": 400,
+          "space_img_content": 6,
+          "space_elements": 3,
+          "swatch_color_size": 25,
+          "swatch_color_size_mb": 20,
+          "pr_btn_round": 0,
+          "pr_title_color": "#222222",
+          "pr_title_color_hover": "#000000",
+          "price_color": "#000000",
+          "price_sale_color": "#a98977",
+          "vendors_color": "#878787",
+          "vendors_color_hover": "#56cfe1",
+          "countdown_color": "#ffffff",
+          "countdown_overlay": 0,
+          "pr_bg_overlay": "rgba(0,0,0,0)",
+          "pr_overlay": 0
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "72cea036-6bf1-4046-9513-20b839c8ae88": {
+            "type": "bl_col",
+            "settings": {
+              "col_heading": "MENU PRINCIPAL",
+              "menu": "menu-de-base",
+              "menu_style": "1",
+              "col_dk": "4",
+              "col_tb": "4",
+              "col_mb": "12",
+              "content_align": "t4s-text-md-center",
+              "padding_inner": ",,,50px",
+              "col_heading_mobile": "",
+              "content_align_mb": "t4s-text-center",
+              "padding_inner_mb": ""
+            }
+          },
+          "87955125-dc2b-460e-92dc-0a3f07af210d": {
+            "type": "bl_col",
+            "settings": {
+              "col_heading": "INFORMATIONS",
+              "menu": "footer",
+              "menu_style": "1",
+              "col_dk": "4",
+              "col_tb": "6",
+              "col_mb": "12",
+              "content_align": "t4s-text-md-center",
+              "padding_inner": "",
+              "col_heading_mobile": "",
+              "content_align_mb": "t4s-text-center",
+              "padding_inner_mb": ""
+            }
+          },
+          "6b0fe2f8-45ef-4b96-b062-d592b3c95cf5": {
+            "type": "bl_col",
+            "settings": {
+              "col_heading": "",
+              "menu": "",
+              "menu_style": "1",
+              "col_dk": "4",
+              "col_tb": "6",
+              "col_mb": "12",
+              "content_align": "t4s-text-md-center",
+              "padding_inner": "",
+              "col_heading_mobile": "",
+              "content_align_mb": "t4s-text-center",
+              "padding_inner_mb": ""
+            }
+          },
+          "54019636-9a98-46f9-b595-357298681a7a": {
+            "type": "image",
+            "disabled": true,
+            "settings": {
+              "image_child": "shopify://shop_images/LUXARMONIE_White_92bf4ecc-89ad-4f4a-a39c-ebcd12496d4b.png",
+              "link_img": "",
+              "img_width": 150,
+              "img_width_mb": 150,
+              "mgb": 20,
+              "mgb_mb": 20
+            }
+          },
+          "5e25b21d-c985-4c11-8e0d-5767a3721d3a": {
+            "type": "newsletter",
+            "settings": {
+              "heading": "REJOIGNEZ L'UNIVERS LUXARMONIE",
+              "description": "<p><br/>Soyez informé(e) en avant-première de nos nouvelles collections, inspirations lumineuses et de nos offres exclusives.</p>",
+              "form_width": 0,
+              "form_width_mb": 0,
+              "newl_des": "3",
+              "news_align": "start",
+              "newl_size": "small",
+              "btn_icon": true,
+              "input_cl": "#ffffff",
+              "border_cl": "#ffffff",
+              "btn_cl": "#ffffff",
+              "btn_bg_cl": "#a98977",
+              "btn_hover_cl": "#232323",
+              "btn_hover_bg_cl": "#ffffff",
+              "hidden_mobile": false,
+              "mgb": 20,
+              "mgb_mb": 20
+            }
+          }
+        },
+        "block_order": [
+          "72cea036-6bf1-4046-9513-20b839c8ae88",
+          "87955125-dc2b-460e-92dc-0a3f07af210d",
+          "6b0fe2f8-45ef-4b96-b062-d592b3c95cf5",
+          "54019636-9a98-46f9-b595-357298681a7a",
+          "5e25b21d-c985-4c11-8e0d-5767a3721d3a"
+        ],
+        "custom_css": [
+          ".t4s-footer a,.t4s-footer-menu ul li a {color: var(--link-cl); font-size: var(--text-fs); font-weight: var(--text-fw); letter-spacing: 1.5px;}",
+          ".t4s-col-lg-3 {flex: 0 0 auto; width: 25%; border-left: 1px solid #333333; border-right: 1px solid #333333;}",
+          ".t4s-col-lg-1 {flex: 0 0 auto; width: 2%;}"
+        ],
+        "settings": {
+          "sticky": false,
+          "collapse": false,
+          "border_top": false,
+          "border_pos": "full",
+          "space_h_item": "30",
+          "space_v_item": "30",
+          "space_h_item_mb": "10",
+          "space_v_item_mb": "30",
+          "heading_fontf": "3",
+          "heading_fs": 15,
+          "heading_lh": 22,
+          "heading_fw": 600,
+          "heading_ls": 2,
+          "mgb": 30,
+          "mgb_mb": 20,
+          "use_custom_h4_styling": true,
+          "custom_h4_font_family": "primary",
+          "custom_h4_font_size": 15,
+          "custom_h4_font_weight": "600",
+          "custom_h4_text_transform": "uppercase",
+          "custom_h4_letter_spacing": -0.1,
+          "text_fs": 13,
+          "text_fw": 300,
+          "heading_cl": "#ffffff",
+          "text_cl": "#ffffff",
+          "link_cl": "#ffffff",
+          "link_hover_cl": "#87d468",
+          "border_cl": "#333333",
+          "layout": "t4s-container-wrap",
+          "cl_bg": "#232323",
+          "cl_bg_gradient": "",
+          "mg": "50px,",
+          "pd": "30px,,30px,",
+          "mg_tb": "",
+          "pd_tb": "",
+          "mg_mb": ",,,",
+          "pd_mb": "30px,,10px,"
+        }
+      },
+      "bottom-bar": {
+        "type": "bottom-bar",
+        "blocks": {
+          "bottom-bar-0": {
+            "type": "bl_col",
+            "settings": {
+              "col_heading": "",
+              "menu": "",
+              "col_dk": "12",
+              "col_tb": "12",
+              "col_mb": "12",
+              "content_align": "t4s-text-md-center",
+              "padding_inner": "",
+              "col_heading_mobile": "",
+              "content_align_mb": "t4s-text-center",
+              "padding_inner_mb": ""
+            }
+          },
+          "bottom-bar-1": {
+            "type": "copyR",
+            "settings": {
+              "text": "<font color=\"#fff\">Copyright © 2025 Luxarmonie tous droits réservés</font>",
+              "mgb": 0,
+              "mgb_mb": 10
+            }
+          }
+        },
+        "block_order": [
+          "bottom-bar-0",
+          "bottom-bar-1"
+        ],
+        "settings": {
+          "border_top": true,
+          "border_pos": "full",
+          "space_h_item": "0",
+          "space_v_item": "0",
+          "space_h_item_mb": "0",
+          "space_v_item_mb": "0",
+          "heading_fontf": "inherit",
+          "heading_fs": 16,
+          "heading_lh": 22,
+          "heading_fw": 400,
+          "heading_ls": 1.5,
+          "mgb": 2,
+          "mgb_mb": 20,
+          "text_fs": 13,
+          "text_fw": 300,
+          "heading_cl": "#ffffff",
+          "text_cl": "#ffffff",
+          "link_cl": "#ffffff",
+          "link_hover_cl": "#ffffff",
+          "border_cl": "#333333",
+          "layout": "t4s-container-wrap",
+          "cl_bg": "#232323",
+          "cl_bg_gradient": "",
+          "mg": ",,,",
+          "pd": "15px,0,10px,",
+          "mg_tb": "",
+          "pd_tb": "",
+          "mg_mb": ",,,",
+          "pd_mb": "15px,0,10px,"
+        }
+      },
+      "header-inline": {
+        "type": "header-inline",
+        "blocks": {
+          "base_UxkYaQ": {
+            "type": "base",
+            "settings": {
+              "title": "Nouveautés",
+              "url": "shopify://collections/nouveautes",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "mega_G8yLLM": {
+            "type": "mega",
+            "settings": {
+              "title": "Applique Murale",
+              "url": "shopify://collections/applique-murale",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 16,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_EBR7F6": {
+            "type": "mega",
+            "settings": {
+              "title": "Lampadaire",
+              "url": "shopify://collections/lampadaire",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 15,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_6RwQNA": {
+            "type": "mega",
+            "settings": {
+              "title": "Lampe",
+              "url": "shopify://collections/lampe",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 14,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_GW3yed": {
+            "type": "mega",
+            "settings": {
+              "title": "Lustre",
+              "url": "shopify://collections/lustres",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 13,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_JLU3Aa": {
+            "type": "mega",
+            "settings": {
+              "title": "Suspension luminaire",
+              "url": "shopify://collections/suspension-luminaire",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 12,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_n6bfwJ": {
+            "type": "mega",
+            "settings": {
+              "title": "Plafonnier",
+              "url": "shopify://collections/plafonniers",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 11,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "mega_6tL3Lp": {
+            "type": "mega",
+            "settings": {
+              "title": "Luminaire extérieur",
+              "url": "shopify://collections/luminaire-dexterieur",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 10,
+              "enable_packery": true,
+              "r_s_h_item": "20",
+              "r_s_v_item": "30"
+            }
+          },
+          "base_A7xmBf": {
+            "type": "base",
+            "settings": {
+              "title": "à propos",
+              "url": "https://luxarmonie.com/en/pages/brand",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          }
+        },
+        "block_order": [
+          "base_UxkYaQ",
+          "mega_G8yLLM",
+          "mega_EBR7F6",
+          "mega_6RwQNA",
+          "mega_GW3yed",
+          "mega_JLU3Aa",
+          "mega_n6bfwJ",
+          "mega_6tL3Lp",
+          "base_A7xmBf"
+        ],
+        "custom_css": [
+          ".t4s-navigation {border-left: 0px solid #2d2d2d; border-right: 0px solid #2d2d2d;}"
+        ],
+        "settings": {
+          "layout": "logo_left",
+          "full_header": true,
+          "height": 90,
+          "arrow": false,
+          "align": "center",
+          "hover": "hover_sideup",
+          "enable_active": true,
+          "h_navmb": 60,
+          "bgnav": "#ffffff",
+          "opnav": 0,
+          "clnav": "#333333",
+          "clnav_hover": "#a98977",
+          "h_icon": "kalles",
+          "hover_icon": "2",
+          "show_search": true,
+          "show_acc": true,
+          "show_languages": false,
+          "show_currency": false,
+          "show_wis": false,
+          "cart_des": "1",
+          "bg_hc": "#a98977",
+          "cl_hc": "#ffffff",
+          "sticky_header": true,
+          "scroll_header": true,
+          "bgnavst": "#dddddd",
+          "opnavst": 100,
+          "clnavst": "#333333",
+          "clnavst_hover": "#a98977",
+          "transparent_header": false,
+          "space_transparent_header": false,
+          "bgnavtr": "#000000",
+          "opnavtr": 0,
+          "clnavtr": "#fffdfd",
+          "clnavtr_hover": "#fffdfd",
+          "fm_nav": "1",
+          "fs_nav": 12,
+          "fw_nav": 600,
+          "ls_nav": 0,
+          "use_custom_nav_styling": true,
+          "custom_font_family": "primary",
+          "custom_font_size": 13,
+          "custom_font_weight": "600",
+          "text_transform": "capitalize",
+          "letter_spacing": -0.1
+        }
+      },
+      "toolbar_mobile": {
+        "type": "toolbar_mobile",
+        "blocks": {
+          "f645d57e-568c-46d7-a29e-251711609c67": {
+            "type": "home",
+            "settings": {
+              "title": "Accueil"
+            }
+          },
+          "b6088030-8ec0-4c70-bcd4-bc58e7df768a": {
+            "type": "shop",
+            "settings": {
+              "title": "Produits",
+              "link": ""
+            }
+          },
+          "d1c2e42b-c6c3-4fc1-919f-6ee4374d71f1": {
+            "type": "link",
+            "settings": {
+              "title": "Collections",
+              "image": "shopify://shop_images/Design_sans_titre_59.png",
+              "link": "shopify://collections"
+            }
+          },
+          "3bd7ff9e-1f37-4869-940c-76bbdcfb4ffe": {
+            "type": "nav",
+            "settings": {
+              "title": "Menu"
+            }
+          }
+        },
+        "block_order": [
+          "f645d57e-568c-46d7-a29e-251711609c67",
+          "b6088030-8ec0-4c70-bcd4-bc58e7df768a",
+          "d1c2e42b-c6c3-4fc1-919f-6ee4374d71f1",
+          "3bd7ff9e-1f37-4869-940c-76bbdcfb4ffe"
+        ],
+        "settings": {
+          "enable_toolbar": false,
+          "show_txt": true
+        }
+      },
+      "back_top": {
+        "type": "back_top",
+        "settings": {
+          "enable_backtop": false,
+          "enable_hidden_mobile": false,
+          "backtop_des": "1",
+          "enable_progress_bar": true,
+          "border_cl": "#f5f5f5",
+          "border_cl_active": "#0cb062"
+        }
+      },
+      "btn_config": {
+        "type": "btn_config",
+        "blocks": {
+          "btn_config-0": {
+            "type": "custom1",
+            "settings": {
+              "color_primary": "#a98977",
+              "color_second": "#ffffff",
+              "color_primary_hover": "#000000",
+              "color_second_hover": "#ffffff"
+            }
+          },
+          "btn_config-1": {
+            "type": "custom2",
+            "settings": {
+              "color_primary": "#a98977",
+              "color_second": "#222222",
+              "color_primary_hover": "#f7f7f7",
+              "color_second_hover": "#222222"
+            }
+          }
+        },
+        "block_order": [
+          "btn_config-0",
+          "btn_config-1"
+        ],
+        "settings": {
+          "fnt_fm_button": "--font-family-1",
+          "btn_fw": 600,
+          "btn_bdr": 40,
+          "other_radius": 0,
+          "button_effect": "outline"
+        }
+      },
+      "mega-menu": {
+        "type": "mega-menu",
+        "blocks": {
+          "mega_AagJtw": {
+            "type": "mega",
+            "settings": {
+              "id": 16
+            }
+          },
+          "link_EcMdgm": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-appliquezk",
+              "col": "3"
+            }
+          },
+          "link_tQyPYq": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-applique",
+              "col": "3"
+            }
+          },
+          "link_weGmH7": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "mat-riaux-appliques",
+              "col": "3"
+            }
+          },
+          "banner_JxAfVt": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/S960f50e2fbaf45b8add2dc4293f0f8b9L_2d8d91c6-05c8-4e8d-9ef2-7ba55ba70e0c.webp",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Appliques</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_BBhM7c": {
+            "type": "mega",
+            "settings": {
+              "id": 15
+            }
+          },
+          "link_rTzacb": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-lampadaire",
+              "col": "3"
+            }
+          },
+          "link_3Pdtjx": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-lampadaire",
+              "col": "3"
+            }
+          },
+          "link_LzqCdF": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-mat-riaux-lampadaire",
+              "col": "3"
+            }
+          },
+          "banner_ELRXh6": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/H03bde4132cb44a20b3b5a22cc81c4c60J_253c67ef-8620-4243-80e1-0385c102ca75.webp",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Lampadaires</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_AJyy46": {
+            "type": "mega",
+            "settings": {
+              "id": 14
+            }
+          },
+          "link_Fg6Q8g": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-lampe",
+              "col": "3"
+            }
+          },
+          "link_A7kXRn": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-lampe",
+              "col": "3"
+            }
+          },
+          "link_iqCdQN": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-mat-riaux-lampe",
+              "col": "3"
+            }
+          },
+          "banner_eymJHr": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/S5977a66bb5904e7693be98bc687b8591B_fa663bec-a3ae-4551-85c1-f08eb1de78fa.webp",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Lampes</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_bmfanc": {
+            "type": "mega",
+            "settings": {
+              "id": 13
+            }
+          },
+          "link_k9JTdM": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-lustre",
+              "col": "3"
+            }
+          },
+          "link_ErwYCV": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-lustre",
+              "col": "3"
+            }
+          },
+          "link_dNLL3E": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-mat-riaux-lustre",
+              "col": "3"
+            }
+          },
+          "banner_4HjdTG": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/Lustre_image.jpg",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 24px; line-height: 1.1; margin-bottom: 5px;\">Lustres</div>\n  <div style=\"font-size: 18px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_c3qD7B": {
+            "type": "mega",
+            "settings": {
+              "id": 12
+            }
+          },
+          "link_QiggHm": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-suspension",
+              "col": "3"
+            }
+          },
+          "link_CCiJBG": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-suspension",
+              "col": "3"
+            }
+          },
+          "link_pwfdNg": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-mat-riaux-suspension",
+              "col": "3"
+            }
+          },
+          "banner_giYRxw": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/H28037c3025d14bf485a7ee94978a9c4e0_5a2c1fcd-5def-4906-9aa8-bda552a42c70.webp",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Suspensions</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_RrzGGb": {
+            "type": "mega",
+            "settings": {
+              "id": 11
+            }
+          },
+          "link_HbjYzH": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR PIÈCE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-pi-ce-plafonnier",
+              "col": "3"
+            }
+          },
+          "link_GXgyje": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR STYLE",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-style-plafonnier",
+              "col": "3"
+            }
+          },
+          "link_xedKHp": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "PAR MATÉRIAUX",
+              "url": "",
+              "open_link": "_self",
+              "menu": "par-mat-riaux-plafonnier",
+              "col": "3"
+            }
+          },
+          "banner_RwDq6P": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/S789e143549bd47ea874c048fec3258d0F_e30cd236-7c6a-4936-9dab-3739337b62fb.webp",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Plafonniers</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          },
+          "mega_RRTnbF": {
+            "type": "mega",
+            "settings": {
+              "id": 10
+            }
+          },
+          "link_PQkxN4": {
+            "type": "link",
+            "settings": {
+              "tt_hd": "EXTÉRIEUR",
+              "url": "",
+              "open_link": "_self",
+              "menu": "nos-luminaires-exterieur",
+              "col": "9"
+            }
+          },
+          "banner_p86hCk": {
+            "type": "banner",
+            "settings": {
+              "image_ratio": "ratioadapt",
+              "image_size": "cover",
+              "image_position": "8",
+              "height_dk": 400,
+              "image": "shopify://shop_images/luminaire-exterieur-asiatique-japonais-design-terrasse-mata-lustria.jpg",
+              "img_effect": "none",
+              "b_effect": "none",
+              "b_link": "",
+              "open_link": "_self",
+              "html": "<div style=\"text-align: center; color: white; font-weight: 700;\">\n  <div style=\"font-size: 20px; line-height: 1.1; margin-bottom: 5px;\">Luminaire extérieur</div>\n  <div style=\"font-size: 16px; line-height: 1.1;\">DÉCOUVRIR</div>\n</div>",
+              "content_align": "center",
+              "cv_pos": 50,
+              "ch_pos": 50,
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 5,
+              "col": "3"
+            }
+          }
+        },
+        "block_order": [
+          "mega_AagJtw",
+          "link_EcMdgm",
+          "link_tQyPYq",
+          "link_weGmH7",
+          "banner_JxAfVt",
+          "mega_BBhM7c",
+          "link_rTzacb",
+          "link_3Pdtjx",
+          "link_LzqCdF",
+          "banner_ELRXh6",
+          "mega_AJyy46",
+          "link_Fg6Q8g",
+          "link_A7kXRn",
+          "link_iqCdQN",
+          "banner_eymJHr",
+          "mega_bmfanc",
+          "link_k9JTdM",
+          "link_ErwYCV",
+          "link_dNLL3E",
+          "banner_4HjdTG",
+          "mega_c3qD7B",
+          "link_QiggHm",
+          "link_CCiJBG",
+          "link_pwfdNg",
+          "banner_giYRxw",
+          "mega_RrzGGb",
+          "link_HbjYzH",
+          "link_GXgyje",
+          "link_xedKHp",
+          "banner_RwDq6P",
+          "mega_RRTnbF",
+          "link_PQkxN4",
+          "banner_p86hCk"
+        ],
+        "settings": {}
+      },
+      "mb_nav": {
+        "type": "mb_nav",
+        "blocks": {
+          "f45eadb3-b59e-4fe4-a3fe-795ecc4b5cfa": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Accueil",
+              "url": "",
+              "open_link": "_self",
+              "menu": "",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-home"
+            }
+          },
+          "menu_33ybW6": {
+            "type": "menu",
+            "settings": {
+              "title": "Nouveautés",
+              "url": "shopify://collections/nouveautes",
+              "open_link": "_self",
+              "menu": "",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_DgyABk": {
+            "type": "menu",
+            "settings": {
+              "title": "Applique murale",
+              "url": "shopify://collections/applique-murale",
+              "open_link": "_self",
+              "menu": "mobile-applique",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_rUADq8": {
+            "type": "menu",
+            "settings": {
+              "title": "Lampadaires",
+              "url": "shopify://collections/lampadaire",
+              "open_link": "_self",
+              "menu": "mobile-lampadaire",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_kxihkg": {
+            "type": "menu",
+            "settings": {
+              "title": "Lampe",
+              "url": "shopify://collections/lampe",
+              "open_link": "_self",
+              "menu": "mobile-lampe",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_z8fa4C": {
+            "type": "menu",
+            "settings": {
+              "title": "Lustre",
+              "url": "",
+              "open_link": "_self",
+              "menu": "mobile-lustre",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_436kAj": {
+            "type": "menu",
+            "settings": {
+              "title": "Suspension",
+              "url": "shopify://collections/suspension-luminaire",
+              "open_link": "_self",
+              "menu": "mobile-suspensions",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_mtr3Q3": {
+            "type": "menu",
+            "settings": {
+              "title": "Plafonnier",
+              "url": "shopify://collections/plafonniers",
+              "open_link": "_self",
+              "menu": "mobile-plafonnier",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_g3BBUX": {
+            "type": "menu",
+            "settings": {
+              "title": "Luminaires extérieur",
+              "url": "shopify://collections/applique-murale-exterieure",
+              "open_link": "_self",
+              "menu": "",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "0",
+              "icon": "las la-chair"
+            }
+          },
+          "menu_C7UtAP": {
+            "type": "menu",
+            "settings": {
+              "title": "Aide & contact",
+              "url": "shopify://pages/contact",
+              "open_link": "_self",
+              "menu": "aide-contact",
+              "lb": "",
+              "lb_cl": "",
+              "icons_op": "1",
+              "image": "shopify://shop_images/icons8-headset-48.png",
+              "icon": ""
+            }
+          },
+          "lang_hJd7XJ": {
+            "type": "lang",
+            "settings": {}
+          },
+          "cur_YppV6p": {
+            "type": "cur",
+            "settings": {}
+          }
+        },
+        "block_order": [
+          "f45eadb3-b59e-4fe4-a3fe-795ecc4b5cfa",
+          "menu_33ybW6",
+          "menu_DgyABk",
+          "menu_rUADq8",
+          "menu_kxihkg",
+          "menu_z8fa4C",
+          "menu_436kAj",
+          "menu_mtr3Q3",
+          "menu_g3BBUX",
+          "menu_C7UtAP",
+          "lang_hJd7XJ",
+          "cur_YppV6p"
+        ],
+        "settings": {}
+      },
+      "mb_cat": {
+        "type": "mb_cat",
+        "settings": {}
+      },
+      "mini_cart": {
+        "type": "mini_cart",
+        "blocks": {
+          "dicount_code_n4nfy9": {
+            "type": "dicount_code",
+            "disabled": true,
+            "settings": {
+              "apply_text": "Appliquer"
+            }
+          },
+          "mini_cart-0": {
+            "type": "price",
+            "settings": {}
+          },
+          "02caadbd-3690-4e85-9058-e9e7f27bd17c": {
+            "type": "btnc",
+            "disabled": true,
+            "settings": {
+              "btn_icon": false,
+              "button_style": "outline",
+              "btn_cl": "primary",
+              "button_effect": "default"
+            }
+          },
+          "mini_cart-4": {
+            "type": "btnck",
+            "settings": {
+              "btn_icon": true,
+              "button_style": "default",
+              "btn_cl": "primary",
+              "button_effect": "shutter-out-horizontal",
+              "saved_text": "Vous avez économisé"
+            }
+          },
+          "mini_cart-6": {
+            "type": "btn",
+            "settings": {
+              "title": "Retourner à la boutique",
+              "url": "",
+              "btn_icon": true,
+              "button_style": "default",
+              "btn_cl": "primary",
+              "button_effect": "fade"
+            }
+          },
+          "img_WEQBfx": {
+            "type": "img",
+            "disabled": true,
+            "settings": {
+              "image": "shopify://shop_images/WhatsApp_Image_2024-10-18_at_12.59.59_1.jpg"
+            }
+          }
+        },
+        "block_order": [
+          "dicount_code_n4nfy9",
+          "mini_cart-0",
+          "02caadbd-3690-4e85-9058-e9e7f27bd17c",
+          "mini_cart-4",
+          "mini_cart-6",
+          "img_WEQBfx"
+        ],
+        "custom_css": [
+          ".t4s-btn-base {border-radius: 0px;}"
+        ],
+        "settings": {
+          "style": "1",
+          "pos": "2",
+          "enable_pr": false,
+          "enable_calc_ship": false,
+          "enable_note": false,
+          "enable_rates": false,
+          "enable_discount": false,
+          "enable_gift_wrap": false,
+          "ship_df_country": "France",
+          "discount_announcment": "",
+          "discount_label": "-25% BLACK MONTH",
+          "top_heading": "PANIER",
+          "second_heading": "Vous bénéficiez de la livraison gratuite"
+        }
+      },
+      "slider_config": {
+        "type": "slider_config",
+        "settings": {
+          "btn_vi": "hover",
+          "btn_owl": "default",
+          "btn_shape": "none",
+          "btn_size": "small",
+          "dot_owl": "default",
+          "dots_round": true,
+          "dots_space": 10
+        }
+      },
+      "search-hidden": {
+        "type": "search-hidden",
+        "settings": {}
+      },
+      "login-sidebar": {
+        "type": "login-sidebar",
+        "settings": {
+          "content_align": "start",
+          "btn_width": "full",
+          "button_style": "default",
+          "btns_size": "medium",
+          "btns_cl": "primary",
+          "button_effect": "default"
+        }
+      },
+      "main-qv": {
+        "type": "main-qv",
+        "blocks": {
+          "main-qv-0": {
+            "type": "title",
+            "settings": {
+              "txt_tr_pr": "none",
+              "fnt_df_pr": "1",
+              "size_pr": 16,
+              "fw_pr": 600,
+              "lh_pr": 0,
+              "ls_pr": 0,
+              "pr_title_color": "#222222",
+              "pr_title_color_hover": "#56cfe1"
+            }
+          },
+          "main-qv-1": {
+            "type": "price_review",
+            "settings": {
+              "price": "0",
+              "type_sale": "0",
+              "tax_ship": true,
+              "rating": true,
+              "review_liquid": "",
+              "size_price_pr": 22,
+              "fw_price_pr": 400,
+              "price_color": "#696969",
+              "price_sale_color": "#ec0101"
+            }
+          },
+          "main-qv-2": {
+            "type": "description",
+            "settings": {
+              "des": "2",
+              "text": "",
+              "length": 31
+            }
+          },
+          "main-qv-3": {
+            "type": "form",
+            "settings": {
+              "selector_mode": "block",
+              "color_mode": "color",
+              "enable_fit_ratio_img": false,
+              "color_size": "medium",
+              "show_qty": true,
+              "enable_wishlist": true,
+              "enable_compare": true,
+              "btn_atc_full": false,
+              "pr_btn_round": 40,
+              "ani": "none",
+              "time": 6,
+              "btn_txt": "3",
+              "btn_icon": false,
+              "button_style": "default",
+              "button_color": "dark",
+              "button_effect": "fade",
+              "wishlist_color": "#222222",
+              "wishlist_color_hover": "#56cfe1",
+              "wishlist_color_active": "#e81e1e",
+              "compare_color": "#222222",
+              "compare_color_hover": "#56cfe1",
+              "show_dynamic_checkout": false,
+              "btn_txt2": "3",
+              "button_color_payment": "dark",
+              "product_list": [],
+              "show_product_current": true,
+              "qty_val": "0",
+              "advance_label": "Choose style",
+              "advance_pr_list": []
+            }
+          },
+          "main-qv-4": {
+            "type": "size_delivery_ask",
+            "settings": {
+              "size_chart": "3",
+              "pos_sizeg": "1",
+              "sc_type": "1",
+              "page": "",
+              "size_ck": "",
+              "delivery": false,
+              "page_dr": "",
+              "ask": false,
+              "phone": true
+            }
+          },
+          "main-qv-5": {
+            "type": "meta",
+            "settings": {
+              "show_options": true,
+              "show_vendor": false,
+              "show_type": false,
+              "show_sku": true,
+              "show_barcode": false,
+              "show_available": true,
+              "show_category": true,
+              "show_tags": true
+            }
+          },
+          "main-qv-6": {
+            "type": "social",
+            "settings": {
+              "socials_align": "start",
+              "social_mode": "2",
+              "social_style": "3",
+              "social_size": "medium",
+              "bd_radius": 0,
+              "use_color_set": false,
+              "icon_cl": "#878787",
+              "bg_cl": "#222222",
+              "space_h_item": "5",
+              "space_v_item": "5",
+              "space_h_item_mb": "2",
+              "space_v_item_mb": "2"
+            }
+          }
+        },
+        "block_order": [
+          "main-qv-0",
+          "main-qv-1",
+          "main-qv-2",
+          "main-qv-3",
+          "main-qv-4",
+          "main-qv-5",
+          "main-qv-6"
+        ],
+        "settings": {
+          "demo_pr": "",
+          "image_ratio": "ratioadapt",
+          "image_size": "cover",
+          "image_position": "8",
+          "enable_video_looping": false,
+          "enable_video_muting": true,
+          "enable_video_autoplaying": true,
+          "eff": "fade",
+          "nav_btn": true,
+          "btn_vi": "always",
+          "btn_owl": "outline",
+          "btn_shape": "round",
+          "btn_cl": "dark",
+          "btn_size": "small",
+          "btn_hidden_mobile": false,
+          "nav_dot": false,
+          "dot_owl": "default",
+          "dots_cl": "dark",
+          "dots_round": true,
+          "dots_space": 10,
+          "dots_hidden_mobile": false
+        }
+      },
+      "facets": {
+        "type": "facets",
+        "settings": {
+          "style_color_filter": "Color, color, Colour , colour",
+          "style_tag_filter": "Test,"
+        }
+      },
+      "t4s_custom_color": {
+        "type": "t4s_custom_color",
+        "blocks": {
+          "eaecac05-395d-4e35-8ca8-97957a868f8c": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Doré",
+              "color": "#939393",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "fbf075cc-9fd9-4f4c-b63f-6f1847a3dfbf": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Transparent",
+              "color": "#e6e6e6",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "f1d26f68-ae0f-44cb-aa5a-ccc53418f730": {
+            "type": "lb_menu",
+            "disabled": true,
+            "settings": {
+              "title": "",
+              "color": "",
+              "cl_gradient": "",
+              "color_txt": "#ffffff"
+            }
+          },
+          "e8ac9eae-8774-43bf-ac94-a0e8059015f7": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Gris",
+              "color": "#939393",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bf697d16-1399-4a80-aba7-2628401f57b4": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir, 3W Noir, 6W Noir, 18W Noir, 24W  Noir",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "d44e837b-aaba-4e5d-8c12-02c459a10eab": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc 5W, 3W Blanc, 6W Blanc, 18W Café, 24W Blanc",
+              "color": "#fdfdfd",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "73ed8cb5-2767-4cc0-9063-d7820323ca6e": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir 5W",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "d8a2acd0-3c31-4576-b288-047ed3b41f30": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Marron 5W",
+              "color": "#582900",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "e63aa39f-9fe0-46c7-8ad4-8ebc4d925e64": {
+            "type": "bg_color",
+            "settings": {
+              "title": "OR 5W",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "92ae0653-dc8f-4897-b9af-f79e62e7e480": {
+            "type": "bg_color",
+            "settings": {
+              "title": "OR 7W",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "ba7686e4-459e-4855-b744-6538828ada89": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Or",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "85116897-c1e7-41a4-8107-be3feca05a82": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc 7W",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bg_color_LKenhW": {
+            "type": "bg_color",
+            "settings": {
+              "title": "LAMPE À SUSPENSION BLANCHE",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "32ed63b8-0161-4d0e-856f-7924c29387b2": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir 7W",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "c0ec8fc1-7a4e-42f6-bc47-511bec90eef9": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Marron 7w",
+              "color": "#582900",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "0d1b5981-3dc8-4a0d-bf7f-3aff1b4d6f85": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc, blanc chaud",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "53a9ac27-0f4f-4c53-aeee-bada4b14bc17": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Café, 6W CAFÉ,",
+              "color": "#462e01",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "ed978cd4-45be-4d4d-b57d-bddef8a25903": {
+            "type": "bg_color",
+            "settings": {
+              "title": "BLANC JAUNÂTRE",
+              "color": "#fff9e0",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "d0d5d7e3-25b1-4ab3-a1d6-9635c351ffb3": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Vert",
+              "color": "#00b900",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "cfd6f047-9245-417f-922f-a0a962e91780": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Gris clair, TYPE A - GRIS, TYPE B - GRIS",
+              "color": "#d3d3d3",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "9b51e2d7-9f83-41e3-a271-16ddf42697bc": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Bleu",
+              "color": "#71a5fa",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "aa8029a4-323d-42eb-8fbc-6e885d85909e": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Ambre",
+              "color": "#f0c300",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "2e4efe6f-da97-4b56-ab75-5fddd6550a59": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rouge",
+              "color": "#ab0202",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "4b58525b-4eb1-42da-82d2-5f051a744f8b": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Cognac",
+              "color": "#bb6144",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "86d35af0-5715-446d-9961-2703bf4b47ba": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rose",
+              "color": "#ffacdd",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "fb9f42e9-6956-40f4-982f-1922535257d3": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Jaune",
+              "color": "#f5dc67",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "11ec8967-6d57-473d-b462-a070b32a0ecf": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Vert foncé",
+              "color": "#1d6100",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "dbeb9e0b-0a01-483a-8a56-91a46d58c95c": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rouge foncé",
+              "color": "#640101",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "825e0630-6919-4b4d-89e0-6cd8bff0a0c7": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir mat",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "4872c8d4-8199-4494-b53c-5151b52c80e1": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Cuivre rouge",
+              "color": "rgba(0,0,0,0)",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "b983a81f-2962-4f05-b365-c6e2d4951ec0": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Chrome",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "d075c7fe-a7bc-4d4b-a5ae-3a842261c5ee": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir brillant",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "aac95fa5-aed3-4eff-b6d4-7b240800e0d6": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Bleu paon",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "5193e345-f288-49f3-bfc1-1244b0372e96": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Khaki, kaki",
+              "color": "#94812b",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "5e5ba142-0774-4eb4-a592-efc68efc29e2": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Bois nordique",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "7bbaab04-342b-491b-bed2-86351080f21c": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Gris brossé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "8fa7a0ef-2f67-4343-bd48-eb0a2a294000": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir brossé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "4463afe9-d9d8-4d4e-8f35-6b4ff5e78062": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "00f2e0b1-d62c-4bec-9c13-fefccc678315": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "c47a9852-6e17-4bd7-8600-d443c51ba357": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Type A - Blanc",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "9cdfcc97-556e-4f3e-bafc-d14a74894b2f": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Type B - Blanc",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "77f8bf74-8333-40f6-b26c-517ed86e2508": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Type A - Gris",
+              "color": "#cecece",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "6de525d9-62fe-46d1-b8b9-d9c91f3c8f74": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Type B - Gris",
+              "color": "#cecece",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "8a937801-5bc6-4e8c-9068-e290bcd54436": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc | 15cm;Blanc | 20cm",
+              "color": "#ffffff",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "82217cba-372c-40a0-ab2a-005724f3ba80": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Argent",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "706f18c2-1c07-4d18-b246-8b41eb97a60b": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Or rose",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "663777c0-4860-46cd-b163-46e905aa5355": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Gris fumé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "a9dd6d65-3636-4026-a8e6-02276a30bf24": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Argenté",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "36a58b4c-26ec-4853-8f81-0942f0bd43ee": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Multicolore",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "411bf683-3489-44cc-a768-98fe460f23c9": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Cognac",
+              "color": "#c69f7f",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "031ccc5b-48dc-4fd4-aff0-7c88d4fda225": {
+            "type": "bg_color",
+            "settings": {
+              "title": "ÉTOILE D'OR",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "49422feb-4eef-4448-bfef-d4e61ee2800e": {
+            "type": "bg_color",
+            "settings": {
+              "title": "ÉTOILE NOIR",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_LCd3Vg": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Laiton",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_yNyJDW": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc / Laiton",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_aVjqHq": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc / Cuivre",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_dzPNif": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir / Laiton",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_c7zxgT": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir / Laito",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_whHVJc": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir / Cuivre",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_nV69AJ": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Gris fumée",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_zT8nPV": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Café",
+              "color": "#785e2f",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bg_color_UtPBY6": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noyer",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_4CRyxH": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Bois",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_Wj38EQ": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rouge-Rose",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_mTpC3N": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Vert-Beige",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_7NAyCP": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Vert-Rose",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_nn64aU": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Beige-Rose",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_F7Cknm": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Beige-Beige",
+              "color": "#e6dac6",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bg_color_xQyBKi": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir-Noir",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bg_color_f7izKg": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rose-Beige",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_AFcbtT": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Beige-Rouge",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_GqWW69": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Beige-Vert",
+              "color": "#000000",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_FmKYGy": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Or Noir",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_NQLEwY": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Or Blanc",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_aGB67T": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Lin",
+              "color": "#e4dfd7",
+              "cl_gradient": "",
+              "color_img": false
+            }
+          },
+          "bg_color_ibKBRg": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Blanc Chromé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_U7mMmr": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Noir Chromé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_w9KYrh": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Lin Chromé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_KjWkag": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Café Chromé",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_Ja3ren": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Rose-Or",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_GeMP8z": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Fumée",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_er9PEN": {
+            "type": "bg_color",
+            "settings": {
+              "title": "LAMPE À SUSPENSION FUMÉE",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_FNpyN9": {
+            "type": "bg_color",
+            "settings": {
+              "title": "1 TÊTE",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_LjywLR": {
+            "type": "bg_color",
+            "settings": {
+              "title": "3 TÊTES",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_cKy4nx": {
+            "type": "bg_color",
+            "settings": {
+              "title": "3 TÊTES V2",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          },
+          "bg_color_3EAaEf": {
+            "type": "bg_color",
+            "settings": {
+              "title": "Brun",
+              "color": "",
+              "cl_gradient": "",
+              "color_img": true
+            }
+          }
+        },
+        "block_order": [
+          "eaecac05-395d-4e35-8ca8-97957a868f8c",
+          "fbf075cc-9fd9-4f4c-b63f-6f1847a3dfbf",
+          "f1d26f68-ae0f-44cb-aa5a-ccc53418f730",
+          "e8ac9eae-8774-43bf-ac94-a0e8059015f7",
+          "bf697d16-1399-4a80-aba7-2628401f57b4",
+          "d44e837b-aaba-4e5d-8c12-02c459a10eab",
+          "73ed8cb5-2767-4cc0-9063-d7820323ca6e",
+          "d8a2acd0-3c31-4576-b288-047ed3b41f30",
+          "e63aa39f-9fe0-46c7-8ad4-8ebc4d925e64",
+          "92ae0653-dc8f-4897-b9af-f79e62e7e480",
+          "ba7686e4-459e-4855-b744-6538828ada89",
+          "85116897-c1e7-41a4-8107-be3feca05a82",
+          "bg_color_LKenhW",
+          "32ed63b8-0161-4d0e-856f-7924c29387b2",
+          "c0ec8fc1-7a4e-42f6-bc47-511bec90eef9",
+          "0d1b5981-3dc8-4a0d-bf7f-3aff1b4d6f85",
+          "53a9ac27-0f4f-4c53-aeee-bada4b14bc17",
+          "ed978cd4-45be-4d4d-b57d-bddef8a25903",
+          "d0d5d7e3-25b1-4ab3-a1d6-9635c351ffb3",
+          "cfd6f047-9245-417f-922f-a0a962e91780",
+          "9b51e2d7-9f83-41e3-a271-16ddf42697bc",
+          "aa8029a4-323d-42eb-8fbc-6e885d85909e",
+          "2e4efe6f-da97-4b56-ab75-5fddd6550a59",
+          "4b58525b-4eb1-42da-82d2-5f051a744f8b",
+          "86d35af0-5715-446d-9961-2703bf4b47ba",
+          "fb9f42e9-6956-40f4-982f-1922535257d3",
+          "11ec8967-6d57-473d-b462-a070b32a0ecf",
+          "dbeb9e0b-0a01-483a-8a56-91a46d58c95c",
+          "825e0630-6919-4b4d-89e0-6cd8bff0a0c7",
+          "4872c8d4-8199-4494-b53c-5151b52c80e1",
+          "b983a81f-2962-4f05-b365-c6e2d4951ec0",
+          "d075c7fe-a7bc-4d4b-a5ae-3a842261c5ee",
+          "aac95fa5-aed3-4eff-b6d4-7b240800e0d6",
+          "5193e345-f288-49f3-bfc1-1244b0372e96",
+          "5e5ba142-0774-4eb4-a592-efc68efc29e2",
+          "7bbaab04-342b-491b-bed2-86351080f21c",
+          "8fa7a0ef-2f67-4343-bd48-eb0a2a294000",
+          "4463afe9-d9d8-4d4e-8f35-6b4ff5e78062",
+          "00f2e0b1-d62c-4bec-9c13-fefccc678315",
+          "c47a9852-6e17-4bd7-8600-d443c51ba357",
+          "9cdfcc97-556e-4f3e-bafc-d14a74894b2f",
+          "77f8bf74-8333-40f6-b26c-517ed86e2508",
+          "6de525d9-62fe-46d1-b8b9-d9c91f3c8f74",
+          "8a937801-5bc6-4e8c-9068-e290bcd54436",
+          "82217cba-372c-40a0-ab2a-005724f3ba80",
+          "706f18c2-1c07-4d18-b246-8b41eb97a60b",
+          "663777c0-4860-46cd-b163-46e905aa5355",
+          "a9dd6d65-3636-4026-a8e6-02276a30bf24",
+          "36a58b4c-26ec-4853-8f81-0942f0bd43ee",
+          "411bf683-3489-44cc-a768-98fe460f23c9",
+          "031ccc5b-48dc-4fd4-aff0-7c88d4fda225",
+          "49422feb-4eef-4448-bfef-d4e61ee2800e",
+          "bg_color_LCd3Vg",
+          "bg_color_yNyJDW",
+          "bg_color_aVjqHq",
+          "bg_color_dzPNif",
+          "bg_color_c7zxgT",
+          "bg_color_whHVJc",
+          "bg_color_nV69AJ",
+          "bg_color_zT8nPV",
+          "bg_color_UtPBY6",
+          "bg_color_4CRyxH",
+          "bg_color_Wj38EQ",
+          "bg_color_mTpC3N",
+          "bg_color_7NAyCP",
+          "bg_color_nn64aU",
+          "bg_color_F7Cknm",
+          "bg_color_xQyBKi",
+          "bg_color_f7izKg",
+          "bg_color_AFcbtT",
+          "bg_color_GqWW69",
+          "bg_color_FmKYGy",
+          "bg_color_NQLEwY",
+          "bg_color_aGB67T",
+          "bg_color_ibKBRg",
+          "bg_color_U7mMmr",
+          "bg_color_w9KYrh",
+          "bg_color_KjWkag",
+          "bg_color_Ja3ren",
+          "bg_color_GeMP8z",
+          "bg_color_er9PEN",
+          "bg_color_FNpyN9",
+          "bg_color_LjywLR",
+          "bg_color_cKy4nx",
+          "bg_color_3EAaEf"
+        ],
+        "settings": {}
+      },
+      "popups": {
+        "type": "popups",
+        "blocks": {
+          "a90def8c-9a96-4814-8894-4468f230c2ee": {
+            "type": "cookie",
+            "settings": {
+              "show": "2",
+              "text": "🍪 Nous utilisons des cookies pour améliorer votre expérience sur notre site web. En naviguant sur ce site, vous acceptez que nous utilisions des cookies.",
+              "accept": "Accepter",
+              "decline": "",
+              "more": "Voir plus",
+              "links": "shopify://pages/politique-de-confidentialite",
+              "cl_btn": "#a98977",
+              "cl_btn_hover": "#a98977"
+            }
+          }
+        },
+        "block_order": [
+          "a90def8c-9a96-4814-8894-4468f230c2ee"
+        ],
+        "settings": {}
+      },
+      "main-qs": {
+        "type": "main-qs",
+        "blocks": {
+          "main-qs-0": {
+            "type": "title",
+            "settings": {
+              "txt_tr_pr": "none",
+              "fnt_df_pr": "1",
+              "size_pr": 16,
+              "fw_pr": 600,
+              "lh_pr": 0,
+              "ls_pr": 0,
+              "pr_title_color": "#222222",
+              "pr_title_color_hover": "#56cfe1"
+            }
+          },
+          "main-qs-1": {
+            "type": "price",
+            "settings": {
+              "price": "0",
+              "type_sale": "0",
+              "size_price_pr": 22,
+              "fw_price_pr": 400,
+              "price_color": "#696969",
+              "price_sale_color": "#ec0101"
+            }
+          },
+          "main-qs-2": {
+            "type": "form",
+            "settings": {
+              "selector_mode": "block",
+              "color_mode": "color",
+              "enable_fit_ratio_img": false,
+              "color_size": "medium",
+              "show_qty": true,
+              "enable_wishlist": true,
+              "enable_compare": true,
+              "pr_btn_round": 40,
+              "ani": "none",
+              "time": 6,
+              "btn_txt": "3",
+              "btn_icon": false,
+              "button_style": "default",
+              "button_color": "dark",
+              "button_effect": "fade",
+              "wishlist_color": "#222222",
+              "wishlist_color_hover": "#56cfe1",
+              "wishlist_color_active": "#e81e1e",
+              "compare_color": "#222222",
+              "compare_color_hover": "#56cfe1",
+              "show_dynamic_checkout": false,
+              "btn_txt2": "3",
+              "button_color_payment": "dark"
+            }
+          }
+        },
+        "block_order": [
+          "main-qs-0",
+          "main-qs-1",
+          "main-qs-2"
+        ],
+        "settings": {
+          "demo_pr": ""
+        }
+      },
+      "extras": {
+        "type": "extras",
+        "blocks": {
+          "d2a122c6-621c-459b-903c-1c030d08263f": {
+            "type": "snow_efff",
+            "disabled": true,
+            "settings": {
+              "speed": 10,
+              "opacity": 1
+            }
+          },
+          "3b8bd622-d248-4f29-ad89-767cb95ccfd9": {
+            "type": "favicon_count",
+            "disabled": true,
+            "settings": {
+              "bgColor": "#34c134",
+              "textColor": "#ffffff",
+              "type": "circle",
+              "position": "down",
+              "animation": "slide"
+            }
+          }
+        },
+        "block_order": [
+          "d2a122c6-621c-459b-903c-1c030d08263f",
+          "3b8bd622-d248-4f29-ad89-767cb95ccfd9"
+        ],
+        "settings": {}
+      },
+      "header-sidebar": {
+        "type": "header-sidebar",
+        "settings": {
+          "layout": "menu_left",
+          "full_header": true,
+          "height": 62,
+          "frm_sea_mw": 600,
+          "bgnav": "#222222",
+          "opnav": 100,
+          "clnav": "#ffffff",
+          "clnav_hover": "#56cfe1",
+          "clsea": "#56cfe1",
+          "h_icon": "line",
+          "hover_icon": "2",
+          "show_search": false,
+          "show_acc": true,
+          "show_wis": false,
+          "cart_des": "1",
+          "bg_hc": "#1a674f",
+          "cl_hc": "#ffffff",
+          "sticky_header": false,
+          "scroll_header": false,
+          "bgnavst": "#222222",
+          "opnavst": 100,
+          "clnavst": "#ffffff",
+          "clnavst_hover": "#56cfe1",
+          "clseast": "#56cfe1",
+          "transparent_header": false,
+          "space_transparent_header": false,
+          "bgnavtr": "#000000",
+          "opnavtr": 0,
+          "clnavtr": "#000000",
+          "clnavtr_hover": "#ffffff",
+          "clseatr": "#56cfe1",
+          "source": "1",
+          "txt": "<p>Welcome to our store!</p>"
+        }
+      },
+      "main-password-header": {
+        "type": "main-password-header",
+        "settings": {
+          "logo_max_width": 160
+        }
+      },
+      "main-password": {
+        "type": "main-password",
+        "settings": {
+          "heading": "Bientôt disponible !",
+          "content": "Nous sommes sur le point d'ouvrir, alors n'hésitez pas à nous suivre pour être averti et profiter d'une offre exceptionnelle le jour du lancement !",
+          "newsletter_placeholder": "Votre adresse e-mail",
+          "newsletter_button_text": "Me prévenir",
+          "signup_form_success": "Nous vous enverrons un e-mail juste avant l'ouverture !",
+          "social": "2"
+        }
+      },
+      "facets_tags": {
+        "type": "facets_tags",
+        "blocks": {
+          "9c731a87-e44e-416b-8872-08155137a1bf": {
+            "type": "color",
+            "settings": {
+              "hidden_block": true,
+              "title": "By Color",
+              "arra_enter": "Red,White,Brown,Blue, Black, Green, Grey, Sliver,Pink",
+              "use_auto_filter_tag": false,
+              "key": "Color"
+            }
+          },
+          "f4c2a689-c64f-45ae-9b64-a8d702abb474": {
+            "type": "other",
+            "settings": {
+              "hidden_block": false,
+              "title": "By Other",
+              "arra_enter": "",
+              "use_auto_filter_tag": false,
+              "key": "Other",
+              "style": "checkbox"
+            }
+          }
+        },
+        "block_order": [
+          "9c731a87-e44e-416b-8872-08155137a1bf",
+          "f4c2a689-c64f-45ae-9b64-a8d702abb474"
+        ],
+        "settings": {}
+      },
+      "header-categories-menu": {
+        "type": "header-categories-menu",
+        "blocks": {
+          "header-categories-menu-0": {
+            "type": "mega",
+            "settings": {
+              "title": "mega",
+              "url": "",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 1,
+              "r_s_h_item": "30",
+              "r_s_v_item": "30"
+            }
+          },
+          "header-categories-menu-1": {
+            "type": "mega",
+            "settings": {
+              "title": "mega",
+              "url": "",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "bottom",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 1,
+              "r_s_h_item": "30",
+              "r_s_v_item": "30"
+            }
+          },
+          "header-categories-menu-2": {
+            "type": "base",
+            "settings": {
+              "title": "base",
+              "url": "/",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          }
+        },
+        "block_order": [
+          "header-categories-menu-0",
+          "header-categories-menu-1",
+          "header-categories-menu-2"
+        ],
+        "settings": {
+          "full_header": false,
+          "height": 100,
+          "frm_sea_mw": 500,
+          "height2": 50,
+          "arrow": true,
+          "border": false,
+          "border_cate": false,
+          "header_design": "2",
+          "align": "start",
+          "hover": "hover_fadein",
+          "enable_active": false,
+          "h_navmb": 62,
+          "bgnav": "#ffffff",
+          "opnav": 100,
+          "clnav": "#222222",
+          "clnav_hover": "#56cfe1",
+          "bgsea": "#fafafa",
+          "clsea": "#56cfe1",
+          "bgnav2": "#56cfe1",
+          "clnav2": "#ffffff",
+          "bgcategory": "#007e91",
+          "h_icon": "line",
+          "hover_icon": "3",
+          "show_search": true,
+          "show_acc": true,
+          "show_wis": true,
+          "cart_des": "2",
+          "bg_hc": "#000000",
+          "cl_hc": "#ffffff",
+          "sticky_header": false,
+          "scroll_header": false,
+          "bgnavst": "#ffffff",
+          "opnavst": 100,
+          "clnavst": "#222222",
+          "clnavst_hover": "#56cfe1",
+          "bgseavst": "#fafafa",
+          "clseast": "#56cfe1",
+          "transparent_header": true,
+          "space_transparent_header": false,
+          "bgnavtr": "#000000",
+          "opnavtr": 40,
+          "clnavtr": "#ffffff",
+          "clnavtr_hover": "#ffffff",
+          "bgseatr": "#fafafa",
+          "clseatr": "#56cfe1",
+          "fm_nav": "1",
+          "fs_nav": 14,
+          "fw_nav": 400,
+          "ls_nav": 0,
+          "txt_cat": "SHOP BY CATEGORY",
+          "text": "<i class=\"las la-phone fs__14\"></i> +01 23456789 <i class=\"las la-envelope fs__14 ml__15\"></i> <a class=\"cg\" href=\"mailto:kalles@domain.com\">kalles@domain.com</a>",
+          "shop_cat": false
+        }
+      },
+      "header-categories": {
+        "type": "header-categories",
+        "settings": {
+          "arrow": true
+        }
+      },
+      "header-bottom": {
+        "type": "header-bottom",
+        "blocks": {
+          "a6094d70-29c6-40c3-9481-84b859b51ea3": {
+            "type": "base",
+            "settings": {
+              "title": "ACCUEIL",
+              "url": "/",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#000000",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "4f0c9063-9bea-4c67-9d3e-29c95d41c652": {
+            "type": "base",
+            "settings": {
+              "title": "MENU1",
+              "url": "#",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "8b7bf3e3-5b60-4180-8516-180af9373541": {
+            "type": "base",
+            "settings": {
+              "title": "MENU2",
+              "url": "#",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "63d18295-9532-49fa-a93a-88cb3587f09c": {
+            "type": "base",
+            "settings": {
+              "title": "MENU3",
+              "url": "#",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "28c92d46-f49c-4e28-977d-3095c0f2a1a5": {
+            "type": "base",
+            "settings": {
+              "title": "E-CARTES CADEAUX",
+              "url": "#",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "f71c7b1e-f1ac-4928-935a-6f17aa557103": {
+            "type": "base",
+            "settings": {
+              "title": "À PROPOS",
+              "url": "shopify://pages/a-propos-1",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "6ef843d0-bcc9-49f9-8da9-de9d9dc3a808": {
+            "type": "base",
+            "settings": {
+              "title": "BLOG",
+              "url": "shopify://blogs/vos-questions",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "8946d679-07cc-42b1-8be6-d18734d8e986": {
+            "type": "drop",
+            "settings": {
+              "title": "SUPPORT",
+              "url": "#",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#000000",
+              "lb": "",
+              "lb_cl": "",
+              "lazy_mn": true,
+              "pos_sub": "bottom-start",
+              "pos": "left"
+            }
+          }
+        },
+        "block_order": [
+          "a6094d70-29c6-40c3-9481-84b859b51ea3",
+          "4f0c9063-9bea-4c67-9d3e-29c95d41c652",
+          "8b7bf3e3-5b60-4180-8516-180af9373541",
+          "63d18295-9532-49fa-a93a-88cb3587f09c",
+          "28c92d46-f49c-4e28-977d-3095c0f2a1a5",
+          "f71c7b1e-f1ac-4928-935a-6f17aa557103",
+          "6ef843d0-bcc9-49f9-8da9-de9d9dc3a808",
+          "8946d679-07cc-42b1-8be6-d18734d8e986"
+        ],
+        "custom_css": [
+          ".t4s-col-lg-3 {flex: 0 0 auto; width: 25%; border-left: 0px solid #2d2d2d; border-right: 0px solid #2d2d2d;}"
+        ],
+        "settings": {
+          "full_header": true,
+          "height": 105,
+          "height2": 50,
+          "arrow": true,
+          "border": true,
+          "align": "center",
+          "hover": "hover_sideup",
+          "enable_active": true,
+          "h_navmb": 62,
+          "bgnav": "#232323",
+          "opnav": 100,
+          "clnav": "#ffffff",
+          "clnav_hover": "#a1decd",
+          "h_icon": "line",
+          "hover_icon": "3",
+          "show_search": true,
+          "show_acc": true,
+          "show_wis": true,
+          "cart_des": "1",
+          "bg_hc": "#d6a97f",
+          "cl_hc": "#ffffff",
+          "sticky_header": false,
+          "scroll_header": false,
+          "bgnavst": "#ffffff",
+          "opnavst": 100,
+          "clnavst": "#222222",
+          "clnavst_hover": "#56cfe1",
+          "transparent_header": false,
+          "space_transparent_header": false,
+          "bgnavtr": "#000000",
+          "opnavtr": 0,
+          "clnavtr": "#ffffff",
+          "clnavtr_hover": "#ffffff",
+          "source": "4",
+          "txt": "",
+          "fm_nav": "3",
+          "fs_nav": 13,
+          "fw_nav": 500,
+          "ls_nav": 1.3
+        }
+      },
+      "heading-template": {
+        "type": "heading-template",
+        "blocks": {
+          "heading-template-0": {
+            "type": "1",
+            "settings": {
+              "heading": "",
+              "fontf": "inherit",
+              "text_cl": "#ffffff",
+              "text_fs": 20,
+              "text_lh": 0,
+              "text_fw": 400,
+              "text_ls": 0,
+              "font_italic": false,
+              "font_uppercase": false,
+              "text_shadow": false,
+              "text_mgb": 0,
+              "hidden_mobile": false,
+              "text_fs_mb": 20,
+              "text_lh_mb": 0,
+              "text_ls_mb": 0,
+              "text_mgb_mobile": 0
+            }
+          }
+        },
+        "block_order": [
+          "heading-template-0"
+        ],
+        "settings": {
+          "use_specify_image": false,
+          "parallax": false,
+          "color": "#232323",
+          "overlay": 100,
+          "padding": 50,
+          "paddingmb": 50,
+          "mg_b": 50,
+          "mg_bmb": 50,
+          "favourites_page": true,
+          "content_align": "t4s-text-center",
+          "bg_pos": "center center",
+          "bg_repeat": "no-repeat",
+          "bg_size": "cover",
+          "use_cus_css": false,
+          "code_cus_css": ""
+        }
+      },
+      "main-wishlist": {
+        "type": "main-wishlist",
+        "blocks": {
+          "main-wishlist-0": {
+            "type": "layout",
+            "disabled": true,
+            "settings": {}
+          }
+        },
+        "block_order": [
+          "main-wishlist-0"
+        ],
+        "settings": {
+          "product_list": [],
+          "product_des": "1",
+          "show_vendor": false,
+          "use_cdt": false,
+          "image_ratio": "rationt",
+          "image_size": "cover",
+          "image_position": "8",
+          "content_align": "default",
+          "limit": 12,
+          "enable_listing": true,
+          "enable_listing_default": false,
+          "col_dk": "4",
+          "col_tb": "2",
+          "col_mb": "2",
+          "space_h_item": "30",
+          "space_v_item": "30",
+          "space_h_item_mb": "10",
+          "space_v_item_mb": "10",
+          "layout_des": "1",
+          "use_pagination": "default",
+          "enable_bar_lm": true,
+          "btn_icon": false,
+          "button_style": "default",
+          "btns_size": "large",
+          "btns_cl": "dark",
+          "button_effect": "default",
+          "btn_pos": "t4s-text-center",
+          "layout": "t4s-container-wrap",
+          "cl_bg": "",
+          "cl_bg_gradient": "",
+          "mg": ",,50px,",
+          "pd": "",
+          "mg_mb": ",,30px,",
+          "pd_mb": ""
+        }
+      },
+      "header-vertical": {
+        "type": "header-vertical",
+        "blocks": {
+          "header-vertical-0": {
+            "type": "mega",
+            "settings": {
+              "title": "mega",
+              "url": "",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "right-start",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 1,
+              "r_s_h_item": "30",
+              "r_s_v_item": "30"
+            }
+          },
+          "header-vertical-1": {
+            "type": "mega",
+            "settings": {
+              "title": "mega",
+              "url": "",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "#00badb",
+              "pos_sub": "right-start",
+              "wid": "cus",
+              "cus_wid": 1200,
+              "id": 1,
+              "r_s_h_item": "30",
+              "r_s_v_item": "30"
+            }
+          },
+          "header-vertical-2": {
+            "type": "base",
+            "settings": {
+              "title": "base",
+              "url": "/",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          }
+        },
+        "block_order": [
+          "header-vertical-0",
+          "header-vertical-1",
+          "header-vertical-2"
+        ],
+        "settings": {
+          "show_language": true,
+          "show_currency": true,
+          "arrow": true,
+          "bgnav": "#ffffff",
+          "opnav": 100,
+          "clnav": "#222222",
+          "clnav_hover": "#56cfe1",
+          "h_icon": "kalles",
+          "hover_icon": "2",
+          "show_search": true,
+          "show_acc": true,
+          "show_wis": true,
+          "cart_des": "1",
+          "bg_hc": "#000000",
+          "cl_hc": "#ffffff",
+          "source": "2",
+          "txt": "<p>Welcome to our store!</p>",
+          "enable_active": false,
+          "h_navmb": 62,
+          "fm_nav": "1",
+          "fs_nav": 14,
+          "fw_nav": 500,
+          "ls_nav": 0.2
+        }
+      },
+      "Custom-Announcment": {
+        "type": "Custom-Announcment",
+        "blocks": {
+          "announcement_kfWgEU": {
+            "type": "announcement",
+            "settings": {
+              "text": "<p><strong>BLACK MONTH -25%</strong> sur tout le site + Livraison offerte</p>",
+              "link": "shopify://collections/all"
+            }
+          },
+          "announcement_9CLXRK": {
+            "type": "announcement",
+            "disabled": true,
+            "settings": {
+              "text": "<p>Second Announcement</p>",
+              "link": "shopify://collections/all"
+            }
+          }
+        },
+        "block_order": [
+          "announcement_kfWgEU",
+          "announcement_9CLXRK"
+        ],
+        "settings": {
+          "background": "#191919",
+          "text_color": "#ffffff",
+          "use_custom_styling": true,
+          "font_family": "secondary",
+          "font_weight": "400",
+          "text_transform": "none"
+        }
+      },
+      "sitemap": {
+        "type": "sitemap",
+        "settings": {
+          "sitemap_products_enable": true,
+          "sitemap_collections_enable": true,
+          "sitemap_blog_enable": true,
+          "sitemap_blog_name": "infos",
+          "use_custom_h2_styling": true,
+          "custom_h2_font_family": "primary",
+          "custom_h2_font_size": 29,
+          "custom_h2_font_weight": "600",
+          "custom_h2_text_transform": "none",
+          "custom_h2_letter_spacing": 0,
+          "custom_h2_font_size_mb": 29,
+          "use_custom_h3_styling": true,
+          "custom_h3_font_family": "primary",
+          "custom_h3_font_size": 23,
+          "custom_h3_font_weight": "500",
+          "custom_h3_text_transform": "none",
+          "custom_h3_letter_spacing": 0,
+          "custom_h3_font_size_mb": 23
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "15683396631634586217": {
+        "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
+        "disabled": true,
+        "settings": {
+          "button_color": "#a98977",
+          "secondary_color": "#ffffff",
+          "ternary_color": "#6a6a6a",
+          "button_icon": "chat_bubble",
+          "button_text": "need_help",
+          "button_horizontal_position": "bottom_right",
+          "button_vertical_position": "lowest",
+          "greeting_message": "✨ Bonjour et bienvenue chez Luxarmonie ! ✨\n\nVous êtes en direct avec notre équipe ! Une question sur nos luminaires ou besoin d’aide pour votre commande en cours ? Écrivez-nous ici, et nous vous répondrons en moins de 5 minutes pour vous guider vers la lumière parfaite. 💬💡"
+        }
+      },
+      "8924079168617604943": {
+        "type": "shopify://apps/kudosi-ali-reviews/blocks/widget-popup/bf2eea72-0400-4db1-8908-44b7418f9a88",
+        "disabled": false,
+        "settings": {}
+      },
+      "pagefly-page-builder": {
+        "type": "shopify://apps/pagefly-page-builder/blocks/app-embed/83e179f7-59a0-4589-8c66-c0dddf959200",
+        "disabled": false,
+        "settings": {}
+      },
+      "6251270934270006384": {
+        "type": "shopify://apps/stape-server-gtm/blocks/gtm/7e13c847-7971-409d-8fe0-29ec14d5f048",
+        "disabled": false,
+        "settings": {}
+      },
+      "14952540001915115444": {
+        "type": "shopify://apps/upcart-cart-drawer/blocks/app-embed/af3da5fb-f5f7-40ec-8273-41bf50059d4b",
+        "disabled": true,
+        "settings": {}
+      },
+      "17888130743962143279": {
+        "type": "shopify://apps/kanal-whatsapp-marketing/blocks/kanal-widget/d513c20b-1cc0-488d-ab6e-bec26e9e5d26",
+        "disabled": false,
+        "settings": {
+          "position": "bottom-right",
+          "open": false,
+          "pulsation": true,
+          "hook_duration": 1,
+          "hook_emoji": "👋",
+          "hook_message": "",
+          "avatar": "shopify://shop_images/Logoluxarmonie.png",
+          "username": "Luxarmonie",
+          "sub_username": "En ligne",
+          "welcome_message": "Bonjour, comment on peut vous aider ?\n\nSi vous avez une question sur un luminaire ou un besoin concernant une commande, vous pouvez nous contacter directement via what's app.",
+          "button": "",
+          "button_2": "",
+          "button_3": "",
+          "phone": "33756838541",
+          "input_placeholder": "Ecrivez votre message...",
+          "button_background_color": "#25d366",
+          "button_text_color": "#ffffff",
+          "header_background_color": "#008069",
+          "header_text_color": "#ffffff",
+          "hook_background_color": "#000000",
+          "hook_text_color": "#ffffff",
+          "powered_by": true,
+          "widget_distance_from_bottom": 15
+        }
+      },
+      "3847134708050210359": {
+        "type": "shopify://apps/transcy/blocks/switcher_embed_block/bce4f1c0-c18c-43b0-b0b2-a1aefaa44573",
+        "disabled": false,
+        "settings": {}
+      },
+      "8765772171712610185": {
+        "type": "shopify://apps/t-lab-ai-language-translate/blocks/language_switcher/b5b83690-efd4-434d-8c6a-a5cef4019faf",
+        "disabled": true,
+        "settings": {
+          "enable_language_switcher": false,
+          "enable_country_region_switcher": false,
+          "use_currency_for_region": false,
+          "switcher_position": "custom",
+          "show_flags": true,
+          "switcher_appearance": "language-name",
+          "invert_switcher_icon_colors": false,
+          "dropdown_appearance": "language-name",
+          "use_modal_dialog": false,
+          "language_country_mapping": "",
+          "countries_filter": "",
+          "custom_css": "",
+          "header_switcher_reference_element": "",
+          "header_switcher_relative_position": "before",
+          "mobile_menu_switcher_reference_element": "",
+          "mobile_switcher_relative_position": "before",
+          "header_switcher_border_width": 0,
+          "switcher_viewport_position": "top-right",
+          "custom_position_spacing": "55,20,20,20",
+          "custom_switcher_font_size": "14px",
+          "custom_switcher_border_width": 1,
+          "custom_switcher_text_color": "#5c5c5c",
+          "custom_switcher_background_color": "#ffffff",
+          "custom_switcher_border_color": "#000000"
+        }
+      }
+    }
+  }
+}

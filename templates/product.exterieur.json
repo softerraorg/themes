@@ -1,0 +1,1217 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product_announcment_fKdx7p": {
+      "type": "product-announcment",
+      "disabled": true,
+      "settings": {
+        "content1": "<p>product page only</p>"
+      }
+    },
+    "8ac03d0c-d63e-4d84-9483-8bd135913f7c": {
+      "type": "line",
+      "disabled": true,
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-fluid",
+        "mg": ",,-20px,",
+        "mg_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "breadcrumb": {
+      "type": "brc-nav-product",
+      "disabled": true,
+      "custom_css": [
+        "nav.t4s-pr-breadcrumb {font-size: 15px; line-height: 1;}"
+      ],
+      "settings": {
+        "breadcrumb_pr": true,
+        "back_next_pr": false,
+        "cl_bg": "#ffffff",
+        "cl_link": "#000000"
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sales_badge_nr7dtn": {
+          "type": "sales_badge",
+          "disabled": true,
+          "settings": {
+            "custom_sales_badge": "Ventes privées",
+            "enable_sales_badge": true,
+            "badge_position": "top-left",
+            "badge_background_color": "#c72a21",
+            "badge_text_color": "#ffffff",
+            "badge_font_size": 12,
+            "badge_padding": 8,
+            "badge_border_radius": 0
+          }
+        },
+        "breadcrumb_cMxmi6": {
+          "type": "breadcrumb",
+          "disabled": true,
+          "settings": {
+            "breadcrumb_pr": true
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "txt_tr_pr": "uppercase",
+            "fnt_df_pr": "1",
+            "size_pr": 23,
+            "fw_pr": 500,
+            "lh_pr": 23,
+            "ls_pr": 0,
+            "pr_title_color": "#000000"
+          }
+        },
+        "promo_text_eVVWLN": {
+          "type": "promo-text",
+          "disabled": true,
+          "settings": {
+            "promo_richtext": "<p>-20% EXTRA ajoutés automatiquement au panier</p>"
+          }
+        },
+        "custom_liquid_TNBt9P": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "{% if template.name != 'cart' %}\n  <div style=\"background-color: #C72A21; color: #fff; padding: 6px 12px; font-size: 13px; border-radius: 6px; margin: 10px 0; display: inline-block; white-space: nowrap;\">\n    <b>-15% EXTRA</b> sur les luminaires d'extérieur\n  </div>\n{% endif %}"
+          }
+        },
+        "kudosi_ali_reviews_widget_star_rating_hPahgK": {
+          "type": "shopify://apps/ali-reviews/blocks/widget-star-rating/bf2eea72-0400-4db1-8908-44b7418f9a88",
+          "settings": {
+            "product": ""
+          }
+        },
+        "price_review": {
+          "type": "price_review",
+          "settings": {
+            "price": "0",
+            "type_sale": "1",
+            "tax_ship": false,
+            "rating": false,
+            "review_liquid": "<div class=\"product-price\">\n  {% if product.compare_at_price > product.price %}\n    <span class=\"original-price\" style=\"text-decoration: line-through; color: #A98977;\">{{ product.compare_at_price | money_without_trailing_zeros }}</span>\n    <span class=\"sale-price\" style=\"color: #ff0000;\">{{ product.price | money_without_trailing_zeros }}</span>\n  {% else %}\n    <span class=\"sale-price\">{{ product.price | money_without_trailing_zeros }}</span>\n  {% endif %}\n</div>",
+            "size_price_pr": 25,
+            "fw_price_pr": 600,
+            "price_color": "#a98977",
+            "price_sale_color": "#000000",
+            "promo_richtext": "<p>-25% BLACK MONTH</p>"
+          }
+        },
+        "form": {
+          "type": "form",
+          "settings": {
+            "selector_mode": "block",
+            "color_mode": "block",
+            "enable_fit_ratio_img": false,
+            "color_size": "medium",
+            "show_qty": true,
+            "enable_wishlist": false,
+            "enable_compare": false,
+            "btn_atc_full": true,
+            "pr_btn_round": 25,
+            "ani": "none",
+            "time": 3,
+            "btn_txt": "3",
+            "btn_icon": true,
+            "button_style": "default",
+            "button_color": "custom1",
+            "button_effect": "sweep-to-top",
+            "wishlist_color": "#222222",
+            "wishlist_color_hover": "#56cfe1",
+            "wishlist_color_active": "#e81e1e",
+            "compare_color": "#a98977",
+            "compare_color_hover": "#56cfe1",
+            "show_dynamic_checkout": false,
+            "btn_txt2": "3",
+            "button_color_payment": "primary",
+            "product_list": [],
+            "show_product_current": true,
+            "qty_val": "0",
+            "advance_label": "",
+            "advance_pr_list": [],
+            "additional_text": "",
+            "show_inventory": true,
+            "inventory_text": "✓  En stock - Livraison gratuite sur les commandes"
+          }
+        },
+        "icon_with_text_8GnJiw": {
+          "type": "icon-with-text",
+          "settings": {
+            "image_1": "shopify://shop_images/Mediamodifier-Design_6_1cbf52f0-ac1c-45c4-b0a4-d5b1355fa546.svg",
+            "text_1": "Garantie produit 2 ans",
+            "image_2": "shopify://shop_images/Mediamodifier-Design_5_5479e689-b803-43f3-a99a-37592b6881b9.svg",
+            "text_2": "Retour gratuit pendant 30 jours",
+            "image_3": "shopify://shop_images/Design_sans_titre_4.svg",
+            "text_3": "Livraison offerte",
+            "image_4": "shopify://shop_images/credit-card-blocked-svgrepo-com.svg",
+            "text_4": "Paiement sécurisé"
+          }
+        },
+        "promo_text_XWnmxT": {
+          "type": "Promo_Text",
+          "disabled": true,
+          "settings": {
+            "sale_text": "SOLDES"
+          }
+        },
+        "custom_liquid_zN3i4w": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div style=\"background-color: #000; color: #fff; padding: 12px 20px; border-radius: 8px; max-width: 100%; width: 100%; box-sizing: border-box; font-family: 'Poppins', sans-serif; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; margin: 20px 0;\">\n\n  <!-- Label centré -->\n  <div style=\"display: inline-block; background-color: #fff; color: #000; font-weight: 700; font-size: 10px; padding: 4px 12px; border-radius: 30px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px;\">\n    SOLDES D'HIVER\n  </div>\n\n  <!-- Remise principale -->\n  <div style=\"margin-bottom: 4px;\">\n    <span style=\"font-size: 18px; font-weight: 700;\">-20%</span>\n    <span style=\"font-size: 13px; font-weight: 500;\"> de remise supplémentaire</span>\n  </div>\n\n  <!-- Texte explicatif -->\n  <p style=\"font-style: italic; font-size: 12px; color: #b1b1b1; margin: 0;\">\n    Remise appliquée directement dans le panier\n  </p>\n\n  <!-- Ligne fine décorative -->\n  <div style=\"height: 1px; background: linear-gradient(to right, rgba(255, 255, 255, 0.3), transparent); margin: 12px auto 0; width: 65%;\"></div>\n\n</div>"
+          }
+        },
+        "custom_liquid_V3Jhph": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div style=\"display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding: 20px 0; max-width: 1000px; margin: 0 auto;\">\n  \n  <!-- Bloc Garantie 1 -->\n  <div style=\"display: flex; align-items: center; flex: 1 1 300px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0657/3100/2634/files/guarantee_5290087.png?v=1726059498\" alt=\"Guarantee Icon\" width=\"24px\" height=\"24px\" style=\"margin-right: 12px;\">\n    <span style=\"font-size: 15px; color: #333; font-weight: 500;\">Free tracked shipping worldwide</span>\n  </div>\n\n  <!-- Bloc Garantie 2 -->\n  <div style=\"display: flex; align-items: center; flex: 1 1 300px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0657/3100/2634/files/guarantee_5290087.png?v=1726059498\" alt=\"Guarantee Icon\" width=\"24px\" height=\"24px\" style=\"margin-right: 12px;\">\n    <span style=\"font-size: 15px; color: #333; font-weight: 500;\">Ships in 2 to 4 business days</span>\n  </div>\n\n  <!-- Bloc Garantie 3 -->\n  <div style=\"display: flex; align-items: center; flex: 1 1 300px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0657/3100/2634/files/guarantee_5290087.png?v=1726059498\" alt=\"Guarantee Icon\" width=\"24px\" height=\"24px\" style=\"margin-right: 12px;\">\n    <span style=\"font-size: 15px; color: #333; font-weight: 500;\">Customer service available 7/7 days</span>\n  </div>\n\n  <!-- Bloc Garantie 4 -->\n  <div style=\"display: flex; align-items: center; flex: 1 1 300px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0657/3100/2634/files/guarantee_5290087.png?v=1726059498\" alt=\"Guarantee Icon\" width=\"24px\" height=\"24px\" style=\"margin-right: 12px;\">\n    <span style=\"font-size: 15px; color: #333; font-weight: 500;\">Exclusive WonderMural designs</span>\n  </div>\n\n</div>"
+          }
+        },
+        "specifications_drawer_tthmR6": {
+          "type": "specifications_drawer",
+          "settings": {
+            "button_text": "CARACTÉRISTIQUES TECHNIQUES"
+          }
+        },
+        "description_drawer_GFCmkF": {
+          "type": "description_drawer",
+          "settings": {
+            "button_text": "DESCRIPTION"
+          }
+        },
+        "custom_drawer_7GYqCQ": {
+          "type": "custom_drawer",
+          "settings": {
+            "button_text": "LIVRAISON ET RETOURS",
+            "drawer_title": "LIVRAISON ET RETOURS",
+            "custom_content": "<p>La livraison est gratuite et prise en charge par nos partenaires logistiques de confiance. Aucun frais supplémentaire ne sera ajouté.</p><p>Nous collaborons avec des transporteurs bénéficiant d’assurances complètes pour garantir une expédition sécurisée et suivie. Les délais varient selon le produit, entre 3 jours et 4 semaines pour les articles les plus volumineux.</p><p>Si vous n’êtes pas satisfait de votre luminaire, vous disposez de 30 jours pour demander un remboursement intégral. Les retours sont gratuits et une étiquette prépayée vous sera fournie par e-mail.</p>"
+          }
+        },
+        "4a59b587-56b6-442c-aa2a-f39cb93291d6": {
+          "type": "tab_des",
+          "disabled": true,
+          "settings": {
+            "title": "DESCRIPTION"
+          }
+        },
+        "tab_add_H7GWtw": {
+          "type": "tab_add",
+          "disabled": true,
+          "settings": {
+            "title": "CARACTÉRISTIQUES TECHNIQUES"
+          }
+        },
+        "tab_sec_yRU7bR": {
+          "type": "tab_sec",
+          "disabled": true,
+          "settings": {
+            "title": "DÉTAILS SUR LA LIVRAISON",
+            "custom_tab_second": "<p><strong>La livraison est gratuite</strong> et prise en charge par nos partenaires logistiques. Aucun frais supplémentaire ne sera ajouté.</p><p>Nous collaborons avec des partenaires fiables, bénéficiant de nombreuses assurances pour garantir une <strong>livraison sécurisée</strong>.</p><p>Les <strong>délais de livraison</strong> varient selon le produit et sont précisés dans ses caractéristiques, allant de <strong>3 jours à 4 semaines</strong> pour les articles les plus volumineux.<br/><br/></p>"
+          }
+        },
+        "tab_cus_hhBGtz": {
+          "type": "tab_cus",
+          "disabled": true,
+          "settings": {
+            "title": "RETOUR GRATUIT",
+            "custom_tab_one": "<p>Si vous n'êtes pas satisfait de votre luminaire, vous avez <strong>30 jours</strong> pour demander un <strong>remboursement intégral</strong>. <br/><br/>Les <strong>retours sont gratuits</strong> et une <strong>étiquette de retour</strong> vous sera fournie par mail. Par ailleurs, tous nos produits sont vendus avec une <strong>garantie de 2 ans</strong>. <br/><br/>En cas de dysfonctionnement, nous <strong>remboursons ou remplaçons gratuitement</strong> votre luminaire.</p>"
+          }
+        },
+        "tab_cus_DABqhp": {
+          "type": "tab_cus",
+          "disabled": true,
+          "settings": {
+            "title": "LIVRAISON ET RETOURS",
+            "custom_tab_one": "<p>La livraison est gratuite et prise en charge par nos partenaires logistiques de confiance. Aucun frais supplémentaire ne sera ajouté.</p><p>Nous collaborons avec des transporteurs bénéficiant d’assurances complètes pour garantir une expédition sécurisée et suivie. Les délais varient selon le produit, entre 3 jours et 4 semaines pour les articles les plus volumineux.</p><p>Si vous n’êtes pas satisfait de votre luminaire, vous disposez de 30 jours pour demander un remboursement intégral. Les retours sont gratuits et une étiquette prépayée vous sera fournie par e-mail.</p>"
+          }
+        },
+        "order_E6pfKa": {
+          "type": "order",
+          "disabled": true,
+          "settings": {
+            "hide_pre": true,
+            "icon": "2",
+            "icon_name": "las la-truck",
+            "ani": "none",
+            "txt": "Order in the next [hour] to get it between [date_start] and [date_end]",
+            "ds": 10,
+            "de": 15,
+            "mode": "1",
+            "cut_day": "SAT,SUN",
+            "frm_day": "t44, t45 t46",
+            "time": "16:00:00",
+            "hr": "hours",
+            "min": "minutes"
+          }
+        },
+        "img_TaeNT4": {
+          "type": "img",
+          "disabled": true,
+          "settings": {
+            "al": "center",
+            "mess": "<font color=\"#333\"><b>Paiement 100% SÉCURISÉ</b></font>",
+            "size": 16,
+            "source": "1",
+            "image": "shopify://shop_images/WhatsApp_Image_2024-10-18_at_12.59.59_1.jpg",
+            "wimg": 100,
+            "svg": "amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa",
+            "height": 50
+          }
+        },
+        "66253589-b4f7-47bc-818f-ba89c3c5af7c": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<style>\n  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');\n\n  .promotion-section {\n    font-family: 'Poppins', sans-serif;\n    text-align: center;\n    padding: 8px 0; /* Réduire légèrement la hauteur */\n    margin: 30px auto;\n    position: relative;\n    width: 100%; /* Prendre toute la largeur */\n    background-image: url('https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Design_sans_titre_12.png?v=1712410507');\n    background-size: cover;\n    border-radius: 4px;\n    box-shadow: 0 4px 8px rgba(0,0,0,0.05);\n    transition: all 0.3s ease;\n    overflow: hidden; /* Masquer le débordement de la superposition */\n  }\n\n  .promotion-section:before { /* Ajouter la superposition d'arrière-plan noir */\n    content: \"\";\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    background-color: rgba(0, 0, 0, 0.3); /* Opacité réduite */\n    z-index: 1;\n  }\n\n  .promotion-section .background {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    background-image: url('https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Design_sans_titre_12.png?v=1712410507');\n    background-size: cover;\n    opacity: 0.3; /* Opacité uniquement sur la photo de fond */\n    z-index: 0;\n  }\n\n  .promotion-section:hover {\n    box-shadow: 0 6px 12px rgba(0,0,0,0.1);\n  }\n\n  .offer-highlight {\n    background-color: #A98977;\n    color: white;\n    padding: 8px 20px; /* Réduire légèrement le padding */\n    border-radius: 20px;\n    font-size: 14px;\n    font-weight: 600;\n    display: inline-block;\n    margin-bottom: 15px; /* Réduire l'espace en bas */\n    position: relative;\n    z-index: 2; /* Mettre au-dessus de la superposition */\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Ajouter une légère ombre */\n  }\n\n  .promotion-header {\n    color: white;\n    font-size: 16px;\n    margin-bottom: 15px; /* Réduire l'espace en bas */\n    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Ajouter une ombre */\n    position: relative;\n    z-index: 2; /* Mettre au-dessus de la superposition */\n  }\n\n  .promotion-header span {\n    font-size: 22px;\n  }\n\n  .promotion-offer {\n    color: #333;\n    background-color: rgba(255, 255, 255, 0.8);\n    padding: 10px 0; /* Réduire légèrement le padding */\n    margin: 10px 0;\n    border-radius: 4px;\n    position: relative;\n    transition: transform 0.3s ease;\n    z-index: 2; /* Mettre au-dessus de la superposition */\n  }\n\n  .promotion-offer:hover {\n    transform: translateY(-2px);\n    background-color: #fff;\n  }\n\n  .promotion-details {\n    font-size: 14px;\n    font-weight: 400;\n    margin: 5px 0;\n  }\n\n  .discount-percentage {\n    font-size: 18px;\n    font-weight: 600;\n    color: #333;\n    margin-right: 5px;\n  }\n\n  .small-text {\n    font-size: 12px;\n    color: white;\n    margin-top: 12px;\n    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);\n    position: relative;\n    z-index: 2; /* Mettre au-dessus de la superposition */\n  }\n</style>\n\n<div class=\"promotion-section\">\n  <div class=\"background\"></div>\n  <div class=\"offer-highlight\">Offre du moment</div>\n  <div class=\"promotion-header\" style=\"z-index: 2;\">\n    Besoin d'un luminaire en plus ? <span>💡</span>\n  </div>\n  \n  <div class=\"promotion-offer\">\n    <div class=\"promotion-details\">\n      <span class=\"discount-percentage\">-10%</span> <span>à partir de deux luminaires achetés</span>\n    </div>\n  </div>\n\n  <div class=\"promotion-offer\">\n    <div class=\"promotion-details\">\n      <span class=\"discount-percentage\">-15%</span> <span>à partir de trois luminaires achetés</span>\n    </div>\n  </div>\n\n  <div class=\"small-text\">Votre remise sera appliquée <strong>directement dans le panier</strong> 🛒</div>\n</div>"
+          }
+        },
+        "804b5735-79b4-4405-91f7-bfc6f0f65833": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div class=\"t4s-liquid_ca132f57-2701-4ad5-8f84-768a5ddadbb0 t4s-pr__custom-liquid\"><img src=https://cdn.shopify.com/s/files/1/0762/9294/8314/files/3_c6f0bc87-4e00-45ec-8ae3-bfc97ec80c9a.png?v=1688860617\"\" height=\"35\" width=\"35\">                \n            \n               Dernières pièces disponible<p></p></div>"
+          }
+        },
+        "b4fb425d-b862-4a3b-bd7d-fcfcb32be4b0": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<style>\n  .video-circle-container {\n    text-align: center;\n    margin-top: 20px;\n  }\n\n  .video-circle {\n    display: inline-block;\n    width: 120px;\n    height: 120px;\n    margin: 0 10px;\n    border-radius: 50%;\n    position: relative;\n    overflow: hidden;\n    border: 2px solid red;\n    cursor: pointer;\n  }\n\n  .video-circle img {\n    width: 100%;\n    height: auto;\n  }\n\n  .video-circle:after {\n    content: '▶';\n    font-size: 50px;\n    color: white;\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    transform: translate(-50%, -50%);\n    z-index: 1;\n  }\n\n  .video-description {\n    font-family: 'Poppins', sans-serif;\n    text-align: center;\n    font-size: 14px;\n    margin-top: 10px;\n  }\n</style>\n\n<div class=\"video-circle-container\">\n  <div class=\"video-circle\" onclick=\"openVideo('AIG4svBCRr0')\">\n    <img src=\"https://img.youtube.com/vi/AIG4svBCRr0/0.jpg\" alt=\"Le concept\">\n    <p class=\"video-description\">Le concept</p>\n  </div>\n  <!-- Répétez pour d'autres vidéos, en changeant l'ID de la vidéo YouTube et la description -->\n</div>\n\n<script>\n  function openVideo(videoId) {\n    var url = \"https://www.youtube.com/watch?v=\" + videoId;\n    window.open(url, '_blank').focus();\n  }\n</script>"
+          }
+        },
+        "3df42cae-5a0c-4a1d-9276-41bc429d110c": {
+          "type": "tab_liquid",
+          "disabled": true,
+          "settings": {
+            "title": "Caractéristiques clés",
+            "custom_liquid": "<div class=\"product-description\">\n \n      <h2>Caractéristiques</h2>\n      {{ product.description | split: 'Caractéristiques clés :' | last | remove: '</p>' }}\n    </div>\n  </div>\n</div>"
+          }
+        },
+        "d8c8076d-f3c4-4775-9a63-744ed05147de": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
+        "promovideo_HdJ8Tg": {
+          "type": "promovideo",
+          "disabled": true,
+          "settings": {
+            "vidurl1": "https://cdn.shopify.com/videos/c/o/v/e9f0cf4cba284fa1805ce398fc12e8c5.mp4",
+            "video-1-desc": "Lorem ipsum",
+            "vidurl2": "https://cdn.shopify.com/videos/c/o/v/e9f0cf4cba284fa1805ce398fc12e8c5.mp4",
+            "video-2-desc": "Lorem ipsum",
+            "vidurl3": "https://cdn.shopify.com/videos/c/o/v/b2b5fbbd01604b34aadd77cbddb5f48c.mp4",
+            "video-3-desc": "Lorem ipsum"
+          }
+        }
+      },
+      "block_order": [
+        "sales_badge_nr7dtn",
+        "breadcrumb_cMxmi6",
+        "title",
+        "promo_text_eVVWLN",
+        "custom_liquid_TNBt9P",
+        "kudosi_ali_reviews_widget_star_rating_hPahgK",
+        "price_review",
+        "form",
+        "icon_with_text_8GnJiw",
+        "promo_text_XWnmxT",
+        "custom_liquid_zN3i4w",
+        "custom_liquid_V3Jhph",
+        "specifications_drawer_tthmR6",
+        "description_drawer_GFCmkF",
+        "custom_drawer_7GYqCQ",
+        "4a59b587-56b6-442c-aa2a-f39cb93291d6",
+        "tab_add_H7GWtw",
+        "tab_sec_yRU7bR",
+        "tab_cus_hhBGtz",
+        "tab_cus_DABqhp",
+        "order_E6pfKa",
+        "img_TaeNT4",
+        "66253589-b4f7-47bc-818f-ba89c3c5af7c",
+        "804b5735-79b4-4405-91f7-bfc6f0f65833",
+        "b4fb425d-b862-4a3b-bd7d-fcfcb32be4b0",
+        "3df42cae-5a0c-4a1d-9276-41bc429d110c",
+        "d8c8076d-f3c4-4775-9a63-744ed05147de",
+        "promovideo_HdJ8Tg"
+      ],
+      "settings": {
+        "pr_layout": "full",
+        "padding_top": 40,
+        "padding_bottom": 0,
+        "enable_sticky_info": true,
+        "gallery_expand_text": "VOIR PLUS DE VISUEL",
+        "gallery_collapse_text": "VOIR MOINS VISUEL",
+        "media_layout": "two_columns",
+        "media_layout_mobile": "thumbnails_bottom",
+        "media_size": "large",
+        "thumb_lr_size": "medium",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "main_click": "none",
+        "zoom_tp": "external",
+        "enable_zoom_icon": true,
+        "enable_zoom_click_mb": false,
+        "specifications_drawer_title": "CARACTÉRISTIQUES TECHNIQUES",
+        "enable_video_looping": true,
+        "enable_video_muting": true,
+        "enable_video_autoplaying": false,
+        "eff": "fade",
+        "nav_btn": true,
+        "btn_vi": "always",
+        "btn_owl": "default",
+        "btn_shape": "round",
+        "btn_cl": "primary",
+        "btn_size": "small",
+        "btn_hidden_mobile": false,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "tabs_design": "accordion",
+        "tabs_design_mb": "accordion",
+        "tabs_position": "inner",
+        "enable_first_tab": false,
+        "tabs_layout_fix": "default",
+        "bg": "#f9f9f9",
+        "bg_mb": "#ffffff",
+        "product_list": "{{ product.metafields[\"shopify--discovery--product_recommendation\"].complementary_products.value }}",
+        "sticky_mode": "2",
+        "sticky_show": "2",
+        "sticky_layout_mb": "default",
+        "enable_select": true,
+        "ani": "none",
+        "time": 2,
+        "swatch_title_font_size": 14,
+        "swatch_title_font_size_mb": 12
+      }
+    },
+    "lm_tech_info_bRWEWE": {
+      "type": "lm-tech-info",
+      "name": "LM Tech Info",
+      "settings": {
+        "payment_title": "Moyens de paiement sécurisés",
+        "logistics_title": "Nos partenaires en solutions logistiques",
+        "payment_image": "shopify://shop_images/Frame_2_5a1d0586-f910-4337-9a9e-6ff51d8e2e90.png",
+        "partner_image": "shopify://shop_images/partenaires-de-livraison_f9ed924d-0cda-40bf-87fb-27a62f9495e8.png",
+        "support_title": "Besoin d'aide ?",
+        "support_text": "Notre service client est disponible par mail ou via whatsapp du lundi au vendredi de 9h00 à 17h00"
+      }
+    },
+    "technical_info_product_RqLYfC": {
+      "type": "technical_info_product",
+      "disabled": true,
+      "settings": {
+        "custom_class": "LM-TI-rem-infotxt",
+        "tech_heading": "",
+        "heading": "MOYEN DE PAIEMENT ACCEPTÉES",
+        "heading2": "NOS ALLIÉES EN SOLUTIONS LOGISTIQUES",
+        "delevery_partners_image": "shopify://shop_images/partenaires-de-livraison_f9ed924d-0cda-40bf-87fb-27a62f9495e8.png",
+        "tec_contact": "BESOIN D'INFORMATIONS SUPPLÉMENTAIRES ?",
+        "tec_cont_info": "Nos spécialistes sont disponibles pour vous écouter du lundi au dimanche, entre 9h et 17h, à travers notre chat en ligne \"Besoin d'aide\"",
+        "tec_contact_text": "",
+        "tec_contact_link": "shopify://pages/contact",
+        "tec_contact_ask": "VOUS ÊTES UN PROFESSIONNEL ET VOUS AVEZ UN PROJET ?",
+        "tec_cont_info_ask": "Bénéficiez de notre réseau d'experts et de notre expérience pour concrétiser votre projet d'éclairage avec excellence.",
+        "tec_contact_text_ask": "ESPACE PRO",
+        "tec_contact_link_ask": "shopify://pages/services"
+      }
+    },
+    "technical_info_product_3tBhjU": {
+      "type": "technical_info_product",
+      "disabled": true,
+      "settings": {
+        "custom_class": "LM-TI-rem-infotxt",
+        "tech_heading": "",
+        "heading": "MOYEN DE PAIEMENT ACCEPTÉES",
+        "heading2": "NOS ALLIÉES EN SOLUTIONS LOGISTIQUES",
+        "delevery_partners_image": "shopify://shop_images/partenaires-de-livraison_f9ed924d-0cda-40bf-87fb-27a62f9495e8.png",
+        "tec_contact": "",
+        "tec_cont_info": "",
+        "tec_contact_text": "",
+        "tec_contact_link": "",
+        "tec_contact_ask": "",
+        "tec_cont_info_ask": "",
+        "tec_contact_text_ask": "",
+        "tec_contact_link_ask": ""
+      }
+    },
+    "custom_multicolumn_YGNKnd": {
+      "type": "Custom-Multicolumn",
+      "blocks": {
+        "card_bVtzVJ": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/accrocher-la-lampe.png",
+            "title": "Design Élaboré",
+            "content": "<p>Finition minutieuse et esthétique raffinée.</p>"
+          }
+        },
+        "card_6NGxKV": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/controle-de-qualite.png",
+            "title": "Qualité Premium",
+            "content": "<p>Matériaux de prestige, durabilité assurée.</p>"
+          }
+        },
+        "card_RcAD8d": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/facile-a-installer.png",
+            "title": "Facile à installer",
+            "content": "<p>Instructions simples pour une installation rapide.</p>"
+          }
+        },
+        "card_UW4p97": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/longue-duree.png",
+            "title": "Longue Durée de Vie",
+            "content": "<p>Conçu pour durer.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_bVtzVJ",
+        "card_6NGxKV",
+        "card_RcAD8d",
+        "card_UW4p97"
+      ],
+      "custom_css": [
+        ".LM-multi-titl h2,.LM-multi-content p {color: #000;}"
+      ],
+      "settings": {
+        "body_bg": "#f5f5f5",
+        "use_custom_h4_styling": false,
+        "custom_h4_font_family": "primary",
+        "custom_h4_font_size": 20,
+        "custom_h4_font_weight": "400",
+        "custom_h4_text_transform": "none",
+        "custom_h4_letter_spacing": 0,
+        "custom_h4_font_size_mb": 18
+      }
+    },
+    "customers_gallery_slider_JktJgt": {
+      "type": "customers-gallery-slider",
+      "blocks": {
+        "image_8Y96F9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE500_36.png"
+          }
+        },
+        "image_R9gjkM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_19_8d44492e-8d7f-4bcd-ba97-6a44581259df.png"
+          }
+        },
+        "image_6g9jGB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_18_6e899a30-6ff3-4b36-a4fe-b7e3d040980b.png"
+          }
+        },
+        "image_aVmDQg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_40_498efbdc-70f9-460d-8a6c-2c07b36116a3.png"
+          }
+        },
+        "image_wCMDG7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_39_eb529e98-3994-421d-8155-3ada176f4cd9.png"
+          }
+        },
+        "image_CBpDe8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_38_b6034b9e-c0ae-4849-b4c2-778ca5e70eaa.png"
+          }
+        },
+        "image_FbcVRE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_sans_titre_37.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_8Y96F9",
+        "image_R9gjkM",
+        "image_6g9jGB",
+        "image_aVmDQg",
+        "image_wCMDG7",
+        "image_CBpDe8",
+        "image_FbcVRE"
+      ],
+      "settings": {
+        "title": "Nos clients illuminent leurs extérieurs",
+        "content": "<p>Merci à notre communauté pour les photos de leurs luminaires d'extérieurs, qui illuminent nos journées ! </p>"
+      }
+    },
+    "accordion_6dk4UL": {
+      "type": "accordion",
+      "blocks": {
+        "accor_item_thfndd": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Comment renvoyer mon luminaire d'extérieur ?",
+            "content": "<p><strong>Votre produit rendait bien en photo, mais pas chez vous ?</strong><br/><br/>Pas d'inquiétude !</p><p>Chez Luxarmonie, les retours sont <strong>100 % gratuits</strong> pendant 30 jours.<br/><br/>Il vous suffit de nous écrire à <a><strong>contact@luxarmonie.com</strong></a>.</p><p>Nous vous enverrons une étiquette de retour, puis procéderons au remboursement sur votre moyen de paiement, dès réception du colis.</p>"
+          }
+        },
+        "accor_item_qLEfRh": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "J'ai une question sur un luminaire d'extérieur ?",
+            "content": "<p>Vous avez besoin d’une dimension spécifique, d’un conseil technique ou d’un accompagnement pour choisir le bon modèle ? Nos spécialistes sont là pour vous aider !<br/><br/>Nous sommes disponibles du lundi au dimanche, de 9h à 17h, via notre chat en ligne \"Besoin d’aide\" accessible en bas à droite de votre écran.</p><p>Si le chat n’est pas disponible, vous pouvez nous écrire à <a>contact@luxarmonie.com</a> : notre équipe vous répond sous 24h maximum.</p>"
+          }
+        },
+        "accor_item_CPPAjq": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Avez-vous un magasin physique ?",
+            "content": "<p>Pas encore… mais cela arrive très bientôt !<br/><br/>En attendant l’ouverture de notre première boutique, vous pouvez commander en toute sérénité sur notre site.<br/><br/>Vous bénéficiez de la <strong>garantie satisfait ou remboursé pendant 30 jours</strong>, avec <strong>retours gratuits</strong>.<br/><br/>Et bien sûr, <strong>tous nos luminaires sont garantis 2 ans</strong>.</p>"
+          }
+        },
+        "accor_item_hpeTXQ": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Quels sont les délais de livraison pour ma commande ?",
+            "content": "<p>Le délai de livraison est précisé directement dans la fiche de chaque produit.<br/><br/>Il peut varier de <strong>quelques jours à 4 semaines</strong>, selon plusieurs critères : <strong>le type de luminaire, sa taille, le niveau de stock disponible</strong>, ou encore <strong>le volume de commandes en cours de traitement</strong>.<br/><br/>Nous faisons toujours notre maximum pour vous livrer dans les meilleurs délais !</p>"
+          }
+        },
+        "accor_item_MjM6CU": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Que faire si mon luminaire d'extérieur est endommagé ou ne me convient pas ?",
+            "content": "<p>Pas d’inquiétude !<br/><br/>Si votre luminaire d'extérieur arrive endommagé, nous vous <strong>remboursons intégralement</strong> ou vous <strong>renvoyons un nouveau produit</strong>, selon votre préférence.<br/><br/>Et si le luminaire d'extérieur  ne correspond tout simplement pas à vos attentes, vous disposez de <strong>30 jours</strong> pour nous le retourner.<br/><br/>Il vous suffit de nous en faire la demande : nous vous ferons parvenir une <strong>étiquette de retour prépayée</strong>.<br/><br/>Le retour est <strong>offert</strong>, sans conditions.</p>"
+          }
+        },
+        "accor_item_jXBaXJ": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Des frais supplémentaires peuvent-ils s’ajouter à ma commande (taxes, douanes, etc.) ?",
+            "content": "<p>Non, aucun frais supplémentaire ne s’ajoute à votre commande. Tous nos prix sont affichés en TTC (toutes taxes comprises), la livraison est gratuite, et il n’y a aucun frais de douane à prévoir.</p>"
+          }
+        },
+        "accor_item_RFCczz": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Comment s’assurer de la qualité des luminaires d'extérieur ?",
+            "content": "<p>Nous sélectionnons uniquement des matériaux de haute qualité afin de garantir des luminaires d'extérieur durables, conçus pour durer de nombreuses années. Chaque modèle est pensé avec soin, en alliant esthétique, solidité et finitions soignées.<br/><br/>Vous pouvez également vous faire une idée de la qualité grâce aux photos partagées par nos clients. Et pour que vous puissiez acheter en toute confiance, les retours sont gratuits pendant 30 jours.</p>"
+          }
+        },
+        "accor_item_iGj9jT": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Les luminaires d'extérieur sont-ils compatibles avec mon installation électrique ?",
+            "content": "<p>Oui, tous nos luminaires d'extérieur sont conçus pour être conformes aux normes électriques en vigueur. Ils sont donc parfaitement compatibles avec les installations standard. Nous vous recommandons toutefois de vérifier votre configuration actuelle.</p>"
+          }
+        },
+        "accor_item_Vt4FJa": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Est-il possible d’installer le luminaire d'extérieur moi-même ?",
+            "content": "<p>Oui, chaque luminaire d'extérieur est livré avec un guide d’installation clair et facile à suivre. Et si besoin, notre équipe est disponible via le chat en ligne pour vous accompagner. Bien sûr, si vous préférez, vous pouvez aussi confier l’installation à un électricien pour plus de tranquillité.</p>"
+          }
+        },
+        "accor_item_UaXfgk": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Comment peut-on vous contacter ?",
+            "content": "<p>Notre équipe est disponible pour vous répondre du lundi au dimanche, de 9h à 17h, via notre chat en ligne (\"Besoin d’aide\").<br/><br/>Vous pouvez également nous écrire à l’adresse <a>contact@luxarmonie.com</a> : nous vous répondons sous 24h.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accor_item_thfndd",
+        "accor_item_qLEfRh",
+        "accor_item_CPPAjq",
+        "accor_item_hpeTXQ",
+        "accor_item_MjM6CU",
+        "accor_item_jXBaXJ",
+        "accor_item_RFCczz",
+        "accor_item_iGj9jT",
+        "accor_item_Vt4FJa",
+        "accor_item_UaXfgk"
+      ],
+      "settings": {
+        "custom_class": "LM-prod-faqs",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Questions fréquentes sur nos luminaires d'extérieurs",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 0,
+        "accor_des": "2",
+        "title_cl": "#000000",
+        "bg_title_cl": "rgba(0,0,0,0)",
+        "title_active_cl": "#000000",
+        "bg_title_active_cl": "rgba(0,0,0,0)",
+        "content_cl": "#000000",
+        "bg_content_cl": "rgba(0,0,0,0)",
+        "content_align": "t4s-text-start",
+        "auto_active": false,
+        "layout": "t4s-cus-width",
+        "custom_width": 800,
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "0",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "1727860147eb5c4896": {
+      "type": "apps",
+      "blocks": {
+        "kudosi_ali_reviews_widget_box_rTdmDQ": {
+          "type": "shopify://apps/ali-reviews/blocks/widget-box/bf2eea72-0400-4db1-8908-44b7418f9a88",
+          "settings": {
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "kudosi_ali_reviews_widget_box_rTdmDQ"
+      ],
+      "settings": {}
+    },
+    "technical_info_product_M6zT7t": {
+      "type": "technical_info_product",
+      "disabled": true,
+      "settings": {
+        "custom_class": "LM-TI-rem-info",
+        "tech_heading": "",
+        "heading": "",
+        "heading2": "",
+        "delevery_partners_image": "shopify://shop_images/partenaires-de-livraison_f9ed924d-0cda-40bf-87fb-27a62f9495e8.png",
+        "tec_contact": "BESOIN D'INFORMATIONS SUPPLÉMENTAIRES ?",
+        "tec_cont_info": "Nos spécialistes sont disponibles pour vous écouter du lundi au dimanche, entre 9h et 17h, à travers notre chat en ligne \"Besoin d'aide\"",
+        "tec_contact_text": "",
+        "tec_contact_link": "shopify://pages/contact",
+        "tec_contact_ask": "VOUS ÊTES UN PROFESSIONNEL ET VOUS AVEZ UN PROJET ?",
+        "tec_cont_info_ask": "Bénéficiez de notre réseau d'experts et de notre expérience pour concrétiser votre projet d'éclairage avec excellence.",
+        "tec_contact_text_ask": "ESPACE PRO",
+        "tec_contact_link_ask": "shopify://pages/services"
+      }
+    },
+    "custom_liquid_CHdxUU": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\"> \n  <h2>Découvrez nos installations clients</h2>\n  <p>Merci à notre communauté pour les photos de leurs installations, qui illuminent nos journées ! </p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,-50px,",
+        "pd": "",
+        "mg_mb": ",,-20px,",
+        "pd_mb": ""
+      }
+    },
+    "custom_liquid_beGyCC": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\">  \n  <h2>Produits récemment consultés</h2>\n  <p>Explorez nos luminaires, soigneusement sélectionnés pour vous plaire.</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,0px,",
+        "pd": "",
+        "mg_mb": "0px,,0px,",
+        "pd_mb": ""
+      }
+    },
+    "featured_collection_CVDRnr": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "section_id": "",
+        "cus_class": "",
+        "sec_heading": "",
+        "description": "",
+        "view_all": "",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Produits récemment consultés",
+        "icon_heading": "las la-gem",
+        "top_subheading": "<p>Explorez nos luminaires, soigneusement sélectionnés pour vous plaire.</p>",
+        "tophead_mb": 20,
+        "collection": "tous-les-produits-2",
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "custom_price_badge": "",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "default",
+        "limit": 8,
+        "col_dk": "5",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": false,
+        "btns_pos": "default",
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "none",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_custom_title_styling": false,
+        "custom_title_font_family": "primary",
+        "custom_title_font_size": 13,
+        "custom_title_font_weight": "400",
+        "custom_title_text_transform": "none",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "recently-viewed-products": {
+      "type": "recently_viewed",
+      "disabled": true,
+      "settings": {
+        "show": true,
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "limit": 14,
+        "sortby": "1",
+        "unavailable_prs": "show",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "center",
+        "col_dk": "5",
+        "col_tb": "3",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": false,
+        "au_time": 0,
+        "au_hover": false,
+        "nav_btn": false,
+        "btn_vi": "always",
+        "btn_owl": "outline",
+        "btn_shape": "round",
+        "btn_cl": "primary",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "75px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "show": true,
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Autres inspirations pour l’extérieur",
+        "icon_heading": "las la-gem",
+        "top_subheading": "Alliez robustesse et élégance pour un éclairage extérieur réussi.",
+        "tophead_mb": 30,
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "limit": 20,
+        "display_type": "3",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "center",
+        "col_dk": "5",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": false,
+        "nav_btn": true,
+        "btn_vi": "always",
+        "btn_owl": "simple",
+        "btn_shape": "round",
+        "btn_cl": "primary",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "1",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-product",
+      "blocks": {
+        "a34a49f2-972f-492b-a901-1e4a298694b7": {
+          "type": "text",
+          "settings": {
+            "title_cus_html": "Informations",
+            "text_html": "<ul><li>test</li><li>test</li><li>test</li><li>test</li><li>test</li><li>test</li><li>test</li><li>test</li></ul>"
+          }
+        },
+        "9ce9ded8-1cef-4e32-b98b-47364ffa328c": {
+          "type": "shipping",
+          "settings": {
+            "title": "Shipping & Delivery",
+            "shipping_1": "las la-truck,FREE SHIPPING,Free shipping for all US order",
+            "shipping_2": "las la-headset,SUPPORT 24/7,We support 24 hours a day",
+            "shipping_3": "las la-exchange-alt,30 DAYS RETURN,You have 30 days to return",
+            "shipping_4": "",
+            "shipping_5": "",
+            "shipping_6": ""
+          }
+        },
+        "4a9c6ae8-f3b4-4192-a6d1-82d01670bce6": {
+          "type": "image",
+          "settings": {
+            "b_link": "",
+            "open_link": "_self",
+            "img_effect": "none",
+            "date": "2022/12/26",
+            "content_align": "center",
+            "cdt_des": "2",
+            "countdown_pos": "2",
+            "cdt_size": "medium",
+            "box_bdr": 0,
+            "bd_width": 0,
+            "space_item": 10,
+            "number_cl": "#ffffff",
+            "text_cl": "#ffffff",
+            "border_cl": "#000000",
+            "bg_cl": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "a34a49f2-972f-492b-a901-1e4a298694b7",
+        "9ce9ded8-1cef-4e32-b98b-47364ffa328c",
+        "4a9c6ae8-f3b4-4192-a6d1-82d01670bce6"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": true,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "accordion_34bADg": {
+      "type": "accordion",
+      "blocks": {
+        "accor_item_zhmtKV": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Lorem Ipsum Lorem Ipsum Lorem Ipsum",
+            "content": "<p>We love to hear from you on our customer service, merchandise, website or any topics you want to share with us. Your comments and suggestions will be appreciated. Please complete the form below.</p>"
+          }
+        },
+        "accor_item_mLfMP3": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Lorem Ipsum Lorem Ipsum Lorem Ipsum",
+            "content": "<p>We love to hear from you on our customer service, merchandise, website or any topics you want to share with us. Your comments and suggestions will be appreciated. Please complete the form below.</p>"
+          }
+        },
+        "accor_item_bdeLcG": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Lorem Ipsum Lorem Ipsum Lorem Ipsum",
+            "content": "<p>We love to hear from you on our customer service, merchandise, website or any topics you want to share with us. Your comments and suggestions will be appreciated. Please complete the form below.</p>"
+          }
+        },
+        "accor_item_cfmRDH": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Lorem Ipsum Lorem Ipsum Lorem Ipsum",
+            "content": "<p>We love to hear from you on our customer service, merchandise, website or any topics you want to share with us. Your comments and suggestions will be appreciated. Please complete the form below.</p>"
+          }
+        },
+        "accor_item_8FPNTG": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Lorem Ipsum Lorem Ipsum Lorem Ipsum",
+            "content": "<p>We love to hear from you on our customer service, merchandise, website or any topics you want to share with us. Your comments and suggestions will be appreciated. Please complete the form below.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accor_item_zhmtKV",
+        "accor_item_mLfMP3",
+        "accor_item_bdeLcG",
+        "accor_item_cfmRDH",
+        "accor_item_8FPNTG"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "FAQ-product",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Vous avez des questions ?",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 20,
+        "accor_des": "1",
+        "title_cl": "#242424",
+        "bg_title_cl": "rgba(0,0,0,0)",
+        "title_active_cl": "#000000",
+        "bg_title_active_cl": "rgba(0,0,0,0)",
+        "content_cl": "#575757",
+        "bg_content_cl": "#ffffff",
+        "content_align": "t4s-text-start",
+        "auto_active": false,
+        "layout": "t4s-container-wrap",
+        "custom_width": 1000,
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "custom_liquid_azWg9k": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div style=\"background-color: #f4f4f4; padding: 20px; margin-bottom: 20px;\">\n  \n  {% if product.metafields.custom.nom_du_produit %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Nom du produit</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.nom_du_produit }}</span>\n    </div>\n  {% endif %}\n\n  {% if product.metafields.custom.reference %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Référence</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.reference }}</span>\n    </div>\n  {% endif %}\n\n  <!-- Répétez pour chaque metafield que vous avez listé -->\n  {% if product.metafields.custom.fil_r_glable %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Fil réglable</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.fil_r_glable }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.wattage %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Wattage</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.wattage }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.mat_riau_x_ %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Matériau(x)</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.mat_riau_x_ }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.zone_d_clairage %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Zone éclairée</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.zone_d_clairage }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.ampoule %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Ampoule</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.ampoule }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.garantie %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Garantie</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.garantie }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.pi_ces_id_ales %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Pièces idéales</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.pi_ces_id_ales }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.exp_dition %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Expédition</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.exp_dition }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.livraison %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Livraison</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.livraison }}</span>\n    </div>\n  {% endif %}\n\n  {% if product.metafields.custom.taille %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Taille</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.taille }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.dimmable %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Dimmable</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.dimmable }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.ampoule_s_incluse_s_ %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Ampoule(s) incluse(s)</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.ampoule_s_incluse_s_ }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.voltage %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Voltage</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.voltage }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.certification %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Certification</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.certification }}</span>\n    </div>\n  {% endif %}\n  \n  {% if product.metafields.custom.couleur_s_ %}\n    <div style=\"margin-bottom: 10px;\">\n      <strong style=\"display: block; font-weight: bold;\">Couleur(s)</strong>\n      <span style=\"font-weight: normal;\">{{ product.metafields.custom.couleur_s_ }}</span>\n    </div>\n  {% endif %}\n\n  \n</div>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa": {
+      "type": "shipping",
+      "blocks": {
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-1": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "car",
+            "image_icon": "shopify://shop_images/1_716ae559-370b-4ca2-a332-778e51b1f0ef.png",
+            "icon": "las la-shipping-fast",
+            "title": "VOTRE MOYEN DE PAIEMENT PRÉFÉRÉ",
+            "text": "<p>Payer par carte bancaire, paypal, Apple/Google Pay.<br/><br/>Paiement en 3x sans frais disponible avec Klarna. </p>"
+          }
+        },
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "help",
+            "image_icon": "shopify://shop_images/2_ae4d1a23-bc55-4025-8055-0eea258698cb.png",
+            "icon": "las la-life-ring",
+            "title": "LIVRAISON OFFERTE",
+            "text": "<p>Profitez de la livraison offerte. <br/><br/>Le numéro de suivi est envoyé à l'expédition de votre commande.</p>"
+          }
+        },
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-3": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "refesh",
+            "image_icon": "shopify://shop_images/3_513d7a09-724f-4be7-9ad9-c4cf500e4aef.png",
+            "icon": "las la-undo-alt",
+            "title": "SATISFAIT OU REMBOURSÉ : 30 JOURS POUR L'ESSAYER",
+            "text": "<p>Ça rend bien sur la photo mais pas chez vous ?</p><p>Rassurez vous: si vous n'êtes pas satisfait, vous avez 30 jours pour changer d'avis.</p>"
+          }
+        },
+        "c19d7ad3-ecdc-4809-b957-558c4a3c1d66": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "car",
+            "image_icon": "shopify://shop_images/4_17bb532b-f119-4324-b41c-950867be4835.png",
+            "icon": "las la-shipping-fast",
+            "title": "SERVICE CLIENT",
+            "text": "<p>Service client réactif & disponible.<br/><br/>Notre service client est disponible par mail ou via le chat en ligne du lundi au vendredi de 9h00 à 17h00</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-1",
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2",
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-3",
+        "c19d7ad3-ecdc-4809-b957-558c4a3c1d66"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 20,
+        "content_align": "text-center",
+        "align_vertical": false,
+        "design_padding": "1",
+        "source": "get_image",
+        "icon_des": "default",
+        "icon_size": "small",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "border": false,
+        "cl_bd": "#dddddd",
+        "cl_ic": "#9e9e9e",
+        "cl_hd": "#222222",
+        "cl_cot": "#878787",
+        "bg_item": "#ffffff",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "carousel_mobile": true,
+        "dots_cl": "primary",
+        "dots_round": true,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": ",,50px,",
+        "mg_tb": "50px,,50px,",
+        "pd_tb": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    }
+  },
+  "order": [
+    "product_announcment_fKdx7p",
+    "8ac03d0c-d63e-4d84-9483-8bd135913f7c",
+    "breadcrumb",
+    "main",
+    "lm_tech_info_bRWEWE",
+    "technical_info_product_RqLYfC",
+    "technical_info_product_3tBhjU",
+    "custom_multicolumn_YGNKnd",
+    "customers_gallery_slider_JktJgt",
+    "accordion_6dk4UL",
+    "1727860147eb5c4896",
+    "technical_info_product_M6zT7t",
+    "custom_liquid_CHdxUU",
+    "custom_liquid_beGyCC",
+    "featured_collection_CVDRnr",
+    "recently-viewed-products",
+    "product-recommendations",
+    "sidebar",
+    "accordion_34bADg",
+    "custom_liquid_azWg9k",
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa"
+  ]
+}

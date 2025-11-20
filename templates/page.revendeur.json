@@ -1,0 +1,154 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "7ace0335-3ef3-4328-ac17-f00f4a1bd40c": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#878787",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "7ace0335-3ef3-4328-ac17-f00f4a1bd40c"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center top",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "c130cf91-6ae1-4f4d-a966-11db737e9a66": {
+      "type": "about_us",
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "BESOIN D'UNE COMMANDE POUR VOTRE ENSEIGNE ?",
+        "icon_heading": "las la-gem",
+        "top_subheading": "Vous avez besoin d'une commande groupée pour votre entreprise, hôtel ou tout projet ?",
+        "tophead_mb": 30,
+        "txt_align": "center",
+        "image_ratio": "ratio16_9",
+        "image_size": "cover",
+        "image_position": "8",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,-50px,",
+        "pd": "",
+        "mg_mb": ",,-50px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "a336a3ca-401b-41a2-bd0e-4a770fd0ae89": {
+      "type": "contact-form",
+      "blocks": {
+        "46c063d7-f68d-45b7-848f-5082b41bc02d": {
+          "type": "bl_info",
+          "settings": {
+            "heading": "COMMENT COMMANDER EN TANT QUE PRO ?",
+            "text": "<b>Veuillez fournir les détails de votre entreprise</b>, y compris votre secteur d'activité, votre emplacement et vos besoins.\n<br><br>\n<b>Notre équipe commerciale examinera votre demande avec soin et vous fournira un devis détaillée. </b>C'est un honneur pour nous d'être représenté sur des projets aussi ambitieux."
+          }
+        },
+        "template--15544675729545__a336a3ca-401b-41a2-bd0e-4a770fd0ae89-1689602390a3d9d505-0": {
+          "type": "bl_form",
+          "settings": {
+            "heading": "Formulaire pour une commande pro",
+            "enable_phone": true,
+            "enable_full_btn": true,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark"
+          }
+        }
+      },
+      "block_order": [
+        "46c063d7-f68d-45b7-848f-5082b41bc02d",
+        "template--15544675729545__a336a3ca-401b-41a2-bd0e-4a770fd0ae89-1689602390a3d9d505-0"
+      ],
+      "settings": {
+        "enable_map": false,
+        "map": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.8939060848147!2d144.81158271584684!3d-37.74563313792195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65fa6debeb781%3A0xe1d23f5d1759961e!2s184%20Main%20Rd%20E%2C%20St%20Albans%20VIC%203021%2C%20%C3%9Ac!5e0!3m2!1svi!2s!4v1618277125252!5m2!1svi!2s\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "c130cf91-6ae1-4f4d-a966-11db737e9a66",
+    "a336a3ca-401b-41a2-bd0e-4a770fd0ae89",
+    "sidebar-page",
+    "main"
+  ]
+}

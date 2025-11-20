@@ -1,0 +1,42 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.services.json",
+  "context": {
+    "market": "autriche"
+  },
+  "sections": {
+    "hero_image_wTgbQx": {
+      "settings": {},
+      "blocks": {
+        "custom_text_NgVGGa": {
+          "settings": {
+            "text": "BRAUCHEN SIE EINE BESTELLUNG FÜR IHR UNTERNEHMEN?"
+          }
+        },
+        "custom_text_HA6ntM": {
+          "settings": {
+            "text": "Entdecken Sie unsere attraktiven Preise, die speziell für Fachleute aus allen Branchen entwickelt wurden, darunter Architekten, Designer und Unternehmen. Bei Luxarmonie können Sie Großbestellungen aufgeben oder hochwertige Leuchten für Ihre Projekte auswählen."
+          }
+        },
+        "custom_text_pPNEJf": {
+          "settings": {
+            "text": "Profitieren Sie von unserer vielfältigen Auswahl, um Ihre Räume stilvoll und effizient zu beleuchten."
+          }
+        },
+        "custom_button_rNGgX7": {
+          "settings": {
+            "button_text": "Kontaktieren Sie uns"
+          }
+        }
+      }
+    }
+  }
+}

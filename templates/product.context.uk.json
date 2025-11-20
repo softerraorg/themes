@@ -1,0 +1,48 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "uk"
+  },
+  "sections": {
+    "technical_info_product_RqLYfC": {
+      "settings": {
+        "delevery_partners_image": "shopify://shop_images/uk2x.png"
+      },
+      "blocks": {}
+    },
+    "main": {
+      "settings": {},
+      "blocks": {
+        "custom_liquid_dBiFcK": {
+          "settings": {
+            "custom_liquid": "<div class=\"promo-banner\">  \n  <div class=\"promo-content\">\n    <div class=\"promo-line\">\n      <span class=\"promo-highlight\">BLACK FRIDAY:</span>\n      -30% with the code <span class=\"promo-code\">BFRIDAY30</span>\n    </div>\n    <p class=\"promo-details\"><em>Can be combined with site promotions</em></p>\n  </div>\n</div>\n\n<style>\n  .promo-banner {\n    background-color: #d4c295; /* Gold background */\n    padding: 10px 15px;\n    border-radius: 6px; /* Rounded corners */\n    max-width: 100%;\n    margin: 15px 0; /* Vertical spacing */\n    box-sizing: border-box;\n  }\n  .promo-content {\n    font-size: 16px; /* Default size */\n    font-weight: normal;\n    color: #000; /* Black text */\n  }\n  .promo-line {\n    display: flex; /* Aligns everything on a single line */\n    flex-wrap: nowrap; /* Prevents line breaks */\n    align-items: center;\n    white-space: nowrap; /* Forces single line */\n    margin-bottom: 8px; /* Adjusted spacing between the two lines */\n  }\n  .promo-highlight {\n    background-color: #000; /* Black background */\n    color: #fff; /* White text */\n    padding: 3px 8px;\n    border-radius: 4px; /* Rounded corners */\n    margin-right: 5px; /* Space after the badge */\n    font-size: 14px; /* Badge size */\n    font-weight: bold; /* Bold */\n  }\n  .promo-code {\n    font-weight: bold;\n    color: #000; /* Black text */\n    margin-left: 5px; /* Space between \"code\" and \"BFRIDAY30\" */\n  }\n  .promo-details {\n    margin: 0; /* No space at the top */\n    margin-top: 5px; /* Adjusted spacing */\n    font-size: 14px; /* Slightly smaller text */\n    color: #000; /* Black text */\n    line-height: 1.4; /* Improved spacing */\n  }\n\n  /* Reduced size for mobile */\n  @media (max-width: 768px) {\n    .promo-content {\n      font-size: 14px; /* Reduced overall size on mobile */\n    }\n    .promo-highlight {\n      font-size: 12px; /* Reduced badge size */\n    }\n    .promo-line {\n      font-size: 14px; /* Reduced to fit mobile */\n    }\n    .promo-details {\n      font-size: 12px; /* Reduced size for details */\n    }\n  }\n</style>"
+          }
+        },
+        "tab_sec_yRU7bR": {
+          "settings": {
+            "custom_tab_second": "<p>You benefit from free delivery anywhere in the United Kingdom. Delivery is handled by our logistics solutions partners.</p><p><strong>Delivery times:</strong> Delivery times vary depending on the product and demand; they are displayed in the technical specifications of each product.</p><p><strong>Returns & Exchanges:</strong> Enjoy a 30-day money-back guarantee.</p>"
+          }
+        }
+      }
+    },
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa": {
+      "settings": {},
+      "blocks": {
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2": {
+          "settings": {
+            "text": "<p>Free delivery in the United Kingdom.</p>"
+          }
+        }
+      }
+    }
+  }
+}

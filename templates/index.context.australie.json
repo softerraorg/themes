@@ -1,0 +1,68 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "australie"
+  },
+  "sections": {
+    "custom_heading_text_4b3cg8": {
+      "settings": {
+        "heading": "Our Catalog",
+        "subtext": "<p><strong>Lighting Solutions for Every Space: </strong>Choose from our wall lights, floor lamps, table lamps, and other fixtures.</p>"
+      },
+      "blocks": {}
+    },
+    "custom_heading_text_Xf4FHX": {
+      "settings": {
+        "heading": "Our Bestsellers",
+        "subtext": "<p>Discover our most trendy lighting fixtures of the moment.</p>"
+      },
+      "blocks": {}
+    },
+    "custom_heading_text_7y4KUB": {
+      "settings": {
+        "heading": "New Arrivals",
+        "subtext": "<p>Discover our new lighting collection, always trendier and more stylish.</p>"
+      },
+      "blocks": {}
+    },
+    "image_gallery_PEWdtP": {
+      "settings": {
+        "custom_class": "title-underline"
+      },
+      "blocks": {}
+    },
+    "3341caa6-98d3-47f5-8cff-19ac99894694": {
+      "settings": {
+        "use_cus_css": true,
+        "code_cus_css": ".t4s-container {\n  margin-top: 0px !Important;\n}"
+      },
+      "blocks": {}
+    },
+    "9511489d-a9c6-47bb-ae29-f13c57ccbcc5": {
+      "settings": {},
+      "blocks": {
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-2": {
+          "settings": {
+            "title": "FREE SHIPPING",
+            "text": "<p>Free delivery in Australia</p>"
+          }
+        },
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-4": {
+          "settings": {
+            "title": "CUSTOMER SERVICE",
+            "text": "<p>Our customer service is available to answer your questions from Monday to Sunday, 9am to 5pm.</p>"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,262 @@
+<link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+<script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+<div id="customerGallerySlider" class="shopify-section custom-liquid--section customer-gallery">
+  <section class="custom-liquid--container">
+    <div class="rte" data-rte="">
+      <style>
+                #customerGallerySlider {
+                    padding-top: 50px;
+                    padding-bottom: 20px;
+                }
+
+                .gallery-carousel {
+                    /* margin: 0 -17px; */
+                    padding: 0 17px;
+                }
+
+                .gallery-carousel .carousel-cell {
+                    width: 19%;
+                    margin-right: 10px;
+                }
+
+                .gallery-carousel img {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                }
+
+                h3.gallery-title {
+                    padding: 0 15px !important;
+                    margin-bottom: 10px !important;
+                }
+
+                .gallery-description p {
+                    color: #000 !important;
+                    padding: 0 15px !important;
+                    font-size: 15px !important;
+                }
+
+                /* Flickity page dots */
+                .customer-gallery .flickity-page-dots {
+                    bottom: -22px;
+                }
+
+                .customer-gallery .flickity-page-dots .dot {
+                    width: 8px;
+                    height: 8px;
+                    opacity: 0.25;
+                    background: #000;
+                    margin: 0 4px;
+                }
+
+                .customer-gallery .flickity-page-dots .dot.is-selected {
+                    opacity: 1;
+                }
+
+                /* Custom arrow styles */
+                .customer-gallery .flickity-button {
+                    background: rgba(0, 0, 0, 0.5);
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50px;
+                    opacity: 1;
+                    transition: opacity 0.3s ease;
+                }
+
+                /* .gallery-carousel:hover .flickity-button {
+                    opacity: 1;
+                } */
+
+                .customer-gallery .flickity-button:hover {
+                    background: rgba(0, 0, 0, 0.7);
+                }
+
+                .customer-gallery .flickity-button-icon {
+                    fill: #fff;
+                    width: 40%;
+                    height: 40%;
+                      position: absolute;
+                left:  30%;
+                top:  30%;
+                }
+
+                .customer-gallery .flickity-prev-next-button.previous {
+                    left: 30px;
+                }
+
+                .customer-gallery .flickity-prev-next-button.next {
+                    right: 30px;
+                }
+
+                @media (max-width: 767px) {
+                    #customerGallerySlider {
+                        padding-top: 30px;
+                        padding-bottom: 10px;
+                    }
+                    .gallery-description p {
+                    font-size: 14px !important;
+                }
+                    .gallery-carousel .carousel-cell {
+                        width: 75%;
+                        margin-right: 5px;
+                    }
+
+                    .customer-gallery .flickity-button {
+                        width: 28px;
+                        height: 28px;
+                    }
+     
+                  #customerGallerySlider .flickity-page-dots {
+            left: 0;
+        }
+          #customerGallerySlider .flickity-page-dots .dot {
+            display: flex !important;
+            width: 5px !important;
+            height: 5px!important;
+            flex-shrink: 0!important;
+                margin: 0 2px!important;
+
+        }
+
+                }
+      </style>
+
+      <div style="overflow:hidden;">
+        <center>
+          {% if section.settings.title != blank %}
+            <h3 class="gallery-title t4s-title"><span>{{ section.settings.title }}<span></h3>
+          {% endif %}
+          {% if section.settings.content != blank %}
+            <div class="gallery-description">
+              {{ section.settings.content }}
+            </div>
+          {% endif %}
+        </center>
+
+        <div class="gallery-carousel">
+          {% for block in section.blocks %}
+            <div class="carousel-cell">
+              <img
+                src="{{ block.settings.image | image_url }}"
+                data-class="LazyLoad"
+                data-flickity-lazyload="{{ block.settings.image | image_url }}"
+                alt=""
+              >
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          // Get total number of slides
+          const slides = document.querySelectorAll('.gallery-carousel .carousel-cell');
+          const totalSlides = slides.length;
+
+          // Generate random starting position
+          const randomStart = Math.floor(Math.random() * totalSlides);
+
+          var flkty = new Flickity('.gallery-carousel', {
+            cellAlign: 'left',
+            contain: true,
+            wrapAround: true,
+            autoPlay: false,
+            prevNextButtons: true,
+            pageDots: true,
+            draggable: true,
+            freeScroll: false,
+            initialIndex: randomStart // Set random initial position
+          });
+        });
+      </script>
+    </div>
+  </section>
+</div>
+
+{% schema %}
+{
+  "name": "Customers Gallery Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Our customers' beautiful decorations"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Description",
+      "default": "<p>Thanks to our community for the photos of their decorations, which brighten up our days!</p>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Customers Gallery Slider",
+      "category": "Productpage",
+      "blocks": [
+        {"type": "image"},
+        {"type": "image"},
+        {"type": "image"},
+        {"type": "image"},
+        {"type": "image"},
+        {"type": "image"},
+        {"type": "image"}
+      ]
+    }
+  ]
+}
+{% endschema %}
+<style>
+    /* Flickity page dots - Make more specific and increase visibility */
+  #customerGallerySlider .flickity-page-dots {
+    bottom: -30px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    z-index: 10;
+  }
+
+  #customerGallerySlider .flickity-page-dots .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    opacity: 0.5;
+    background: rgba(0, 0, 0, 0.5);
+    margin: 0 4px;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  #customerGallerySlider .flickity-page-dots .dot.is-selected {
+    opacity: 1;
+  }
+
+  /* Add a bit more padding to ensure dots are visible */
+  .gallery-carousel {
+    margin-bottom: 40px;
+  }
+
+  /* Override any inline styles that might be interfering */
+  .flickity-page-dots[style] {
+    display: flex !important;
+    justify-content: center !important;
+  }
+</style>

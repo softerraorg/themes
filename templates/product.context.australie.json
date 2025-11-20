@@ -1,0 +1,55 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "australie"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "custom_liquid_dBiFcK": {
+          "settings": {
+            "custom_liquid": "<div class=\"promo-banner\"> \n  <div class=\"promo-content\">\n    <div class=\"promo-line\">\n      <span class=\"promo-highlight\">BLACK FRIDAY:</span>\n      -30% with the code <span class=\"promo-code\">BFRIDAY30</span>\n    </div>\n    <p class=\"promo-details\"><em>Can be combined with site promotions</em></p>\n  </div>\n</div>\n\n<style>\n  .promo-banner {\n    background-color: #d4c295; /* Fond doré */\n    padding: 10px 15px;\n    border-radius: 6px; /* Coins arrondis */\n    max-width: 100%;\n    margin: 15px 0; /* Espacement vertical */\n    box-sizing: border-box;\n  }\n  .promo-content {\n    font-size: 16px; /* Taille par défaut */\n    font-weight: normal;\n    color: #000; /* Texte noir */\n  }\n  .promo-line {\n    display: flex; /* Aligne tout sur une seule ligne */\n    flex-wrap: nowrap; /* Empêche le retour à la ligne */\n    align-items: center;\n    white-space: nowrap; /* Forçage sur une seule ligne */\n    margin-bottom: 8px; /* Espacement ajusté entre les deux lignes */\n  }\n  .promo-highlight {\n    background-color: #000; /* Fond noir */\n    color: #fff; /* Texte blanc */\n    padding: 3px 8px;\n    border-radius: 4px; /* Coins arrondis */\n    margin-right: 5px; /* Espace après le badge */\n    font-size: 14px; /* Taille du badge */\n    font-weight: bold; /* Gras */\n  }\n  .promo-code {\n    font-weight: bold;\n    color: #000; /* Texte noir */\n    margin-left: 5px; /* Ajout d’un espace entre \"code\" et \"BFRIDAY30\" */\n  }\n  .promo-details {\n    margin: 0; /* Pas d'espace en haut */\n    margin-top: 5px; /* Espacement ajusté */\n    font-size: 14px; /* Texte légèrement plus petit */\n    color: #000; /* Texte noir */\n    line-height: 1.4; /* Espacement amélioré */\n  }\n\n  /* Réduction de la taille sur mobile */\n  @media (max-width: 768px) {\n    .promo-content {\n      font-size: 14px; /* Réduction de la taille globale sur mobile */\n    }\n    .promo-highlight {\n      font-size: 12px; /* Réduction de la taille du badge */\n    }\n    .promo-line {\n      font-size: 14px; /* Réduction pour s’adapter au mobile */\n    }\n    .promo-details {\n      font-size: 12px; /* Réduction de la taille des détails */\n    }\n  }\n</style>"
+          }
+        },
+        "tab_sec_yRU7bR": {
+          "settings": {
+            "custom_tab_second": "<p>You benefit from free delivery anywhere in Australia. Delivery is handled by our logistics solutions partners.</p><p><strong>Delivery times:</strong> Delivery times vary depending on the product and demand; they are displayed in the technical specifications of each product.</p><p><strong>Returns & Exchanges:</strong> Enjoy a 30-day money-back guarantee.</p>"
+          }
+        }
+      }
+    },
+    "technical_info_product_RqLYfC": {
+      "settings": {
+        "delevery_partners_image": "shopify://shop_images/austrailia2x.png"
+      },
+      "blocks": {}
+    },
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa": {
+      "settings": {},
+      "blocks": {
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2": {
+          "settings": {
+            "title": "FREE SHIPPING",
+            "text": "<p>Free delivery in Australia.</p>"
+          }
+        },
+        "c19d7ad3-ecdc-4809-b957-558c4a3c1d66": {
+          "settings": {
+            "title": "CUSTOMER SERVICE",
+            "text": "<p>Our customer service is available to answer your questions from Monday to Sunday, 9am to 5pm.</p>"
+          }
+        }
+      }
+    }
+  }
+}

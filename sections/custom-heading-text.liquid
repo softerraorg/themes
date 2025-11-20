@@ -1,0 +1,778 @@
+<div class="customer-decorations" data-section-id="{{ section.id }}"> 
+  {% if section.settings.heading != blank %}
+       <h2>{{ section.settings.heading }}</h2>
+  {% endif %}
+
+  {% if section.settings.subtext != blank %}
+    {% if section.settings.enable_see_more %}
+      <div class="subtext-container" data-truncate-container data-desktop-limit="{{ section.settings.desktop_word_limit }}" data-mobile-limit="{{ section.settings.mobile_word_limit }}">
+        <div class="subtext-content" data-full-text>
+          {{ section.settings.subtext }}
+        </div>
+        <div class="subtext-truncated" data-truncated-text style="display: none;">
+          <!-- Truncated text will be inserted here -->
+        </div>
+        <div class="see-more-container" data-see-more-container style="display: none;">
+          <button class="see-more-btn" data-see-more-btn>Lire plus</button>
+        </div>
+      </div>
+    {% else %}
+      <div class="subtext-content">
+        {{ section.settings.subtext }}
+      </div>
+    {% endif %}
+  {% endif %}
+</div>
+
+<style>
+  
+  .customer-decorations {
+    text-align: center;
+   padding:20px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 0;
+  }
+
+  .customer-decorations h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px; /* Réduire encore plus la marge */
+  }
+    {%- if section.settings.use_custom_h1_styling -%}
+  .customer-decorations h1 {
+    {%- if section.settings.custom_h1_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_h1_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_h1_font_size }}px !important;
+    font-weight: {{ section.settings.custom_h1_font_weight }} !important;
+    text-transform: {{ section.settings.custom_h1_text_transform }} !important;
+    {%- if section.settings.custom_h1_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_h1_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+  {%- if section.settings.use_custom_h2_styling -%}
+  .customer-decorations h2 {
+    {%- if section.settings.custom_h2_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_h2_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_h2_font_size }}px !important;
+    font-weight: {{ section.settings.custom_h2_font_weight }} !important;
+    text-transform: {{ section.settings.custom_h2_text_transform }} !important;
+    {%- if section.settings.custom_h2_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_h2_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+  .subtext-container {
+    position: relative;
+  }
+
+  .subtext-content,
+  .subtext-truncated {
+    transition: opacity 0.3s ease;
+  }
+
+  .subtext-truncated {
+    position: relative;
+  }
+
+  .subtext-truncated::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2em;
+    background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,1) 100%);
+    pointer-events: none;
+  }
+
+  .see-more-btn {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+    border: none;
+    background: none;
+    padding: 0;
+    color: #000;
+    cursor: pointer;
+  }
+
+  .see-more-btn:hover {
+    color: #000;
+    background: none;
+  }
+
+  .customer-decorations p {
+    font-size: 15px;
+    color: #666;
+    margin-top: 2px; /* Réduire la marge du haut */
+    margin-bottom:0;
+    line-height: 1.2; /* Réduire l'espacement entre les lignes */
+  }
+
+
+   {%- if section.settings.use_custom_p_styling -%}
+  .customer-decorations p {
+    {%- if section.settings.custom_p_font_family == 'primary' -%}
+      font-family: var(--font-family-1);
+    {%- elsif section.settings.custom_p_font_family == 'secondary' -%}
+      font-family: var(--font-family-2);
+    {%- endif -%}
+    font-size: {{ section.settings.custom_p_font_size }}px !important;
+    font-weight: {{ section.settings.custom_p_font_weight }} !important;
+    text-transform: {{ section.settings.custom_p_text_transform }} !important;
+    {%- if section.settings.custom_p_letter_spacing != blank -%}
+      letter-spacing: {{ section.settings.custom_p_letter_spacing }}px !important;
+    {%- endif -%}
+  }
+  {%- endif -%}
+
+  /* Ajuster la taille du texte sur les écrans plus petits */
+  @media (max-width: 768px) {
+    .customer-decorations p {
+      font-size: 14px; /* Taille plus petite pour mobile */
+      text-align: left; 
+      line-height: 1.5;
+    }
+    .customer-decorations  {
+      text-align: left; 
+      padding-top: 0px;
+      padding-left: 10px; 
+      padding-right: 10px;
+    }
+    .customer-decorations h2 {
+      text-align: left;
+      font-size: 18px;
+    }
+    .customer-decorations h1 {
+      font-size: 24px;
+    }
+     {%- if section.settings.use_custom_h1_styling and section.settings.custom_h1_font_size_mb != blank -%}
+    .customer-decorations h1 {
+      font-size: {{ section.settings.custom_h1_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+
+    {%- if section.settings.use_custom_h2_styling and section.settings.custom_h2_font_size_mb != blank -%}
+    .customer-decorations h2 {
+      font-size: {{ section.settings.custom_h2_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+
+    {%- if section.settings.use_custom_p_styling and section.settings.custom_p_font_size_mb != blank -%}
+    .customer-decorations p {
+      font-size: {{ section.settings.custom_p_font_size_mb }}px !important;
+    }
+    {%- endif -%}
+  }
+</style>
+
+
+{% schema %}
+ {
+  "name": "Heading Texts",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Content"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Nos meilleures ventes"
+    },
+    {
+      "type": "richtext",
+      "id": "subtext",
+      "label": "Sub Heading",
+      "default": "<p>Explorez nos luminaires les plus tendances du moment</p>"
+    },
+    {
+      "type": "header",
+      "content": "See More Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_see_more",
+      "label": "Enable 'See More' functionality",
+      "info": "Truncates text based on word limits and shows a 'See More' button",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "desktop_word_limit",
+      "label": "Desktop Word Limit",
+      "min": 10,
+      "max": 200,
+      "step": 5,
+      "default": 60,
+      "info": "Number of words to show before truncation on desktop (768px and above)"
+    },
+    {
+      "type": "range",
+      "id": "mobile_word_limit",
+      "label": "Mobile Word Limit",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "default": 30,
+      "info": "Number of words to show before truncation on mobile (below 768px)"
+    },
+
+      {
+      "type": "header",
+      "content": "Custom Typography - H1 Headings"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_h1_styling",
+      "label": "Use Custom Text Styling for H1",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_h1_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h1_font_size",
+      "min": 10,
+      "max": 60,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 32,
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h1_font_weight",
+      "label": "Font Weight",
+      "default": "700",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h1_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h1_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h1_font_size_mb",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 24,
+      "visible_if": "{{ section.settings.use_custom_h1_styling == true }}"
+    },
+    {
+      "type": "header",
+      "content": "Custom Typography - H2 Headings"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_h2_styling",
+      "label": "Use Custom Text Styling for H2",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_font_size",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 24,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_font_weight",
+      "label": "Font Weight",
+      "default": "700",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_h2_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_h2_font_size_mb",
+      "min": 10,
+      "max": 40,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 18,
+      "visible_if": "{{ section.settings.use_custom_h2_styling == true }}"
+    },
+    {
+      "type": "header",
+      "content": "Custom Typography - Paragraph (P)"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_p_styling",
+      "label": "Use Custom Text Styling for Paragraphs",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "custom_p_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_p_font_size",
+      "min": 10,
+      "max": 30,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 15,
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_p_font_weight",
+      "label": "Font Weight",
+      "default": "400",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_p_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_p_letter_spacing",
+      "label": "Letter Spacing",
+      "min": -5,
+      "max": 5,
+      "unit": "px",
+      "step": 0.1,
+      "default": 0,
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_p_font_size_mb",
+      "min": 10,
+      "max": 25,
+      "step": 0.5,
+      "label": "Font Size (Mobile)",
+      "unit": "px",
+      "default": 14,
+      "visible_if": "{{ section.settings.use_custom_p_styling == true }}"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Heading Texts",
+      "category": "custom"
+    }
+  ]
+}
+{% endschema %}
+
+<script>
+(function() {
+  let containerStates = new Map(); // Store state for each container
+  
+  function isMobile() {
+    return window.innerWidth < 768;
+  }
+  
+  function getWordLimit(container) {
+    const desktopLimit = parseInt(container.getAttribute('data-desktop-limit')) || 60;
+    const mobileLimit = parseInt(container.getAttribute('data-mobile-limit')) || 30;
+    return isMobile() ? mobileLimit : desktopLimit;
+  }
+  
+  function initWordTruncation() {
+    const containers = document.querySelectorAll('[data-truncate-container]');
+    
+    containers.forEach(function(container) {
+      setupContainer(container);
+    });
+  }
+  
+  function setupContainer(container) {
+    const fullTextEl = container.querySelector('[data-full-text]');
+    const truncatedTextEl = container.querySelector('[data-truncated-text]');
+    const seeMoreContainer = container.querySelector('[data-see-more-container]');
+    const seeMoreBtn = container.querySelector('[data-see-more-btn]');
+    
+    if (!fullTextEl || !truncatedTextEl || !seeMoreContainer || !seeMoreBtn) return;
+    
+    const containerId = container.closest('[data-section-id]')?.getAttribute('data-section-id') || Math.random().toString(36);
+    const fullText = fullTextEl.innerHTML;
+    const words = getWordsFromHTML(fullText);
+    const wordLimit = getWordLimit(container);
+    
+    // Store or get the current state
+    if (!containerStates.has(containerId)) {
+      containerStates.set(containerId, {
+        isExpanded: false,
+        clickHandlerAdded: false
+      });
+    }
+    
+    const state = containerStates.get(containerId);
+    
+    // Only show see more if text exceeds word limit
+    if (words.length > wordLimit) {
+      const truncatedWords = words.slice(0, wordLimit);
+      const truncatedHTML = reconstructHTML(fullText, truncatedWords);
+      
+      truncatedTextEl.innerHTML = truncatedHTML;
+      
+      // Show appropriate version based on current state
+      if (state.isExpanded) {
+        fullTextEl.style.display = 'block';
+        truncatedTextEl.style.display = 'none';
+        seeMoreBtn.textContent = 'Lire moins';
+      } else {
+        fullTextEl.style.display = 'none';
+        truncatedTextEl.style.display = 'block';
+        seeMoreBtn.textContent = 'Lire plus';
+      }
+      
+      seeMoreContainer.style.display = 'block';
+      
+      // Add click handler only once
+      if (!state.clickHandlerAdded) {
+        seeMoreBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          if (state.isExpanded) {
+            // Show truncated
+            fullTextEl.style.display = 'none';
+            truncatedTextEl.style.display = 'block';
+            seeMoreBtn.textContent = 'Lire plus';
+            state.isExpanded = false;
+          } else {
+            // Show full text
+            truncatedTextEl.style.display = 'none';
+            fullTextEl.style.display = 'block';
+            seeMoreBtn.textContent = 'Lire moins';
+            state.isExpanded = true;
+          }
+        });
+        state.clickHandlerAdded = true;
+      }
+    } else {
+      // Text is short enough, show full text and hide see more
+      fullTextEl.style.display = 'block';
+      truncatedTextEl.style.display = 'none';
+      seeMoreContainer.style.display = 'none';
+    }
+  }
+  
+  function getWordsFromHTML(html) {
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = html;
+    const textContent = tempDiv.textContent || tempDiv.innerText || '';
+    return textContent.trim().split(/\s+/).filter(word => word.length > 0);
+  }
+  
+  function reconstructHTML(originalHTML, words) {
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = originalHTML;
+    
+    const targetText = words.join(' ');
+    let currentLength = 0;
+    
+    function truncateNode(node) {
+      if (currentLength >= targetText.length) {
+        return false; // Stop processing
+      }
+      
+      if (node.nodeType === Node.TEXT_NODE) {
+        const nodeText = node.textContent;
+        const remainingLength = targetText.length - currentLength;
+        
+        if (nodeText.length + currentLength > targetText.length) {
+          // Truncate this text node
+          const truncatedText = nodeText.substring(0, remainingLength);
+          node.textContent = truncatedText;
+          currentLength += truncatedText.length;
+          return false; // Stop processing
+        } else {
+          currentLength += nodeText.length;
+          return true; // Continue processing
+        }
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        const childNodes = Array.from(node.childNodes);
+        for (let i = 0; i < childNodes.length; i++) {
+          if (!truncateNode(childNodes[i])) {
+            // Remove remaining siblings
+            for (let j = i + 1; j < childNodes.length; j++) {
+              node.removeChild(childNodes[j]);
+            }
+            return false; // Stop processing
+          }
+        }
+        return true; // Continue processing
+      }
+      
+      return true;
+    }
+    
+    const childNodes = Array.from(tempDiv.childNodes);
+    for (let i = 0; i < childNodes.length; i++) {
+      if (!truncateNode(childNodes[i])) {
+        // Remove remaining siblings
+        for (let j = i + 1; j < childNodes.length; j++) {
+          tempDiv.removeChild(childNodes[j]);
+        }
+        break;
+      }
+    }
+    
+    return tempDiv.innerHTML;
+  }
+
+  // Handle window resize to update word limits
+  let resizeTimeout;
+  function handleResize() {
+    clearTimeout(resizeTimeout);
+    resizeTimeout = setTimeout(function() {
+      initWordTruncation();
+    }, 250);
+  }
+
+  // Initialize when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initWordTruncation);
+  } else {
+    initWordTruncation();
+  }
+  
+  // Handle resize events
+  window.addEventListener('resize', handleResize);
+  
+  // Also initialize when Shopify sections are loaded (for theme editor)
+  document.addEventListener('shopify:section:load', initWordTruncation);
+})();
+</script>

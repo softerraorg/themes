@@ -1,0 +1,85 @@
+<script type="lazyload_int">
+document.querySelectorAll('link[datalate-href]').forEach(link => {
+    link.setAttribute('href', link.getAttribute('datalate-href'));
+    link.removeAttribute('datalate-href');
+});  
+document.querySelectorAll('script[type="lazyload_extra"][data-src]').forEach(script => {
+    script.setAttribute('src', script.getAttribute('data-src'));
+    script.removeAttribute('data-src');
+    script.removeAttribute('type');
+});
+</script>
+  {% if template contains 'product' %}
+<script>
+document.querySelectorAll('.transcy-money').forEach(element => {
+    const match = element.textContent.match(/[\d.,]+\s?[€$£]/);
+    if (match) {
+        element.textContent = match[0];
+    }
+});
+</script>
+    {% endif %}
+<script>
+    var site_nav_link_burger = true;        
+    var site_cart = true;
+    var site_search = true;
+    var site_ATC = true;
+    var icon_menu = document.querySelector("a.t4s-push-menu-btn[data-menu-drawer]");    
+    var icon_menu_2 = document.querySelector(".t4s-site-nav__icon.t4s-site-nav__cart a");
+    var icon_menu_3 = document.querySelector(".t4s-site-nav__icon.t4s-site-nav__search a");
+    var icon_menu_4 = document.querySelector("button.t4s-product-form__submit");
+    document.addEventListener("DOMContentLoaded", function() {        
+        if(icon_menu){
+            icon_menu.addEventListener("click", function() {
+                if(site_nav_link_burger && !document.documentElement.classList.contains('jsload')) {
+                    event.preventDefault();
+                    site_nav_link_burger = false;
+                }
+            });
+        }        
+        if(icon_menu_2){
+            icon_menu_2.addEventListener("click", function() {
+                if(site_cart && !document.documentElement.classList.contains('jsload')) {
+                    event.preventDefault();
+                    site_cart = false;
+                }
+            });
+        }
+        if(icon_menu_3){
+            icon_menu_3.addEventListener("click", function() {
+                if(site_search && !document.documentElement.classList.contains('jsload')) {
+                    event.preventDefault();
+                    site_search = false;
+                }
+            });
+        }
+        if(icon_menu_4){
+            icon_menu_4.addEventListener("click", function() {
+                if(site_ATC && !document.documentElement.classList.contains('jsload')) {
+                    event.preventDefault();
+                    site_ATC = false;
+                }
+            });
+        }
+    })
+    document.querySelectorAll('li.t4s-type__mega.t4s-menu-item.has--children').forEach(item => {
+        item.addEventListener('mouseover', () => {
+            item.classList.add('is-action__hover');
+        });
+        item.addEventListener('mouseout', () => {
+            item.classList.remove('is-action__hover');
+        });
+    });
+    document.querySelectorAll('html:not(.jsload) li.t4s-type__mega.t4s-menu-item.has--children').forEach(item => {
+        item.addEventListener('mouseover', () => {
+            item.classList.add('is-action__hover');
+            const submenu = item.querySelector('div.t4s-sub-menu');
+            if (submenu) {
+                submenu.classList.add('is--center-screen');
+            }
+        });
+        item.addEventListener('mouseout', () => {
+            item.classList.remove('is-action__hover');            
+        });
+    });
+</script>

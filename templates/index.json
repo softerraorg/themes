@@ -1,0 +1,2561 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "691ff47c-f57b-4574-af9b-eaad2b45350f": {
+      "type": "hero_image",
+      "blocks": {
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-2": {
+          "type": "custom_text",
+          "settings": {
+            "text": "ÉCLAIREZ VOTRE STYLE AVEC NOS LUMINAIRES",
+            "remove_br_tag": false,
+            "tag": "h1",
+            "fontf": "4",
+            "text_cl": "#ffffff",
+            "text_fs": 50,
+            "text_lh": 0,
+            "text_fw": 600,
+            "text_ls": 0,
+            "text_mgb": 20,
+            "font_italic": false,
+            "text_shadow": true,
+            "use_custom_text_styling": true,
+            "custom_text_font_family": "primary",
+            "custom_text_font_size": 50,
+            "custom_text_font_weight": "400",
+            "custom_text_transform": "none",
+            "custom_text_letter_spacing": -0.1,
+            "custom_text_font_size_mobile": 16,
+            "hidden_mobile": false,
+            "text_fs_mb": 50,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "review_text_tApDaA": {
+          "type": "Review-Text",
+          "disabled": true,
+          "settings": {
+            "review_text": "4.8/5. + 1,000 clients satisfaits",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "1",
+            "text_cl": "#ffffff",
+            "text_fs": 22,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 18,
+            "text_lh_mb": 13,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 5,
+            "animation": "none"
+          }
+        },
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-1": {
+          "type": "custom_text",
+          "settings": {
+            "text": "BLACK MONTH -25% sur tout le site",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "1",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "text_mgb": 30,
+            "font_italic": true,
+            "text_shadow": true,
+            "use_custom_text_styling": true,
+            "custom_text_font_family": "primary",
+            "custom_text_font_size": 24,
+            "custom_text_font_weight": "400",
+            "custom_text_transform": "none",
+            "custom_text_letter_spacing": -0.1,
+            "custom_text_font_size_mobile": 16,
+            "hidden_mobile": false,
+            "text_fs_mb": 14,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 20,
+            "animation": "none"
+          }
+        },
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_button-1": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "DÉCOUVRIR",
+            "button_link": "shopify://collections/all",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 0,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "#ffffff",
+            "second_cl": "#000000",
+            "pri_cl_hover": "#a98977",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 18,
+            "fwbutton": 400,
+            "button_ls": 0,
+            "button_mh": 50,
+            "button_bdr": 12,
+            "button_pd_lr": 40,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 10,
+            "button_mh_mb": 26,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 20,
+            "animation": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-2",
+        "review_text_tApDaA",
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-1",
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_button-1"
+      ],
+      "settings": {
+        "cus_class": "LM-HM-banner",
+        "se_height": "t4s_ratio_cuspx",
+        "custom_dk": true,
+        "height_dk": 800,
+        "custom_tb": true,
+        "height_tb": 400,
+        "custom_mb": true,
+        "height_mb": 350,
+        "image": "shopify://shop_images/Design_sans_titre_1_55a9a6fd-1bd6-46cb-9391-3010f7e7cd85.png",
+        "parallax": false,
+        "image_position": "0",
+        "link_img1": "",
+        "open_link": "_blank",
+        "text_align": "center",
+        "text_align_mb": "center",
+        "content_width": "auto",
+        "cv_pos": 50,
+        "ch_pos": 50,
+        "cv_pos_mb": 50,
+        "ch_pos_mb": 50,
+        "bg_overlay": "#000000",
+        "bg_opacity": 44,
+        "bg_content_cl": "#ffffff",
+        "bg_content_op": 0,
+        "content_pd_tb": 15,
+        "content_pd_lr": 15,
+        "content_pd_tb_mb": 0,
+        "content_pd_lr_mb": 0,
+        "border_bl": false,
+        "br_color": "#222222",
+        "br_bg": "#ffffff",
+        "br_opacity": 50,
+        "br_style": "solid",
+        "br_pd": 20,
+        "br_pd_mb": 10,
+        "time_animation": 1,
+        "animation_delay": 40,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,0px,",
+        "pd": "",
+        "mg_mb": ",,0px,",
+        "pd_mb": "15px,15px,15px,15px",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "marquee_scroll_hwCQCp": {
+      "type": "Marquee-Scroll",
+      "disabled": true,
+      "settings": {
+        "image_1": "shopify://shop_images/1_872f86ba-4317-4faf-a558-5a910075c312.png",
+        "text_1": "Satisfaction assurée",
+        "image_2": "shopify://shop_images/3_26a8aa68-f31b-444c-8765-47084e4ef658.png",
+        "text_2": "Qualité premium, éclairage d'exception",
+        "image_3": "shopify://shop_images/2_64122930-c693-4fb6-841c-89c7888317a1.png",
+        "text_3": "Design intemporel, performance remarquable"
+      }
+    },
+    "lm_info_boxes_a3Qc4x": {
+      "type": "LM-info-boxes",
+      "blocks": {
+        "info_box_UyFBHE": {
+          "type": "info_box",
+          "settings": {
+            "heading": "Design intemporel & qualité d’exception",
+            "content": "<p>Des luminaires conçus pour durer, alliant esthétique et qualité.</p>"
+          }
+        },
+        "info_box_83R9WF": {
+          "type": "info_box",
+          "settings": {
+            "heading": "Accompagnement personnalisé",
+            "content": "<p>Notre équipe vous guide dans le choix du luminaire adapté à votre espace et à votre style.</p>"
+          }
+        },
+        "info_box_HtfdQc": {
+          "type": "info_box",
+          "settings": {
+            "heading": "Livraison gratuite",
+            "content": "<p>Profitez de la livraison gratuite à domicile pour chaque commande.</p>"
+          }
+        },
+        "info_box_nFwxAh": {
+          "type": "info_box",
+          "settings": {
+            "heading": "Garantie 2 ans",
+            "content": "<p>Nous offrons une garantie de 2 ans sur tous nos produits.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "info_box_UyFBHE",
+        "info_box_83R9WF",
+        "info_box_HtfdQc",
+        "info_box_nFwxAh"
+      ],
+      "name": "LM Info Boxes",
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#ffffff",
+        "border_color": "#e0e0e0",
+        "box_bg_color": "#1a1a1a",
+        "heading_font_size": 14,
+        "heading_font_size_tablet": 12,
+        "heading_font_size_mobile": 12,
+        "content_font_size": 12,
+        "content_font_size_tablet": 12,
+        "content_font_size_mobile": 12,
+        "section_padding_top": 20,
+        "section_padding_bottom": 20
+      }
+    },
+    "custom_heading_text_4b3cg8": {
+      "type": "custom-heading-text",
+      "disabled": true,
+      "settings": {
+        "heading": "NOTRE CATALOGUE",
+        "subtext": "<p><strong>Des Solutions d'Éclairage pour chaque espace</strong>: Choisissez parmi nos appliques, lampadaires, lampes et autres luminaires</p>",
+        "enable_see_more": true,
+        "desktop_word_limit": 60,
+        "mobile_word_limit": 30,
+        "use_custom_h1_styling": false,
+        "custom_h1_font_family": "primary",
+        "custom_h1_font_size": 32,
+        "custom_h1_font_weight": "700",
+        "custom_h1_text_transform": "none",
+        "custom_h1_letter_spacing": 0,
+        "custom_h1_font_size_mb": 24,
+        "use_custom_h2_styling": false,
+        "custom_h2_font_family": "primary",
+        "custom_h2_font_size": 24,
+        "custom_h2_font_weight": "700",
+        "custom_h2_text_transform": "none",
+        "custom_h2_letter_spacing": 0,
+        "custom_h2_font_size_mb": 18,
+        "use_custom_p_styling": false,
+        "custom_p_font_family": "primary",
+        "custom_p_font_size": 15,
+        "custom_p_font_weight": "400",
+        "custom_p_text_transform": "none",
+        "custom_p_letter_spacing": 0,
+        "custom_p_font_size_mb": 14
+      }
+    },
+    "a808c925-4cd5-4a02-81c8-86b03aaacab6": {
+      "type": "featured-collection",
+      "settings": {
+        "section_id": "",
+        "cus_class": "featured_collection_cus_class",
+        "sec_heading": "",
+        "description": "",
+        "view_all": "VOIR PLUS",
+        "design_heading": "7",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Nos meilleures ventes de luminaires",
+        "icon_heading": "",
+        "top_subheading": "<p>Explorez nos luminaires les plus tendances du moment</p>",
+        "tophead_mb": 0,
+        "collection": "tous-les-produits",
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "custom_price_badge": "-25%",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "center",
+        "limit": 20,
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 4.5,
+        "au_hover": true,
+        "nav_btn": true,
+        "btns_pos": "default",
+        "btn_vi": "always",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "medium",
+        "btn_hidden_mobile": false,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": false,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "none",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "0px,,30px,",
+        "pd": "0px,,0px,",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_custom_title_styling": true,
+        "custom_title_font_family": "primary",
+        "custom_title_font_size": 13,
+        "custom_title_font_weight": "700",
+        "custom_title_text_transform": "none",
+        "use_cus_css": false,
+        "code_cus_css": ".circle-chevron {\n    display: none !important;\n}"
+      }
+    },
+    "top_heading_HJMBky": {
+      "type": "top_heading",
+      "blocks": {
+        "bl_heading_YTkN8w": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "Explorez nos univers de luminaires pour sublimer votre maison"
+          }
+        },
+        "bl_subheading_eUFWq7": {
+          "type": "bl_subheading",
+          "settings": {
+            "top_subheading": "<b>Des solutions d’éclairage adaptées à chaque espace :</b> explorez nos collections de luminaires design — appliques murales, suspensions élégantes, lampes d’appoint ou grands lampadaires, pour sublimer chaque pièce de votre intérieur."
+          }
+        }
+      },
+      "block_order": [
+        "bl_heading_YTkN8w",
+        "bl_subheading_eUFWq7"
+      ],
+      "settings": {
+        "design_heading": "7",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": ",,10px,",
+        "mg_mb": ",,30px,",
+        "pd_mb": ",,0,",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "718c4587-b6d2-4915-897d-023f841f1617": {
+      "type": "banner",
+      "blocks": {
+        "template--19582987731290__718c4587-b6d2-4915-897d-023f841f1617-b_item-1": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 800,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/Sab60fad281ea4984b10b49d51e2df55f6_d56e070a-133c-47bd-ae8f-47006250bcf0.webp",
+            "b_link": "shopify://collections/applique-murale",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 25,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "template--19582987731290__718c4587-b6d2-4915-897d-023f841f1617-custom_text-1": {
+          "type": "custom_text",
+          "settings": {
+            "text": "APPLIQUES MURALES",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_E4HrV3": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Éclairez vos murs avec style. Découvrez nos appliques murales élégantes pour ajouter une touche de sophistication à n'importe quelle pièce.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "32b08049-4bde-43c2-a26d-b1cc5b099da8": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/applique-murale",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        },
+        "238a5d46-17ea-448f-bf58-40fc51eb112f": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 600,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/Sb2d99e2be33b452bb5c0239f713868540_205b8e9e-71cf-4279-aa19-2e7a7914cff5.webp",
+            "b_link": "shopify://collections/lampadaire",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 26,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "769a617f-ebae-4a6a-b698-6e4a79f36286": {
+          "type": "custom_text",
+          "settings": {
+            "text": "LAMPADAIRES",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_3E7azR": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Illuminez votre intérieur avec nos lampadaires design, parfaits pour lire ou pour créer une ambiance chaleureuse et accueillante.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_button_fRDcd7": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/lampadaire",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        },
+        "ad8ec108-5a55-4474-958c-b1809e599775": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 600,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/dna-ceiling-chandelier-0-949869.jpg",
+            "b_link": "shopify://collections/plafonniers",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 25,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#000000",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "03a9592a-e45d-4eb1-94f2-5661f09f4774": {
+          "type": "custom_text",
+          "settings": {
+            "text": "PLAFONNIERS",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_yBGUP9": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Faites briller votre plafond. Nos plafonniers modernes sont conçus pour transformer n'importe quelle pièce en un espace invitant et chaleureux.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "efa67178-4ceb-4ab2-9c0b-9cf73e742ee4": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/plafonniers",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        },
+        "3da84808-5899-42ed-96b7-ccb32c220b27": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 600,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/7_7dd5110b-aacb-47fd-afbd-01afe372e89c_2.png",
+            "b_link": "shopify://collections/suspension-luminaire",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 25,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "3c04d69e-6655-4f80-8167-ebe7a940959a": {
+          "type": "custom_text",
+          "settings": {
+            "text": "SUSPENSIONS LUMINAIRE",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_j3gEyh": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Nos suspensions captivantes sont des œuvres d'art qui éclairent et inspirent.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "1c37ab85-d211-4d47-99fc-347b7084cd66": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/suspension-luminaire",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        },
+        "e733058a-2b42-4cbd-9bf4-09634bccc4d6": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 600,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/Seda41e77617d41438acfdcc00bba30e8u_d5da75b3-1552-486a-86e8-363aaefd0e11.webp",
+            "b_link": "shopify://collections/lampe",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 25,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "ef9d067d-a03a-4b55-82a0-91fc6bc6aafd": {
+          "type": "custom_text",
+          "settings": {
+            "text": "LAMPES",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_XJTWTw": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Petit format, grand impact. Nos lampes de table sont les touches finales parfaites pour votre décoration intérieure.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "94f2fce7-3022-4f49-9805-95faec675651": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/lampe",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        },
+        "79c8aff6-c6b9-4554-8642-8aebbe82f1ea": {
+          "type": "b_item",
+          "settings": {
+            "custom_dk": true,
+            "height_dk": 600,
+            "custom_tb": true,
+            "height_tb": 400,
+            "custom_mb": true,
+            "height_mb": 300,
+            "image": "shopify://shop_images/Sabd8626b954a4d16a26644fc98aa5e08v_d88e3882-9245-4855-b721-c3f06db20adf.webp",
+            "b_link": "shopify://collections/luminaire-dexterieur",
+            "open_link": "_self",
+            "img_effect": "none",
+            "b_effect": "border-run",
+            "col_dk": "4",
+            "col_tb": "4",
+            "col_mb": "12",
+            "content_align": "start",
+            "content_align_mobile": "start",
+            "content_width": "auto",
+            "cv_pos": 95,
+            "ch_pos": 25,
+            "cv_pos_mb": 95,
+            "ch_pos_mb": 25,
+            "bg_overlay": "#000000",
+            "bg_opacity": 25,
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd_tb": 20,
+            "content_pd_lr": 20,
+            "content_pd_tb_mb": 10,
+            "content_pd_lr_mb": 10,
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_bg": "#ffffff",
+            "br_opacity": 50,
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10,
+            "time_animation": 1,
+            "animation_delay": 40
+          }
+        },
+        "02b002d7-3568-498d-a3f9-d71c7409cc1d": {
+          "type": "custom_text",
+          "settings": {
+            "text": "LUMINAIRES EXTÉRIEURS",
+            "remove_br_tag": false,
+            "tag": "h4",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": true,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "fadeInDown"
+          }
+        },
+        "custom_text_df4W8d": {
+          "type": "custom_text",
+          "disabled": true,
+          "settings": {
+            "text": "Illuminez vos espaces extérieurs avec élégance et fonctionnalité grâce à nos luminaires, conçus pour sublimer votre jardin comme votre terrasse.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 14,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "text_shadow": false,
+            "text_mgb": 15,
+            "hidden_mobile": false,
+            "text_fs_mb": 13,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "87013b56-e9a8-4e0b-b4f4-0502e103203a": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Découvrir",
+            "button_link": "shopify://collections/luminaire-dexterieur",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 13,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "rgba(0,0,0,0)",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "rgba(0,0,0,0)",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 200,
+            "button_ls": 0,
+            "button_mh": 33,
+            "button_bdr": 5,
+            "button_pd_lr": 30,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeIn"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987731290__718c4587-b6d2-4915-897d-023f841f1617-b_item-1",
+        "template--19582987731290__718c4587-b6d2-4915-897d-023f841f1617-custom_text-1",
+        "custom_text_E4HrV3",
+        "32b08049-4bde-43c2-a26d-b1cc5b099da8",
+        "238a5d46-17ea-448f-bf58-40fc51eb112f",
+        "769a617f-ebae-4a6a-b698-6e4a79f36286",
+        "custom_text_3E7azR",
+        "custom_button_fRDcd7",
+        "ad8ec108-5a55-4474-958c-b1809e599775",
+        "03a9592a-e45d-4eb1-94f2-5661f09f4774",
+        "custom_text_yBGUP9",
+        "efa67178-4ceb-4ab2-9c0b-9cf73e742ee4",
+        "3da84808-5899-42ed-96b7-ccb32c220b27",
+        "3c04d69e-6655-4f80-8167-ebe7a940959a",
+        "custom_text_j3gEyh",
+        "1c37ab85-d211-4d47-99fc-347b7084cd66",
+        "e733058a-2b42-4cbd-9bf4-09634bccc4d6",
+        "ef9d067d-a03a-4b55-82a0-91fc6bc6aafd",
+        "custom_text_XJTWTw",
+        "94f2fce7-3022-4f49-9805-95faec675651",
+        "79c8aff6-c6b9-4554-8642-8aebbe82f1ea",
+        "02b002d7-3568-498d-a3f9-d71c7409cc1d",
+        "custom_text_df4W8d",
+        "87013b56-e9a8-4e0b-b4f4-0502e103203a"
+      ],
+      "settings": {
+        "image_ratio": "ratioadapt",
+        "image_size": "cover",
+        "image_position": "8",
+        "space_h_item": "20",
+        "space_v_item": "20",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout": "t4s-se-container",
+        "cl_bg": "rgba(0,0,0,0)",
+        "cl_bg_gradient": "",
+        "mg": ",,0px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "custom_liquid_xJF4MK": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\"> \n  <h2>Nos meilleures ventes</h2>\n  <p>Explorez nos luminaires les plus tendances du moment</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "-40px,,-20px,",
+        "pd": "",
+        "mg_mb": "10px,,-20px,",
+        "pd_mb": ""
+      }
+    },
+    "custom_heading_text_Xf4FHX": {
+      "type": "custom-heading-text",
+      "disabled": true,
+      "settings": {
+        "heading": "Nos meilleures ventes",
+        "subtext": "<p>Explorez nos luminaires les plus tendances du moment</p>",
+        "enable_see_more": true,
+        "desktop_word_limit": 60,
+        "mobile_word_limit": 30,
+        "use_custom_h1_styling": false,
+        "custom_h1_font_family": "primary",
+        "custom_h1_font_size": 32,
+        "custom_h1_font_weight": "700",
+        "custom_h1_text_transform": "none",
+        "custom_h1_letter_spacing": 0,
+        "custom_h1_font_size_mb": 24,
+        "use_custom_h2_styling": false,
+        "custom_h2_font_family": "primary",
+        "custom_h2_font_size": 24,
+        "custom_h2_font_weight": "700",
+        "custom_h2_text_transform": "none",
+        "custom_h2_letter_spacing": 0,
+        "custom_h2_font_size_mb": 18,
+        "use_custom_p_styling": false,
+        "custom_p_font_family": "primary",
+        "custom_p_font_size": 15,
+        "custom_p_font_weight": "400",
+        "custom_p_text_transform": "none",
+        "custom_p_letter_spacing": 0,
+        "custom_p_font_size_mb": 14
+      }
+    },
+    "img_grid_with_text_XaGYcj": {
+      "type": "img-grid-with-text",
+      "settings": {
+        "h4_title": "ÉCLAIRAGE D'EXCEPTION, QUALITÉ INÉGALÉE",
+        "sec_heading": "Une qualité",
+        "Sec_bold_heading": "PREMIUM",
+        "para_graph": "<p>Laissez-vous inspirer par notre <strong>gamme variée de luminaires. </strong>Explorez des <strong>suspensions </strong>aériennes, des <strong>lampes de table </strong>élégantes, des <strong>appliques murales </strong>modernes et bien plus encore. Quel que soit votre projet d'éclairage, nous sommes là pour vous aider à le réaliser.</p>",
+        "right_image": "shopify://shop_images/S83e16d297b7440cf89478acb904ca7a7Y_4221b173-77d9-4e7a-9444-427d21e2a58b.webp",
+        "right_image2": "shopify://shop_images/S81abe32ce90a464fb6b13fb4b3f72975E_8b9c8a29-cb3b-4ba5-9af2-07dea966ac95.jpg",
+        "right_image3": "shopify://shop_images/S5977a66bb5904e7693be98bc687b8591B_dae8e78c-18c0-426d-aecf-752ce1d081d3.webp",
+        "right_image4": "shopify://shop_images/S0f390337f50243609b2ffc1cf0d9b9f4o_1.webp",
+        "icon_image": "shopify://shop_images/1_abffe59e-fe21-41f8-b26e-89c148c3dcac.svg",
+        "icon-para": "<p>Matériaux de haute qualité</p>",
+        "icon_image2": "shopify://shop_images/3_995dc139-032f-4578-b6fb-e7aef900134c.svg",
+        "icon-para2": "<p>Design épuré</p>",
+        "icon_image3": "shopify://shop_images/2_a07e25df-d54b-461a-a517-21f38d9c15d5.svg",
+        "icon-para3": "<p>Durable dans le temps</p>",
+        "pia-button": "",
+        "txt-button": "",
+        "reverse": false
+      }
+    },
+    "img_grid_with_text_cyUkEm": {
+      "type": "img-grid-with-text",
+      "settings": {
+        "h4_title": "INSPIRATION INFINIE",
+        "sec_heading": "Éclairez",
+        "Sec_bold_heading": "VOS ESPACES",
+        "para_graph": "<p>Chaque pièce de cette collection est le résultat d'une recherche constante de la perfection, alliant des matériaux de la plus haute qualité à une ingénierie de pointe. Ces luminaires sont bien plus que de simples sources de lumière ; ce sont des œuvres d'art fonctionnelles qui apportent une touche de luxe et de sophistication à votre espace.</p><p>Explorez notre sélection de luminaires premium et découvrez comment l'excellence en matière de design et de qualité peut transformer votre environnement en un lieu d'élégance intemporelle.</p>",
+        "right_image": "shopify://shop_images/Sad483056ad6f4a1a89d32cf389bba5efW_430x_6c1364d6-497d-442f-98c7-17f278a8be1f.webp",
+        "right_image2": "shopify://shop_images/Addalittlebitofbodytext_35_ba6ee258-667d-4760-8afe-46e75d1758c9.png",
+        "right_image3": "shopify://shop_images/Scbcecde7d88c4da99f1e72c501bef23dD_67579869-f505-4945-981f-3337ebb2f036.webp",
+        "right_image4": "shopify://shop_images/Se1d3f1397336418cbc46eeba2ea93e65f_430x_a01da6da-f714-4dee-acd3-887024b6226c.webp",
+        "icon-para": "",
+        "icon-para2": "",
+        "icon-para3": "",
+        "pia-button": "shopify://products/applique-luxore",
+        "txt-button": "NOS COLLECTIONS",
+        "reverse": true
+      }
+    },
+    "custom_liquid_3adp8E": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\"> \n  <h2>Nouveautés</h2>\n  <p>Découvrez notre nouvelle game de luminaire, toujours plus tendance et design</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,-70px,",
+        "pd": "",
+        "mg_mb": "20px,,-40px,",
+        "pd_mb": ""
+      }
+    },
+    "custom_heading_text_7y4KUB": {
+      "type": "custom-heading-text",
+      "disabled": true,
+      "custom_css": [
+        ".customer-decorations {margin-top: 25px;}"
+      ],
+      "settings": {
+        "heading": "Nouveautés",
+        "subtext": "<p>Découvrez notre nouvelle game de luminaire, toujours plus tendance et design</p>",
+        "enable_see_more": true,
+        "desktop_word_limit": 60,
+        "mobile_word_limit": 30,
+        "use_custom_h1_styling": false,
+        "custom_h1_font_family": "primary",
+        "custom_h1_font_size": 32,
+        "custom_h1_font_weight": "700",
+        "custom_h1_text_transform": "none",
+        "custom_h1_letter_spacing": 0,
+        "custom_h1_font_size_mb": 24,
+        "use_custom_h2_styling": false,
+        "custom_h2_font_family": "primary",
+        "custom_h2_font_size": 24,
+        "custom_h2_font_weight": "700",
+        "custom_h2_text_transform": "none",
+        "custom_h2_letter_spacing": 0,
+        "custom_h2_font_size_mb": 18,
+        "use_custom_p_styling": false,
+        "custom_p_font_family": "primary",
+        "custom_p_font_size": 15,
+        "custom_p_font_weight": "400",
+        "custom_p_text_transform": "none",
+        "custom_p_letter_spacing": 0,
+        "custom_p_font_size_mb": 14
+      }
+    },
+    "new_image_text_DPMmHe": {
+      "type": "New-image-text",
+      "disabled": true,
+      "settings": {
+        "cus_class": "",
+        "right_column_heading": "INSPIRATION INFINIE",
+        "right_column_scnd-heading": "VOS ESPACES",
+        "right_column_subheading": "Éclairez",
+        "right_subb_heading": "",
+        "right_column_text": "<p></p><p>Chaque pièce de cette collection est le résultat d'une recherche constante de la perfection, alliant des matériaux de la plus haute qualité à une ingénierie de pointe. Ces luminaires sont bien plus que de simples sources de lumière ; ce sont des œuvres d'art fonctionnelles qui apportent une touche de luxe et de sophistication à votre espace.</p><p>Explorez notre sélection de luminaires premium et découvrez comment l'excellence en matière de design et de qualité peut transformer votre environnement en un lieu d'élégance intemporelle.</p>",
+        "button_link": "#",
+        "button_text": "Découvrir nos produits"
+      }
+    },
+    "image_text_QmWXUW": {
+      "type": "image_text",
+      "blocks": {
+        "bl_image_8Tipmw": {
+          "type": "bl_image",
+          "disabled": true,
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "carousel",
+            "post_mobile": "default",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        },
+        "bl_text_XATjw7": {
+          "type": "bl_text",
+          "disabled": true,
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "center",
+            "sub_heading": "",
+            "heading": "Image with text",
+            "text": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "subhd_color": "#222222",
+            "hd_color": "#222222",
+            "des_color": "#878787",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "bl_image_8Tipmw",
+        "bl_text_XATjw7"
+      ],
+      "disabled": true,
+      "settings": {
+        "cus_class": "",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "custom_liquid_F3akYE": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\"> \n  <h2>Les installations de nos clients</h2>\n  <p>Plus de 1000 clients \n nous ont fait confiance, découvrez leurs installations</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "lm_text_image_slider_h3FtVK": {
+      "type": "lm-text-image-slider",
+      "blocks": {
+        "slide_Nk84EF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_17.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_3yUtLW": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_24.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_wKLaND": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_51.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_tXfQf3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_46.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_gqFxMD": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_27.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_nCzDQk": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_37.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_eAJHhF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_43.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_MGLbnb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_49.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_EYJkcX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_32.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_8Jt4Jf": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_29.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_XrY3J8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_50.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_afMDeh": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_6.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_ie74MR": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_7.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_JFMzzW": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_3.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_NNwpxK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_10.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_ejJhdd": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_1.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_PM8KGt": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_58.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_be9cwc": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_36.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_7xAfjU": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_19.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_FiYwxF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_48.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_fXHLF9": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_35.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_gnhR79": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_39.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_Q6wyQ8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_13.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_fJyMzm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_44.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_Vkj3GU": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_4.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_bxTcEK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_54.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_Xt9Gea": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_21.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_grxTB3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_53.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_7h6VnR": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_20.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_RRjikn": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_14.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_CDgVBx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_22.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_qppNRw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_41.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_FharJk": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_52.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_HNrEAj": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_40.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_BWVJki": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_33.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_qQKQTK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_26.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_c8C4wF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_15.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_a4wd64": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_23.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_EJxNpA": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_34.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_HTAnXr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_31.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_zpFHAp": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_57.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_mXxc3C": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_56.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_HRB6hz": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_28.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_4dw4tF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_16.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_NmqncW": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_55.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_b6CQi3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_30.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_cfnpxx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_38.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_RfLyy8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_25.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_cLXtPk": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_47.png",
+            "alt": "Customer Testimonial"
+          }
+        },
+        "slide_tYPmV6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_18.png",
+            "alt": "Customer Testimonial"
+          }
+        }
+      },
+      "block_order": [
+        "slide_Nk84EF",
+        "slide_3yUtLW",
+        "slide_wKLaND",
+        "slide_tXfQf3",
+        "slide_gqFxMD",
+        "slide_nCzDQk",
+        "slide_eAJHhF",
+        "slide_MGLbnb",
+        "slide_EYJkcX",
+        "slide_8Jt4Jf",
+        "slide_XrY3J8",
+        "slide_afMDeh",
+        "slide_ie74MR",
+        "slide_JFMzzW",
+        "slide_NNwpxK",
+        "slide_ejJhdd",
+        "slide_PM8KGt",
+        "slide_be9cwc",
+        "slide_7xAfjU",
+        "slide_FiYwxF",
+        "slide_fXHLF9",
+        "slide_gnhR79",
+        "slide_Q6wyQ8",
+        "slide_fJyMzm",
+        "slide_Vkj3GU",
+        "slide_bxTcEK",
+        "slide_Xt9Gea",
+        "slide_grxTB3",
+        "slide_7h6VnR",
+        "slide_RRjikn",
+        "slide_CDgVBx",
+        "slide_qppNRw",
+        "slide_FharJk",
+        "slide_HNrEAj",
+        "slide_BWVJki",
+        "slide_qQKQTK",
+        "slide_c8C4wF",
+        "slide_a4wd64",
+        "slide_EJxNpA",
+        "slide_HTAnXr",
+        "slide_zpFHAp",
+        "slide_mXxc3C",
+        "slide_HRB6hz",
+        "slide_4dw4tF",
+        "slide_NmqncW",
+        "slide_b6CQi3",
+        "slide_cfnpxx",
+        "slide_RfLyy8",
+        "slide_cLXtPk",
+        "slide_tYPmV6"
+      ],
+      "settings": {
+        "heading": "Rejoignez plus de",
+        "highlight_text": "5,000",
+        "heading_end": "client·es",
+        "description": "Chaque mois, des centaines de personnes réinventent leur intérieur et leur extérieur avec nos luminaires. Design soigné, matériaux durables et installation facile : tout est pensé pour sublimer vos espaces. Essayez sans risque — retour gratuit sous 30 jours.",
+        "button_text": "DÉCOUVRIR NOS LUMINAIRES",
+        "button_url": "shopify://collections/all",
+        "guarantee_text": "Retour gratuit sous 30 jours",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "highlight_color": "#000000",
+        "button_bg_color": "#a98977",
+        "button_text_color": "#ffffff",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_font_size": 32,
+        "description_font_size": 16,
+        "marquee_speed": 115,
+        "pause_on_hover": true,
+        "image_width": 240,
+        "gap_between_images": 20
+      }
+    },
+    "image_gallery_PEWdtP": {
+      "type": "image-gallery",
+      "blocks": {
+        "image_item_Gy9KxV": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_10.png",
+            "link": ""
+          }
+        },
+        "image_item_w8xEAE": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_1.png",
+            "link": ""
+          }
+        },
+        "image_item_fachWB": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_58.png",
+            "link": ""
+          }
+        },
+        "image_item_KD3PfV": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_5.png",
+            "link": ""
+          }
+        },
+        "image_item_zAH797": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_7.png",
+            "link": ""
+          }
+        },
+        "image_item_bPzpYf": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_3.png",
+            "link": ""
+          }
+        },
+        "image_item_8Gxed6": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_6.png",
+            "link": ""
+          }
+        },
+        "image_item_WXpYAe": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_4.png",
+            "link": ""
+          }
+        },
+        "image_item_idkjed": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_11.png",
+            "link": ""
+          }
+        },
+        "image_item_damqeJ": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_12.png",
+            "link": ""
+          }
+        },
+        "image_item_gmQEVi": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_9.png",
+            "link": ""
+          }
+        },
+        "image_item_qLtDAe": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_2.png",
+            "link": ""
+          }
+        },
+        "image_item_V3B4Tt": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_8.png",
+            "link": ""
+          }
+        },
+        "image_item_aqqtiR": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_57.png",
+            "link": ""
+          }
+        },
+        "image_item_M6VhcF": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_50.png",
+            "link": ""
+          }
+        },
+        "image_item_wyftqf": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_53.png",
+            "link": ""
+          }
+        },
+        "image_item_AGHXMC": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_21.png",
+            "link": ""
+          }
+        },
+        "image_item_zE3gPR": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_20.png",
+            "link": ""
+          }
+        },
+        "image_item_CArnNR": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_14.png",
+            "link": ""
+          }
+        },
+        "image_item_kKcd6q": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_22.png",
+            "link": ""
+          }
+        },
+        "image_item_zXeUnB": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_52.png",
+            "link": ""
+          }
+        },
+        "image_item_VRz37Q": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_45.png",
+            "link": ""
+          }
+        },
+        "image_item_FphVp9": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_40.png",
+            "link": ""
+          }
+        },
+        "image_item_EFAcWg": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_33.png",
+            "link": ""
+          }
+        },
+        "image_item_DzBhVV": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_26.png",
+            "link": ""
+          }
+        },
+        "image_item_pywPkP": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_15.png",
+            "link": ""
+          }
+        },
+        "image_item_JDwbW4": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_23.png",
+            "link": ""
+          }
+        },
+        "image_item_w7UVLF": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_34.png",
+            "link": ""
+          }
+        },
+        "image_item_FhQRRM": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_31.png",
+            "link": ""
+          }
+        },
+        "image_item_fnyzQH": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_42.png",
+            "link": ""
+          }
+        },
+        "image_item_RcUY6d": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_56.png",
+            "link": ""
+          }
+        },
+        "image_item_XK7iPX": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_28.png",
+            "link": ""
+          }
+        },
+        "image_item_LU9yPE": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_16.png",
+            "link": ""
+          }
+        },
+        "image_item_bBTqrF": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_55.png",
+            "link": ""
+          }
+        },
+        "image_item_aKgbhc": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_30.png",
+            "link": ""
+          }
+        },
+        "image_item_jW6BYV": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_38.png",
+            "link": ""
+          }
+        },
+        "image_item_EVJMHQ": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_25.png",
+            "link": ""
+          }
+        },
+        "image_item_ggBTz9": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_47.png",
+            "link": ""
+          }
+        },
+        "image_item_z6KknD": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_18.png",
+            "link": ""
+          }
+        },
+        "image_item_RFYUx6": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_41.png",
+            "link": ""
+          }
+        },
+        "image_item_DzFwUk": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_36.png",
+            "link": ""
+          }
+        },
+        "image_item_NRWddx": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_19.png",
+            "link": ""
+          }
+        },
+        "image_item_LGiWfR": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_48.png",
+            "link": ""
+          }
+        },
+        "image_item_4HLmEW": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_35.png",
+            "link": ""
+          }
+        },
+        "image_item_Lcmzk8": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_39.png",
+            "link": ""
+          }
+        },
+        "image_item_H9XQCG": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_13.png",
+            "link": ""
+          }
+        },
+        "image_item_YKGpLx": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_17.png",
+            "link": ""
+          }
+        },
+        "image_item_7jM4ed": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_46.png",
+            "link": ""
+          }
+        },
+        "image_item_H3rpAC": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_24.png",
+            "link": ""
+          }
+        },
+        "image_item_K6nApf": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/RESIZE1200_37.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_item_Gy9KxV",
+        "image_item_w8xEAE",
+        "image_item_fachWB",
+        "image_item_KD3PfV",
+        "image_item_zAH797",
+        "image_item_bPzpYf",
+        "image_item_8Gxed6",
+        "image_item_WXpYAe",
+        "image_item_idkjed",
+        "image_item_damqeJ",
+        "image_item_gmQEVi",
+        "image_item_qLtDAe",
+        "image_item_V3B4Tt",
+        "image_item_aqqtiR",
+        "image_item_M6VhcF",
+        "image_item_wyftqf",
+        "image_item_AGHXMC",
+        "image_item_zE3gPR",
+        "image_item_CArnNR",
+        "image_item_kKcd6q",
+        "image_item_zXeUnB",
+        "image_item_VRz37Q",
+        "image_item_FphVp9",
+        "image_item_EFAcWg",
+        "image_item_DzBhVV",
+        "image_item_pywPkP",
+        "image_item_JDwbW4",
+        "image_item_w7UVLF",
+        "image_item_FhQRRM",
+        "image_item_fnyzQH",
+        "image_item_RcUY6d",
+        "image_item_XK7iPX",
+        "image_item_LU9yPE",
+        "image_item_bBTqrF",
+        "image_item_aKgbhc",
+        "image_item_jW6BYV",
+        "image_item_EVJMHQ",
+        "image_item_ggBTz9",
+        "image_item_z6KknD",
+        "image_item_RFYUx6",
+        "image_item_DzFwUk",
+        "image_item_NRWddx",
+        "image_item_LGiWfR",
+        "image_item_4HLmEW",
+        "image_item_Lcmzk8",
+        "image_item_H9XQCG",
+        "image_item_YKGpLx",
+        "image_item_7jM4ed",
+        "image_item_H3rpAC",
+        "image_item_K6nApf"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "custom_class": "title-underline",
+        "design_heading": "7",
+        "heading_align": "t4s-text-center",
+        "top_heading": "LES INSTALLATIONS DE NOS CLIENTS",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 20,
+        "layout_des": "2",
+        "click_image": "data-t4s-gallery",
+        "nav_thumbs": true,
+        "open_link": "_self",
+        "item_rd": 0,
+        "img_effect": "zoom",
+        "b_effect": "none",
+        "image_ratio": "rationt",
+        "image_size": "cover",
+        "image_position": "8",
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "space_item": "20",
+        "space_item_mb": "10",
+        "loop": true,
+        "au_time": 3.5,
+        "au_hover": true,
+        "nav_btn": true,
+        "btn_vi": "always",
+        "btn_owl": "default",
+        "btn_shape": "round",
+        "btn_cl": "light",
+        "btn_size": "small",
+        "btn_hidden_mobile": false,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": false,
+        "dots_space": 13,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": true,
+        "code_cus_css": "@media screen and (max-width: 370px) {\n  h3.t4s-section-title.t4s-title span font:after {\n    content: unset !important;\n  }\n  h3.t4s-section-title.t4s-title span font font:after {\n    content: \"\";\n    display: inline-block;\n    position: relative;\n    width: 60%;\n    max-width: 150px;\n    height: 2px;\n    \n    margin: 12px 0 15px;\n  }\n}"
+      }
+    },
+    "custom_liquid_DEUqkr": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\"> \n  <h2>Nos articles de blogs</h2>\n  <p>Retrouvez des conseils & des astuces pour un éclairage toujours plus tendance</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "rgba(0,0,0,0)",
+        "cl_bg_gradient": "",
+        "mg": ",,20px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "lm_col_grid_FTVAUW": {
+      "type": "lm-col-grid",
+      "name": "LM Collection Grid",
+      "settings": {
+        "section_title": "Idées shopping par pièce",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "enable_mobile_slider": true,
+        "mobile_columns": 1,
+        "show_mobile_arrows": true,
+        "show_mobile_dots": true,
+        "large_collection": "salon",
+        "large_image": "shopify://shop_images/Gemini_Generated_Image_xes4zvxes4zvxes4.webp",
+        "large_title": "Éclairage du salon",
+        "small_collection_1": "chambre",
+        "small_image_1": "shopify://shop_images/Gemini_Generated_Image_r9jojfr9jojfr9jo.webp",
+        "small_title_1": "Éclairage de la chambre",
+        "small_collection_2": "cuisine",
+        "small_image_2": "shopify://shop_images/Gemini_Generated_Image_vrrng7vrrng7vrrn.webp",
+        "small_title_2": "Éclairage de la cuisine",
+        "small_collection_3": "salle-de-bain",
+        "small_image_3": "shopify://shop_images/Gemini_Generated_Image_jyys7bjyys7bjyys.webp",
+        "small_title_3": "Éclairage de la salle de bain",
+        "small_collection_4": "salle-a-manger",
+        "small_image_4": "shopify://shop_images/Gemini_Generated_Image_dir3w1dir3w1dir3.webp",
+        "small_title_4": "Éclairage de la salle à manger",
+        "use_custom_title_styling": true,
+        "custom_title_font_family": "primary",
+        "custom_title_font_size": 32,
+        "custom_title_font_weight": "700",
+        "custom_title_text_transform": "none"
+      }
+    },
+    "3341caa6-98d3-47f5-8cff-19ac99894694": {
+      "type": "blog-post",
+      "settings": {
+        "design_heading": "7",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Conseils & Inspirations pour un éclairage réussi",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 20,
+        "blog": "infos",
+        "post_des": "1",
+        "show_cate": false,
+        "show_tags": false,
+        "show_cnt": false,
+        "show_au": false,
+        "show_dt": false,
+        "show_cm": false,
+        "show_rm": false,
+        "show_irm": false,
+        "date": "date",
+        "content_align": "t4s-text-start",
+        "limit": 24,
+        "img_effect": "none",
+        "b_effect": "border-run",
+        "image_ratio": "ratioadapt",
+        "image_size": "cover",
+        "image_position": "8",
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "1",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": true,
+        "btn_vi": "always",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "none",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ".t4s-container {\n  margin-top: 30px !Important;\n}"
+      }
+    },
+    "9511489d-a9c6-47bb-ae29-f13c57ccbcc5": {
+      "type": "shipping",
+      "blocks": {
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-1": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "none",
+            "image_icon": "shopify://shop_images/1_716ae559-370b-4ca2-a332-778e51b1f0ef.png",
+            "icon": "las la-shipping-fast",
+            "title": "VOTRE MOYEN  DE PAIEMENT PRÉFÉRÉ",
+            "text": "<p>Payer par carte bancaire, paypal, Apple/Google Pay.<br/><br/>Paiement en 3x sans frais disponible avec Klarna.</p>"
+          }
+        },
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-2": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "help",
+            "image_icon": "shopify://shop_images/2_ae4d1a23-bc55-4025-8055-0eea258698cb.png",
+            "icon": "las la-life-ring",
+            "title": "LIVRAISON OFFERTE",
+            "text": "<p>Profitez de la livraison offerte.<br/><br/>Le numéro de suivi est envoyé à l'expédition de votre commande.</p>"
+          }
+        },
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-3": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "refesh",
+            "image_icon": "shopify://shop_images/3_513d7a09-724f-4be7-9ad9-c4cf500e4aef.png",
+            "icon": "las la-undo-alt",
+            "title": "SATISFAIT OU REMBOURSÉ",
+            "text": "<p>Ça rend bien sur la photo mais pas chez vous ?</p><p>Rassurez vous: si vous n'êtes pas satisfait, vous avez 30 jours pour changer d'avis.</p>"
+          }
+        },
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-4": {
+          "type": "shipping",
+          "settings": {
+            "icon_themes": "door-lock",
+            "image_icon": "shopify://shop_images/4_17bb532b-f119-4324-b41c-950867be4835.png",
+            "icon": "las la-lock",
+            "title": "SERVICE CLIENT",
+            "text": "<p>Service client réactif & disponible.<br/><br/>Notre service client est disponible par mail ou via WhatsApp du lundi au vendredi de 9h00 à 17h00.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-1",
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-2",
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-3",
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-4"
+      ],
+      "settings": {
+        "design_heading": "14",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "content_align": "text-center",
+        "align_vertical": false,
+        "design_padding": "1",
+        "source": "get_image",
+        "icon_des": "default",
+        "icon_size": "small",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "border": false,
+        "cl_bd": "#dddddd",
+        "cl_ic": "#9e9e9e",
+        "cl_hd": "#222222",
+        "cl_cot": "#878787",
+        "bg_item": "#ffffff",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "carousel_mobile": true,
+        "dots_cl": "dark",
+        "dots_round": true,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "30px,,50px,",
+        "pd": ",,50px,",
+        "mg_tb": ",,50px,",
+        "pd_tb": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "1759074828a195c132": {
+      "type": "apps",
+      "blocks": {
+        "trackingmore_tracking_mKgyLF": {
+          "type": "shopify://apps/trackingmore/blocks/tracking/697501da-0f8e-449b-9e65-4cf6ba8574c6",
+          "disabled": true,
+          "settings": {
+            "TmBrandLR": false,
+            "TmBrandType": "0"
+          }
+        }
+      },
+      "block_order": [
+        "trackingmore_tracking_mKgyLF"
+      ],
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "691ff47c-f57b-4574-af9b-eaad2b45350f",
+    "marquee_scroll_hwCQCp",
+    "lm_info_boxes_a3Qc4x",
+    "custom_heading_text_4b3cg8",
+    "a808c925-4cd5-4a02-81c8-86b03aaacab6",
+    "top_heading_HJMBky",
+    "718c4587-b6d2-4915-897d-023f841f1617",
+    "custom_liquid_xJF4MK",
+    "custom_heading_text_Xf4FHX",
+    "img_grid_with_text_XaGYcj",
+    "img_grid_with_text_cyUkEm",
+    "custom_liquid_3adp8E",
+    "custom_heading_text_7y4KUB",
+    "new_image_text_DPMmHe",
+    "image_text_QmWXUW",
+    "custom_liquid_F3akYE",
+    "lm_text_image_slider_h3FtVK",
+    "image_gallery_PEWdtP",
+    "custom_liquid_DEUqkr",
+    "lm_col_grid_FTVAUW",
+    "3341caa6-98d3-47f5-8cff-19ac99894694",
+    "9511489d-a9c6-47bb-ae29-f13c57ccbcc5",
+    "1759074828a195c132"
+  ]
+}

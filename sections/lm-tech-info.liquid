@@ -1,0 +1,571 @@
+<style>
+  .lm-tech-info-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #fff;
+    color: #000;
+  }
+
+  .lm-tech-info-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .lm-tech-info-box {
+    flex: 1;
+    min-width: 280px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .lm-tech-info-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+
+  .lm-tech-info-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+
+  .lm-tech-info-logos {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+  }
+
+  .lm-tech-info-logos svg {
+    height: 25px;
+    width: auto;
+  }
+
+  .lm-tech-info-logos img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .lm-tech-info-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .lm-tech-info-boxes {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .lm-tech-info-box {
+      min-width: 100%;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .lm-tech-info-section {
+      padding-top: 20px;
+    padding-bottom: 20px;
+    }
+
+    .lm-tech-info-logos {
+    min-height: auto;
+    gap: 5px;
+}
+
+    .lm-tech-info-box {
+      padding: 15px;
+    }
+
+    .lm-tech-info-title {
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+
+    .lm-tech-info-text {
+      font-size: 13px;
+    }
+
+    .lm-tech-info-logos img {
+      height: 32px;
+    }
+  }
+</style>
+
+<div class="lm-tech-info-section">
+  <div class="lm-tech-info-container t4s-container"> 
+    <div class="lm-tech-info-boxes">
+      <!-- Payment Methods Box -->
+      <div class="lm-tech-info-box">
+        <h4 class="lm-tech-info-title">{{ section.settings.payment_title }}</h4>
+<div class="lm-tech-info-logos">
+  <!-- payments -->
+
+  <!-- Germany --> 
+      {% if request.host contains 'luxarmonie.com' and request.path contains '/de/' %}  
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/germany-payments.png?v=1762785604" alt="germany-payments"> 
+      
+        <!-- Switzerland -->
+      {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ch' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/switzerland-payments.png?v=1762952881" alt="switzerland-payments">
+
+
+
+        <!-- Austria -->
+      {% elsif request.host contains 'luxarmonie.com' and request.path contains '-at' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/austria-payment.png?v=1762953918" alt="austria-payments">
+
+        <!-- Belgium -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-be' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/belgium-payment.png?v=1762954308" alt="belgium-payments">
+
+         <!-- Italy -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-it' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/italy-payment.png?v=1762955108" alt="italy-payments">
+
+        <!-- Spain -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-es' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/spain-payments.png?v=1762957325" alt="spain-payments">
+
+        <!-- Portugal -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pt' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/portugal-payments.png?v=1762957962" alt="portugal-payments">
+
+        <!-- United Kingdom -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-gb' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/United_Kingdom-payments.png?v=1762958937" alt="United Kingdom-payments">
+
+         <!-- Ireland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ie' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Ireland-payments.png?v=1762959692" alt="Ireland-payments">
+
+        <!-- Denmark -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-dk' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/denmark-payments.png?v=1762960613" alt="Denmark-payments">
+
+        <!-- Sweden -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-se' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/sweden-payments.png?v=1762961121" alt="Sweden-payments">
+
+        <!-- Norway -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-no' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/norway-payments.png?v=1762961890" alt="Norway-payments">
+
+         <!-- Finland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-fi' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/finland-payments.png?v=1762962307" alt="Finlande-payments">
+
+        <!-- Poland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/poland-payments.png?v=1762962969" alt="Poland-payments">
+
+         <!-- Czech Republic -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-cz' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Czech_Republic-payments.png?v=1762963705" alt="Czech Republic-payments">
+
+        <!-- Hungary -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Hungary-payments.png?v=1763015681" alt="Hungary-payments">
+
+        <!-- main Greece -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-gr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Greece-payments.png?v=1763018359" alt="Greece-payments">
+
+        <!-- Croatia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Croatia-payments.png?v=1763019129" alt="Greece-payments">
+
+        <!-- Turkey -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-tr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Turkey-payments_2.png?v=1763021663" alt="Turkey-payments">
+
+        <!-- Israel -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-il' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Israel-payments.png?v=1763022740" alt="Israel-payments">
+
+        <!-- United Arab Emirates -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ae' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/United_Arab_Emirates-payments.png?v=1763023107" alt="United Arab Emirates-payments">
+
+        <!-- Qatar -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Qatar-payments.png?v=1763024159" alt="Qatar-payments">
+
+        <!-- Saudi Arabia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-sa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Saudi_Arabia-payments.png?v=1763024747" alt="Saudi Arabia-payments">
+
+        <!-- Oman -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-om' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/oman-payments.png?v=1763028576" alt="Oman-payments">
+
+        <!-- Kuwait -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-kw' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Kuwait-payments.png?v=1763029069" alt="Kuwait-payments">
+
+        <!-- Bahrain -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-bh' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Bahrain-payments.png?v=1763029380" alt="Bahrain-payments">
+
+        <!-- Jordan -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-jo' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Jordan-payments.png?v=1763029712" alt="Jordan-payments">
+
+        <!-- Lebanon -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-lb' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Lebanon-payments.png?v=1763030044" alt="Lebanon-payments">
+
+        <!-- Singapore -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-sg' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Singapore-payments.png?v=1763030725" alt="Singapore-payments">
+
+        <!-- Hong Kong -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hk' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Hong_Kong-payments.png?v=1763030943" alt="Hong Kong-payments">
+
+        <!-- Malaysia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-my' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Malaysia-payments.png?v=1763031283" alt="Malaysia-payments">
+
+        <!-- Australia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-au' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Australia-payments.png?v=1763031529" alt="Australia-payments">
+
+        <!-- New Zealand -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-nz' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/New_Zealand-payments.png?v=1763032332" alt="New Zealand-payments">
+
+        <!-- USA -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-us' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/USA-payments.png?v=1763033041" alt="USA-payments">
+
+        <!-- Canada -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ca' %}
+        <img src="" alt="Canada-payments">
+
+        <!-- Mexico -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-mx' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Mexico-payments.png?v=1763037383" alt="Mexico-payments">
+
+        <!-- Brazil -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-br' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Brazil-payments.png?v=1763037946" alt="Brazil-payments">
+
+        <!-- Chile -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-cl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Chile-payments.png?v=1763039297" alt="Chile-payments">
+
+        <!-- Argentina -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ar' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Argentina-payments.png?v=1763039601" alt="Argentina-payments">
+
+        <!-- Peru -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pe' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Peru-payments.png?v=1763040211" alt="Peru-payments">
+
+        <!-- Uruguay -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-uy' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Uruguay-payments.png?v=1763040632" alt="Uruguay-payments">
+
+        <!-- South Africa -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-za' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/South_Africa-payments.png?v=1763042229" alt="South Africa-payments">
+
+        <!-- Luxembourg -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-lu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Luxembourg-payments.png?v=1763042779" alt="Luxembourg-payments">
+
+        <!-- Colombia-->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-co' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Colombia-payments.png?v=1763040364" alt="Colombia-payments">
+
+        <!-- France --> 
+      {% elsif request.host contains 'luxarmonie.com' and request.host contains 'luxarmonie.com' %}  
+        <img src="{{ section.settings.payment_image | image_url }}" alt="france payments">
+
+    {% else %}
+        <!-- Default / Fallback -->
+        <img src="{{ section.settings.payment_image | image_url }}" alt="Default payments">
+    {% endif %}
+  
+</div>
+      </div>
+
+      <!-- Logistics Partners Box -->
+    <div class="lm-tech-info-box">
+  <h4 class="lm-tech-info-title">{{ section.settings.logistics_title }}</h4>
+  {% if section.settings.partner_image != blank %}
+    <div class="lm-tech-info-logos">
+
+      <!-- Germany --> 
+      {% if request.host contains 'luxarmonie.com' and request.path contains '/de/' %}  
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/germany-logistics.png?v=1762778805" alt="germany-logistics">
+
+      
+        <!-- Switzerland -->
+      {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ch' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/switzerland-logistics.png?v=1762780522" alt="switzerland-logistics">
+
+
+        <!-- Austria -->
+      {% elsif request.host contains 'luxarmonie.com' and request.path contains '-at' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/austria-logistics.png?v=1762781837" alt="austria-logistics">
+
+
+        <!-- Belgium -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-be' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/belgium-logistics.png?v=1762782204" alt="belgium-logistics">
+
+
+        <!-- Netherlands -->
+        {% elsif request.host contains 'luxarmonie-nl.com' %}
+        <img src="" alt="netherlands-logistics">
+
+        <!-- Italy -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-it' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/italy-logistics.png?v=1762956060" alt="italy-logistics">
+
+        <!-- Spain -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-es' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/spain-logistics.png?v=1762957613" alt="spain-logistics">
+
+        <!-- Portugal -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pt' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/portugal-logistics.png?v=1762958153" alt="portugal-logistics">
+
+          <!-- United Kingdom -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-gb' %}
+        <img src="" alt="United Kingdom-logistics">
+
+        <!-- Ireland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ie' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/ireland-logistics.png?v=1762959692" alt="Ireland-logistics">
+
+        <!-- Denmark -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-dk' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/denmark-logistics.png?v=1762960614" alt="Denmark-logistics">
+
+         <!-- Sweden -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-se' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/sweden-logistics.png?v=1762961120" alt="Sweden-logistics">
+
+        <!-- Norway -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-no' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/norway-logistics.png?v=1762961889" alt="Norway-logistics">
+
+        <!-- Finland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-fi' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/finland-logistics.png?v=1762962307" alt="Finlande-logistics">
+
+        <!-- Poland -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/poland-logistics.png?v=1762962969" alt="Poland-logistics">
+
+        <!-- Czech Republic -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-cz' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Czech_Republic-logistics.png?v=1762963703" alt="Czech Republic-logistics">
+
+        <!-- Hungary -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Hungary-logistics.png?v=1763015680" alt="Hungary-logistics">
+
+        <!-- Greece -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-gr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Greece-logistics.png?v=1763018359" alt="Greece-logistics">
+
+        <!-- Croatia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Croatia-logistics.png?v=1763019128" alt="Greece-logistics">
+
+        <!-- Turkey -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-tr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/turkey-logistics.png?v=1763021665" alt="Turkey-logistics">
+
+        <!-- Israel -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-il' %}
+        <img src="" alt="Israel-logistics">
+
+        <!-- United Arab Emirates -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ae' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/united_Arab_Emirates-logistics.png?v=1763023557" alt="United Arab Emirates-logistics">
+
+        <!-- Qatar -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Qatar-logistics.png?v=1763024160" alt="Qatar-logistics">
+
+        <!-- Saudi Arabia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-sa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Saudi_Arabia-logistics.png?v=1763024747" alt="Saudi Arabia-logistics">
+
+        <!-- Oman -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-om' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/oman-logistics.png?v=1763028575" alt="Oman-logistics">
+
+        <!-- Kuwait -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-kw' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Kuwait-logistics.png?v=1763029070" alt="Kuwait-logistics">
+
+        <!-- Bahrain -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-bh' %}
+        <img src="" alt="Bahrain-logistics">
+
+        <!-- Jordan -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-jo' %}
+        <img src="" alt="Jordan-logistics">
+
+        <!-- Lebanon -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-lb' %}
+        <img src="" alt="Lebanon-logistics">
+
+        <!-- Singapore -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-sg' %}
+        <img src="" alt="Singapore-logistics">
+
+        <!-- Hong Kong -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-hk' %}
+        <img src="" alt="Hong Kong-logistics">
+
+        <!-- Malaysia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-my' %}
+        <img src="" alt="Malaysia-logistics">
+
+        <!-- Australia -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-au' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Australia-logistics.png?v=1763031530" alt="Australia-logistics">
+
+        <!-- New Zealand -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-nz' %}
+        <img src="" alt="New Zealand-logistics">
+
+        <!-- USA -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-us' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/USA-logistics.png?v=1763033041" alt="USA-logistics">
+
+        <!-- Canada -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ca' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Canada-logistics.png?v=1763036558" alt="Canada-logistics">
+
+        <!-- Mexico -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-mx' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Mexico-logistics.png?v=1763037384" alt="Mexico-logistics">
+
+        <!-- Brazil -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-br' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Brazil-logistics.png?v=1763037946" alt="Brazil-logistics">
+
+        <!-- Chile -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-cl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Chile-logistics.png?v=1763039297" alt="Chile-logistics">
+
+        <!-- Argentina -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-ar' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Argentina-logistics.png?v=1763039601" alt="Argentina-logistics">
+
+        <!-- Peru -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-pe' %}
+        <img src="" alt="Peru-logistics">
+
+          <!-- Uruguay -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-uy' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Uruguay-logistics.png?v=1763040633" alt="Uruguay-logistics">
+
+          <!-- South Africa -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-za' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/South_Africa-logistics.png?v=1763042229" alt="South Africa-logistics">
+
+        <!-- Luxembourg -->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-lu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Luxembourg-logistics.png?v=1763042781" alt="Luxembourg-logistics">
+
+        <!-- Colombia-->
+        {% elsif request.host contains 'luxarmonie.com' and request.path contains '-co' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/Colombia-logistics.png?v=1763040365" alt="Colombia-logistics">
+
+        <!-- France --> 
+      {% elsif request.host contains 'luxarmonie.com' and request.host contains 'luxarmonie.com' %}  
+        <img src="{{ section.settings.partner_image | image_url }}" alt="Default Logistics"> 
+
+    {% else %}
+        <!-- Default / Fallback -->
+        <img src="{{ section.settings.partner_image | image_url }}" alt="Default Logistics">
+    {% endif %}
+
+   
+    </div>
+  {% endif %}
+</div>
+
+      <!-- Customer Service Box -->
+      <div class="lm-tech-info-box">
+        <h4 class="lm-tech-info-title">{{ section.settings.support_title }}</h4>
+        <p class="lm-tech-info-text">{{ section.settings.support_text }}</p> 
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "LM Tech Info",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Payment Methods"
+    },
+    {
+      "type": "text",
+      "id": "payment_title",
+      "label": "Payment Title",
+      "default": "Moyens de paiement sécurisés"
+    },
+    {
+      "type": "header",
+      "content": "Logistics Partners"
+    },
+    {
+      "type": "text",
+      "id": "logistics_title",
+      "label": "Logistics Title",
+      "default": "Nos partenaires en solutions logistiques"
+    },
+    {
+      "type": "image_picker",
+      "id": "payment_image",
+      "label": "Payment Logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "partner_image",
+      "label": "Partner Logo"
+    },
+    {
+      "type": "header",
+      "content": "Customer Support"
+    },
+    {
+      "type": "text",
+      "id": "support_title",
+      "label": "Support Title",
+      "default": "Besoin d'aide ?"
+    },
+    {
+      "type": "textarea",
+      "id": "support_text",
+      "label": "Support Text",
+      "default": "Notre service client est disponible par mail ou via whatsapp du lundi au vendredi de 9h00 à 17h00"
+    }
+  ],
+  "presets": [
+    {
+      "name": "LM Tech Info"
+    }
+  ]
+}
+{% endschema %}

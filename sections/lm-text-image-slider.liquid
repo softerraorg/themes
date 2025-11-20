@@ -1,0 +1,475 @@
+<style>
+    .LM-text-and-slider-section {
+      background-color: {{ section.settings.background_color }};
+      color: {{ section.settings.text_color }};
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+      overflow: hidden;
+    }
+
+    .LM-text-and-slider-container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding: 0 20px;
+    }
+
+    .LM-text-and-slider-text {
+        flex: 1;
+        min-width: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-left: 20px;
+        box-shadow: 35px 0px 50px 80px {{ section.settings.background_color }};
+        z-index: 1;
+    }
+    .LM-text-and-slider-slider {
+      flex: 1.5;
+      min-width: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .LM-text-and-slider-heading-container {
+      display: flex;
+      flex-wrap: wrap;
+      font-size: {{ section.settings.heading_font_size }}px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .LM-text-and-slider-heading-highlight {
+      color: {{ section.settings.highlight_color }};
+      margin: 0 5px;
+    }
+
+    .LM-text-and-slider-description {
+      font-size: {{ section.settings.description_font_size }}px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .LM-text-and-slider-button {
+        display: inline-block;
+        background-color: {{ section.settings.button_bg_color }};
+        color: {{ section.settings.button_text_color }};
+        padding: 12px 16px;
+        width: 100%;
+        margin: 0 auto;
+        max-width: 310px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        border-radius: 16px;
+        transition: all 0.3s ease;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .LM-text-and-slider-button:hover {
+      color: {{ section.settings.highlight_color }};
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    .LM-text-and-slider-guarantee-text {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        margin-top: 0px;
+        text-align: center;
+        justify-content: center;
+    }
+    .LM-text-and-slider-guarantee-icon {
+      margin-right: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Marquee styles */
+    .LM-marquee-wrapper {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .LM-marquee {
+      display: flex;
+      width: fit-content;
+      animation: marquee {{ section.settings.marquee_speed }}s linear infinite;
+      gap: {{ section.settings.gap_between_images }}px;
+    }
+
+    {% if section.settings.pause_on_hover %}
+    .LM-marquee:hover {
+      animation-play-state: paused;
+    }
+    {% endif %}
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .LM-marquee-item {
+      flex-shrink: 0;
+      width: {{ section.settings.image_width }}px;
+      height: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .LM-marquee-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Mobile Styles */
+    @media screen and (max-width: 749px) {
+      .LM-text-and-slider-section {
+    padding-top: 10px;
+}
+      .LM-text-and-slider-container {
+       flex-direction: column-reverse;
+        gap: 20px;
+      }
+  .LM-text-and-slider-text {
+      padding: 0px 20px;
+  }
+      .LM-text-and-slider-text,
+      .LM-text-and-slider-slider {
+        width: 100%;
+        max-width: 100%;
+      }
+      .LM-marquee {
+        gap: 20px;
+    }
+    .LM-text-and-slider-guarantee-text {
+        align-items: center;
+        text-align: center;
+        margin-top: 0px;
+    }
+      .LM-text-and-slider-button {
+        margin-bottom: 10px;
+        max-width: 281px;
+    }
+      .LM-text-and-slider-heading-container {
+        font-size: calc({{ section.settings.heading_font_size }}px * 0.8);
+        text-align: center;
+        display: flex;
+        justify-content: right;
+        max-width: 278px;
+      }
+
+      .LM-text-and-slider-description {
+        font-size: calc({{ section.settings.description_font_size }}px * 0.9);
+        text-align: center;
+      }
+
+      .LM-marquee-item {
+      width: {{ section.settings.image_width }}px;
+      width: 140px;
+      height: 190px;
+      border-radius: 20px;
+    }
+
+    }
+</style>
+
+<section class="LM-text-and-slider-section">
+  <div class="page-width">
+    <div class="LM-text-and-slider-container cus-font-section">
+      <div class="LM-text-and-slider-text">
+        <!-- Heading with highlighted text -->
+        <div class="LM-text-and-slider-heading-container">
+          <span>{{ section.settings.heading }}</span>
+          <span class="LM-text-and-slider-heading-highlight">{{ section.settings.highlight_text }}</span>
+          <span>{{ section.settings.heading_end }}</span>
+        </div>
+
+        <!-- Description text -->
+        <div class="LM-text-and-slider-description">
+          {{ section.settings.description }}
+        </div>
+
+        <!-- CTA Button -->
+        <a href="{{ section.settings.button_url }}" class="LM-text-and-slider-button">
+          {{ section.settings.button_text }}
+        </a>
+
+        <!-- Guarantee Text with Icon -->
+        <div class="LM-text-and-slider-guarantee-text">
+          <div class="LM-text-and-slider-guarantee-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          {{ section.settings.guarantee_text }}
+        </div>
+      </div>
+
+      <!-- Marquee instead of slider -->
+      <div class="LM-text-and-slider-slider">
+        {% if section.blocks.size > 0 %}
+          <div class="LM-marquee-wrapper">
+            <div class="LM-marquee">
+              <!-- First set of images for the marquee -->
+              {% for block in section.blocks %}
+                {% if block.type == 'slide' %}
+                  <div class="LM-marquee-item" {{ block.shopify_attributes }}>
+                    {% if block.settings.image %}
+                      {{
+                        block.settings.image
+                        | image_url: width: section.settings.image_width
+                        | image_tag: loading: 'lazy', alt: block.settings.alt
+                      }}
+                    {% else %}
+                      {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+
+              <!-- Duplicate images for seamless looping -->
+              {% for block in section.blocks %}
+                {% if block.type == 'slide' %}
+                  <div class="LM-marquee-item">
+                    {% if block.settings.image %}
+                      {{
+                        block.settings.image
+                        | image_url: width: section.settings.image_width
+                        | image_tag: loading: 'lazy', alt: block.settings.alt
+                      }}
+                    {% else %}
+                      {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "LM Text Image Slider",
+  "tag": "section",
+  "class": "LM-text-and-slider-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Text Content Settings"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Rejoignez plus de"
+    },
+    {
+      "type": "text",
+      "id": "highlight_text",
+      "label": "Highlighted Number/Text",
+      "default": "57,000"
+    },
+    {
+      "type": "text",
+      "id": "heading_end",
+      "label": "Heading End",
+      "default": "client·es"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Chaque jour, des centaines de personnes essayent nos produits, et dans plus de 50% des cas, finissent par recommander. Essayez votre cure dès maintenant sans prendre de risque car Aloe Paris vous rembourse à 100% si vous n'avez pas de résultats."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "DÉCOUVRIR LES OFFRES"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL",
+      "default": "/collections/all"
+    },
+    {
+      "type": "text",
+      "id": "guarantee_text",
+      "label": "Guarantee Text",
+      "default": "Garantie de remboursement de 30 jours"
+    },
+    {
+      "type": "header",
+      "content": "Style Settings"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Section Background Color",
+      "default": "#f8f9fa"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "highlight_color",
+      "label": "Highlight Text Color",
+      "default": "#86C5B9"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#86C5B9"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "heading_font_size",
+      "label": "Heading Font Size",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "description_font_size",
+      "label": "Description Font Size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "Marquee Settings"
+    },
+    {
+      "type": "range",
+      "id": "marquee_speed",
+      "label": "Marquee Speed",
+      "min": 10,
+      "max": 160,
+      "step": 5,
+      "unit": "s",
+      "default": 30
+    },
+    {
+      "type": "checkbox",
+      "id": "pause_on_hover",
+      "label": "Pause on Hover",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Image Width",
+      "min": 150,
+      "max": 400,
+      "step": 10,
+      "unit": "px",
+      "default": 240
+    },
+    {
+      "type": "range",
+      "id": "gap_between_images",
+      "label": "Gap Between Images",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Image Alt Text",
+          "default": "Customer Testimonial"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "LM Text Image Slider",
+      "blocks": [
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

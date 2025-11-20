@@ -1,0 +1,196 @@
+{% comment %}
+  This is a breadcrumb snippet for your theme
+  File name: snippets/lm-bread-crumb.liquid
+{% endcomment %}
+
+{% comment %}
+  This is a breadcrumb snippet for your theme
+  File name: snippets/lm-bread-crumb.liquid
+{% endcomment %}
+
+{% liquid
+  assign se_stts = bk_stts
+%}
+
+{{ 'breadcrumbs.css' | asset_url | stylesheet_tag }}
+
+<div class="desktop-breadcrumb">
+  <div class="breadcrumb_pr_wrap" style="--cl_bg:{{se_stts.cl_bg}};--cl_link:{{se_stts.cl_link}}">
+    <div class="t4s-container">
+      <div class="t4s-row t4s-align-items-center">
+        <div class="t4s-col t4s-col-item">
+          <nav class="t4s-pr-breadcrumb">
+            {% if collection.url != blank %}
+              <a href="{{ collection.url }}" class="t4s-dib">{{ collection.title }}</a>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                width="16"
+                height="16"
+                fill="currentColor"
+                stroke-width="0.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M 12.96875 4.28125 L 11.53125 5.71875 L 21.8125 16 L 11.53125 26.28125 L 12.96875 27.71875 L 23.96875 16.71875 L 24.65625 16 L 23.96875 15.28125 Z"/>
+              </svg>
+            {% else %}
+              <span id="desktopDynamicCollectionLink"></span>
+            {% endif %}
+            <span>{{ product.title }}</span>
+          </nav>
+
+          <script>
+          // Only run this if we don't have a direct collection
+          {% if collection.url == blank %}
+          document.addEventListener('DOMContentLoaded', function() {
+            const dynamicLink = document.getElementById('desktopDynamicCollectionLink');
+            const storedPath = localStorage.getItem('lastVisitedCollectionPath');
+            const storedTitle = localStorage.getItem('lastVisitedCollectionTitle');
+            const referrer = document.referrer;
+            
+            // Use referrer if it's a collection page
+            if (referrer && referrer.includes('/collections/')) {
+              try {
+                const referrerUrl = new URL(referrer);
+                const referrerPath = referrerUrl.pathname;
+                
+                // If referrer is a collection page
+                if (referrerPath.includes('/collections/')) {
+                  // Extract collection name from path
+                  const pathParts = referrerPath.split('/');
+                  const collectionHandle = pathParts[pathParts.length - 1] || pathParts[pathParts.length - 2];
+                  
+                  // Format the handle for display
+                  const formattedTitle = collectionHandle
+                    .replace(/-/g, ' ')
+                    .replace(/\b\w/g, char => char.toUpperCase());
+                  
+                  dynamicLink.innerHTML = `
+                    <a href="${referrerPath}" class="t4s-dib">${formattedTitle}</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="16" height="16" fill="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 12.96875 4.28125 L 11.53125 5.71875 L 21.8125 16 L 11.53125 26.28125 L 12.96875 27.71875 L 23.96875 16.71875 L 24.65625 16 L 23.96875 15.28125 Z"/></svg>
+                  `;
+                }
+              } catch (e) {
+                console.error('Error processing referrer:', e);
+              }
+            } 
+            // If no useful referrer, use localStorage
+            else if (storedPath && storedTitle) {
+              dynamicLink.innerHTML = `
+                <a href="${storedPath}" class="t4s-dib">${storedTitle}</a>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="16" height="16" fill="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 12.96875 4.28125 L 11.53125 5.71875 L 21.8125 16 L 11.53125 26.28125 L 12.96875 27.71875 L 23.96875 16.71875 L 24.65625 16 L 23.96875 15.28125 Z"/></svg>
+              `;
+            }
+            // Fallback to All Products if nothing else works
+            else {
+              dynamicLink.innerHTML = `
+                <a href="/collections/all" class="t4s-dib">All Products</a>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="16" height="16" fill="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 12.96875 4.28125 L 11.53125 5.71875 L 21.8125 16 L 11.53125 26.28125 L 12.96875 27.71875 L 23.96875 16.71875 L 24.65625 16 L 23.96875 15.28125 Z"/></svg>
+              `;
+            }
+          });
+          {% endif %}
+          </script>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add this script to store collection data for future visits -->
+<script>
+  // Store the previous page URL whenever user navigates
+  document.addEventListener('DOMContentLoaded', function() {
+    // Get the referrer URL (previous page)
+    const referrer = document.referrer;
+
+    if (referrer) {
+      // Create URL object to parse the referrer
+      try {
+        const referrerUrl = new URL(referrer);
+        const referrerPath = referrerUrl.pathname;
+
+        // Store the previous page path
+        localStorage.setItem('previousPagePath', referrerPath);
+
+        // If it's a collection page, also store the collection title
+        if (referrerPath.includes('/collections/')) {
+          // We're coming from a collection page, store that info
+          localStorage.setItem('lastVisitedCollectionPath', referrerPath);
+
+          // We can't get the title from the referrer, but we can extract collection handle
+          const pathParts = referrerPath.split('/');
+          const collectionHandle = pathParts[pathParts.length - 1] || pathParts[pathParts.length - 2];
+
+          // Format the handle for display (replace hyphens with spaces and capitalize)
+          const formattedTitle = collectionHandle
+            .replace(/-/g, ' ')
+            .replace(/\b\w/g, char => char.toUpperCase());
+
+          localStorage.setItem('lastVisitedCollectionTitle', formattedTitle);
+        }
+      } catch (e) {
+        console.error('Error parsing referrer URL:', e);
+      }
+    }
+  });
+</script>
+
+<style>
+                      /* Breadcrumb specific styles - more targeted to avoid affecting other parts of the site */
+       .breadcrumb_pr_wrap {
+         background-color: transparent;
+         padding: 0px;
+         margin-bottom: 0px;
+         width: 100%;
+       }
+       .breadcrumb_pr_wrap .t4s-pr-breadcrumb svg {
+         top: unset;
+     }
+
+       .breadcrumb_pr_wrap .t4s-pr-breadcrumb {
+         display: flex;
+         align-items: center;
+         font-size: 14px;
+       }
+
+       .breadcrumb_pr_wrap .t4s-pr-breadcrumb a {
+         color: var(--cl_link, #222);
+         text-decoration: none;
+       }
+
+       .breadcrumb_pr_wrap .t4s-pr-breadcrumb a:hover {
+         text-decoration: underline;
+       }
+
+       .breadcrumb_pr_wrap .t4s-pr-breadcrumb svg {
+         margin: 0 5px;
+         vertical-align: middle;
+       }
+
+       /* Only add these if your theme doesn't already have these classes */
+       .breadcrumb_pr_wrap .t4s-container {
+         padding: 0px;
+         max-width: 100%;
+         margin-right: auto;
+         margin-left: auto;
+       }
+
+       .breadcrumb_pr_wrap .t4s-row {
+         display: flex;
+         flex-wrap: wrap;
+       }
+
+       .breadcrumb_pr_wrap .t4s-col-item {
+         position: relative;
+         width: 100%;
+       }
+
+       .breadcrumb_pr_wrap .t4s-align-items-center {
+         align-items: center;
+       }
+
+     /* Mobile specific adjustments */
+  /* Mobile specific adjustments */
+</style>

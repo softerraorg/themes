@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "uk"
+  },
+  "sections": {
+    "9511489d-a9c6-47bb-ae29-f13c57ccbcc5": {
+      "settings": {},
+      "blocks": {
+        "template--19582987731290__9511489d-a9c6-47bb-ae29-f13c57ccbcc5-shipping-2": {
+          "settings": {
+            "text": "<p>Livraison gratuite Worldwide</p>"
+          }
+        }
+      }
+    },
+    "691ff47c-f57b-4574-af9b-eaad2b45350f": {
+      "settings": {},
+      "blocks": {
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-2": {
+          "settings": {
+            "text": "SOLDES"
+          }
+        },
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-1": {
+          "settings": {
+            "text": "Jusqu'à -50 % + 20 % supplémentaires sur une large sélection de luminaires."
+          }
+        },
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_button-1": {
+          "settings": {
+            "button_text": "I discover"
+          }
+        }
+      }
+    },
+    "custom_heading_text_4b3cg8": {
+      "settings": {
+        "heading": "Our Catalog",
+        "subtext": "<p>Lighting Solutions for Every Space: Choose from our wall lights, floor lamps, table lamps, and other fixtures.</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

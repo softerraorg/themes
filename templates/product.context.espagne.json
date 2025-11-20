@@ -1,0 +1,74 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "espagne"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "custom_liquid_dBiFcK": {
+          "settings": {
+            "custom_liquid": "<div class=\"promo-banner\"> \n  <div class=\"promo-content\">\n    <div class=\"promo-line\">\n      <span class=\"promo-highlight\">BLACK FRIDAY:</span>\n       -30% con el código <span class=\"promo-code\">BFRIDAY30</span>\n    </div>\n    <p class=\"promo-details\"><em>Acumulable con las promociones del sitio</em></p>\n  </div>\n</div>\n\n<style>\n  .promo-banner {\n    background-color: #d4c295; /* Fond doré */\n    padding: 10px 15px;\n    border-radius: 6px; /* Coins arrondis */\n    max-width: 100%;\n    margin: 15px 0; /* Espacement vertical */\n    box-sizing: border-box;\n  }\n  .promo-content {\n    font-size: 16px; /* Taille par défaut */\n    font-weight: normal;\n    color: #000; /* Texte noir */\n  }\n  .promo-line {\n    display: flex; /* Aligne tout sur une seule ligne */\n    flex-wrap: nowrap; /* Empêche le retour à la ligne */\n    align-items: center;\n    white-space: nowrap; /* Forçage sur une seule ligne */\n    margin-bottom: 8px; /* Espacement ajusté entre les deux lignes */\n  }\n  .promo-highlight {\n    background-color: #000; /* Fond noir */\n    color: #fff; /* Texte blanc */\n    padding: 3px 8px;\n    border-radius: 4px; /* Coins arrondis */\n    margin-right: 5px; /* Espace après le badge */\n    font-size: 14px; /* Taille du badge */\n    font-weight: bold; /* Gras */\n  }\n  .promo-code {\n    font-weight: bold;\n    color: #000; /* Texte noir */\n    margin-left: 5px; /* Ajout d’un espace entre \"code\" et \"BFRIDAY30\" */\n  }\n  .promo-details {\n    margin: 0; /* Pas d'espace en haut */\n    margin-top: 5px; /* Espacement ajusté */\n    font-size: 14px; /* Texte légèrement plus petit */\n    color: #000; /* Texte noir */\n    line-height: 1.4; /* Espacement amélioré */\n  }\n\n  /* Réduction de la taille sur mobile */\n  @media (max-width: 768px) {\n    .promo-content {\n      font-size: 14px; /* Réduction de la taille globale sur mobile */\n    }\n    .promo-highlight {\n      font-size: 12px; /* Réduction de la taille du badge */\n    }\n    .promo-line {\n      font-size: 14px; /* Réduction pour s’adapter au mobile */\n    }\n    .promo-details {\n      font-size: 12px; /* Réduction de la taille des détails */\n    }\n  }\n</style>"
+          }
+        },
+        "tab_sec_yRU7bR": {
+          "settings": {
+            "custom_tab_second": "<p>El envío a toda <strong>España</strong> es gratuito.</p><p>La entrega está asegurada por nuestros socios en soluciones logísticas.</p><p><strong>Plazos de entrega:</strong> El tiempo de entrega varía según el producto y la demanda; lo puedes consultar en las características técnicas de cada producto. </p><p><strong>Devolución y cambio:</strong> Disfruta de la Garantía de devolución de tu dinero por 30 días.</p>"
+          }
+        },
+        "custom_block_points_tPP6pa": {
+          "settings": {
+            "first_point_img": "shopify://shop_images/Mediamodifier-Design_5.svg",
+            "first_point": "Garantía de reembolso de 30 días",
+            "second_point_img": "shopify://shop_images/Mediamodifier-Design_6.svg",
+            "second_point": "Garantía de producto de 2 años",
+            "third_point_img": "shopify://shop_images/Mediamodifier-Design_7.svg",
+            "third_point": "Envío gratuito",
+            "forth_point_img": "shopify://shop_images/soutien.png",
+            "forth_point": "Servicio al cliente ágil y disponible",
+            "fifth_point": "Pago 100% seguro y fiable"
+          }
+        }
+      }
+    },
+    "technical_info_product_RqLYfC": {
+      "settings": {
+        "delevery_partners_image": "shopify://shop_images/spain2x.png"
+      },
+      "blocks": {}
+    },
+    "custom_liquid_beGyCC": {
+      "custom_css": [
+        "@media (max-width: 767px) {.t4s-section-inner {margin-inline-end: 0 !important; }}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"customer-decorations\">  \n  <h2>Produits récemment consultés</h2>\n  <p>Explorez nos luminaires, soigneusement sélectionnés pour vous plaire.</p>\n</div>\n\n<style>\n  .customer-decorations {\n    text-align: center;\n    padding: 20px;\n    max-width: 800px;\n    margin: 0 auto !important;\n  }\n\n  .customer-decorations h2 {\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 5px; /* Réduire encore plus la marge */\n  }\n\n  .customer-decorations p {\n    font-size: 15px;\n    color: #666;\n    margin-top: 2px; /* Réduire la marge du haut */\n    line-height: 1.2; /* Réduire l'espacement entre les lignes */\n  }\n\n  /* Ajuster la taille du texte sur les écrans plus petits */\n  @media (max-width: 768px) {\n    .customer-decorations p {\n      font-size: 14px; /* Taille plus petite pour mobile */\n    }\n  }\n</style>",
+        "mg": "",
+        "mg_mb": ""
+      },
+      "blocks": {}
+    },
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa": {
+      "settings": {
+        "tophead_mb": 30
+      },
+      "blocks": {
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2": {
+          "settings": {
+            "text": "<p>Envío gratuito en toda España.</p>"
+          }
+        }
+      }
+    }
+  }
+}

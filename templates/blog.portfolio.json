@@ -1,0 +1,124 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "e8901c7c-e7a5-4270-9e9f-075cb5009e2d": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#1a674f",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "e8901c7c-e7a5-4270-9e9f-075cb5009e2d"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#f5f5f5",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "85876dcb-8bb9-4aed-bc09-c6f1200a4f1d": {
+      "type": "top_heading",
+      "blocks": {
+        "template--17909231845680__85876dcb-8bb9-4aed-bc09-c6f1200a4f1d-1675783469c614095f-0": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "PORTFOLIO"
+          }
+        }
+      },
+      "block_order": [
+        "template--17909231845680__85876dcb-8bb9-4aed-bc09-c6f1200a4f1d-1675783469c614095f-0"
+      ],
+      "settings": {
+        "design_heading": "4",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "main": {
+      "type": "main-portfolio",
+      "settings": {
+        "layout_des": "2",
+        "limit": 6,
+        "col_dk": "3",
+        "col_tb": "3",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "30",
+        "space_v_item_mb": "30",
+        "use_pagination": "load-more",
+        "use_bar_lm": false,
+        "btn_icon": false,
+        "button_style": "outline",
+        "btn_size": "large",
+        "btn_cl": "dark",
+        "button_effect": "fade",
+        "btn_pos": "t4s-text-center",
+        "image_ratio": "ratio1_1",
+        "image_position": "7",
+        "image_size": "cover",
+        "source": "0",
+        "show_count": true,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-portfolio",
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "85876dcb-8bb9-4aed-bc09-c6f1200a4f1d",
+    "main",
+    "sidebar"
+  ]
+}

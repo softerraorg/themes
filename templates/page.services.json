@@ -1,0 +1,366 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "hero_image_wTgbQx": {
+      "type": "hero_image",
+      "blocks": {
+        "custom_text_NgVGGa": {
+          "type": "custom_text",
+          "settings": {
+            "text": "BESOIN D'UNE COMMANDE POUR VOTRE ENSEIGNE ?",
+            "remove_br_tag": false,
+            "tag": "h2",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 16,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 1,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_text_HA6ntM": {
+          "type": "custom_text",
+          "settings": {
+            "text": "Découvrez nos tarifs avantageux adaptés aux professionnels de tous secteurs, y compris architectes, designers, et entreprises. Chez Luxarmonie, vous pouvez réaliser des achats en volume ou sélectionner des luminaires haut de gamme pour vos projets.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 16,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_text_pPNEJf": {
+          "type": "custom_text",
+          "settings": {
+            "text": "Profitez de notre sélection variée pour éclairer vos espaces avec élégance et efficacité.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 16,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_button_rNGgX7": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "Contactez-nous",
+            "button_link": "#",
+            "target_link": "_self",
+            "fontf": "inherit",
+            "button_icon_w": 0,
+            "button_style": "default",
+            "button_effect": "default",
+            "pri_cl": "#222222",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "#a98977",
+            "second_cl_hover": "#ffffff",
+            "fsbutton": 14,
+            "fwbutton": 400,
+            "button_ls": 0,
+            "button_mh": 42,
+            "button_bdr": 0,
+            "button_pd_lr": 20,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 10,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 15,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "none"
+          }
+        }
+      },
+      "block_order": [
+        "custom_text_NgVGGa",
+        "custom_text_HA6ntM",
+        "custom_text_pPNEJf",
+        "custom_button_rNGgX7"
+      ],
+      "settings": {
+        "cus_class": "marque-banner",
+        "se_height": "t4s_ratio_cuspx",
+        "custom_dk": true,
+        "height_dk": 600,
+        "custom_tb": true,
+        "height_tb": 400,
+        "custom_mb": true,
+        "height_mb": 350,
+        "image": "shopify://shop_images/Design_sans_titre_-_2024-07-11T183342.668.png",
+        "parallax": false,
+        "image_position": "2",
+        "link_img1": "",
+        "open_link": "_blank",
+        "text_align": "start",
+        "text_align_mb": "start",
+        "content_width": "auto",
+        "cv_pos": 50,
+        "ch_pos": 15,
+        "cv_pos_mb": 50,
+        "ch_pos_mb": 15,
+        "bg_overlay": "#000000",
+        "bg_opacity": 50,
+        "bg_content_cl": "#ffffff",
+        "bg_content_op": 0,
+        "content_pd_tb": 15,
+        "content_pd_lr": 15,
+        "content_pd_tb_mb": 10,
+        "content_pd_lr_mb": 10,
+        "border_bl": false,
+        "br_color": "#222222",
+        "br_bg": "#ffffff",
+        "br_opacity": 50,
+        "br_style": "solid",
+        "br_pd": 20,
+        "br_pd_mb": 10,
+        "time_animation": 1,
+        "animation_delay": 40,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "lm_richtext_jyRwhA": {
+      "type": "LM-Richtext",
+      "settings": {
+        "title": "Pourquoi choisir Luxarmonie ?",
+        "content": "<p><strong>Expertise Professionnelle</strong>: Avec une équipe d'experts en ingénierie électrique et une solide expérience dans le domaine de l'éclairage, nous sommes équipés pour prendre en charge des projets de toute envergure.<br/><br/><strong>Solutions Complètes</strong>: De la planification initiale à l'installation finale, nous offrons une solution d'éclairage complète. Nous vous accompagnons à chaque étape pour garantir que votre projet se déroule sans encombre.<br/><br/><strong>Satisfaction Garantie</strong>: Pour nous, chaque projet est une occasion de démontrer notre engagement envers l'excellence et la satisfaction client. Nous travaillons sans relâche pour dépasser vos attentes.</p>"
+      }
+    },
+    "cus_image_text_LzyLrz": {
+      "type": "cus-image-text",
+      "settings": {
+        "cus_class": "",
+        "bg_color": "#000000",
+        "image_with_text_image": "shopify://shop_images/1_d3ac5333-4e83-4d7e-9277-edf7080724d2.webp",
+        "title": "Tarifs Compétitifs et Fourniture",
+        "paragraph": "<p><strong>Vous savez précisément ce que vous voulez et avez besoin pour vos projets ou ceux de vos clients ? </strong></p><p><br/>Chez <strong>Luxarmonie</strong>, nous vous offrons des <strong>tarifs compétitifs</strong> sur une <strong>vaste gamme de luminaires de qualité</strong>.</p><p><br/><strong>Profitez de nos conditions avantageuses</strong> pour acquérir exactement ce dont vous avez besoin, <strong>sans compromis sur le style ou la performance</strong>.</p>",
+        "button_link": "",
+        "button_text": "Contactez-nous"
+      }
+    },
+    "cus_image_text_KEaPFk": {
+      "type": "cus-image-text",
+      "settings": {
+        "cus_class": "LM-serv-imgtxt-third",
+        "bg_color": "#ffffff",
+        "image_with_text_image": "shopify://shop_images/Design_sans_titre_-_2024-07-11T214306.979.png",
+        "title": "Gestion de Projet d'Éclairage de A à Z",
+        "paragraph": "<p><strong>Un projet d'éclairage en vue ? Laissez-nous prendre les rênes.</strong></p><p><br/>De <strong>l'estimation initiale à la modélisation 3D</strong>, nous gérons tous les aspects de votre projet.&lt;</p><p><br/>Grâce à notre <strong>expertise en ingénierie électrique</strong> combinée à une <strong>créativité débordante</strong>, nous vous assurons une réalisation qui <strong>transcende vos attentes</strong>, en apportant une <strong>dimension technique et esthétique adaptée à chaque espace</strong>.</p>",
+        "button_link": "",
+        "button_text": ""
+      }
+    },
+    "cus_image_text_Fwga8d": {
+      "type": "cus-image-text",
+      "settings": {
+        "cus_class": "LM-serv-rev",
+        "bg_color": "rgba(0,0,0,0)",
+        "image_with_text_image": "shopify://shop_images/Design_sans_titre_-_2024-07-11T214459.286.png",
+        "title": "Consultation et Personnalisation",
+        "paragraph": "<p><strong>Vous envisagez un changement d’éclairage mais n'êtes pas sûr des meilleures options pour vos espaces ?</strong></p><p><br/>Chez <strong>Luxarmonie</strong>, nous proposons des <strong>consultations personnalisées</strong> pour vous aider à choisir les solutions d'éclairage les plus adaptées.</p><p><br/>Nos <strong>experts</strong> sont à votre disposition pour discuter de vos idées, évaluer vos espaces, et vous proposer des produits qui non seulement <strong>répondent à vos besoins fonctionnels</strong> mais qui <strong>améliorent également l’esthétique de vos projets</strong>.</p>",
+        "button_link": "#",
+        "button_text": "Contactez-nous"
+      }
+    },
+    "cus_image_text_FNNkFf": {
+      "type": "cus-image-text",
+      "disabled": true,
+      "settings": {
+        "cus_class": "LM-serv-imgtxt-four",
+        "bg_color": "#ffffff",
+        "image_with_text_image": "shopify://shop_images/113790-be-bree_optiek-oculi_marbulito-track-48v-suspended_medard-track-48v_pista-linear-spots-track-48v_07.jpg",
+        "title": "Oculi, de la petite boutique à l’espace convivial",
+        "paragraph": "<p>Découvrez comment cet espace commercial a vu le jour grâce à la vision créative de nos collègues passionnés, Delphine et Glenn. En partant du concept de l’architecte, ils ont conçu un magasin de lunettes étonnant et bien éclairé, qui est à la fois visuellement surprenant et fonctionnel. Chaque élément, du plan d’éclairage soigneusement conçu au design d’intérieur, a été réfléchi et exécuté avec précision, en utilisant DIALux pour assurer un éclairage optimal.</p>",
+        "button_link": "",
+        "button_text": ""
+      }
+    },
+    "custom_liquid_9R9EPG": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');\n\n.best-sellers-section {\n    font-family: 'Poppins', sans-serif;\n    text-align: left;\n    margin: 20px;\n}\n\n.best-sellers-section {\n    display: flex;\n    justify-content: center;\n}\n\n.best-sellers-section .title {\n    color: black;\n    font-weight: 600; /* Texte en gras */\n    font-size: 32px; /* Taille sur ordinateur */\n    margin: 20px 0;\n    position: relative;\n    display: inline-block;\n}\n\n.best-sellers-section .title:after {\n    content: '';\n    position: absolute;\n    left: 22%;\n    bottom: 5px;\n    width: 50%;\n    height: 2px;\n    background-color: #A98977;\n}\n\n@media screen and (max-width: 767px) {\n.best-sellers-section {\nmargin: 0;\n}\n    .best-sellers-section .title {\n        font-size: 18px;\n        margin: 0;\n /* Taille sur mobile */\n    }\n\n    .best-sellers-section .title:after {\n        width: 70%; \n        bottom: 0px;\n        left: 30px;\n/* Largeur de la ligne sur mobile */\n    }\n}\n</style>\n\n<div class=\"best-sellers-section\">\n    <div class=\"title\">Formulaire de contact</div>\n</div>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "contact_form_yCttXy": {
+      "type": "contact-form",
+      "blocks": {
+        "bl_form_benRPf": {
+          "type": "bl_form",
+          "settings": {
+            "heading": "",
+            "enable_phone": true,
+            "enable_full_btn": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark"
+          }
+        },
+        "bl_info_bHbzYh": {
+          "type": "bl_info",
+          "disabled": true,
+          "settings": {
+            "heading": "NOUS CONTACTER",
+            "text": "<p><i class=\"las la-phone fs__16\"></i> 01 89 71 77 57</p><p><i class=\"las la-envelope fs__16\"></i> contact@luxarmonie.com</p><i class=\"las la-clock fs__16\"></i> Du lundi au vendredi 9:00-17:00"
+          }
+        }
+      },
+      "block_order": [
+        "bl_form_benRPf",
+        "bl_info_bHbzYh"
+      ],
+      "settings": {
+        "enable_map": false,
+        "map": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.8939060848147!2d144.81158271584684!3d-37.74563313792195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65fa6debeb781%3A0xe1d23f5d1759961e!2s184%20Main%20Rd%20E%2C%20St%20Albans%20VIC%203021%2C%20%C3%9Ac!5e0!3m2!1svi!2s!4v1618277125252!5m2!1svi!2s\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "sidebar-page",
+    "hero_image_wTgbQx",
+    "lm_richtext_jyRwhA",
+    "cus_image_text_LzyLrz",
+    "cus_image_text_KEaPFk",
+    "cus_image_text_Fwga8d",
+    "cus_image_text_FNNkFf",
+    "custom_liquid_9R9EPG",
+    "contact_form_yCttXy"
+  ]
+}

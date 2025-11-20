@@ -1,0 +1,391 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "hero_image_whPLpt": {
+      "type": "hero_image",
+      "blocks": {
+        "custom_text_4wKigz": {
+          "type": "custom_text",
+          "settings": {
+            "text": "À propos de Luxarmonie",
+            "remove_br_tag": false,
+            "tag": "h2",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 70,
+            "text_lh": 70,
+            "text_fw": 300,
+            "text_ls": 0,
+            "text_mgb": 25,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_text_WpQFbB": {
+          "type": "custom_text",
+          "settings": {
+            "text": "Bienvenue chez Luxarmonie, où la lumière prend vie ! Fondée en 2022, notre entreprise est née de la passion pour l'éclairage et le design.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 16,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 1,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        },
+        "custom_text_HrKpnb": {
+          "type": "custom_text",
+          "settings": {
+            "text": "Depuis nos débuts, nous avons toujours eu pour mission de transformer chaque espace avec des luminaires élégants, innovants et fonctionnels.",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 16,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "text_mgb": 15,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 16,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10,
+            "animation": "none"
+          }
+        }
+      },
+      "block_order": [
+        "custom_text_4wKigz",
+        "custom_text_WpQFbB",
+        "custom_text_HrKpnb"
+      ],
+      "settings": {
+        "cus_class": "marque-banner",
+        "se_height": "t4s_ratio_cuspx",
+        "custom_dk": true,
+        "height_dk": 500,
+        "custom_tb": true,
+        "height_tb": 400,
+        "custom_mb": true,
+        "height_mb": 300,
+        "image": "shopify://shop_images/pexels-rachel-claire-4857757.jpg",
+        "parallax": false,
+        "image_position": "2",
+        "link_img1": "",
+        "open_link": "_blank",
+        "text_align": "start",
+        "text_align_mb": "start",
+        "content_width": "auto",
+        "cv_pos": 50,
+        "ch_pos": 15,
+        "cv_pos_mb": 50,
+        "ch_pos_mb": 15,
+        "bg_overlay": "#000000",
+        "bg_opacity": 40,
+        "bg_content_cl": "#ffffff",
+        "bg_content_op": 0,
+        "content_pd_tb": 15,
+        "content_pd_lr": 15,
+        "content_pd_tb_mb": 10,
+        "content_pd_lr_mb": 10,
+        "border_bl": false,
+        "br_color": "#222222",
+        "br_bg": "#ffffff",
+        "br_opacity": 50,
+        "br_style": "solid",
+        "br_pd": 20,
+        "br_pd_mb": 10,
+        "time_animation": 1,
+        "animation_delay": 40,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "new_image_text_W3tYGA": {
+      "type": "New-image-text",
+      "settings": {
+        "cus_class": "marq-imgtext-first",
+        "left_column_image": "shopify://shop_images/O1CN017Mf1zD1kb6njEHgiB__4206244701-0-cib.jpg",
+        "right_column_heading": "REJOIGNEZ-NOUS",
+        "right_column_scnd-heading": "",
+        "right_column_subheading": "NOTRE MISSION",
+        "right_subb_heading": "",
+        "right_column_text": "<p>Nous croyons que l'éclairage ne se limite pas à illuminer un espace. Il s'agit de créer une ambiance, de mettre en valeur des éléments de design et de refléter votre style. </p><p></p><p>C'est pourquoi nous nous efforçons de proposer une gamme variée de luminaires qui allient esthétique, qualité et performance.</p>",
+        "button_link": "",
+        "button_text": ""
+      }
+    },
+    "new_image_text_cCFweJ": {
+      "type": "New-image-text",
+      "settings": {
+        "cus_class": "marq-imgtext-first marq-imgtext-second",
+        "left_column_image": "shopify://shop_images/1_4fbefb04-7e5e-4a56-96b4-ba973828978e.webp",
+        "right_column_heading": "L'ESSENTIEL CHEZ NOUS",
+        "right_column_scnd-heading": "",
+        "right_column_subheading": "NOTRE ENGAGEMENT QUALITÉ",
+        "right_subb_heading": "",
+        "right_column_text": "<p>Nous nous engageons à offrir des produits de la plus haute qualité. <br/></p><p>Chaque luminaire est soigneusement sélectionné et testé afin de garantir son respect des normes strictes en matière de durabilité, de sécurité et d'efficacité énergétique. </p><p></p><p>Enfin, nous collaborons avec des designers et des fabricants réputés pour vous proposer des pièces uniques et tendance.</p>",
+        "button_link": "",
+        "button_text": "Click Me"
+      }
+    },
+    "new_image_text_P9GAyi": {
+      "type": "New-image-text",
+      "settings": {
+        "cus_class": "marq-imgtext-first",
+        "left_column_image": "shopify://shop_images/1_04d21ac9-f313-4db4-b445-e54467efe1ec.webp",
+        "right_column_heading": "UN SUIVI IRRÉPROCHABLE",
+        "right_column_scnd-heading": "",
+        "right_column_subheading": "SERVICE CLIENT",
+        "right_subb_heading": "",
+        "right_column_text": "<p>Votre satisfaction est notre priorité absolue. Notre équipe dévouée est là pour vous accompagner à chaque étape de votre achat, du choix du luminaire idéal jusqu'à son installation. <br/><br/>Nous sommes toujours disponibles pour répondre à vos questions et vous offrir des conseils personnalisés.</p>",
+        "button_link": "",
+        "button_text": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "custom_multicolumn_WPMcDw": {
+      "type": "Custom-Multicolumn",
+      "blocks": {
+        "card_3bkzyz": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/icon-electrique-blanc.png",
+            "title": "Innovation & Design",
+            "content": "<p>Des luminaires modernes alliant technologie et esthétique.</p><h3></h3>"
+          }
+        },
+        "card_gbWhJL": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/icon-medaille-blanc.png",
+            "title": "Qualité & Durabilité",
+            "content": "<p>Des produits testés pour leur performance et leur longévité.<br/></p>"
+          }
+        },
+        "card_UCnypp": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/icon-planete-terre-blanc.png",
+            "title": "Écologie",
+            "content": "<p>Des pratiques écologiques et des matériaux durables.</p><h3></h3>"
+          }
+        },
+        "card_JGqDYH": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/icon-service-clients-blanc.png",
+            "title": "Service Personnalisé",
+            "content": "<p>Des conseils précieux et un service après-vente réactif.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_3bkzyz",
+        "card_gbWhJL",
+        "card_UCnypp",
+        "card_JGqDYH"
+      ],
+      "settings": {
+        "body_bg": "#a98977"
+      }
+    },
+    "new_image_text_eQndbm": {
+      "type": "New-image-text",
+      "settings": {
+        "cus_class": "marq-imgtext-first marq-imgtext-second marq-imgtext-third",
+        "left_column_image": "shopify://shop_images/Design_sans_titre_-_2024-06-24T173421.528.png",
+        "right_column_heading": "",
+        "right_column_scnd-heading": "Notre gamme de produits",
+        "right_column_subheading": "",
+        "right_subb_heading": "",
+        "right_column_text": "<p>Notre catalogue comprend une large sélection de luminaires, allant des lampes de table sophistiquées aux suspensions modernes, en passant par les appliques murales élégantes et les lampadaires design. <br/><br/>Que vous recherchiez un éclairage fonctionnel pour votre bureau, une ambiance chaleureuse pour votre salon ou une touche de luxe pour votre chambre à coucher, vous trouverez chez nous le luminaire parfait pour chaque pièce de votre maison.</p>",
+        "button_link": "",
+        "button_text": "Click Me"
+      }
+    },
+    "featured_collection_TUFVQA": {
+      "type": "featured-collection",
+      "settings": {
+        "cus_class": "featured_collection_cus_class",
+        "sec_heading": "",
+        "description": "",
+        "view_all": "",
+        "design_heading": "3",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "collection": "tous-les-produits",
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "center",
+        "limit": 6,
+        "col_dk": "5",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 6,
+        "au_hover": true,
+        "nav_btn": true,
+        "btns_pos": "default",
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "view-all",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,120px,",
+        "pd": "",
+        "mg_mb": ",,75px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "hero_image_whPLpt",
+    "new_image_text_W3tYGA",
+    "new_image_text_cCFweJ",
+    "new_image_text_P9GAyi",
+    "sidebar-page",
+    "custom_multicolumn_WPMcDw",
+    "new_image_text_eQndbm",
+    "featured_collection_TUFVQA"
+  ]
+}

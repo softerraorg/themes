@@ -1,0 +1,865 @@
+{% comment %}
+  Simplified Collection Grid Section
+{% endcomment %}
+
+<style>
+  .lm-col-grid-section {
+    width: 100%;
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+
+  .lm-col-grid-title {  
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #000;
+  }
+  
+  {%- if section.settings.use_custom_title_styling -%}
+  .lm-col-grid-title {
+    {%- if section.settings.custom_title_font_family == 'primary' -%}
+      font-family: var(--font-family-1) !important;
+    {%- elsif section.settings.custom_title_font_family == 'secondary' -%}
+      font-family: var(--font-family-2) !important;
+    {%- endif -%}
+    font-size: {{ section.settings.custom_title_font_size }}px !important;
+    font-weight: {{ section.settings.custom_title_font_weight }} !important;
+    text-transform: {{ section.settings.custom_title_text_transform }} !important;
+    letter-spacing: -0.04em; 
+  }
+  {%- endif -%}
+
+
+  .lm-col-grid-wrapper {
+    min-height: 600px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 'big-box big-box small-box-1 small-box-2'
+      'big-box big-box small-box-3 small-box-4';
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .lm-col-grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #f5f5f5;
+  }
+
+  .lm-col-grid-item:first-child {
+    grid-area: big-box;
+  }
+
+  .lm-col-grid-item-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    text-decoration: none;
+  }
+
+  .lm-col-grid-item-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
+  .lm-col-grid-item:hover .lm-col-grid-item-image {
+    transform: scale(1.02);
+  }
+
+  .lm-col-grid-item-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    padding: 30px 20px 20px;
+  }
+
+  .lm-col-grid-item-title {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    text-align: center;
+  }
+
+  /* Mobile Slider Styles */
+  @media (max-width: 750px) {
+    .lm-col-grid-section {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+    }
+
+    .lm-col-grid-title {
+      font-size: 20px !important;
+      margin-bottom: 30px;
+    }
+
+    {% if section.settings.enable_mobile_slider %}
+    /* Mobile Slider Mode */
+    .lm-col-grid-slider-container {
+      position: relative;
+    }
+
+    .lm-col-grid-wrapper {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      gap: 15px;
+      padding: 0 20px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      min-height: auto;
+    }
+
+    .lm-col-grid-wrapper::-webkit-scrollbar {
+      display: none;
+    }
+
+    .lm-col-grid-item {
+      flex: 0 0 calc((100% - ({{ section.settings.mobile_columns | minus: 1 | times: 15 }}px)) / {{ section.settings.mobile_columns }});
+      scroll-snap-align: start;
+    }
+
+    .lm-col-grid-item:first-child {
+      grid-area: unset;
+    }
+
+    {% if section.settings.show_mobile_arrows %}
+    /* Navigation Arrows */
+    .lm-slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      background: rgba(0, 0, 0, 0.5);
+      border: none;
+      border-radius: 50%;
+      color: white;
+      cursor: pointer;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button.lm-slider-arrow svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+    .lm-slider-arrow:active {
+      transform: translateY(-50%) scale(0.95);
+    }
+
+    .lm-slider-arrow:hover {
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .lm-slider-arrow:disabled { 
+      opacity: 0.3;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .lm-slider-arrow-prev {
+      left: 5px;
+    }
+
+    .lm-slider-arrow-next {
+      right: 5px;
+    }
+
+    .lm-slider-arrow svg {
+      width: 20px;
+      height: 20px;
+      pointer-events: none;
+    }
+    {% endif %}
+
+    {% if section.settings.show_mobile_dots %}
+    /* Pagination Dots */
+    .lm-slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .lm-slider-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #d1d1d1;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .lm-slider-dot.active {
+      background: #000;
+      width: 24px;
+      border-radius: 4px;
+    }
+    {% endif %}
+
+    {% else %}
+    /* Mobile Grid Mode (Original) */
+    .lm-col-grid-wrapper {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+      grid-template-areas: 
+        'big-box big-box'
+        'small-box-1 small-box-2'
+        'small-box-3 small-box-4';
+      gap: 15px;
+      min-height: auto;
+    }
+
+    .lm-col-grid-item:first-child {
+      grid-area: big-box;
+      min-height: 300px;
+    }
+
+    .lm-col-grid-item:nth-child(2) {
+      grid-area: small-box-1;
+    }
+
+    .lm-col-grid-item:nth-child(3) {
+      grid-area: small-box-2;
+    }
+
+    .lm-col-grid-item:nth-child(4) {
+      grid-area: small-box-3;
+    }
+
+    .lm-col-grid-item:nth-child(5) {
+      grid-area: small-box-4;
+    }
+
+    .lm-col-grid-item {
+      min-height: 200px;
+    }
+    {% endif %}
+
+    .lm-col-grid-item-title {
+      font-size: 16px;
+    }
+
+    .lm-col-grid-item-overlay {
+      padding: 20px 15px 15px;
+    }
+  }
+
+  /* Hide mobile slider elements on desktop */
+  @media (min-width: 751px) {
+    .lm-slider-arrow,
+    .lm-slider-dots {
+      display: none !important;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .lm-col-grid-wrapper {
+      min-height: 500px;
+    }
+
+    .lm-col-grid-title {
+      font-size: 28px;
+    }
+  }
+</style> 
+
+<section class="lm-col-grid-section">
+  <div class="lm-col-grid-container t4s-container">
+    
+    {% if section.settings.section_title != blank %}
+      <h3 class="lm-col-grid-title">{{ section.settings.section_title }}</h3>
+    {% endif %}
+
+    <div class="lm-col-grid-slider-container">
+      {% if section.settings.enable_mobile_slider and section.settings.show_mobile_arrows %}
+      <button class="lm-slider-arrow lm-slider-arrow-prev" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <button class="lm-slider-arrow lm-slider-arrow-next" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+      {% endif %}
+
+      <div class="lm-col-grid-wrapper">
+      {% comment %} Large Item {% endcomment %}
+      <div class="lm-col-grid-item lm-col-grid-item-large">
+        {% assign large_collection = section.settings.large_collection %}
+        {% assign large_url = large_collection.url | default: '/collections/all' %}
+        
+        <a href="{{ large_url }}" class="lm-col-grid-item-link">
+          {% if section.settings.large_image != blank %}
+            <img 
+              src="{{ section.settings.large_image | image_url: width: 800 }}"
+              srcset="{{ section.settings.large_image | image_url: width: 400 }} 400w,
+                      {{ section.settings.large_image | image_url: width: 800 }} 800w,
+                      {{ section.settings.large_image | image_url: width: 1200 }} 1200w"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              alt="{{ section.settings.large_title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% elsif large_collection.image != blank %}
+            <img 
+              src="{{ large_collection.image | image_url: width: 800 }}"
+              srcset="{{ large_collection.image | image_url: width: 400 }} 400w,
+                      {{ large_collection.image | image_url: width: 800 }} 800w,
+                      {{ large_collection.image | image_url: width: 1200 }} 1200w"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              alt="{{ large_collection.title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% else %}
+            {{ 'lifestyle-1' | placeholder_svg_tag: 'lm-col-grid-item-image' }}
+          {% endif %}
+          <div class="lm-col-grid-item-overlay">
+            <h4 class="lm-col-grid-item-title">{{ section.settings.large_title }}</h4>
+          </div> 
+        </a>
+      </div>
+
+      {% comment %} Small Item 1 {% endcomment %}
+      <div class="lm-col-grid-item">
+        {% assign small_collection_1 = section.settings.small_collection_1 %}
+        {% assign small_url_1 = small_collection_1.url | default: '/collections/all' %}
+        
+        <a href="{{ small_url_1 }}" class="lm-col-grid-item-link">
+          {% if section.settings.small_image_1 != blank %}
+            <img 
+              src="{{ section.settings.small_image_1 | image_url: width: 600 }}"
+              srcset="{{ section.settings.small_image_1 | image_url: width: 400 }} 400w,
+                      {{ section.settings.small_image_1 | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ section.settings.small_title_1 | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% elsif small_collection_1.image != blank %}
+            <img 
+              src="{{ small_collection_1.image | image_url: width: 600 }}"
+              srcset="{{ small_collection_1.image | image_url: width: 400 }} 400w,
+                      {{ small_collection_1.image | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ small_collection_1.title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% else %}
+            {{ 'lifestyle-2' | placeholder_svg_tag: 'lm-col-grid-item-image' }}
+          {% endif %}
+          <div class="lm-col-grid-item-overlay">
+            <h4 class="lm-col-grid-item-title">{{ section.settings.small_title_1 }}</h4>
+          </div>
+        </a>
+      </div>
+
+      {% comment %} Small Item 2 {% endcomment %}
+      <div class="lm-col-grid-item">
+        {% assign small_collection_2 = section.settings.small_collection_2 %}
+        {% assign small_url_2 = small_collection_2.url | default: '/collections/all' %}
+        
+        <a href="{{ small_url_2 }}" class="lm-col-grid-item-link">
+          {% if section.settings.small_image_2 != blank %}
+            <img 
+              src="{{ section.settings.small_image_2 | image_url: width: 600 }}"
+              srcset="{{ section.settings.small_image_2 | image_url: width: 400 }} 400w,
+                      {{ section.settings.small_image_2 | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ section.settings.small_title_2 | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% elsif small_collection_2.image != blank %}
+            <img 
+              src="{{ small_collection_2.image | image_url: width: 600 }}"
+              srcset="{{ small_collection_2.image | image_url: width: 400 }} 400w,
+                      {{ small_collection_2.image | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ small_collection_2.title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% else %}
+            {{ 'lifestyle-1' | placeholder_svg_tag: 'lm-col-grid-item-image' }}
+          {% endif %}
+          <div class="lm-col-grid-item-overlay">
+            <h4 class="lm-col-grid-item-title">{{ section.settings.small_title_2 }}</h4>
+          </div>
+        </a>
+      </div>
+
+      {% comment %} Small Item 3 {% endcomment %}
+      <div class="lm-col-grid-item">
+        {% assign small_collection_3 = section.settings.small_collection_3 %}
+        {% assign small_url_3 = small_collection_3.url | default: '/collections/all' %}
+        
+        <a href="{{ small_url_3 }}" class="lm-col-grid-item-link">
+          {% if section.settings.small_image_3 != blank %}
+            <img 
+              src="{{ section.settings.small_image_3 | image_url: width: 600 }}"
+              srcset="{{ section.settings.small_image_3 | image_url: width: 400 }} 400w,
+                      {{ section.settings.small_image_3 | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ section.settings.small_title_3 | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% elsif small_collection_3.image != blank %}
+            <img 
+              src="{{ small_collection_3.image | image_url: width: 600 }}"
+              srcset="{{ small_collection_3.image | image_url: width: 400 }} 400w,
+                      {{ small_collection_3.image | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ small_collection_3.title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% else %}
+            {{ 'lifestyle-2' | placeholder_svg_tag: 'lm-col-grid-item-image' }}
+          {% endif %}
+          <div class="lm-col-grid-item-overlay">
+            <h4 class="lm-col-grid-item-title">{{ section.settings.small_title_3 }}</h4>
+          </div>
+        </a>
+      </div>
+
+      {% comment %} Small Item 4 {% endcomment %}
+      <div class="lm-col-grid-item">
+        {% assign small_collection_4 = section.settings.small_collection_4 %}
+        {% assign small_url_4 = small_collection_4.url | default: '/collections/all' %}
+        
+        <a href="{{ small_url_4 }}" class="lm-col-grid-item-link">
+          {% if section.settings.small_image_4 != blank %}
+            <img 
+              src="{{ section.settings.small_image_4 | image_url: width: 600 }}"
+              srcset="{{ section.settings.small_image_4 | image_url: width: 400 }} 400w,
+                      {{ section.settings.small_image_4 | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ section.settings.small_title_4 | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% elsif small_collection_4.image != blank %}
+            <img 
+              src="{{ small_collection_4.image | image_url: width: 600 }}"
+              srcset="{{ small_collection_4.image | image_url: width: 400 }} 400w,
+                      {{ small_collection_4.image | image_url: width: 600 }} 600w"
+              sizes="(max-width: 768px) 100vw, 25vw"
+              alt="{{ small_collection_4.title | escape }}"
+              class="lm-col-grid-item-image"
+              loading="lazy"
+            >
+          {% else %}
+            {{ 'lifestyle-1' | placeholder_svg_tag: 'lm-col-grid-item-image' }}
+          {% endif %}
+          <div class="lm-col-grid-item-overlay">
+            <h4 class="lm-col-grid-item-title">{{ section.settings.small_title_4 }}</h4>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    {% if section.settings.enable_mobile_slider and section.settings.show_mobile_dots %}
+    <ul class="lm-slider-dots"></ul>
+    {% endif %}
+    </div>
+  </div>
+</section>
+
+{% if section.settings.enable_mobile_slider %}
+<script>
+(function() {
+  if (window.innerWidth > 750) return; // Only run on mobile
+
+  const wrapper = document.querySelector('.lm-col-grid-wrapper');
+  const items = document.querySelectorAll('.lm-col-grid-item');
+  const dotsContainer = document.querySelector('.lm-slider-dots');
+  const prevBtn = document.querySelector('.lm-slider-arrow-prev');
+  const nextBtn = document.querySelector('.lm-slider-arrow-next');
+  
+  const itemsPerSlide = {{ section.settings.mobile_columns | default: 1 }};
+  const totalSlides = Math.ceil(items.length / itemsPerSlide);
+  let currentSlide = 0;
+
+  // Create dots
+  {% if section.settings.show_mobile_dots %}
+  if (dotsContainer) {
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('button');
+      dot.className = 'lm-slider-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsContainer.appendChild(dot);
+    }
+  }
+  {% endif %}
+
+  function updateDots() {
+    {% if section.settings.show_mobile_dots %}
+    const dots = document.querySelectorAll('.lm-slider-dot');
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === currentSlide);
+    });
+    {% endif %}
+  }
+
+  function updateArrows() {
+    {% if section.settings.show_mobile_arrows %}
+    if (prevBtn) prevBtn.disabled = currentSlide === 0;
+    if (nextBtn) nextBtn.disabled = currentSlide === totalSlides - 1;
+    {% endif %}
+  }
+
+  function goToSlide(index) {
+    currentSlide = Math.max(0, Math.min(index, totalSlides - 1));
+    const targetItem = items[currentSlide * itemsPerSlide];
+    if (targetItem) {
+      const scrollLeft = targetItem.offsetLeft - wrapper.offsetLeft;
+      wrapper.scrollTo({
+        left: scrollLeft,
+        behavior: 'smooth'
+      });
+    }
+    updateDots();
+    updateArrows();
+  }
+
+  // Arrow navigation
+  {% if section.settings.show_mobile_arrows %}
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
+  }
+  {% endif %}
+
+  // Update current slide on scroll
+  let scrollTimeout;
+  wrapper.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      const scrollLeft = wrapper.scrollLeft;
+      const itemWidth = items[0].offsetWidth + 15; // item width + gap
+      const newSlide = Math.round(scrollLeft / (itemWidth * itemsPerSlide));
+      if (newSlide !== currentSlide) {
+        currentSlide = newSlide;
+        updateDots();
+        updateArrows();
+      }
+    }, 100);
+  });
+
+  // Initialize
+  updateArrows();
+})();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "LM Collection Grid",
+  "tag": "section",
+  "class": "section-room-shopping-grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Section Title",
+      "default": "Idées shopping par pièce"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Mobile Slider Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_mobile_slider",
+      "label": "Enable Mobile Slider",
+      "default": false,
+      "info": "Convert mobile grid to horizontal slider (only works on mobile devices)"
+    },
+    {
+      "type": "range",
+      "id": "mobile_columns",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "label": "Items Per Slide (Mobile)",
+      "default": 1,
+      "info": "Number of items visible per slide on mobile"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_mobile_arrows",
+      "label": "Show Navigation Arrows",
+      "default": true,
+      "info": "Display prev/next arrows on mobile slider"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_mobile_dots",
+      "label": "Show Pagination Dots",
+      "default": true,
+      "info": "Display pagination dots below mobile slider"
+    },
+    {
+      "type": "header",
+      "content": "Large Item"
+    },
+    {
+      "type": "collection",
+      "id": "large_collection",
+      "label": "Collection"
+    },
+    {
+      "type": "image_picker",
+      "id": "large_image",
+      "label": "Custom Image",
+      "info": "Optional. Falls back to collection image if empty"
+    },
+    {
+      "type": "text",
+      "id": "large_title",
+      "label": "Title",
+      "default": "Salon"
+    },
+    {
+      "type": "header",
+      "content": "Small Item 1"
+    },
+    {
+      "type": "collection",
+      "id": "small_collection_1",
+      "label": "Collection"
+    },
+    {
+      "type": "image_picker",
+      "id": "small_image_1",
+      "label": "Custom Image",
+      "info": "Optional. Falls back to collection image if empty"
+    },
+    {
+      "type": "text",
+      "id": "small_title_1",
+      "label": "Title",
+      "default": "Éclairage de la chambre"
+    },
+    {
+      "type": "header",
+      "content": "Small Item 2"
+    },
+    {
+      "type": "collection",
+      "id": "small_collection_2",
+      "label": "Collection"
+    },
+    {
+      "type": "image_picker",
+      "id": "small_image_2",
+      "label": "Custom Image",
+      "info": "Optional. Falls back to collection image if empty"
+    },
+    {
+      "type": "text",
+      "id": "small_title_2",
+      "label": "Title",
+      "default": "Éclairage de la cuisine"
+    },
+    {
+      "type": "header",
+      "content": "Small Item 3"
+    },
+    {
+      "type": "collection",
+      "id": "small_collection_3",
+      "label": "Collection"
+    },
+    {
+      "type": "image_picker",
+      "id": "small_image_3",
+      "label": "Custom Image",
+      "info": "Optional. Falls back to collection image if empty"
+    },
+    {
+      "type": "text",
+      "id": "small_title_3",
+      "label": "Title",
+      "default": "Éclairage de la salle de bain"
+    },
+    {
+      "type": "header",
+      "content": "Small Item 4"
+    },
+    {
+      "type": "collection",
+      "id": "small_collection_4",
+      "label": "Collection"
+    },
+    {
+      "type": "image_picker",
+      "id": "small_image_4",
+      "label": "Custom Image",
+      "info": "Optional. Falls back to collection image if empty"
+    },
+    {
+      "type": "text",
+      "id": "small_title_4",
+      "label": "Title",
+      "default": "Éclairage de la salle à manger"
+    },
+      {
+      "type": "header",
+      "content": "Custom Typography"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_title_styling",
+      "label": "Use Custom Text Styling",
+      "default": false 
+    },
+    {
+      "type": "select",
+      "id": "custom_title_font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_title_styling == true }}"
+    },
+    {
+      "type": "range",
+      "id": "custom_title_font_size",
+      "min": 10,
+      "max": 50,
+      "step": 0.5,
+      "label": "Font Size",
+      "unit": "px",
+      "default": 32,
+      "visible_if": "{{ section.settings.use_custom_title_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_title_font_weight",
+      "label": "Font Weight",
+      "default": "600",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light (300)"
+        },
+        {
+          "value": "400",
+          "label": "Normal (400)"
+        },
+        {
+          "value": "500",
+          "label": "Medium (500)"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold (600)"
+        },
+        {
+          "value": "700",
+          "label": "Bold (700)"
+        },
+        {
+          "value": "800",
+          "label": "Extra Bold (800)"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_title_styling == true }}"
+    },
+    {
+      "type": "select",
+      "id": "custom_title_text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "visible_if": "{{ section.settings.use_custom_title_styling == true }}"
+    }
+  ],
+  "presets": [
+    {
+      "name": "LM Collection Grid"
+    }
+  ]
+}
+{% endschema %}

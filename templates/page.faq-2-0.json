@@ -1,0 +1,275 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1080b986-e9cd-49ea-b6df-c0f922e7ef39": {
+      "type": "line",
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-fluid",
+        "mg": ",,-20px,",
+        "mg_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "887ef0a8-2d49-4994-bb6f-ebc99d3c234a": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#000000",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "887ef0a8-2d49-4994-bb6f-ebc99d3c234a"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "22ba42ac-0762-472a-a9ee-812ed13a07e1": {
+      "type": "accordion",
+      "blocks": {
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-0": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Quels sont les modes de paiement acceptés ?",
+            "content": "<p>Nous acceptons les paiements par carte de crédit (Visa, Mastercard, American Express) et très bientôt l'option Paypal. Vous pouvez choisir l'option qui vous convient le mieux lors du processus de paiement.</p>"
+          }
+        },
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-1": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Quels sont les délais de livraison ?",
+            "content": "<p>Nous nous efforçons de vous livrer rapidement. Mais chaque luminaire exige un savoir-faire particulier, et nous voulons un rendu parfait. Les délais de livraison varient en fonction de votre lieu de résidence, mais également de la demande. En général, vous pouvez vous attendre à recevoir votre commande dans un délai de 7 à 10 jours ouvrables. Pour plus de précisions, veuillez consulter notre page de livraison.</p>"
+          }
+        },
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-2": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Puis-je retourner un article si je ne suis pas satisfait(e) ?",
+            "content": "<p>Absolument ! Nous voulons que vous soyez entièrement satisfait(e) de votre achat. Si pour une raison quelconque vous n'êtes pas satisfait(e), vous pouvez nous retourner l'article dans les 14 jours suivant la réception. Assurez-vous simplement que l'article est dans son état d'origine, non utilisé et avec les étiquettes intactes. Veuillez consulter notre politique de retour pour plus d'informations.</p>"
+          }
+        },
+        "4f79ee8b-4d4d-4f96-ad23-0605b61dfeeb": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Comment puis-je suivre ma commande ?",
+            "content": "<p>Une fois votre commande expédiée, nous vous enverrons un e-mail de confirmation contenant un numéro de suivi. Vous pourrez ainsi suivre l'acheminement de votre colis en temps réel. Si vous avez des questions supplémentaires concernant le suivi de votre commande, n'hésitez pas à nous contacter.</p>"
+          }
+        },
+        "2984434e-e341-4c6c-a736-f279cfaf5635": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Proposez-vous des promotions ou des réductions ?",
+            "content": "<p>Oui, nous proposons régulièrement des promotions spéciales et des réductions. Pour être tenu(e) informé(e) de nos offres exclusives, abonnez-vous à notre newsletter. Vous ne voudrez pas manquer nos offres exceptionnelles !</p>"
+          }
+        },
+        "e448b7d5-cea3-47a7-acb8-66249fea4a19": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Est-ce que les luminaires sont garanties ?",
+            "content": "<p>Tous les produits proposés sur notre site sont neufs et bénéficient donc d'une garantie de 2 ans.</p>"
+          }
+        },
+        "219f1fdf-03f6-4263-95db-cf85c2883227": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Pourquoi n'ai-je pas encore reçu ma commande ?",
+            "content": "<p>Notre délai de livraison habituel est de 1 à 2 semaines. La fabrication de chaque luminaire exige un savoir-faire particulier. Lors d'événements tels que des promotions ou le Black Friday, en raison d'une forte demande, ces délais peuvent être légèrement prolongés.</p><p>Pour toute demande spécifique concernant nos produits ou services, merci de nous joindre via notre page \"<a href=\"/pages/contact\" title=\"Contact\">Contact</a>\" ou via le chat en ligne.</p>"
+          }
+        },
+        "dbcc530f-1b78-4728-849b-845c1a2d7a54": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Je n'ai reçu qu'une seule partie de ma commande ?",
+            "content": "<p>Habituellement, nous nous efforçons de livrer tous les articles en même temps. Cependant, selon la demande et la période, il est possible qu'un luminaire prenne plus de temps à être livré. Dans ce cas, nous expédierons les articles disponibles en stock en premier.</p><p>Soyez assuré que nous vous tiendrons informé tout au long du processus de commande et vous fournirons les informations de suivi pour chaque produit afin que vous puissiez suivre leur arrivée.</p><p>Normalement, le délai de livraison est d'environ 1 à 2 semaines. Cependant, pendant les périodes de soldes ou de promotions, certains produits spécifiques peuvent nécessiter des délais légèrement plus longs.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-0",
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-1",
+        "template--17909233484080__22ba42ac-0762-472a-a9ee-812ed13a07e1-16761465266a5d3db5-2",
+        "4f79ee8b-4d4d-4f96-ad23-0605b61dfeeb",
+        "2984434e-e341-4c6c-a736-f279cfaf5635",
+        "e448b7d5-cea3-47a7-acb8-66249fea4a19",
+        "219f1fdf-03f6-4263-95db-cf85c2883227",
+        "dbcc530f-1b78-4728-849b-845c1a2d7a54"
+      ],
+      "settings": {
+        "custom_class": "faq-accord",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Bienvenue sur la FAQ",
+        "icon_heading": "las la-gem",
+        "top_subheading": "<font color=\"black\"><font size=\"2\">Vous avez des questions sur nos luminaires de qualité supérieure ? Vous êtes au bon endroit !<br>\nNous sommes fiers de présenter nos luminaires, conçus avec le savoir-faire français, et de vous fournir ici toutes les informations pertinentes pour éclairer votre choix.<br>\nSi toutefois une interrogation persiste, n'hésitez pas à nous solliciter via notre formulaire de contact. Notre équipe est à votre écoute et se tient prête à vous guider.<br>\n\nMerci de choisir <font color=\"#A98977\"><b>Luxarmonie</b></font> depuis maintenant deux ans !</font></font>",
+        "tophead_mb": 30,
+        "accor_des": "2",
+        "title_cl": "#000000",
+        "bg_title_cl": "#f6f6f8",
+        "title_active_cl": "#ffffff",
+        "bg_title_active_cl": "#a98977",
+        "content_cl": "#222222",
+        "bg_content_cl": "#f9f9f9",
+        "content_align": "t4s-text-start",
+        "auto_active": true,
+        "layout": "t4s-se-container",
+        "custom_width": 1000,
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "607f731d-c85c-4303-bbdc-7fdc3b184656": {
+      "type": "accordion",
+      "blocks": {
+        "template--17909233484080__607f731d-c85c-4303-bbdc-7fdc3b184656-16761465266a5d3db5-1": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Mon luminaire est-il livrée avec une ampoule ?",
+            "content": "<p>L'information est indiquée sur chaque produit dans la rubrique \"caractéristiques\", en dessous de la description produit. </p>"
+          }
+        },
+        "template--17909233484080__607f731d-c85c-4303-bbdc-7fdc3b184656-16761465266a5d3db5-0": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Comment être sûr que mon luminaire s'intègre chez moi ?",
+            "content": "<p>Vous pouvez vous fier aux dimensions du luminaire sous chaque produit dans la rubrique \"caractéristique\", en dessous de la description produit. En prenant des mesures dans la pièce de votre choix et en vous basant sur nos caractéristiques clés, vous serez en mesure de savoir si le luminaire est adapté.</p>"
+          }
+        },
+        "c3d5e4a8-78ab-4391-af39-d990d5e66dd3": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "question_mark",
+            "title": "Est-ce que le luminaire est fourni pré-assemblé ? ",
+            "content": "<p>Cela varie d'un luminaire à l'autre. Certains modèles plus imposants nécessitent d'être montés, mais un manuel détaillé est inclus pour vous guider dans cette étape.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--17909233484080__607f731d-c85c-4303-bbdc-7fdc3b184656-16761465266a5d3db5-1",
+        "template--17909233484080__607f731d-c85c-4303-bbdc-7fdc3b184656-16761465266a5d3db5-0",
+        "c3d5e4a8-78ab-4391-af39-d990d5e66dd3"
+      ],
+      "settings": {
+        "custom_class": "",
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Des question sur les luminaires ?",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "accor_des": "2",
+        "title_cl": "#222222",
+        "bg_title_cl": "#f6f6f8",
+        "title_active_cl": "#ffffff",
+        "bg_title_active_cl": "#a98977",
+        "content_cl": "#222222",
+        "bg_content_cl": "#f9f9f9",
+        "content_align": "t4s-text-start",
+        "auto_active": false,
+        "layout": "t4s-container-wrap",
+        "custom_width": 1000,
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "1080b986-e9cd-49ea-b6df-c0f922e7ef39",
+    "heading",
+    "22ba42ac-0762-472a-a9ee-812ed13a07e1",
+    "607f731d-c85c-4303-bbdc-7fdc3b184656",
+    "sidebar-page",
+    "main"
+  ]
+}

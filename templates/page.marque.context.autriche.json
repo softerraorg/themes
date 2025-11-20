@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.marque.json",
+  "context": {
+    "market": "autriche"
+  },
+  "sections": {
+    "hero_image_whPLpt": {
+      "settings": {},
+      "blocks": {
+        "custom_text_4wKigz": {
+          "settings": {
+            "text": "Über Luxarmonie"
+          }
+        },
+        "custom_text_WpQFbB": {
+          "settings": {
+            "text": "Willkommen bei Luxarmonie, wo Licht zum Leben erwacht! Gegründet im Jahr 2022, entstand unser Unternehmen aus der Leidenschaft für Beleuchtung und Design."
+          }
+        },
+        "custom_text_HrKpnb": {
+          "settings": {
+            "text": "Seit unseren Anfängen war es stets unsere Mission, jeden Raum mit eleganten, innovativen und funktionalen Leuchten zu verwandeln."
+          }
+        }
+      }
+    },
+    "new_image_text_W3tYGA": {
+      "settings": {
+        "right_column_heading": "WERDEN SIE TEIL UNSERER GEMEINSCHAFT",
+        "right_column_subheading": "UNSERE MISSION",
+        "right_column_text": "<p>Wir glauben, dass Beleuchtung mehr ist, als nur einen Raum zu erhellen. Es geht darum, eine Atmosphäre zu schaffen, Designelemente hervorzuheben und Ihren Stil widerzuspiegeln. <br/><br/>Deshalb bemühen wir uns, eine vielfältige Auswahl an Leuchten anzubieten, die Ästhetik, Qualität und Leistung vereinen.</p>"
+      },
+      "blocks": {}
+    },
+    "new_image_text_cCFweJ": {
+      "settings": {
+        "right_column_heading": "DAS WESENTLICHE BEI UNS",
+        "right_column_subheading": "UNSER QUALITÄTSVERSPRECHEN",
+        "right_column_text": "<p>Wir verpflichten uns, Produkte von höchster Qualität anzubieten. <br/><br/>Jede Leuchte wird sorgfältig ausgewählt und getestet, um sicherzustellen, dass sie strenge Standards in Bezug auf Langlebigkeit, Sicherheit und Energieeffizienz erfüllt. <br/><br/>Zudem arbeiten wir mit renommierten Designern und Herstellern zusammen, um Ihnen einzigartige und trendige Stücke anzubieten.</p>"
+      },
+      "blocks": {}
+    },
+    "new_image_text_P9GAyi": {
+      "settings": {
+        "right_column_heading": "EIN MAKELLOSER SERVICE",
+        "right_column_subheading": "KUNDENSERVICE",
+        "right_column_text": "<p>hre Zufriedenheit ist unsere oberste Priorität. Unser engagiertes Team begleitet Sie bei jedem Schritt Ihres Kaufs – von der Auswahl der perfekten Leuchte bis hin zur Installation. <br/><br/>Wir stehen Ihnen jederzeit zur Verfügung, um Ihre Fragen zu beantworten und Ihnen individuelle Beratung anzubieten.</p>"
+      },
+      "blocks": {}
+    },
+    "custom_multicolumn_WPMcDw": {
+      "settings": {},
+      "blocks": {
+        "card_3bkzyz": {
+          "settings": {
+            "content": "<p>Moderne Leuchten, die Technologie und Ästhetik vereinen.</p><h3></h3>"
+          }
+        },
+        "card_gbWhJL": {
+          "settings": {
+            "title": "Qualität & Nachhaltigkeit",
+            "content": "<p>Produkte, die auf Leistung und Langlebigkeit getestet wurden.</p>"
+          }
+        },
+        "card_UCnypp": {
+          "settings": {
+            "title": "Ökologie",
+            "content": "<p>Umweltfreundliche Praktiken und nachhaltige Materialien.</p>"
+          }
+        },
+        "card_JGqDYH": {
+          "settings": {
+            "title": "Personalisierter Service",
+            "content": "<p>Wertvolle Beratung und ein reaktionsschneller Kundenservice.</p>"
+          }
+        }
+      }
+    },
+    "new_image_text_eQndbm": {
+      "settings": {
+        "right_column_scnd-heading": "Unser Produktsortiment",
+        "right_column_text": "<p>Unser Katalog umfasst eine breite Auswahl an Leuchten, von eleganten Tischlampen über moderne Pendelleuchten bis hin zu stilvollen Wandleuchten und Designer-Stehlampen. <br/><br/>Ob Sie funktionale Beleuchtung für Ihr Büro, eine gemütliche Atmosphäre für Ihr Wohnzimmer oder einen Hauch von Luxus für Ihr Schlafzimmer suchen – bei uns finden Sie die perfekte Leuchte für jeden Raum in Ihrem Zuhause.</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

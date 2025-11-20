@@ -1,0 +1,180 @@
+<style>
+#t4s-description-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 600px;
+  max-width: 90vw;
+  height: 100vh;
+  z-index: 99999;
+  transition: transform 0.3s ease-in-out;
+}
+
+#t4s-description-drawer.t4s-dn {
+  transform: translateX(100%);
+}
+
+#t4s-description-drawer:not(.t4s-dn) {
+  transform: translateX(0);
+}
+
+#t4s-description-drawer .t4s-drawer__inner {
+  background: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+}
+
+.lm-description-drawer-header {
+  padding: 20px 30px !important;
+  background: #FFF !important;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.lm-description-drawer-header h2 {
+  color: #000 !important;
+  font-size: 18px !important;
+  font-weight: 500;
+  margin: 0;
+}
+
+.lm-description-drawer-content h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.lm-description-drawer-content h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.lm-description-drawer-content p {
+    font-size: 14px;
+}
+
+.lm-description-drawer-header .t4s-drawer__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lm-description-drawer-header .t4s-drawer__close svg {
+  width: 16px;
+  height: 16px;
+}
+
+.lm-description-drawer-content {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.lm-description-drawer-content .t4s-rte {
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  #t4s-description-drawer {
+    width: 100%;
+    max-width: 100vw;
+  }
+
+  .lm-description-drawer-content h2 {
+    font-size: 16px;
+}
+
+.lm-description-drawer-content h3 {
+    font-size: 15px;
+}
+  
+  .lm-description-drawer-content {
+    padding: 20px;
+  }
+}
+</style>
+
+<div id="t4s-description-drawer" class="t4s-drawer t4s-drawer__right t4s-dn" aria-hidden="true">
+  <div class="t4s-drawer__inner" role="dialog">
+    <div class="lm-description-drawer-header">
+      <h2>Description</h2>
+      <button class="t4s-drawer__close" onclick="closeDescriptionDrawer()" aria-label="Close">
+        <svg class="t4s-iconsvg-close" role="presentation" viewBox="0 0 16 14" width="16" height="14">
+          <path d="M15 0L1 14m14 0L1 0" stroke="currentColor" fill="none" fill-rule="evenodd"></path>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="lm-description-drawer-content">
+      <div class="t4s-rte">
+        {{ product.description }}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function openDescriptionDrawer() {
+  const drawer = document.getElementById('t4s-description-drawer');
+  if (!drawer) return;
+  
+  // Create overlay if doesn't exist
+  let overlay = document.querySelector('.t4s-overlay-layer');
+  if (!overlay) {
+    overlay = document.createElement('div');
+    overlay.className = 't4s-overlay-layer';
+    overlay.onclick = function() {
+      closeDescriptionDrawer();
+      closeSpecsDrawer();
+      closeCustomDrawer();
+    };
+    document.body.appendChild(overlay);
+  }
+  
+  // Open drawer
+  drawer.classList.remove('t4s-dn');
+  drawer.setAttribute('aria-hidden', 'false');
+  overlay.classList.add('t4s-show');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDescriptionDrawer() {
+  const drawer = document.getElementById('t4s-description-drawer');
+  const overlay = document.querySelector('.t4s-overlay-layer');
+  
+  if (drawer) {
+    drawer.classList.add('t4s-dn');
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  
+  // Check if any other drawer is open
+  const specsDrawer = document.getElementById('t4s-specifications-drawer');
+  const customDrawer = document.getElementById('t4s-custom-drawer');
+  const isAnyDrawerOpen = (specsDrawer && !specsDrawer.classList.contains('t4s-dn')) || 
+                          (customDrawer && !customDrawer.classList.contains('t4s-dn'));
+  
+  if (overlay && !isAnyDrawerOpen) {
+    overlay.classList.remove('t4s-show');
+    document.body.style.overflow = '';
+  }
+}
+
+// ESC key to close
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    const drawer = document.getElementById('t4s-description-drawer');
+    if (drawer && !drawer.classList.contains('t4s-dn')) {
+      closeDescriptionDrawer();
+    }
+  }
+});
+</script>
+

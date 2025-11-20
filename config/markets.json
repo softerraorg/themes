@@ -1,0 +1,55 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "markets": {
+    "usa": {
+      "parent": "@default"
+    },
+    "allemagne": {
+      "parent": "@default"
+    },
+    "arabie-saoudite": {
+      "parent": "@default"
+    },
+    "uk": {
+      "parent": "@default"
+    },
+    "australie": {
+      "parent": "@default"
+    },
+    "autriche": {
+      "parent": "@default"
+    },
+    "emirats-arabes-unis": {
+      "parent": "@default"
+    },
+    "espagne": {
+      "parent": "@default"
+    },
+    "canada": {
+      "parent": "@default"
+    },
+    "fr": {
+      "parent": "@default"
+    },
+    "bresil": {
+      "parent": "@default"
+    },
+    "colombie": {
+      "parent": "@default"
+    },
+    "pays-bas": {
+      "parent": "@default"
+    },
+    "qatar": {
+      "parent": "@default"
+    }
+  }
+}

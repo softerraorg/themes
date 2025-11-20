@@ -1,0 +1,242 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "9c516f81-c531-4ce6-903a-a0493715b39a": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        },
+        "5df0be9e-84c9-4963-b4ec-021eb961edc1": {
+          "type": "1",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "fontf": "inherit",
+            "text_cl": "#87d468",
+            "text_fs": 20,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "font_uppercase": false,
+            "text_shadow": false,
+            "text_mgb": 0,
+            "hidden_mobile": false,
+            "text_fs_mb": 20,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 0
+          }
+        }
+      },
+      "block_order": [
+        "9c516f81-c531-4ce6-903a-a0493715b39a",
+        "5df0be9e-84c9-4963-b4ec-021eb961edc1"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 30,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "719f04d9-34fd-4b02-b8bc-e8e4fe4fac62": {
+      "type": "top_heading",
+      "blocks": {
+        "template--19395782672709__719f04d9-34fd-4b02-b8bc-e8e4fe4fac62-bl_heading-1": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "Nos conseils"
+          }
+        },
+        "template--19395782672709__719f04d9-34fd-4b02-b8bc-e8e4fe4fac62-bl_subheading-1": {
+          "type": "bl_subheading",
+          "settings": {
+            "top_subheading": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19395782672709__719f04d9-34fd-4b02-b8bc-e8e4fe4fac62-bl_heading-1",
+        "template--19395782672709__719f04d9-34fd-4b02-b8bc-e8e4fe4fac62-bl_subheading-1"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "30px,,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "layout_des": "1",
+        "art_des": "2",
+        "limit": 6,
+        "date": "abbreviated_date",
+        "show_cate": false,
+        "show_tags": false,
+        "show_cnt": true,
+        "show_au": false,
+        "show_dt": false,
+        "show_cm": false,
+        "show_rm": true,
+        "show_irm": true,
+        "text_align": "start",
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "1",
+        "space_h_item": "30",
+        "space_v_item": "40",
+        "space_h_item_mb": "30",
+        "space_v_item_mb": "40",
+        "use_pagination": "infinite",
+        "use_bar_lm": true,
+        "btn_icon": true,
+        "button_style": "default",
+        "btn_size": "large",
+        "btn_cl": "primary",
+        "button_effect": "fade",
+        "btn_pos": "t4s-text-center",
+        "image_ratio": "ratio1_1",
+        "image_position": "8",
+        "image_size": "cover",
+        "img_effect": "zoom",
+        "b_effect": "pervasive-circle",
+        "source": "0",
+        "show_count": true,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": "30px,,30px,",
+        "pd_mb": ""
+      }
+    },
+    "slider": {
+      "type": "blog_slider",
+      "disabled": true,
+      "settings": {
+        "blog": "ecom-evolution",
+        "limit": 6,
+        "date": "date",
+        "col_dk": "3",
+        "col_tb": "3",
+        "col_mb": "1",
+        "show_author": false,
+        "show_date": true,
+        "show_comment": true,
+        "image_ratio": "ratio1_1",
+        "image_position": "8",
+        "image_size": "cover",
+        "img_effect": "zoom",
+        "b_effect": "pervasive-circle",
+        "cl": "#ffffff",
+        "cl2": "#878787",
+        "bg": "#000000",
+        "overlay": 80,
+        "loop": false,
+        "au_time": 0,
+        "au_hover": false,
+        "nav_btn": true,
+        "btn_vi": "hover",
+        "btn_owl": "outline",
+        "btn_shape": "round",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": false,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": false,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-blog",
+      "blocks": {
+        "aa039b15-ee15-46c7-9edd-fab236515c2a": {
+          "type": "tags",
+          "settings": {
+            "title": "Blog tags",
+            "count": true
+          }
+        },
+        "3f3fa516-998a-40b8-80f9-bd2783aae214": {
+          "type": "collection",
+          "settings": {
+            "title": "Meilleures ventes",
+            "collection": "les-indispensables",
+            "limit_pr": 3,
+            "image_ratio": "t4s_rationt",
+            "image_size": "t4s_cover",
+            "image_position": "t4s_position_8"
+          }
+        }
+      },
+      "block_order": [
+        "aa039b15-ee15-46c7-9edd-fab236515c2a",
+        "3f3fa516-998a-40b8-80f9-bd2783aae214"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#ffffff",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "719f04d9-34fd-4b02-b8bc-e8e4fe4fac62",
+    "main",
+    "slider",
+    "sidebar"
+  ]
+}

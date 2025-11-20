@@ -1,0 +1,195 @@
+{% schema %}
+{
+  "name": "LM Icon With Text",
+  "tag": "section",
+  "class": "LM-icon-with-text",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#6B7280"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "icon_item",
+      "name": "Icon Item",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Feature Title"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "LM Icon With Text",
+      "blocks": [
+        {
+          "type": "icon_item",
+          "settings": {
+            "title": "100% Safe & Comfortable"
+          }
+        },
+        {
+          "type": "icon_item",
+          "settings": {
+            "title": "Science Backed Benefits"
+          }
+        },
+        {
+          "type": "icon_item",
+          "settings": {
+            "title": "30-Day Money Back Guarantee"
+          }
+        },
+        {
+          "type": "icon_item",
+          "settings": {
+            "title": "FREE Shipping With Subscriptions"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+<style>
+  .LM-icon-with-text {
+    width: 100%;
+  }
+  
+  .LM-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .LM-content {
+    width: 100%;
+  }
+  
+  .LM-icons-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0px 30px;
+  }
+  
+  .LM-icon-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .LM-icon-wrapper {
+    max-width: 32px;
+    flex-shrink: 0;
+  }
+  
+  .LM-icon-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+  }
+  
+  .LM-icon-content {
+    text-align: left;
+    max-width: 155px;
+  }
+  
+  .LM-icon-content {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 100%;
+    margin: 0;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .LM-icons-grid {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-between;
+      padding: 0px 20px;
+    }
+    
+    .LM-icon-item {
+      width: calc(50% - 10px);
+    }
+    
+    .LM-icon-content {
+      font-size: 14px;
+    }
+    
+    .LM-icon-wrapper {
+      max-width: 26px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .LM-icons-grid {
+      padding: 0px 15px;
+    }
+  }
+</style>
+<div class="LM-icon-with-text" style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; background-color: {{ section.settings.background_color }};">
+  <div class="page-width">
+    <div class="LM-wrapper">
+      <div class="LM-content">
+        <div class="LM-icons-grid">
+          {% for block in section.blocks %}
+            {% if block.type == 'icon_item' %}
+              <div class="LM-icon-item" {{ block.shopify_attributes }}>
+                {% if block.settings.icon != blank %}
+                  <div class="LM-icon-wrapper">
+                    {{ block.settings.icon | image_url: width: 30 | image_tag: loading: 'lazy', width: 30, height: 30 }}
+                  </div>
+                {% endif %}
+                <div class="LM-icon-content">
+                  {% if block.settings.title != blank %}
+                    {{ block.settings.title }}
+                  {% endif %}
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,582 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "132ec3d9-546f-4936-ae9c-a6745ad67f09"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "60px,,60px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    },
+    "46b1b8d4-8ea8-42c2-ad7a-16fadddcd32d": {
+      "type": "line",
+      "disabled": true,
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-wrap",
+        "mg": ",,50px,",
+        "mg_mb": ",,30px,",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "a00ff32b-6874-483d-9b3e-fd3b49d8723a": {
+      "type": "image_text",
+      "blocks": {
+        "template--19582987927898__a00ff32b-6874-483d-9b3e-fd3b49d8723a-bl_image-1": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/Sd9b1f2e07e184a5286e7b0020c76ec18A.webp",
+            "image2": "shopify://shop_images/S557408ed5f0340a98e43e51933d12cdd7.webp",
+            "image5": "shopify://shop_images/Sb007e1248d304b41a65273631a1a9b10t.jpg",
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "grid",
+            "post_mobile": "default",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        },
+        "template--19582987927898__a00ff32b-6874-483d-9b3e-fd3b49d8723a-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "center",
+            "sub_heading": "",
+            "heading": "Découvrez Luminova",
+            "text": "<p>Luminova vous invite à transcender les conventions, à sublimer votre espace avec des luminaires qui allient tendance et design pour un éclat incomparable.</p>",
+            "subhd_color": "#222222",
+            "hd_color": "#222222",
+            "des_color": "#222222",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__a00ff32b-6874-483d-9b3e-fd3b49d8723a-bl_image-1",
+        "template--19582987927898__a00ff32b-6874-483d-9b3e-fd3b49d8723a-bl_text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "6ea60e0c-ac88-4303-b716-ec632297fe4d": {
+      "type": "feature_columns",
+      "blocks": {
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/1_844a0040-d62f-441d-8228-5040d74de6f1.png",
+            "title": "Artisanat de Précision",
+            "text": "<p>Au-delà de la lumière, chaque création Luminova est une célébration du design. Des détails finement ciselés aux esthétiques luxueuses, nous incarnons l'excellence.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "fade"
+          }
+        },
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/S7f694789f4ff4e7cb14eb9c00b4f39f6q.jpg",
+            "title": "L'excellence en Qualité",
+            "text": "<p>Ne vous contentez pas du banal. Nos créations premium baignent votre espace d'une lumière gracieuse et durable.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "fade"
+          }
+        },
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/3_ca6c9ea7-50c3-4795-b250-d1fa43edba84.png",
+            "title": "Heritage Français",
+            "text": "<p>Luminova, un nom synonyme de tradition et d'excellence française. Nous incarnons fièrement l'héritage du design et de la qualité.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "fade"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-1",
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-2",
+        "template--19582987927898__6ea60e0c-ac88-4303-b716-ec632297fe4d-text_block-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "text_align": "center",
+        "pos_text": "default",
+        "fs_title": 22,
+        "fs_text": 14,
+        "fs_title_mb": 22,
+        "fs_text_mb": 12,
+        "image_ratio": "ratio16_9",
+        "image_size": "cover",
+        "image_position": "8",
+        "img_effect": "none",
+        "b_effect": "none",
+        "layout_des": "1",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": false,
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "9a062589-7462-4f7e-bb15-20c81ada544b": {
+      "type": "image_text",
+      "blocks": {
+        "template--19582987927898__9a062589-7462-4f7e-bb15-20c81ada544b-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "12",
+            "col_tb": "12",
+            "text_size": "40,15",
+            "txt_align": "center",
+            "sub_heading": "",
+            "heading": "Plus qu'un Luminaire, Une Oeuvre d'Art:",
+            "text": "<p>Nos créations ne se contentent pas d'illuminer. Elles captivent. Chaque pièce est le fruit d'une quête inlassable de perfection, fusionnant des matériaux d'exception à une ingénierie avant-gardiste. Avec Luminova, vous ne choisissez pas simplement un luminaire, vous adoptez une pièce maîtresse qui enrichit votre espace d'une élégance éternelle.</p>",
+            "subhd_color": "#222222",
+            "hd_color": "#222222",
+            "des_color": "#222222",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__9a062589-7462-4f7e-bb15-20c81ada544b-bl_text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942": {
+      "type": "image_text",
+      "blocks": {
+        "template--19582987927898__cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942-bl_image-1": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/Design_sans_titre_54.png",
+            "image2": "shopify://shop_images/Design_sans_titre_53.png",
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "carousel",
+            "post_mobile": "default",
+            "image_ratio": "ratio1_1",
+            "image_size": "contain",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 3.5,
+            "au_hover": true,
+            "nav_btn": true,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        },
+        "template--19582987927898__cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "center",
+            "sub_heading": "",
+            "heading": "Notre Engagement",
+            "text": "<p>Réinventer, embellir et donner vie à votre espace avec des pièces lumineuses artistiquement conçues. Notre mission ? Faire rayonner chaque maison avec distinction.<br/><br/>Naviguez dans l'univers lumineux avec confiance. Nos experts sont prêts à vous guider, à éclairer vos choix et à vous assister dans la réalisation de votre vision.</p>",
+            "subhd_color": "#222222",
+            "hd_color": "#222222",
+            "des_color": "#222222",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942-bl_image-1",
+        "template--19582987927898__cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942-bl_text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "4",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "875c8b2d-2c57-4986-bd54-56795e6c8898": {
+      "type": "image_text",
+      "blocks": {
+        "template--19582987927898__875c8b2d-2c57-4986-bd54-56795e6c8898-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "12",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "center",
+            "sub_heading": "",
+            "heading": "",
+            "text": "<p>Plongez-vous dans une gamme éclectique de luminaires. Des suspensions délicatement suspendues, des lampes de table sculptées avec élégance ou encore des appliques murales aux designs audacieux : chaque luminaire est conçu pour répondre à vos aspirations esthétiques.<br/><br/>Nous veillons à ce que votre espace reflète le meilleur du design contemporain. Grâce à nos arrivages réguliers, bénéficiez d'éclairages à la pointe de la tendance, adaptés à chaque ambiance, qu'elle soit apaisante, intime, conviviale ou stimulante.</p>",
+            "subhd_color": "#222222",
+            "hd_color": "#222222",
+            "des_color": "#222222",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__875c8b2d-2c57-4986-bd54-56795e6c8898-bl_text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "e9e55fba-6d19-4f42-b784-729370891d0d": {
+      "type": "lookbook-packery",
+      "blocks": {
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-1": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/H6fcde5c234894362bbcb497f1ca36d645.jpg",
+            "col_pr": "2",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6"
+          }
+        },
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-2": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/H397a333801c1428d8b51a44084703809C.webp",
+            "col_pr": "2",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6"
+          }
+        },
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-3": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/S9d17ea3a069e4ebdb700a4e84e4123ebK.jpg",
+            "col_pr": "2",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6"
+          }
+        },
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-4": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/PSX_20231003_194552.png",
+            "col_pr": "2",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6"
+          }
+        },
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-5": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/2_0182e9ca-3982-4d96-a214-17b547f77171.png",
+            "col_pr": "2",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6"
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-1",
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-2",
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-3",
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-4",
+        "template--19582987927898__e9e55fba-6d19-4f42-b784-729370891d0d-img-5"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space": "20",
+        "space_mb": "20",
+        "image_ratio": "ratioadapt",
+        "image_size": "cover",
+        "image_position": "8",
+        "pr_pin_des": "1",
+        "layout": "t4s-se-container",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "sidebar-page",
+    "46b1b8d4-8ea8-42c2-ad7a-16fadddcd32d",
+    "a00ff32b-6874-483d-9b3e-fd3b49d8723a",
+    "6ea60e0c-ac88-4303-b716-ec632297fe4d",
+    "9a062589-7462-4f7e-bb15-20c81ada544b",
+    "cf70c9c1-c6b9-4e2a-afd9-f9369cf5c942",
+    "875c8b2d-2c57-4986-bd54-56795e6c8898",
+    "e9e55fba-6d19-4f42-b784-729370891d0d"
+  ]
+}

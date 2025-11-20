@@ -1,0 +1,465 @@
+<style>
+  .technical_info{
+    padding: 4px 2px;
+display:flex;
+    justify-content:space-between;
+    border-top:1px solid #e0e0e0;
+    align-items: center;
+}
+  .technical_info p{
+margin:6px 0px;
+  }
+  .main_technical_info{
+width:40%;
+  }
+  .tec_payment svg {
+    width: 55px;
+    height: 55px;
+}
+    .tec_payment2 img {
+    width: 77%;
+}
+  .tec_payment,.tec_payment2,.tec_contact,.tec_contact_ask{
+    padding: 15px 20px;
+    background:#fff;
+        margin-bottom: 40px;
+  }
+  .main_tec_image_side{
+    width:50%;
+}
+  .bg-color-tec{
+    background: #f9f9f9;
+  }
+  .main_tec_box {
+    background: #f9f9f9;
+    display: flex;
+        flex-direction: row-reverse;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    /* padding-bottom: 30px; */
+    max-width: 1420px;
+    margin: auto;
+}
+  a.tec_cont_btn{
+    text-decoration:underline;
+    font-size: 14px;
+    font-weight:600;
+  }
+  a.tec_cont_btn_ask{
+    padding: 8px 12px;
+    font-size: 14px;
+    background:#000;
+    color:#fff;
+    font-weight:600;
+  }
+  .main_technical_info {
+    display: none;
+}
+.tec_payment {
+    width: 48%;
+}
+  .tec_payment2 {
+    width: 48%;
+}
+  .tec_contact {
+    width: 48%;
+}
+  .tec_contact_ask {
+    width: 48%;
+}
+  .main_tec_image_side {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.tec_payment h5, .tec_contact h5, .tec_payment2 h5, .tec_contact_ask h5 {
+    /* font-family: var(--font-family-1) !important; */
+  font-weight: 500;
+}
+  
+  /* @media(max-width: 768px) {
+.tec_payment2 img{
+  width: 80%!important;
+}
+  } */
+  @media only screen and (max-width: 750px) {
+  .main_tec_box{
+    flex-direction: column;
+  }
+     .main_tec_image_side{
+    width:95%;
+       margin:auto;
+}
+     .main_technical_info{
+width:95%;
+       margin:auto auto 20px auto;
+  }
+    .main_technical_info h2{
+         font-size: 22px;
+    padding: 16px 0px;
+    }
+}
+    @media only screen and (max-width: 600px) {
+.tec_payment {
+    width: 100%;
+}
+  .tec_payment2 {
+    width: 100%;
+}
+  .tec_contact {
+    width: 100%;
+}
+  .tec_contact_ask {
+    width: 100%;
+}
+  .main_tec_image_side {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+      .tec_payment, .tec_payment2, .tec_contact, .tec_contact_ask {
+    margin: 0px;
+}
+}
+  </style>
+<div class="{{ section.settings.custom_class }} bg-color-tec">
+    <div class="main_tec_box">
+     <div class="main_technical_info">
+       <h2>{{ section.settings.tech_heading }}</h2>
+       {% if product.metafields.custom.fil_r_glable != blank %}
+          <div class="technical_info">
+              <h6>Fil réglable</h6>
+                <p>{{ product.metafields.custom.fil_r_glable | metafield_tag }}</p>
+                </div>
+         {% endif %}
+          {% if product.metafields.custom.wattage != blank %}
+       <div class="technical_info">
+              <h6>Wattage</h6>
+                <p>{{ product.metafields.custom.wattage | metafield_tag }}</p>
+                </div>
+       {% endif %}
+        {% if product.metafields.custom.mat_riau_x_ != blank %}
+       <div class="technical_info">
+              <h6>Matériau(x)</h6>
+                <p>{{ product.metafields.custom.mat_riau_x_ | metafield_tag }}</p>
+                </div>
+     {% endif %}
+     {% if product.metafields.custom.zone_d_clairage != blank %}
+       <div class="technical_info">
+              <h6>Zone d'éclairage</h6>
+                <p>{{ product.metafields.custom.zone_d_clairage | metafield_tag }}</p>
+                </div>
+       {% endif %}
+       {% if product.metafields.custom.ampoule != blank %}
+       <div class="technical_info">
+              <h6>Ampoule</h6>
+                <p>{{ product.metafields.custom.ampoule | metafield_tag }}</p>
+                </div>
+       {% endif %}
+        {% if product.metafields.custom.pi_ces_id_ales != blank %}
+        <div class="technical_info">
+              <h6>Pièces idéales</h6>
+                <p>{{ product.metafields.custom.pi_ces_id_ales | metafield_tag }}</p>
+                </div>
+          {% endif %}
+            {% if product.metafields.custom.garantie != blank %}
+          <div class="technical_info">
+              <h6>Garantie</h6>
+                <p>{{ product.metafields.custom.garantie | metafield_tag }}</p>
+                </div>
+              {% endif %}
+                 {% if product.metafields.custom.exp_dition != blank %}
+          <div class="technical_info">
+              <h6>Expédition</h6>
+                <p>{{ product.metafields.custom.exp_dition | metafield_tag }}</p>
+                </div>
+                   {% endif %}
+                    {% if product.metafields.custom.livraison != blank %}
+          <div class="technical_info">
+              <h6>Livraison</h6>
+                <p>{{ product.metafields.custom.livraison | metafield_tag }}</p>
+                </div>
+                      {% endif %}
+                        {% if product.metafields.custom.taille != blank %}
+          <div class="technical_info">
+              <h6>Taille</h6>
+                <p>{{ product.metafields.custom.taille | metafield_tag }}</p>
+                </div>
+                          {% endif %}
+                           {% if product.metafields.custom.dimmable != blank %}
+        <div class="technical_info">
+              <h6>Dimmable</h6>
+                <p>{{ product.metafields.custom.dimmable | metafield_tag }}</p>
+                </div>
+       {% endif %}
+        {% if product.metafields.custom.ampoule_s_incluse_s_ != blank %}
+        <div class="technical_info">
+              <h6>Ampoule(s) incluse(s)</h6>
+                <p>{{ product.metafields.custom.ampoule_s_incluse_s_ | metafield_tag }}</p>
+                </div>
+          {% endif %}
+            {% if product.metafields.custom.voltage != blank %}
+        <div class="technical_info">
+              <h6>Voltage</h6>
+                <p>{{ product.metafields.custom.voltage | metafield_tag }}</p>
+                </div>
+              {% endif %}
+                {% if product.metafields.custom.certification != blank %}
+        <div class="technical_info">
+              <h6>Certification</h6>
+                <p>{{ product.metafields.custom.certification | metafield_tag }}</p>
+                </div>
+                  {% endif %}
+                  {% if product.metafields.custom.couleur_s_ != blank %}
+        <div class="technical_info">
+              <h6>Couleur(s)</h6>
+                <p>{{ product.metafields.custom.couleur_s_ | metafield_tag }}</p>
+                </div>
+                    {% endif %}
+                         {% if product.metafields.reviews.rating_count != blank %}
+        <div class="technical_info">
+              <h6>Product rating count</h6>
+                <p>{{ product.metafields.reviews.rating_count | metafield_tag }}</p>
+                </div>
+                           {% endif %}
+                             {% if product.metafields.custom.nom_du_produit != blank %}
+       <div class="technical_info">
+              <h6>Nom du produit</h6>
+                <p>{{ product.metafields.custom.nom_du_produit | metafield_tag }}</p>
+                </div>
+                      {% endif %}         
+                </div>
+                <div class="main_tec_image_side"> 
+                <div class="tec_payment">
+                  <h5>{{ section.settings.heading }}</h5>
+         {% comment %}   <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/dsdasdasdasdaCapture.png?v=1707929766"> {% endcomment %} 
+              <svg class="payment-icon" viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><path d="M28.3 10.1H28c-.4 1-.7 1.5-1 3h1.9c-.3-1.5-.3-2.2-.6-3zm2.9 5.9h-1.7c-.1 0-.1 0-.2-.1l-.2-.9-.1-.2h-2.4c-.1 0-.2 0-.2.2l-.3.9c0 .1-.1.1-.1.1h-2.1l.2-.5L27 8.7c0-.5.3-.7.8-.7h1.5c.1 0 .2 0 .2.2l1.4 6.5c.1.4.2.7.2 1.1.1.1.1.1.1.2zm-13.4-.3l.4-1.8c.1 0 .2.1.2.1.7.3 1.4.5 2.1.4.2 0 .5-.1.7-.2.5-.2.5-.7.1-1.1-.2-.2-.5-.3-.8-.5-.4-.2-.8-.4-1.1-.7-1.2-1-.8-2.4-.1-3.1.6-.4.9-.8 1.7-.8 1.2 0 2.5 0 3.1.2h.1c-.1.6-.2 1.1-.4 1.7-.5-.2-1-.4-1.5-.4-.3 0-.6 0-.9.1-.2 0-.3.1-.4.2-.2.2-.2.5 0 .7l.5.4c.4.2.8.4 1.1.6.5.3 1 .8 1.1 1.4.2.9-.1 1.7-.9 2.3-.5.4-.7.6-1.4.6-1.4 0-2.5.1-3.4-.2-.1.2-.1.2-.2.1zm-3.5.3c.1-.7.1-.7.2-1 .5-2.2 1-4.5 1.4-6.7.1-.2.1-.3.3-.3H18c-.2 1.2-.4 2.1-.7 3.2-.3 1.5-.6 3-1 4.5 0 .2-.1.2-.3.2M5 8.2c0-.1.2-.2.3-.2h3.4c.5 0 .9.3 1 .8l.9 4.4c0 .1 0 .1.1.2 0-.1.1-.1.1-.1l2.1-5.1c-.1-.1 0-.2.1-.2h2.1c0 .1 0 .1-.1.2l-3.1 7.3c-.1.2-.1.3-.2.4-.1.1-.3 0-.5 0H9.7c-.1 0-.2 0-.2-.2L7.9 9.5c-.2-.2-.5-.5-.9-.6-.6-.3-1.7-.5-1.9-.5L5 8.2z" fill="#142688"></path></svg>   
+                            <svg class="payment-icon" viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><circle fill="#EB001B" cx="15" cy="12" r="7"></circle><circle fill="#F79E1B" cx="23" cy="12" r="7"></circle><path fill="#FF5F00" d="M22 12c0-2.4-1.2-4.5-3-5.7-1.8 1.3-3 3.4-3 5.7s1.2 4.5 3 5.7c1.8-1.2 3-3.3 3-5.7z"></path></svg>
+              <svg class="payment-icon" width="38" height="24" role="img" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-labelledby="pi-cartes_bancaires"><title id="pi-cartes_bancaires">Cartes Bancaires</title><rect x="1" y="1" width="36" height="22" rx="2" fill="url(#pi-cartes_bancaires-paint0_linear)"></rect><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07"></rect><path fill-rule="evenodd" clip-rule="evenodd" d="M28 9.934c0 1.067-.8 1.932-1.79 1.934v.002h-6.52V8h6.52c.99.002 1.79.867 1.79 1.934zm0 4.104c0 1.067-.8 1.932-1.79 1.934v.003h-6.52v-3.87h6.52c.99.002 1.79.867 1.79 1.933zm-13.224-1.934h4.788v.378c0 1.943-1.46 3.518-3.26 3.518H13.26C11.46 16 10 14.425 10 12.482v-.938c0-1.943 1.46-3.518 3.26-3.518h3.044c1.8 0 3.26 1.575 3.26 3.518v.326h-4.788v.234z" fill="#fff"></path><defs><linearGradient id="pi-cartes_bancaires-paint0_linear" x1="37" y1="1" x2="17.422" y2="33.036" gradientUnits="userSpaceOnUse"><stop stop-color="#083969"></stop><stop offset=".492" stop-color="#007B9D"></stop><stop offset="1" stop-color="#00A84A"></stop></linearGradient></defs></svg>  
+
+                <svg class="payment-icon" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pi-american_express" viewBox="0 0 38 24" width="38" height="24"><title id="pi-american_express">American Express</title><path fill="#000" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3Z" opacity=".07"></path><path fill="#006FCF" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32Z"></path><path fill="#FFF" d="M22.012 19.936v-8.421L37 11.528v2.326l-1.732 1.852L37 17.573v2.375h-2.766l-1.47-1.622-1.46 1.628-9.292-.02Z"></path><path fill="#006FCF" d="M23.013 19.012v-6.57h5.572v1.513h-3.768v1.028h3.678v1.488h-3.678v1.01h3.768v1.531h-5.572Z"></path><path fill="#006FCF" d="m28.557 19.012 3.083-3.289-3.083-3.282h2.386l1.884 2.083 1.89-2.082H37v.051l-3.017 3.23L37 18.92v.093h-2.307l-1.917-2.103-1.898 2.104h-2.321Z"></path><path fill="#FFF" d="M22.71 4.04h3.614l1.269 2.881V4.04h4.46l.77 2.159.771-2.159H37v8.421H19l3.71-8.421Z"></path><path fill="#006FCF" d="m23.395 4.955-2.916 6.566h2l.55-1.315h2.98l.55 1.315h2.05l-2.904-6.566h-2.31Zm.25 3.777.875-2.09.873 2.09h-1.748Z"></path><path fill="#006FCF" d="M28.581 11.52V4.953l2.811.01L32.84 9l1.456-4.046H37v6.565l-1.74.016v-4.51l-1.644 4.494h-1.59L30.35 7.01v4.51h-1.768Z"></path></svg>  
+
+                  <svg class="payment-icon" viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-labelledby="pi-paypal"><title id="pi-paypal">PayPal</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path><path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"></path><path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"></path><path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"></path></svg>  
+              <svg class="payment-icon" version="1.1" xmlns="http://www.w3.org/2000/svg" role="img" x="0" y="0" width="38" height="24" viewBox="0 0 165.521 105.965" xml:space="preserve" aria-labelledby="pi-apple_pay"><title id="pi-apple_pay">Apple Pay</title><path fill="#000" d="M150.698 0H14.823c-.566 0-1.133 0-1.698.003-.477.004-.953.009-1.43.022-1.039.028-2.087.09-3.113.274a10.51 10.51 0 0 0-2.958.975 9.932 9.932 0 0 0-4.35 4.35 10.463 10.463 0 0 0-.975 2.96C.113 9.611.052 10.658.024 11.696a70.22 70.22 0 0 0-.022 1.43C0 13.69 0 14.256 0 14.823v76.318c0 .567 0 1.132.002 1.699.003.476.009.953.022 1.43.028 1.036.09 2.084.275 3.11a10.46 10.46 0 0 0 .974 2.96 9.897 9.897 0 0 0 1.83 2.52 9.874 9.874 0 0 0 2.52 1.83c.947.483 1.917.79 2.96.977 1.025.183 2.073.245 3.112.273.477.011.953.017 1.43.02.565.004 1.132.004 1.698.004h135.875c.565 0 1.132 0 1.697-.004.476-.002.952-.009 1.431-.02 1.037-.028 2.085-.09 3.113-.273a10.478 10.478 0 0 0 2.958-.977 9.955 9.955 0 0 0 4.35-4.35c.483-.947.789-1.917.974-2.96.186-1.026.246-2.074.274-3.11.013-.477.02-.954.022-1.43.004-.567.004-1.132.004-1.699V14.824c0-.567 0-1.133-.004-1.699a63.067 63.067 0 0 0-.022-1.429c-.028-1.038-.088-2.085-.274-3.112a10.4 10.4 0 0 0-.974-2.96 9.94 9.94 0 0 0-4.35-4.35A10.52 10.52 0 0 0 156.939.3c-1.028-.185-2.076-.246-3.113-.274a71.417 71.417 0 0 0-1.431-.022C151.83 0 151.263 0 150.698 0z"></path><path fill="#FFF" d="M150.698 3.532l1.672.003c.452.003.905.008 1.36.02.793.022 1.719.065 2.583.22.75.135 1.38.34 1.984.648a6.392 6.392 0 0 1 2.804 2.807c.306.6.51 1.226.645 1.983.154.854.197 1.783.218 2.58.013.45.019.9.02 1.36.005.557.005 1.113.005 1.671v76.318c0 .558 0 1.114-.004 1.682-.002.45-.008.9-.02 1.35-.022.796-.065 1.725-.221 2.589a6.855 6.855 0 0 1-.645 1.975 6.397 6.397 0 0 1-2.808 2.807c-.6.306-1.228.511-1.971.645-.881.157-1.847.2-2.574.22-.457.01-.912.017-1.379.019-.555.004-1.113.004-1.669.004H14.801c-.55 0-1.1 0-1.66-.004a74.993 74.993 0 0 1-1.35-.018c-.744-.02-1.71-.064-2.584-.22a6.938 6.938 0 0 1-1.986-.65 6.337 6.337 0 0 1-1.622-1.18 6.355 6.355 0 0 1-1.178-1.623 6.935 6.935 0 0 1-.646-1.985c-.156-.863-.2-1.788-.22-2.578a66.088 66.088 0 0 1-.02-1.355l-.003-1.327V14.474l.002-1.325a66.7 66.7 0 0 1 .02-1.357c.022-.792.065-1.717.222-2.587a6.924 6.924 0 0 1 .646-1.981c.304-.598.7-1.144 1.18-1.623a6.386 6.386 0 0 1 1.624-1.18 6.96 6.96 0 0 1 1.98-.646c.865-.155 1.792-.198 2.586-.22.452-.012.905-.017 1.354-.02l1.677-.003h135.875"></path><g><g><path fill="#000" d="M43.508 35.77c1.404-1.755 2.356-4.112 2.105-6.52-2.054.102-4.56 1.355-6.012 3.112-1.303 1.504-2.456 3.959-2.156 6.266 2.306.2 4.61-1.152 6.063-2.858"></path><path fill="#000" d="M45.587 39.079c-3.35-.2-6.196 1.9-7.795 1.9-1.6 0-4.049-1.8-6.698-1.751-3.447.05-6.645 2-8.395 5.1-3.598 6.2-.95 15.4 2.55 20.45 1.699 2.5 3.747 5.25 6.445 5.151 2.55-.1 3.549-1.65 6.647-1.65 3.097 0 3.997 1.65 6.696 1.6 2.798-.05 4.548-2.5 6.247-5 1.95-2.85 2.747-5.6 2.797-5.75-.05-.05-5.396-2.101-5.446-8.251-.05-5.15 4.198-7.6 4.398-7.751-2.399-3.548-6.147-3.948-7.447-4.048"></path></g><g><path fill="#000" d="M78.973 32.11c7.278 0 12.347 5.017 12.347 12.321 0 7.33-5.173 12.373-12.529 12.373h-8.058V69.62h-5.822V32.11h14.062zm-8.24 19.807h6.68c5.07 0 7.954-2.729 7.954-7.46 0-4.73-2.885-7.434-7.928-7.434h-6.706v14.894z"></path><path fill="#000" d="M92.764 61.847c0-4.809 3.665-7.564 10.423-7.98l7.252-.442v-2.08c0-3.04-2.001-4.704-5.562-4.704-2.938 0-5.07 1.507-5.51 3.82h-5.252c.157-4.86 4.731-8.395 10.918-8.395 6.654 0 10.995 3.483 10.995 8.89v18.663h-5.38v-4.497h-.13c-1.534 2.937-4.914 4.782-8.579 4.782-5.406 0-9.175-3.222-9.175-8.057zm17.675-2.417v-2.106l-6.472.416c-3.64.234-5.536 1.585-5.536 3.95 0 2.288 1.975 3.77 5.068 3.77 3.95 0 6.94-2.522 6.94-6.03z"></path><path fill="#000" d="M120.975 79.652v-4.496c.364.051 1.247.103 1.715.103 2.573 0 4.029-1.09 4.913-3.899l.52-1.663-9.852-27.293h6.082l6.863 22.146h.13l6.862-22.146h5.927l-10.216 28.67c-2.34 6.577-5.017 8.735-10.683 8.735-.442 0-1.872-.052-2.261-.157z"></path></g></g></svg>  
+
+                  <?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg class="payment-icon" width="800px" height="800px" viewBox="0 -11 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="69" height="47" rx="5.5" fill="white" stroke="#D9D9D9"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M33.0603 31.5161V25.4741H36.1786C37.4564 25.4741 38.535 25.046 39.4142 24.2015L39.6252 23.9875C41.2313 22.2391 41.1258 19.5155 39.4142 17.898C38.5584 17.0416 37.3861 16.5778 36.1786 16.6016H31.1729V31.5161H33.0603ZM33.0605 23.6425V18.4332H36.2262C36.9063 18.4332 37.5512 18.6948 38.0319 19.1706C39.052 20.1696 39.0754 21.8347 38.0905 22.8694C37.6098 23.3809 36.9297 23.6663 36.2262 23.6425H33.0605ZM48.4293 22.1083C47.6204 21.359 46.5185 20.9784 45.1234 20.9784C43.3298 20.9784 41.9816 21.6444 41.0906 22.9646L42.7553 24.0231C43.3649 23.1192 44.1973 22.6673 45.2524 22.6673C45.9206 22.6673 46.5653 22.9171 47.0694 23.369C47.5618 23.7972 47.8432 24.4156 47.8432 25.0698V25.5098C47.1163 25.1055 46.2019 24.8914 45.0765 24.8914C43.7635 24.8914 42.7084 25.2006 41.923 25.831C41.1375 26.4613 40.739 27.2939 40.739 28.3524C40.7155 29.3158 41.1258 30.2316 41.8527 30.85C42.5912 31.5161 43.5291 31.8491 44.631 31.8491C45.9323 31.8491 46.9639 31.2663 47.7494 30.1007H47.8314V31.5161H49.6368V25.2244C49.6368 23.9042 49.2382 22.8576 48.4293 22.1083ZM43.3066 29.6369C42.9197 29.3514 42.6852 28.8876 42.6852 28.3881C42.6852 27.8291 42.9432 27.3652 43.4473 26.9965C43.9632 26.6278 44.6081 26.4375 45.3702 26.4375C46.4255 26.4256 47.2462 26.6635 47.8325 27.1392C47.8325 27.948 47.5159 28.6497 46.8945 29.2444C46.3317 29.8153 45.5696 30.1364 44.7723 30.1364C44.2446 30.1483 43.7287 29.9699 43.3066 29.6369ZM53.693 35.9999L60.0001 21.3114H57.9485L55.0295 28.6378H54.9943L52.0049 21.3114H49.9534L54.0916 30.8619L51.747 35.9999H53.693Z" fill="#3C4043"/>
+<path d="M26.544 24.1659C26.544 23.5831 26.4971 23.0003 26.4034 22.4294H18.4434V25.7239H23.0037C22.8161 26.7825 22.2065 27.734 21.3155 28.3286V30.4695H24.0353C25.6296 28.9828 26.544 26.7825 26.544 24.1659Z" fill="#4285F4"/>
+<path d="M18.4442 32.539C20.7185 32.539 22.6411 31.7778 24.0361 30.4695L21.3164 28.3287C20.5544 28.852 19.5814 29.1493 18.4442 29.1493C16.2403 29.1493 14.3763 27.6388 13.7081 25.6169H10.9062V27.8291C12.3365 30.7193 15.2555 32.539 18.4442 32.539Z" fill="#34A853"/>
+<path d="M13.708 25.6169C13.3563 24.5584 13.3563 23.4048 13.708 22.3343V20.134H10.9058C9.69808 22.5484 9.69808 25.4029 10.9058 27.8172L13.708 25.6169Z" fill="#FBBC04"/>
+<path d="M18.4442 18.8019C19.6517 18.7781 20.8123 19.242 21.6798 20.0864L24.0948 17.6363C22.559 16.1853 20.5427 15.3885 18.4442 15.4123C15.2555 15.4123 12.3365 17.2439 10.9062 20.134L13.7081 22.3462C14.3763 20.3124 16.2403 18.8019 18.4442 18.8019Z" fill="#EA4335"/>
+</svg>
+
+  
+                </div>
+  {% comment %}
+                  <div class="tec_payment2">
+                  <h5>{{ section.settings.heading2 }}</h5>
+                    {% if section.settings.delevery_partners_image %}
+                  <img src="{{ section.settings.delevery_partners_image | image_url }}">
+                    {% endif %}               
+                </div>
+                {% endcomment %}
+
+
+  <div class="tec_payment2">
+    <h5>{{ section.settings.heading2 }}</h5>
+    
+    {% if request.path contains 'de-at' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/austriadev.png?v=1738655599">
+    {% elsif request.path contains 'fr-at' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/austriadev.png?v=1738655599">
+    {% elsif request.path contains 'en-ca' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/canadadev.png?v=1738655599">
+      {% elsif request.path contains 'en-au' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/australiadev.png?v=1738655598">
+      {% elsif request.path contains 'en-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/qatardev_00217237-ce7c-4049-964b-5d0f182c6222.png?v=1739520748">
+      {% elsif request.path contains 'ar-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/qatardev_00217237-ce7c-4049-964b-5d0f182c6222.png?v=1739520748">
+      {% elsif request.path contains 'fr-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/qatardev_00217237-ce7c-4049-964b-5d0f182c6222.png?v=1739520748">
+      {% elsif request.path contains 'de-qa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/qatardev_00217237-ce7c-4049-964b-5d0f182c6222.png?v=1739520748">
+      {% elsif request.path contains 'en-gb' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/UKdev.png?v=1738656478">
+      {% elsif request.path contains 'ar-sa' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/saudiadev1.png?v=1738763959">
+      {% elsif request.path contains 'es-es' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/spaindev.png?v=1738656714">
+      {% elsif request.path contains 'en-us' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/USAdev1.png?v=1738763557">
+      {% elsif request.host contains 'luxarmonie-nl.com' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/netherlanddev.png?v=1738657066">
+      {% elsif request.host contains 'luxarmonie-de.com' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/germanydev.png?v=1738655599">
+      {% elsif request.path contains 'en-ae' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/UAEdev.png?v=1738657646">
+      {% elsif request.path contains 'en-za' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/southafricadev.png?v=1738657646">
+      {% elsif request.path contains 'pt-br' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/brazildev.png?v=1738657906">
+      {% elsif request.path contains 'es-cl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/chilidev.png?v=1738657907">
+      {% elsif request.path contains 'es-co' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/colombiadev.png?v=1738658226">
+      {% elsif request.path contains 'es-mx' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/mexicodev.png?v=1738658226">
+      {% elsif request.path contains 'es-uy' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/uruguaydev.png?v=1738658227">
+      {% elsif request.path contains 'en-ie' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/irelanddev.png?v=1738763557">
+      {% elsif request.path contains 'fr-be' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/belgiumdev.png?v=1738763557">
+      {% elsif request.path contains 'fr-lu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/luxumbergdev.png?v=1738763557">
+      {% elsif request.path contains 'fr-ch' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/switzerlanddev.png?v=1738763557">
+      {% elsif request.path contains 'pt-pt' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/portugaldev.png?v=1738763959">
+      {% elsif request.path contains 'hr-hr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/croatiadev.png?v=1738763959">
+      {% elsif request.path contains 'da-dk' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/denmarkdev.png?v=1738763959">      
+      {% elsif request.path contains 'it-it' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/italiadev.png?v=1738764302">
+      {% elsif request.path contains 'fi-fi' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/finlanddev.png?v=1738764302">
+      {% elsif request.path contains 'el-gr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/greecedev.png?v=1738764304">
+      {% elsif request.path contains 'cs-cz' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/czechdev.png?v=1738764303">
+      {% elsif request.path contains 'hu-hu' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/hungarydev.png?v=1738764304">
+      {% elsif request.path contains 'no-no' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/norwaydev.png?v=1738764303">
+      {% elsif request.path contains 'en-rs' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/serbiadev_cd72f15d-82a2-4995-b056-f6de4c1ffe16.png?v=1739520749">
+      {% elsif request.path contains 'sr-sr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/serbiadev_cd72f15d-82a2-4995-b056-f6de4c1ffe16.png?v=1739520749">
+      {% elsif request.path contains 'sv-se' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/swedendev.png?v=1738764643">
+      {% elsif request.path contains 'tr-tr' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/turkeydev.png?v=1738926592">
+      
+      {% elsif request.path contains 'en-ar' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/argentinadev.png?v=1739520748">
+      {% elsif request.path contains 'fr-ar' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/argentinadev.png?v=1739520748">
+      {% elsif request.path contains 'es-ar' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/argentinadev.png?v=1739520748">
+
+      {% elsif request.path contains 'ar-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/polanddev.png?v=1739520748">
+      {% elsif request.path contains 'en-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/polanddev.png?v=1739520748">
+      {% elsif request.path contains 'fr-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/polanddev.png?v=1739520748">
+      {% elsif request.path contains 'de-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/polanddev.png?v=1739520748">
+      {% elsif request.path contains 'pl-pl' %}
+        <img src="https://cdn.shopify.com/s/files/1/0762/9294/8314/files/polanddev.png?v=1739520748">
+    {% else %}
+        <img src="{{ section.settings.delevery_partners_image | image_url }}">
+    {% endif %}
+</div>
+
+  
+  
+                   <div class="tec_contact">
+                  <h5>{{ section.settings.tec_contact }}</h5>
+                   <p>{{ section.settings.tec_cont_info }}</p>
+                     <a  class="tec_cont_btn" href="{{ section.settings.tec_contact_link }}">{{ section.settings.tec_contact_text }}</a>
+                </div>
+                   <div class="tec_contact_ask">
+                  <h5>{{ section.settings.tec_contact_ask }}</h5>
+                   <p>{{ section.settings.tec_cont_info_ask }}</p>
+                     <a  class="tec_cont_btn_ask" href="{{ section.settings.tec_contact_link_ask }}">{{ section.settings.tec_contact_text_ask }}</a>
+                </div>
+</div>
+      </div>
+</div>
+                
+{% schema %}
+{
+  "name": "Technical Info",
+  "settings": [
+       {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom Class"
+    },
+     {
+      "type": "text",
+      "id": "tech_heading",
+      "label": "Technical Info Heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Payment Title"
+    },
+        {
+      "type": "text",
+      "id": "heading2",
+      "label": "Partnership Payment"
+    },
+    {
+      "type":"image_picker",
+      "id": "delevery_partners_image",
+      "label": "Delevery Partners"
+    },
+        {
+      "type": "text",
+      "id": "tec_contact",
+      "label": "Contact Title"
+    },
+      {
+      "type": "text",
+      "id": "tec_cont_info",
+      "label": "Contact Info"
+    }, 
+    {
+                "type":"text",
+                "id":"tec_contact_text",
+                "label":"Button label"
+            },
+            {
+                "type":"url",
+                "id":"tec_contact_link",
+                "label":"Button link"
+            },
+           {
+      "type": "text",
+      "id": "tec_contact_ask",
+      "label": "Ask Question Title"
+    },
+      {
+      "type": "text",
+      "id": "tec_cont_info_ask",
+      "label": "Ask Question Info"
+    }, 
+    {
+                "type":"text",
+                "id":"tec_contact_text_ask",
+                "label":"Button label"
+            },
+            {
+                "type":"url",
+                "id":"tec_contact_link_ask",
+                "label":"Button link"
+            }
+  ],
+  "presets": [
+    {
+      "name": "Technical Info"
+    }
+  ]
+}
+{% endschema %}

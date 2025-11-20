@@ -1,0 +1,342 @@
+<div class="LM-custom-imagetext {{ section.settings.cus_class }}">
+  <div class="t4s-container">
+    <div class="LM-imgtext-section-wrapper" style="background:{{ section.settings.bg_color }};">
+
+      <div class="LM-imgtext-left">
+        {% if section.settings.image_with_text_image != blank %}
+        <div class="LM-imgtext-left-img">
+          {{ section.settings.image_with_text_image | image_url: width: 1500 | image_tag }}
+        </div>
+        {% else %} {% endif %}
+      </div>
+      <div class="LM-imgtext-right">
+        <div class="LM-imgtext-right-inner LM-slide-in"> 
+          <div class="LM-imgtext-right-titl">
+            <h2>{{ section.settings.title }}</h2>
+          </div>
+          <div class="LM-imgtext-right-content">{{ section.settings.paragraph }}</div>
+          {% if section.settings.button_text != blank %}
+          <div class="LM-imgtext-right-button">
+            <a href="{{ section.settings.button_link }}" class="button"> {{ section.settings.button_text }} </a>
+          </div>
+          {% else %} {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .LM-imgtext-section-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 20px;
+}
+  .LM-imgtext-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+  .LM-imgtext-right-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+  .LM-imgtext-right-titl h2 {
+    font-size: 30px;
+    line-height: 42px;
+    color: #fff;
+}
+  .LM-imgtext-right-content p {
+    font-size: 15px;
+    line-height: 20px;
+    color: #fff;
+}
+  .LM-imgtext-right-button {
+    background: #A98977;
+    color: #111111;
+    border-radius: 24px;
+    padding: 8px 15px;
+    width: 250px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+  /* Keyframes for slide-in animation from right to left */
+@keyframes slideInRightToLeft {
+  from {
+    transform: translateX(100%); /* Start from the right, outside of the viewport */
+    opacity: 0; /* Start with an opacity of 0 */
+  }
+  to {
+    transform: translateX(0); /* End at its natural position */
+    opacity: 1; /* Fully visible */
+  }
+}
+
+/* Applying the animation to the class */
+.LM-slide-in {
+  animation: slideInRightToLeft 0.5s ease-out forwards; /* Define duration, timing function, and fill mode */
+}
+
+  .LM-imgtext-right-inner {
+  opacity: 0;
+  transform: translateX(100px); /* Adjust direction/magnitude as needed */
+  transition: all 0.5s ease-out;
+}
+
+.LM-slide-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+
+
+
+/* Second */
+  .LM-serv-rev .LM-imgtext-section-wrapper {
+    flex-direction: row-reverse;
+    display: flex;
+}
+.LM-serv-rev .LM-imgtext-left {
+    width: 50%;
+}
+  .LM-serv-rev .LM-imgtext-right {
+    width: 50%;
+    background: #fff;
+}
+
+  .LM-serv-rev .LM-imgtext-right-titl h2 {
+    font-size: 30px;
+    line-height: 42px;
+    color: #000;
+}
+  .LM-serv-rev .LM-imgtext-right-content p {
+    font-size: 15px;
+    line-height: 20px;
+    color: #000;
+}
+
+  .LM-serv-rev .LM-slide-in {
+    animation: none;
+}
+ /* .LM-serv-rev .LM-imgtext-right-inner {
+    opacity: 1;
+  } */
+
+  /* Third */
+.LM-serv-imgtxt-third .LM-imgtext-section-wrapper {
+    flex-direction: row;
+    display: flex;
+}
+.LM-serv-imgtxt-third .LM-imgtext-left {
+    width: 60%;
+} 
+  .LM-serv-imgtxt-third .LM-imgtext-right {
+    width: 40%;
+    background: #fff;
+}
+
+  .LM-serv-imgtxt-third .LM-imgtext-right-titl h2 {
+    font-size: 30px;
+    line-height: 42px;
+    color: #000;
+}
+  .LM-serv-imgtxt-third .LM-imgtext-right-content p {
+    font-size: 15px;
+    line-height: 20px;
+    color: #000;
+}
+
+  /* Fourth */
+.LM-serv-imgtxt-four .LM-imgtext-section-wrapper {
+    flex-direction: row-reverse;
+    display: flex;
+}
+.LM-serv-imgtxt-four .LM-imgtext-left {
+    width: 60%;
+}
+  .LM-serv-imgtxt-four .LM-imgtext-right {
+    width: 40%;
+    background: #fff;
+}
+
+  .LM-serv-imgtxt-four .LM-imgtext-right-titl h2 {
+    font-size: 30px;
+    line-height: 42px;
+    color: #000;
+}
+  .LM-serv-imgtxt-four .LM-imgtext-right-content p {
+    font-size: 15px;
+    line-height: 20px;
+    color: #000;
+}
+
+  .LM-serv-imgtxt-four .LM-slide-in {
+    animation: none;
+}
+
+@media screen and (max-width: 768px) {
+   .LM-imgtext-section-wrapper {
+    grid-template-columns: 1fr;
+}
+  .LM-serv-rev .LM-imgtext-section-wrapper {
+    flex-direction: column;
+}
+  .LM-serv-imgtxt-third .LM-imgtext-section-wrapper {
+    flex-direction: column;
+}
+    .LM-serv-imgtxt-four .LM-imgtext-section-wrapper {
+    flex-direction: column;
+}
+  .LM-imgtext-left {
+    width: 100% !important;
+}
+  .LM-imgtext-right {
+    width: 100% !important;
+}
+}
+  @media screen and (max-width: 600px) {
+    .LM-imgtext-section-wrapper {
+    grid-gap: 0px;
+}
+  .LM-imgtext-right-inner {
+    padding: 50px 18px;
+}
+    .LM-imgtext-right-titl h2 {
+    font-size: 20px ;
+    line-height: 30px ;
+       font-weight: 600;
+    letter-spacing: 0px;
+}
+    .LM-imgtext-right-content p {
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 300;
+    letter-spacing: 0.51px;
+      margin: 0px;
+}
+.LM-imgtext-right-button {
+    padding: 8px 18px !important;
+    width: 260px;
+    font-size: 12px !important;
+    font-weight: 400;
+    letter-spacing: 0.51px;
+}
+    .LM-serv-rev .LM-imgtext-right-titl h2 {
+    font-size: 20px;
+    line-height: 26px;
+      letter-spacing: 0.51px;
+}
+    .LM-serv-rev .LM-imgtext-right-content p {
+    font-size: 12px;
+    line-height: 20px;
+    color: #000;
+    font-weight: 300;
+    padding: 0px;
+    margin: 0px;
+}
+    .LM-serv-imgtxt-third .LM-imgtext-right-titl h2 {
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.51px;
+}
+    .LM-serv-imgtxt-third .LM-imgtext-right-content p {
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 300;
+    margin: 0px;
+}
+    .LM-serv-imgtxt-four .LM-imgtext-right-titl h2 {
+    font-size: 20px !important;
+    line-height: 30px !important;
+    letter-spacing: 0.51px;
+}
+    .LM-serv-imgtxt-four .LM-imgtext-right-content p {
+    font-size: 10px;
+    line-height: 20px;
+    font-weight: 300;
+    margin: 0px;
+}
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+  const elements = document.querySelectorAll('.LM-imgtext-right-inner');
+  const observer = new Intersection Observer(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('LM-slide-in');
+      } else {
+        entry.target.classList.remove('LM-slide-in');
+      }
+    });
+  }, {
+    threshold: 0.5 // Trigger when 50% of the element is visible
+  });
+
+  elements.forEach(el => {
+    observer.observe(el);
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "Cus Image Text",
+  "settings": [
+    {
+  "type": "text",
+  "id": "cus_class",
+  "label": "Custom Class"
+},
+
+    {
+  "type": "color",
+  "id": "bg_color",
+  "label": "Background Color",
+  "default": "#000000"
+},
+
+    {
+  "type": "image_picker",
+  "id": "image_with_text_image",
+  "label": "Image"
+},
+
+    {
+  "type": "text",
+  "id": "title",
+  "label": "Heading"
+},
+    {
+  "type": "richtext",
+  "id": "paragraph",
+  "label": "Paragraph"
+},
+    {
+  "type": "url",
+  "id": "button_link",
+  "label": "Button link"
+},
+    {
+  "type": "text",
+  "id": "button_text",
+  "label": "button Text"
+},
+  ],
+  "presets": [
+    {
+      "name": "Cus Image Text",
+      "settings": {
+      }
+    }
+  ]
+}
+{% endschema %}

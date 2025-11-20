@@ -1,0 +1,324 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "f35b2be7-d20d-4a30-ba2e-7c07de7b276f": {
+      "type": "collections-list-packery",
+      "blocks": {
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-1": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "applique-murale",
+            "col_dk": "4",
+            "col_tb": "6",
+            "col_mb": "6",
+            "collection_title": "Applique murale",
+            "collection_link": ""
+          }
+        },
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-2": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "lampadaire",
+            "col_dk": "4",
+            "col_tb": "3",
+            "col_mb": "6",
+            "collection_title": "Lampadaire",
+            "collection_link": ""
+          }
+        },
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-3": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "luminaire-dexterieur",
+            "col_dk": "4",
+            "col_tb": "3",
+            "col_mb": "6",
+            "collection_title": "Luminaire d'extérieur",
+            "collection_link": ""
+          }
+        },
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-4": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "plafonniers",
+            "col_dk": "4",
+            "col_tb": "6",
+            "col_mb": "6",
+            "collection_title": "Plafonnier",
+            "collection_link": ""
+          }
+        },
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-5": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "suspension-luminaire",
+            "col_dk": "4",
+            "col_tb": "3",
+            "col_mb": "6",
+            "collection_title": "Suspension luminaire",
+            "collection_link": ""
+          }
+        },
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-6": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "lampe",
+            "col_dk": "4",
+            "col_tb": "3",
+            "col_mb": "6",
+            "collection_title": "Lampe",
+            "collection_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-1",
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-2",
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-3",
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-4",
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-5",
+        "template--19582987764058__f35b2be7-d20d-4a30-ba2e-7c07de7b276f-collection_item-6"
+      ],
+      "custom_css": [
+        "/* CSS personnalisé avec !important pour forcer l'application */.t4s-cat-title .t4s-text {font-size: 16px !important;}"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "collection_des": "3",
+        "title_cl": "#ffffff",
+        "title_cl_hover": "#a98977",
+        "subtitle_cl": "#878787",
+        "count_cl": "#fff",
+        "border_cl": "#e5e5e5",
+        "collection_subtitle": "",
+        "open_link": "_self",
+        "space_bottom": 20,
+        "space_bottom_mb": 10,
+        "border": false,
+        "item_pd": 0,
+        "item_rd": 0,
+        "img_effect": "none",
+        "b_effect": "none",
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": true,
+        "code_cus_css": ""
+      }
+    },
+    "c14d1c9f-1e97-4e62-9c1d-eeceb889d283": {
+      "type": "line",
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-fluid",
+        "mg": ",,30px,",
+        "mg_mb": ",,10px,",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "907520da-8b28-483b-8d38-7ea5455056d5": {
+      "type": "top_heading",
+      "blocks": {
+        "template--17909233058096__907520da-8b28-483b-8d38-7ea5455056d5-16756210416054a057-0": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "NOTRE CATALOGUE"
+          }
+        },
+        "2fa30887-ad66-4014-bf31-9dac228fb7ef": {
+          "type": "bl_subheading",
+          "settings": {
+            "top_subheading": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--17909233058096__907520da-8b28-483b-8d38-7ea5455056d5-16756210416054a057-0",
+        "2fa30887-ad66-4014-bf31-9dac228fb7ef"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "7e79227c-7cfc-40f8-a3c9-7e285dc06798": {
+          "type": "collection",
+          "settings": {
+            "collection": "applique-murale",
+            "collection_title": "Applique murale"
+          }
+        },
+        "877ff6e5-4ff3-4d8b-8562-e0ebba06ab2d": {
+          "type": "collection",
+          "settings": {
+            "collection": "lampadaire",
+            "collection_title": "Lampadaire"
+          }
+        },
+        "f49d007e-6a7e-480a-99cb-120330ef1b8e": {
+          "type": "collection",
+          "settings": {
+            "collection": "lampe",
+            "collection_title": "Lampe"
+          }
+        },
+        "f8fff925-b71d-46b9-a984-7f942a8d71fd": {
+          "type": "collection",
+          "settings": {
+            "collection": "plafonniers",
+            "collection_title": "Plafonniers et lustres"
+          }
+        },
+        "52c0e07c-5ef5-4b88-9b18-b52ca005d242": {
+          "type": "collection",
+          "settings": {
+            "collection": "suspension-luminaire",
+            "image": "shopify://shop_images/Design_sans_titre_40.png",
+            "collection_title": "Suspension luminaire"
+          }
+        },
+        "8348e70b-ca07-4a93-9173-48b9e7252e8a": {
+          "type": "collection",
+          "settings": {
+            "collection": "luminaire-dexterieur",
+            "collection_title": "Luminaire d'extérieur"
+          }
+        }
+      },
+      "block_order": [
+        "7e79227c-7cfc-40f8-a3c9-7e285dc06798",
+        "877ff6e5-4ff3-4d8b-8562-e0ebba06ab2d",
+        "f49d007e-6a7e-480a-99cb-120330ef1b8e",
+        "f8fff925-b71d-46b9-a984-7f942a8d71fd",
+        "52c0e07c-5ef5-4b88-9b18-b52ca005d242",
+        "8348e70b-ca07-4a93-9173-48b9e7252e8a"
+      ],
+      "disabled": true,
+      "settings": {
+        "cat_design": "1",
+        "title_cl": "#232323",
+        "title_cl_hover": "#ffffff",
+        "subtitle_cl": "#ffffff",
+        "count_cl": "#222222",
+        "border_cl": "#e5e5e5",
+        "display_type": "selected",
+        "limit": 5,
+        "layout_des": "1",
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "space_bottom": 15,
+        "space_bottom_mb": 15,
+        "border": false,
+        "item_pd": 0,
+        "item_rd": 0,
+        "img_effect": "zoom",
+        "b_effect": "none",
+        "image_ratio": "t4s_ratio1_1",
+        "image_size": "t4s_cover",
+        "image_position": "t4s_position_8",
+        "use_pagination": "load-more",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "primary",
+        "button_effect": "fade",
+        "btn_pos": "t4s-text-center",
+        "pr_txt": "products",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,80px,",
+        "pd": "",
+        "mg_mb": ",,50px,",
+        "pd_mb": ""
+      }
+    },
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "e3c6420f-1252-4f08-8677-e41a09147564": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#878787",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "e3c6420f-1252-4f08-8677-e41a09147564"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#f5f5f5",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    }
+  },
+  "order": [
+    "f35b2be7-d20d-4a30-ba2e-7c07de7b276f",
+    "c14d1c9f-1e97-4e62-9c1d-eeceb889d283",
+    "907520da-8b28-483b-8d38-7ea5455056d5",
+    "main",
+    "heading"
+  ]
+}

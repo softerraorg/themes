@@ -1,0 +1,458 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "76e78b92-480c-43cc-ba13-13df45baf495": {
+      "type": "line",
+      "settings": {
+        "line_style": "solid",
+        "line_width": 100,
+        "line_height": 1,
+        "line_cl": "#e6e6e6",
+        "line_pos": "t4s-text-start",
+        "layout": "t4s-container-fluid",
+        "mg": ",,-20px,",
+        "mg_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "heading": {
+      "type": "heading-template",
+      "blocks": {
+        "7ace0335-3ef3-4328-ac17-f00f4a1bd40c": {
+          "type": "3",
+          "settings": {
+            "breadcrumb_color": "#244631",
+            "brc_mgb": -5
+          }
+        }
+      },
+      "block_order": [
+        "7ace0335-3ef3-4328-ac17-f00f4a1bd40c"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#ffffff",
+        "overlay": 100,
+        "padding": 10,
+        "paddingmb": 10,
+        "mg_b": 30,
+        "mg_bmb": 30,
+        "content_align": "t4s-text-start",
+        "bg_pos": "center top",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "6f544aba-3e29-4681-bf3f-1d9aa23e4e20": {
+      "type": "about_us",
+      "blocks": {
+        "template--15544196989065__6f544aba-3e29-4681-bf3f-1d9aa23e4e20-1689604302df018f44-0": {
+          "type": "bl_image",
+          "settings": {
+            "image": "shopify://shop_images/41.png",
+            "use_border": true,
+            "video_url": "",
+            "mgb": 15,
+            "mgb_mb": 10
+          }
+        },
+        "361cac26-8595-4681-9c68-b13f334cb773": {
+          "type": "bl_text",
+          "settings": {
+            "text": "<p>Chères clientes, chez Kiara Care, nous mettons tout notre cœur dans chaque produit pour vous offrir <strong>une beauté capillaire naturelle et bienveillante.</strong> Merci de nous rejoindre dans cette aventure où la qualité et l'authenticité guident notre chemin vers des cheveux sublimes et sains. </p><p></p><p><em><strong>Avec amour, Julie, fondatrice de Kiara Care.</strong></em></p>",
+            "mgb": 25,
+            "mgb_mb": 10
+          }
+        }
+      },
+      "block_order": [
+        "template--15544196989065__6f544aba-3e29-4681-bf3f-1d9aa23e4e20-1689604302df018f44-0",
+        "361cac26-8595-4681-9c68-b13f334cb773"
+      ],
+      "settings": {
+        "design_heading": "12",
+        "heading_align": "t4s-text-center",
+        "top_heading": "À PROPOS DE NOUS",
+        "icon_heading": "las la-moon",
+        "top_subheading": "<font color=\"#244631\">Kiara Care </font>",
+        "tophead_mb": 0,
+        "txt_align": "center",
+        "image_ratio": "ratio16_9",
+        "image_size": "cover",
+        "image_position": "8",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px",
+        "pd": "",
+        "mg_mb": ",,10px",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "41aa3e1f-6ec2-4573-8106-69f0f95a1ece": {
+      "type": "image_text",
+      "blocks": {
+        "template--19395783164229__41aa3e1f-6ec2-4573-8106-69f0f95a1ece-bl_image-1": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/20_cbb0b86c-2138-4240-8ef8-ffebca79ecf5.png",
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "carousel",
+            "post_mobile": "default",
+            "image_ratio": "ratio1_1",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        },
+        "template--19395783164229__41aa3e1f-6ec2-4573-8106-69f0f95a1ece-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "start",
+            "sub_heading": "Une Vision de la Beauté Capillaire",
+            "heading": "<b>Notre histoire</b>",
+            "text": "<p><strong>Kiara Care est née d'une passion </strong>profonde pour les soins capillaires professionnels et naturels. Notre fondatrice, Julie, forte de <strong>17 années d'expérience en coiffure</strong>, a constaté l'importance primordiale de la qualité des produits dans une routine capillaire réussie. </p><p>Inspirée par la demande grandissante de sa clientèle pour des cosmétiques naturels, elle a entrepris de créer une marque qui offre une alternative minimaliste aux produits de consommation de masse, tout en conservant une <strong>qualité irréprochable.</strong></p>",
+            "subhd_color": "#333333",
+            "hd_color": "#244631",
+            "des_color": "#333333",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "template--19395783164229__41aa3e1f-6ec2-4573-8106-69f0f95a1ece-bl_image-1",
+        "template--19395783164229__41aa3e1f-6ec2-4573-8106-69f0f95a1ece-bl_text-1"
+      ],
+      "custom_css": [
+        ".t4s-image-text-heading {font-size: 34px; font-weight: 400; letter-spacing: 5.6px;}",
+        ".t4s-fs-15 {font-size: 14px; font-weight: 400; letter-spacing: 1px;}"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",-20px",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "e78c7801-2b4d-4429-86a7-4697414599fb": {
+      "type": "image_text",
+      "blocks": {
+        "template--19395783164229__e78c7801-2b4d-4429-86a7-4697414599fb-bl_text-1": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "40,15",
+            "txt_align": "start",
+            "sub_heading": "L'Harmonie entre la Nature et la Beauté",
+            "heading": "<b>L'Essence de Kiara Care</b>",
+            "text": "<p>En collaboration avec un laboratoire <strong>certifié Ecocert, vegan et éco-responsable</strong> situé dans le sud de la France, Kiara Care a vu le jour. Nos produits sont conçus pour apporter <strong>brillance</strong>, <strong>force</strong> et <strong>réparation</strong> aux cheveux endommagés par le temps ou les traitements chimiques, grâce à une sélection rigoureuse d'<strong>ingrédients de haute qualité</strong>. </p><p><strong>Rejoignez-nous dans cette aventure capillaire où l'harmonie entre la nature et la beauté vous révélera l'essence même de Kiara Care.</strong></p>",
+            "subhd_color": "#333333",
+            "hd_color": "#244631",
+            "des_color": "#333333",
+            "use_shadow": false,
+            "button_label": "Button label",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "dark",
+            "button_effect": "default"
+          }
+        },
+        "template--19395783164229__e78c7801-2b4d-4429-86a7-4697414599fb-bl_image-1": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/27.png",
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "carousel",
+            "post_mobile": "reverse",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--19395783164229__e78c7801-2b4d-4429-86a7-4697414599fb-bl_text-1",
+        "template--19395783164229__e78c7801-2b4d-4429-86a7-4697414599fb-bl_image-1"
+      ],
+      "custom_css": [
+        ".t4s-image-text-heading {font-size: 34px; font-weight: 400; letter-spacing: 5.6px;}",
+        ".t4s-fs-15 {font-size: 14px; font-weight: 400; letter-spacing: 1px;}"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",20px,50px",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "d23dec88-ab46-4a94-a23e-cf9e4ff93d53": {
+      "type": "top_heading",
+      "blocks": {
+        "template--19282118607185__d23dec88-ab46-4a94-a23e-cf9e4ff93d53-bl_heading-1": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "#Suivez-nous sur <font color=\"#244631\">Instagram</font>"
+          }
+        },
+        "template--19282118607185__d23dec88-ab46-4a94-a23e-cf9e4ff93d53-bl_subheading-1": {
+          "type": "bl_subheading",
+          "settings": {
+            "top_subheading": "<a href=\"https://www.instagram.com/kiara__care/\" aria-describedby=\"a11y-external-message\"><font color=\"#244631\">@Kiara Care </font></a>"
+          }
+        }
+      },
+      "block_order": [
+        "template--19282118607185__d23dec88-ab46-4a94-a23e-cf9e4ff93d53-bl_heading-1",
+        "template--19282118607185__d23dec88-ab46-4a94-a23e-cf9e4ff93d53-bl_subheading-1"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,20px,",
+        "pd": "",
+        "mg_mb": ",,10px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "e4b6c19e-6a63-4d83-a598-09f9b70efa7d": {
+      "type": "instagram_feed",
+      "blocks": {
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-1": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracare_3.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        },
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-2": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracare_4.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        },
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-3": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracare_5.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        },
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-4": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracare.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        },
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-5": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracare_6.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        },
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-6": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Kiaracere_2.png",
+            "url": "https://www.instagram.com/kiara__care/"
+          }
+        }
+      },
+      "block_order": [
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-1",
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-2",
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-3",
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-4",
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-5",
+        "template--19282118607185__e4b6c19e-6a63-4d83-a598-09f9b70efa7d-img-6"
+      ],
+      "settings": {
+        "layout_des": "2",
+        "image_ratio": "ratio1_1",
+        "image_position": "8",
+        "image_size": "cover",
+        "img_effect": "zoom",
+        "b_effect": "dark-overlay",
+        "col_dk": "6",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_item": "0",
+        "space_item_mb": "0",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": false,
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar-page": {
+      "type": "sidebar-page",
+      "blocks": {
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        }
+      },
+      "block_order": [
+        "f69681ed-b75e-42de-be58-fdf73b3b7e08"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    }
+  },
+  "order": [
+    "76e78b92-480c-43cc-ba13-13df45baf495",
+    "heading",
+    "6f544aba-3e29-4681-bf3f-1d9aa23e4e20",
+    "41aa3e1f-6ec2-4573-8106-69f0f95a1ece",
+    "e78c7801-2b4d-4429-86a7-4697414599fb",
+    "d23dec88-ab46-4a94-a23e-cf9e4ff93d53",
+    "e4b6c19e-6a63-4d83-a598-09f9b70efa7d",
+    "main",
+    "sidebar-page"
+  ]
+}

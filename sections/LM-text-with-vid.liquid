@@ -1,0 +1,322 @@
+<div class="LM-txt-vid-sec">
+  <div class="LM-txt-vid-sec-container t4s-container">
+    <div class="LM-txt-vid-sec-content">
+      <div class="LM-text-side">
+        <div class="left-main">
+          <div class="left-para">
+            <p>{{ section.settings.left_para }}</p>
+          </div>
+          <div class="left-heading">
+            <h2>
+              {{ section.settings.left_title -}}
+            </h2>
+            <h2>
+              <span>{{ section.settings.right_title }}</span>
+            </h2>
+          </div>
+          <div class="left-desc">
+            <p>{{ section.settings.description }}</p>
+          </div>
+        </div>
+        <div class="icon-text-block-flx">
+          {% for block in section.blocks %}
+            <div class="icon-text-block">
+              <div class="left-icons">
+                <img src="{{ block.settings.icon | img_url: 'master' }}">
+              </div>
+              <div class="left-text">
+                <p>{{ block.settings.icon_text }}</p>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="LM-video-side">
+        {% if section.settings.right_image != blank %}
+          <div class="image-section">
+            <img src="{{ section.settings.right_image | image_url }}">
+          </div>
+        {% else %}
+        <div class="vid-main">
+          <video class="custom-video" width="449" height="798.22"  autoplay muted loop>
+            <source src="{{ section.settings.feature_video }}">  
+          </video> 
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+    "name": "LM Text with Video",
+    "settings": [
+        {
+            "type": "text",
+            "id": "left_para",
+            "label": "Small Heading"
+        },
+      {
+        "type": "text",
+        "id": "left_title",
+        "label":"First Title",
+        "default":"LA FEUILLE DE BOIS QUI SE TRANSFORME EN LUMIÈRE,"
+      },
+      {
+        "type": "text",
+        "id": "right_title",
+        "label":"Second Title",
+        "default":"D'UN SIMPLE GESTE"
+      },
+        {
+            "type": "textarea",
+            "id": "description",
+            "label": "Description"
+        },
+      {
+        "type": "image_picker",
+        "id": "right_image",
+        "label": "Image",
+        "info": "If you select any image here this wil ignore the video and display image instead of video"
+      },
+        {
+            "type": "url",
+            "id": "feature_video",
+            "label": "Feature Video"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "icon_text",
+            "name": "Icon Text Block",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "icon",
+                    "label": "Icon"
+                },
+                {
+                    "type": "text",
+                    "id": "icon_text",
+                    "label": "Text",
+                    "default": "Text Here"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "LM Text with Video"
+        }
+    ]
+}
+{% endschema %}
+
+{% stylesheet %}
+      .LM-txt-vid-sec-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      }
+
+      .LM-text-side, .LM-video-side {
+      width: 50%;
+      }
+
+      .LM-text-section {
+      display: flex;
+      flex-direction: column;
+      }
+
+      .icon-text-block {
+      display: flex;
+      align-items: center;
+      }
+  .left-heading {
+    margin-bottom: 15px;
+}
+      .left-heading h2 {
+        color: #000;
+    font-size: 30px !important;
+    font-weight: 300;
+    line-height: 40px;
+    text-align: center;
+      }
+      .left-text p {
+      text-align: center;
+      margin: 22px 0 0;
+      font-weight: 300;
+        min-height:45px;
+      font-size: 13px;
+      line-height: 21px;
+      color: #161519;
+      }
+      .left-heading h2 span {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.3;
+}
+ .LM-video-side .image-section {
+    display: flex;
+    justify-content: center;
+}
+      /* .left-heading h2 span:hover {
+      background: #000;
+        color:#fff;
+      } */
+      .left-desc p {
+      font-size: 16px;
+      margin: 0;
+      padding: 16px 0;
+      font-weight: 300;
+      line-height: 26px;
+      color: #161519;
+      }
+      .LM-text-side {
+      padding: 60px 60px 60px 0px;
+      }
+      .left-para p {
+      font-weight: 300;
+      font-size: 19px;
+      padding: 10px 0px;
+            text-transform: uppercase;
+        text-align:center;
+      line-height: 30px;
+      color: #A98977;
+      margin:0px;
+      }
+      .LM-text-side {
+      padding: 60px 60px 60px 0;
+      }
+      .left-icons {
+  width: auto;
+      height: 80%;
+      }
+      .left-icons img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      }
+      .icon-text-block {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      /* width: 332px;
+      height: 193px; */
+      border: 1px solid #A98977;
+      padding: 10px;
+      border-radius: 6px;
+      justify-content: center;
+      }
+      .icon-text-block-flx{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      }
+      .vid-main video.custom-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      }
+      .vid-main {
+      width: 674px;
+      height: 365px;
+      }
+      @media only screen and (max-width: 1440px) {
+      .left-para p {
+      font-size: 19px;
+      }
+      .left-heading h2 {
+      font-size: 30px;
+      }
+      .left-text p {
+      margin: 12px 0 0;
+      font-size: 13px;
+      }
+        .icon-text-block {
+        width: 33%;
+        height: auto;
+    }
+      }
+      @media only screen and (max-width: 1024px) {
+
+      .LM-txt-vid-sec-content {
+       flex-direction: column;
+      align-items: center;
+      }
+      .LM-text-side, .LM-video-side {
+      width: 100%; /* Each side takes full width */
+      }
+      .left-para p {
+      font-size: 19px;
+      }
+      .left-text p {
+      text-align: center;
+      margin: 20px 0 0;
+      font-size: 13px;
+      }
+      .left-heading h2 {
+      font-size: 30px;
+      }
+        .vid-main {
+      width: 100%;
+      height: 100%;
+      }
+      .LM-text-side {
+      padding: 80px;
+      }
+      }
+      @media only screen and (max-width: 768px) {
+
+      .left-para p {
+      font-size: 15px;
+      }
+      .left-heading h2 {
+      font-size: 22px !important;
+        text-align: center;
+        line-height: 1.3;
+      }
+      .left-text p {
+      font-size: 13px;
+      margin: 15px 0 0
+      }
+      /* .icon-text-block {
+      width: 200px;
+      height: 150px;
+      } */
+      .left-icons {
+      width: auto;
+      height: auto;
+      }
+      .LM-text-side {
+      padding: 60px;
+      }
+      }
+      @media only screen and (max-width: 600px) {
+      .left-heading h2 {
+      font-size: 22px !important;
+        text-align: center;
+        line-height: 1.3;
+      }
+      .icon-text-block-flx {
+      /* flex-direction: column; */
+      align-items: center; /* Center align the blocks if needed */
+      }
+      .icon-text-block {
+      width: 33%;
+      margin-bottom: 10px;
+      }
+      .left-text p {
+      font-size: 13px;
+      margin: 12px 0 0;
+      }
+      .LM-text-side {
+      padding: 0 5px;
+      }
+      }
+{% endstylesheet %}
+
+{% javascript %}
+  /* Add custom scripts here */
+{% endjavascript %}

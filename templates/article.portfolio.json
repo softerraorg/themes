@@ -1,0 +1,327 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "heading-article",
+      "blocks": {
+        "6c7e7290-ccf4-43d2-9cca-8b6defb822d0": {
+          "type": "1",
+          "settings": {
+            "fontf": "1",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 0,
+            "text_fw": 400,
+            "text_ls": 0,
+            "font_italic": false,
+            "font_uppercase": false,
+            "text_shadow": false,
+            "text_mgb": 10,
+            "hidden_mobile": false,
+            "text_fs_mb": 20,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 10
+          }
+        }
+      },
+      "block_order": [
+        "6c7e7290-ccf4-43d2-9cca-8b6defb822d0"
+      ],
+      "settings": {
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "mg_b": 50,
+        "mg_bmb": 50,
+        "content_align": "t4s-text-center",
+        "bg_pos": "center top",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll",
+        "use_cus_css": false,
+        "code_cus_css": ".SectionID {\nbackground-color:red\n}"
+      }
+    },
+    "622b1f8f-2cc8-44f0-863c-b7c0d89e5e13": {
+      "type": "image_text",
+      "blocks": {
+        "template--17909231583536__622b1f8f-2cc8-44f0-863c-b7c0d89e5e13-167602206979e020e7-0": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/cosmetique_home.png",
+            "col_dk": "12",
+            "col_tb": "12",
+            "layout_des": "carousel",
+            "post_mobile": "default",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": false,
+            "au_time": 0,
+            "au_hover": false,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": false,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": false,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--17909231583536__622b1f8f-2cc8-44f0-863c-b7c0d89e5e13-167602206979e020e7-0"
+      ],
+      "settings": {
+        "design_heading": "6",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Page d'accueil",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-se-container",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "605fcae1-1d55-4e30-a087-07523aaaa03c": {
+      "type": "image_text",
+      "blocks": {
+        "template--17909231583536__605fcae1-1d55-4e30-a087-07523aaaa03c-167602206979e020e7-0": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/cosmetique.png",
+            "col_dk": "12",
+            "col_tb": "12",
+            "layout_des": "carousel",
+            "post_mobile": "default",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": false,
+            "au_time": 0,
+            "au_hover": false,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": false,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": false,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--17909231583536__605fcae1-1d55-4e30-a087-07523aaaa03c-167602206979e020e7-0"
+      ],
+      "settings": {
+        "design_heading": "6",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Page produit",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "20",
+        "space_v_item": "10",
+        "space_h_item_mb": "20",
+        "space_v_item_mb": "10",
+        "layout": "t4s-se-container",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "main": {
+      "type": "main-article-portfolio",
+      "blocks": {
+        "76194e16-b3ca-47c7-a49b-2225094a4639": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "cate_des": "none"
+          }
+        },
+        "ff4537d6-dd2c-47c9-aec4-76742fa00896": {
+          "type": "content",
+          "disabled": true,
+          "settings": {}
+        },
+        "f333f3fd-c7bf-4671-aa6b-b388006365f1": {
+          "type": "tags",
+          "disabled": true,
+          "settings": {}
+        },
+        "9320ae25-4d06-4c95-9ceb-683ac8a6f179": {
+          "type": "infos",
+          "disabled": true,
+          "settings": {
+            "show_cate": true,
+            "show_author": false,
+            "show_tags": true
+          }
+        },
+        "af274b12-25fe-4de7-912f-f4fcde7664b7": {
+          "type": "socials",
+          "disabled": true,
+          "settings": {
+            "social_mode": "2",
+            "social_style": "1",
+            "social_size": "small",
+            "bd_radius": 30,
+            "use_color_set": true,
+            "icon_cl": "#000000",
+            "bg_cl": "#ffffff",
+            "space_h_item": "20",
+            "space_v_item": "5",
+            "space_h_item_mb": "10",
+            "space_v_item_mb": "2"
+          }
+        },
+        "45eccd34-9365-4b0c-a0f7-134f2d1686c4": {
+          "type": "navigation",
+          "settings": {}
+        },
+        "6db2accf-45b2-46a9-80e0-3b8d48d81b31": {
+          "type": "related",
+          "settings": {
+            "hd_related": "NOS AUTRES CRÉATIONS",
+            "hd_align": "center",
+            "limit_related": 6,
+            "space_h_item": "30",
+            "space_v_item": "30",
+            "space_h_item_mb": "10",
+            "space_v_item_mb": "10",
+            "col_dk": "3",
+            "col_tb": "2",
+            "col_mb": "1",
+            "image_ratio": "ratio4_3",
+            "image_position": "7",
+            "image_size": "cover",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "76194e16-b3ca-47c7-a49b-2225094a4639",
+        "ff4537d6-dd2c-47c9-aec4-76742fa00896",
+        "f333f3fd-c7bf-4671-aa6b-b388006365f1",
+        "9320ae25-4d06-4c95-9ceb-683ac8a6f179",
+        "af274b12-25fe-4de7-912f-f4fcde7664b7",
+        "45eccd34-9365-4b0c-a0f7-134f2d1686c4",
+        "6db2accf-45b2-46a9-80e0-3b8d48d81b31"
+      ],
+      "settings": {
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": ""
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-article-portfolio",
+      "blocks": {
+        "4b79723a-06cf-467f-99f2-3cfdd8f0e8b9": {
+          "type": "blog_cate",
+          "settings": {
+            "title": "Blog categories",
+            "cat_link_list": "",
+            "count": true
+          }
+        },
+        "415bc4e8-1754-4f58-ad38-41622117fb01": {
+          "type": "text",
+          "settings": {
+            "title": "Talk about your brand",
+            "text_html": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "e8adcead-a1d5-42f7-8ee4-847eb3b822d1": {
+          "type": "text",
+          "settings": {
+            "title": "Talk about your brand",
+            "text_html": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "4b79723a-06cf-467f-99f2-3cfdd8f0e8b9",
+        "415bc4e8-1754-4f58-ad38-41622117fb01",
+        "e8adcead-a1d5-42f7-8ee4-847eb3b822d1"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_drawer": false,
+        "space": 50,
+        "size": "medium",
+        "br_style": "none",
+        "brcolor": "#222222",
+        "sidebar_bdr": 5,
+        "sidebar_pd": 10
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "622b1f8f-2cc8-44f0-863c-b7c0d89e5e13",
+    "605fcae1-1d55-4e30-a087-07523aaaa03c",
+    "main",
+    "sidebar"
+  ]
+}

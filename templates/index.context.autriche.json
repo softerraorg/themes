@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "autriche"
+  },
+  "sections": {
+    "691ff47c-f57b-4574-af9b-eaad2b45350f": {
+      "settings": {},
+      "blocks": {
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_button-1": {
+          "settings": {
+            "button_text": "Ich entdecke"
+          }
+        },
+        "template--19582987731290__691ff47c-f57b-4574-af9b-eaad2b45350f-custom_text-2": {
+          "settings": {
+            "text": "SOLDES D'HIVER"
+          }
+        }
+      }
+    },
+    "custom_heading_text_4b3cg8": {
+      "settings": {
+        "subtext": "<p>Lösungen für Beleuchtung in jedem Raum: Wählen Sie aus unseren Wandleuchten, Stehlampen, Tischlampen und anderen Leuchten.</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

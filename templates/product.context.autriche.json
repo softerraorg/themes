@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "autriche"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "custom_liquid_dBiFcK": {
+          "settings": {
+            "custom_liquid": "<div class=\"promo-banner\"> \n  <div class=\"promo-content\">\n    <div class=\"promo-line\">\n      <span class=\"promo-highlight\">BLACK FRIDAY:</span>\n      -30 % mit dem Code <span class=\"promo-code\">BFRIDAY30</span>\n    </div>\n    <p class=\"promo-details\"><em>Kombinierbar mit den Angeboten auf der Website</em></p>\n  </div>\n</div>\n\n<style>\n  .promo-banner {\n    background-color: #d4c295; /* Fond doré */\n    padding: 10px 15px;\n    border-radius: 6px; /* Coins arrondis */\n    max-width: 100%;\n    margin: 15px 0; /* Espacement vertical */\n    box-sizing: border-box;\n  }\n  .promo-content {\n    font-size: 16px; /* Taille par défaut */\n    font-weight: normal;\n    color: #000; /* Texte noir */\n  }\n  .promo-line {\n    display: flex; /* Aligne tout sur une seule ligne */\n    flex-wrap: nowrap; /* Empêche le retour à la ligne */\n    align-items: center;\n    white-space: nowrap; /* Forçage sur une seule ligne */\n    margin-bottom: 8px; /* Espacement ajusté entre les deux lignes */\n  }\n  .promo-highlight {\n    background-color: #000; /* Fond noir */\n    color: #fff; /* Texte blanc */\n    padding: 3px 8px;\n    border-radius: 4px; /* Coins arrondis */\n    margin-right: 5px; /* Espace après le badge */\n    font-size: 14px; /* Taille du badge */\n    font-weight: bold; /* Gras */\n  }\n  .promo-code {\n    font-weight: bold;\n    color: #000; /* Texte noir */\n    margin-left: 5px; /* Ajout d’un espace entre \"code\" et \"BFRIDAY30\" */\n  }\n  .promo-details {\n    margin: 0; /* Pas d'espace en haut */\n    margin-top: 5px; /* Espacement ajusté */\n    font-size: 14px; /* Texte légèrement plus petit */\n    color: #000; /* Texte noir */\n    line-height: 1.4; /* Espacement amélioré */\n  }\n\n  /* Réduction de la taille sur mobile */\n  @media (max-width: 768px) {\n    .promo-content {\n      font-size: 14px; /* Réduction de la taille globale sur mobile */\n    }\n    .promo-highlight {\n      font-size: 12px; /* Réduction de la taille du badge */\n    }\n    .promo-line {\n      font-size: 14px; /* Réduction pour s’adapter au mobile */\n    }\n    .promo-details {\n      font-size: 12px; /* Réduction de la taille des détails */\n    }\n  }\n</style>"
+          }
+        },
+        "tab_sec_yRU7bR": {
+          "settings": {
+            "title": "Livraison & retour",
+            "custom_tab_second": "<p>Sie profitieren von kostenlosem Versand überall in Österreich. Die Lieferung erfolgt über unsere Partner für Logistiklösungen.</p><p><strong>Lieferzeiten:</strong> Die Lieferzeit variiert je nach Produkt und Nachfrage; sie wird in den technischen Eigenschaften jedes Produkts angezeigt.</p><p><strong>Rückgabe & Umtausch:</strong> Genießen Sie die 30-Tage-Geld-zurück-Garantie.  </p>"
+          }
+        }
+      }
+    },
+    "technical_info_product_RqLYfC": {
+      "settings": {
+        "delevery_partners_image": "shopify://shop_images/Frame_2.png"
+      },
+      "blocks": {}
+    },
+    "e16ff4b0-7252-4a6e-9e54-52c8363c78fa": {
+      "settings": {
+        "mg": "0px,,50px,",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      },
+      "blocks": {
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-1": {
+          "settings": {
+            "title": "SICHERE ZAHLUNG",
+            "text": "<p>Bezahlen Sie mit PayPal, Kreditkarte, Apple Pay, Google Pay oder Klarna.</p>"
+          }
+        },
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-2": {
+          "settings": {
+            "title": "KOSTENLOSER VERSAND",
+            "text": "<p>Kostenloser Versand innerhalb Österreichs.</p>"
+          }
+        },
+        "template--19395783459141__e16ff4b0-7252-4a6e-9e54-52c8363c78fa-shipping-3": {
+          "settings": {
+            "title": "ZUFRIEDEN ODER GELD ZURÜCK",
+            "text": "<p>Nicht zufrieden? Sie haben 30 Tage Zeit, Ihre Meinung zu ändern.</p>"
+          }
+        },
+        "c19d7ad3-ecdc-4809-b957-558c4a3c1d66": {
+          "settings": {
+            "title": "KUNDENSERVICE",
+            "text": "<p>Unser Kundenservice steht Ihnen von Montag bis Sonntag von 9:00 bis 17:00 Uhr zur Verfügung, um Ihre Fragen zu beantworten.</p>"
+          }
+        }
+      }
+    }
+  }
+}

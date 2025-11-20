@@ -1,0 +1,265 @@
+{% comment %}
+  sections/announcement-bar.liquid
+{% endcomment %}
+
+{%- style -%}
+  .announcement-bar-section {
+    background-color: {{ section.settings.background }};
+    color: {{ section.settings.text_color }};
+    padding: 10px 0;
+    position: relative;
+  }
+
+  .announcement-slider {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .announcement-slide p {
+    margin: 0;
+  }
+  .announcement-slide {
+    display: none;
+    text-align: center;
+    animation: fadeInOut 0.5s ease-in-out;
+  }
+
+  .announcement-slide.active {
+    display: block;
+  }
+
+  @keyframes fadeInOut {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  .announcement-text {
+    margin: 0;
+    padding: 0 40px;
+  }
+
+  .announcement-link {
+    color: {{ section.settings.text_color }};
+    text-decoration: none;
+    display: block;
+  }
+
+  .announcement-link:hover {
+    text-decoration: underline;
+  }
+
+  .announcement-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: {{ section.settings.text_color }};
+    cursor: pointer;
+    padding: 10px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+  }
+
+  .announcement-arrow:hover {
+    opacity: 1;
+  }
+
+  .announcement-arrow.prev {
+    left: 10px;
+  }
+
+  .announcement-arrow.next {
+    right: 10px;
+  }
+
+  .announcement-arrow svg {
+    width: 18px;
+    height: 18px;
+    fill: #fff;
+}
+
+{%- if section.settings.use_custom_styling -%}
+  #custom-announcement-bar-{{ section.id }} .lm-ann-announcement-text p {
+    font-family: {% if section.settings.font_family == 'primary' %}var(--adv_primary_ff){% else %}var(--adv_secondary_ff){% endif %} !important;
+    font-weight: {{ section.settings.font_weight }} !important;
+    text-transform: {{ section.settings.text_transform }} !important;
+  }
+{%- endif -%}
+
+@media (max-width: 767px) {
+  .announcement-slide p {
+    font-size: 12px;
+}
+    }
+{%- endstyle -%}
+<div id="custom-announcement-bar-{{ section.id }}" class="announcement-bar-section">
+  <div class="announcement-slider">
+    {%- for block in section.blocks -%}
+      <div class="announcement-slide{% if forloop.first %} active{% endif %}" {{ block.shopify_attributes }}>
+        {%- if block.settings.link != blank -%}
+          <a href="{{ block.settings.link }}" class="announcement-link">
+            <div class="lm-ann-announcement-text lm-ann-text announcement-text">{{ block.settings.text }}</div>
+          </a>
+        {%- else -%} 
+          <div class="lm-ann-announcement-text lm-ann-text announcement-text">{{ block.settings.text }}</div>
+        {%- endif -%}
+      </div>
+    {%- endfor -%}
+    
+    {% if section.blocks.size > 1 %}
+      <button class="announcement-arrow prev" aria-label="Previous announcement">
+        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+      </button>
+      <button class="announcement-arrow next" aria-label="Next announcement">
+        <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+    {% endif %}
+  </div>
+</div>
+
+<script>
+  class AnnouncementSlider {
+    constructor() {
+      this.slides = document.querySelectorAll('.announcement-slide');
+      this.prevButton = document.querySelector('.announcement-arrow.prev');
+      this.nextButton = document.querySelector('.announcement-arrow.next');
+      this.currentSlide = 0;
+      this.slideCount = this.slides.length;
+      
+      if (this.slideCount > 1) {
+        this.autoSlide = setInterval(() => this.nextSlide(), 5000);
+        this.setupNavigation();
+      }
+    }
+
+    showSlide(index) {
+      this.slides[this.currentSlide].classList.remove('active');
+      
+      this.currentSlide = (index + this.slideCount) % this.slideCount;
+      
+      this.slides[this.currentSlide].classList.add('active');
+    }
+
+    nextSlide() {
+      this.showSlide(this.currentSlide + 1);
+    }
+
+    prevSlide() {
+      this.showSlide(this.currentSlide - 1);
+    }
+
+    setupNavigation() {
+      this.prevButton.addEventListener('click', () => {
+        clearInterval(this.autoSlide);
+        this.prevSlide();
+        this.autoSlide = setInterval(() => this.nextSlide(), 5000);
+      });
+
+      this.nextButton.addEventListener('click', () => {
+        clearInterval(this.autoSlide);
+        this.nextSlide();
+        this.autoSlide = setInterval(() => this.nextSlide(), 5000);
+      });
+    }
+  }
+
+  // Initialize the slider when the page loads
+  document.addEventListener('DOMContentLoaded', () => {
+    new AnnouncementSlider();
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_custom_styling",
+      "label": "Use Custom Text Styling",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "font_family",
+      "label": "Font Family",
+      "default": "primary",
+      "options": [
+        { "value": "primary", "label": "Primary" },
+        { "value": "secondary", "label": "Secondary" }
+      ],
+      "visible_if": "{{section.settings.use_custom_styling == true}}"
+    }, 
+    {
+      "type": "select",
+      "id": "font_weight",
+      "label": "Font Weight",
+      "default": "400",
+      "options": [
+        { "value": "300", "label": "Light (300)" },
+        { "value": "400", "label": "Normal (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi Bold (600)" },
+        { "value": "700", "label": "Bold (700)" },
+        { "value": "800", "label": "Extra Bold (800)" }
+      ],
+      "visible_if": "{{section.settings.use_custom_styling == true}}"
+    },
+    {
+      "type": "select",
+      "id": "text_transform",
+      "label": "Text Transform",
+      "default": "none",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "uppercase", "label": "Uppercase" },
+        { "value": "lowercase", "label": "Lowercase" },
+        { "value": "capitalize", "label": "Capitalize" }
+      ],
+      "visible_if": "{{section.settings.use_custom_styling == true}}"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "announcement",
+      "name": "Announcement",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Announcement Text"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link (Optional)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Announcement Bar",
+      "blocks": [
+        {
+          "type": "announcement"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

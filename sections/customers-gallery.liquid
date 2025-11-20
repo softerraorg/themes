@@ -1,0 +1,185 @@
+
+<div id="customerGallery" class="shopify-section custom-liquid--section">
+
+<section class="custom-liquid--container">
+  <div class="rte" data-rte=""><style>
+.banner {
+  margin: 0 -17px;
+    overflow-x: hidden; /* Ajoute la propriété overflow-x pour cacher le contenu qui déborde de l'élément .banner */
+
+}
+#customerGallery{
+  padding-top:60px;
+  padding-bottom:60px;
+}
+
+.images {
+  display: flex;
+  animation: scroll {{ section.settings.marque_speed }}s linear infinite;
+}
+
+.images img {
+  width: 25%;
+  flex-shrink: 0;
+  margin-right: 10px; /* Ajoute 10 pixels de marge à droite de chaque image */
+}
+
+.images img:last-child {
+  margin-right: 0; /* Enlève la marge à droite de la dernière image */
+}
+
+.images img:first-child {
+  margin-left: 10px; /* Ajoute 10 pixels de marge à gauche de la première image répétée */
+}
+
+    
+ h2.gallery-title {
+    font-size: 24px !important;
+    padding: 0 15px !important;
+  margin-bottom: 10px !important;
+}
+
+ .gallery-description p {
+    color: #000 !important;
+    padding: 0 15px !important;
+    font-size: 15px !important;
+}
+@media (max-width: 767px) {
+  #customerGallery{
+  padding-top:30px;
+  padding-bottom:30px;
+}
+  .gallery-description p {
+    font-size: 13px !important;
+}
+  .images {
+    animation: scroll-mobile {{ section.settings.marque_speed_mob }}s linear infinite;
+  }
+
+  .images img {
+    width: 75%; /* Double la taille des images sur les petits écrans */
+    margin-right: 5px; /* Réduit la marge à droite de chaque image sur les petits écrans */
+  }
+
+  .images img:last-child {
+    margin-right: 5px; /* Ajoute une marge à droite de la dernière image sur les petits écrans */
+  }
+
+  .images img:first-child {
+    margin-left: 5px; /* Réduit la marge à gauche de la première image répétée sur les petits écrans */
+  }
+
+
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(calc(-50% * 4));
+  }
+}
+
+@keyframes scroll-mobile {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(calc(-170% * 4));
+  }
+}
+</style>
+<div style="overflow:hidden;">
+    <center>
+      {% if section.settings.title != blank %}
+        <h2 class="gallery-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.content != blank %}
+      <div class="gallery-description">
+        {{ section.settings.content }}
+      </div>
+      {% endif %}
+        
+    </center>
+
+    <div class="banner" style="margin-bottom:20px;">
+        <div class="images">
+          {% for block in section.blocks %}
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ block.settings.image | image_url }}">
+          {% endfor %}
+        </div>
+    </div>
+</div></div>
+</section>
+
+</div>
+
+
+{% schema %}
+{
+  "name": "Customers Gallery",
+  "settings": [
+    {
+  "type": "text",
+  "id": "title",
+  "label": "Heading",
+  "default": "Our customers' beautiful decorations"
+  },
+    {
+  "type": "richtext",
+  "id": "content",
+  "label": "Description",
+   "default": "<p>Thanks to our community for the photos of their decorations, which brighten up our days!</p>"
+},
+    {
+      "type": "range",
+      "id": "marque_speed",
+      "label": "Desktop Speed",
+      "min": 10,
+      "max": 250,
+      "step": 10,
+      "unit": "s",
+      "default": 150
+    },
+    {
+      "type": "range",
+      "id": "marque_speed_mob",
+      "label": "Mobile Speed",
+      "min": 10,
+      "max": 250,
+      "step": 10,
+      "unit": "s",
+      "default": 150
+    }
+  ],
+    "blocks": [
+        {
+            "type": "image",
+            "name": "Image",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                }
+            ]
+        }
+    ],
+  "presets": [
+      {
+        "name": "Customers Gallery",
+        "category": "Productpage",
+        "blocks": [
+            {"type": "image"},
+            {"type": "image"},
+            {"type": "image"},
+            {"type": "image"},
+            {"type": "image"},
+            {"type": "image"},
+            {"type": "image"}
+        ]
+      }
+    ]
+}
+{% endschema %}

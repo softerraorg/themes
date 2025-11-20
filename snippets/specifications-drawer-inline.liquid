@@ -1,0 +1,355 @@
+<style>
+#t4s-specifications-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 600px;
+  max-width: 90vw;
+  height: 100vh;
+  z-index: 99999;
+  transition: transform 0.3s ease-in-out;
+}
+
+button.lm-open-specs-drawer {
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0px;
+    width: 100%;
+    text-align: left;
+    border-bottom: 1px solid #000;
+    padding: 12px 20px;
+}
+
+.lm-specs-drawer-content li {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px;
+}
+
+.lm-specs-drawer-content li:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+.lm-open-specs-drawer span {
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lm-open-specs-drawer svg {
+    width: 12px;
+    transform: rotate(-90deg);
+}
+
+.lm-open-specs-drawer svg path {
+  stroke: #000;
+}
+
+
+
+#t4s-specifications-drawer.t4s-dn {
+  transform: translateX(100%);
+}
+
+#t4s-specifications-drawer:not(.t4s-dn) {
+  transform: translateX(0);
+}
+
+#t4s-specifications-drawer .t4s-drawer__inner {
+  background: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+}
+
+.lm-specs-drawer-header {
+  padding: 20px 30px !important;
+  background: #FFF !important;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.lm-specs-drawer-header h2 {
+  color: #000 !important;
+  font-size: 18px !important;
+  font-weight: 500;
+  margin: 0;
+}
+
+.lm-specs-drawer-header .t4s-drawer__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lm-specs-drawer-header .t4s-drawer__close svg {
+  width: 16px;
+  height: 16px;
+}
+
+.lm-specs-drawer-content {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.lm-specs-drawer-content .t4s-rte {
+  color: #000;
+}
+
+.lm-open-specs-drawer:hover {
+  opacity: 0.9;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Overlay styling */
+.t4s-overlay-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 99998;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.t4s-overlay-layer.t4s-show {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 768px) {
+  #t4s-specifications-drawer {
+    width: 100%;
+    max-width: 100vw;
+  }
+  
+  .lm-specs-drawer-content {
+    padding: 20px;
+  }
+}
+</style>
+
+<div id="t4s-specifications-drawer" class="t4s-drawer t4s-drawer__right t4s-dn" aria-hidden="true">
+  <div class="t4s-drawer__inner" role="dialog">
+    <div class="lm-specs-drawer-header">
+      <h2>{{ section.settings.specifications_drawer_title }}</h2>
+      <button class="t4s-drawer__close" onclick="closeSpecsDrawer()" aria-label="Close">
+        <svg class="t4s-iconsvg-close" role="presentation" viewBox="0 0 16 14" width="16" height="14">
+          <path d="M15 0L1 14m14 0L1 0" stroke="currentColor" fill="none" fill-rule="evenodd"></path>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="lm-specs-drawer-content">
+      
+      {%- if product.metafields.custom.bloc_caracteristiques_techniques != blank -%}
+        {%- comment -%} PRIORITÉ : Afficher le bloc texte avec parsing automatique {%- endcomment -%}
+        
+        {%- assign spec_lines = product.metafields.custom.bloc_caracteristiques_techniques | newline_to_br | split: '<br />' -%}
+        
+        <ul class="specifications" style="list-style: none; padding: 0; margin: 0;">
+          {%- for line in spec_lines -%}
+            {%- assign trimmed_line = line | strip -%}
+            {%- if trimmed_line != blank -%}
+              {%- assign parts = trimmed_line | split: ':' -%}
+              {%- if parts.size >= 2 -%}
+                <li>
+                  <span style="font-weight: 600; color: #000;">{{ parts[0] | strip }} :</span>
+                  <span style="color: #000;">{{ parts[1] | strip }}</span>
+                </li>
+              {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+        
+      {%- else -%}
+        {%- comment -%} FALLBACK : Afficher les métachamps individuels {%- endcomment -%}
+        <ul class="specifications" style="list-style: none; padding: 0; margin: 0;">
+          {% if product.metafields.custom.mat_riau_x_ != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Matériau(x) :</span>
+              <span style="color: #000;">{{ product.metafields.custom.mat_riau_x_ }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.taille != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Dimension :</span>
+              <span style="color: #000;">{{ product.metafields.custom.taille }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.longueur_du_fil != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Longueur du fil :</span>
+              <span style="color: #000;">{{ product.metafields.custom.longueur_du_fil }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.fil_r_glable != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Fil réglable :</span>
+              <span style="color: #000;">{{ product.metafields.custom.fil_r_glable }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.type_d_installation != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Type d'installation :</span>
+              <span style="color: #000;">{{ product.metafields.custom.type_d_installation }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.ampoule != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Ampoule :</span>
+              <span style="color: #000;">{{ product.metafields.custom.ampoule }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.ampoule_s_incluse_s_ != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Ampoule(s) incluse(s) :</span>
+              <span style="color: #000;">{{ product.metafields.custom.ampoule_s_incluse_s_ }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.pi_ces_id_ales != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Pièces idéales :</span>
+              <span style="color: #000;">{{ product.metafields.custom.pi_ces_id_ales }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.zone_d_clairage != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Zone d'éclairage :</span>
+              <span style="color: #000;">{{ product.metafields.custom.zone_d_clairage }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.exp_dition != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Délai de livraison :</span>
+              <span style="color: #000;">{{ product.metafields.custom.exp_dition }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.garantie != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Garantie :</span>
+              <span style="color: #000;">{{ product.metafields.custom.garantie }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.livraison != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Livraison :</span>
+              <span style="color: #000;">{{ product.metafields.custom.livraison }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.wattage != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Puissance :</span>
+              <span style="color: #000;">{{ product.metafields.custom.wattage }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.waterproof != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Waterproof :</span>
+              <span style="color: #000;">{{ product.metafields.custom.waterproof }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.dimmable != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Dimmable :</span>
+              <span style="color: #000;">{{ product.metafields.custom.dimmable }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.voltage != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Tension :</span>
+              <span style="color: #000;">{{ product.metafields.custom.voltage }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.couleur_s_ != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Couleur(s) :</span>
+              <span style="color: #000;">{{ product.metafields.custom.couleur_s_ }}</span>
+            </li>
+          {% endif %}
+          {% if product.metafields.custom.nom_du_produit != blank %}
+            <li>
+              <span style="font-weight: 600; color: #000;">Nom du produit :</span>
+              <span style="color: #000;">{{ product.metafields.custom.nom_du_produit }}</span>
+            </li> 
+          {% endif %} 
+        </ul>
+        
+      {%- endif -%}
+      
+    </div>
+  </div>
+</div>
+
+<script>
+function openSpecsDrawer() {
+  const drawer = document.getElementById('t4s-specifications-drawer');
+  if (!drawer) return;
+  
+  // Create overlay if doesn't exist
+  let overlay = document.querySelector('.t4s-overlay-layer');
+  if (!overlay) {
+    overlay = document.createElement('div');
+    overlay.className = 't4s-overlay-layer';
+    overlay.onclick = function() {
+      closeDescriptionDrawer();
+      closeSpecsDrawer();
+      closeCustomDrawer();
+    };
+    document.body.appendChild(overlay);
+  }
+  
+  // Open drawer
+  drawer.classList.remove('t4s-dn');
+  drawer.setAttribute('aria-hidden', 'false');
+  overlay.classList.add('t4s-show');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeSpecsDrawer() {
+  const drawer = document.getElementById('t4s-specifications-drawer');
+  const overlay = document.querySelector('.t4s-overlay-layer');
+  
+  if (drawer) {
+    drawer.classList.add('t4s-dn');
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  
+  // Check if any other drawer is open
+  const descDrawer = document.getElementById('t4s-description-drawer');
+  const customDrawer = document.getElementById('t4s-custom-drawer');
+  const isAnyDrawerOpen = (descDrawer && !descDrawer.classList.contains('t4s-dn')) || 
+                          (customDrawer && !customDrawer.classList.contains('t4s-dn'));
+  
+  if (overlay && !isAnyDrawerOpen) {
+    overlay.classList.remove('t4s-show');
+    document.body.style.overflow = '';
+  }
+}
+
+// ESC key to close
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    const drawer = document.getElementById('t4s-specifications-drawer');
+    if (drawer && !drawer.classList.contains('t4s-dn')) {
+      closeSpecsDrawer();
+    }
+  }
+});
+</script>

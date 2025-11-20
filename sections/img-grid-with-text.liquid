@@ -1,0 +1,389 @@
+<div class="main-section">
+  <div class="t4s-container">
+    <div class="ln-inner-sec {% if section.settings.reverse %}reverce-row{% endif %}">
+      <div class="inner-sec-cont">
+        <div class="inner-sec-title">
+          {{ section.settings.h4_title }}
+        </div>
+        <div class="inner-sec-main-heading">
+         {{ section.settings.sec_heading }}
+        </div>
+         <div class="inner-sec-main-heading bold_head">
+             {{ section.settings.Sec_bold_heading }}
+          </div> 
+        <div class="inner-sec-paragrahp">
+          {{ section.settings.para_graph }}
+        </div>
+        <div class="icon-content">
+          <div class="icon-content-data">
+            {% if section.settings.icon_image %}
+            <div class="icon-content-img">
+              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.icon_image | img_url: 'master' }}" alt="">
+            </div>
+            {% endif %}
+            <div class="icon-paragraph">
+              {{ section.settings['icon-para'] }}
+            </div>
+          </div>
+          <div class="icon-content-data">
+            {% if section.settings.icon_image2 %}
+            <div class="icon-content-img">
+              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.icon_image2 | img_url: 'master' }}" alt="">
+            </div>
+              {% endif %}
+            <div class="icon-paragraph">
+              {{ section.settings['icon-para2'] }}
+            </div>
+          </div>
+          <div class="icon-content-data">
+            {% if section.settings.icon_image3 %}
+            <div class="icon-content-img">
+              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.icon_image3 | img_url: 'master' }}" alt="">
+            </div>
+              {% endif %}
+            <div class="icon-paragraph">
+              {{ section.settings['icon-para3'] }}
+            </div>
+          </div>
+        </div>
+        {% if section.settings.pia-button != blank %}
+        <div class="pia-btn">
+          <a href="{{ section.settings.pia-button }}">{{ section.settings.txt-button }} </a>
+        </div> 
+          {% endif %}
+      </div>
+      <div class="ln-inner-sec-img">
+        <div class="right-side-img">
+          {% if section.settings.right_image %}
+          <div class="img-1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.right_image | img_url: '280x280' }}" alt="">
+          </div>
+            {% endif %}
+          {% if section.settings.right_image2 %}
+          <div class="img-1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.right_image2 | img_url: '280x280' }}" alt="">
+          </div>
+            {% endif %}
+        </div>
+        <div class="right-side-img">
+          {% if section.settings.right_image3 %}
+          <div class="img-1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.right_image3 | img_url: '280x280' }}" alt="">
+          </div>
+            {% endif %}
+          {% if section.settings.right_image4 %}
+          <div class="img-1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-class="LazyLoad" data-src="{{ section.settings.right_image4 | img_url: '280x280' }}" alt="">
+          </div>
+            {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+                      .main-section {
+                margin: 50px 0;
+                background: #F9F9F9;
+            }
+      .pia-btn {
+        text-align: center;
+    }
+  .main-section{
+    margin:auto;
+  }
+  .icon-paragraph p {
+    margin: 0;
+} 
+                     .ln-inner-sec {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 120px;
+                    }
+  .ln-inner-sec.reverce-row{
+    flex-direction: row-reverse;
+  }
+                    .inner-sec-cont {
+                        padding: 40px;
+                        width: 50%;
+                    }
+                    .inner-sec-title {
+      font-size: 19px;
+      font-weight: 300;
+      line-height: 30px;
+      color: #A98977;
+                      text-align:center;
+                    }
+    .bold_head {
+    font-weight:600 !important;
+      margin-bottom:15px;
+  }
+
+                  .inner-sec-main-heading {
+      color: #000;
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 40px;
+                    text-align:center;
+      }
+
+  .inner-sec-paragrahp p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 26px;
+      font-weight: 300;
+      color: #161519;
+      text-align: center;
+  }
+
+                    .icon-content {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        gap: 20px;
+                       color: #161519;
+                    }
+                .pia-btn a {
+                       display: inline-block;
+                       padding: 10px 20px;
+                       background-color:#A98977;
+                       color: white;
+                       text-decoration: none;
+                       border-radius: 5px;
+                       font-size: 17px;
+                       line-height: 27px;
+                }
+
+                     .ln-inner-sec-img {
+                        display: flex;
+                        align-items: start;
+                        justify-content: center;
+                        gap: 10px;
+                        width: 50%;
+                     }
+                .img-1 {
+                  border-radius: 5px;
+                  overflow: hidden;
+              }
+                     span.bg-cs:hover {
+                        background: #E6AC7EB5;
+                        transition: 1.2s;
+                    }
+
+                    .right-side-img {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+            @media(max-width:1100px) and (min-width:768px){
+              .img-1 img {
+              width: 400px;
+          }
+              .ln-inner-sec {
+              flex-direction: column;
+              gap: 120px;
+          }
+              .ln-inner-sec.reverce-row{
+                flex-direction: column;
+              gap: 120px;
+              }
+              .inner-sec-cont, .ln-inner-sec-img {
+            width: 100%;
+        }
+            }
+                      @media only screen and (max-width: 768px){
+                        /* Base styles */
+                    .main-section {
+                        background: #F9F9F9;
+                        padding: 20px; /* Add padding for better spacing on small screens */
+                    }
+                    .ln-inner-sec {
+                        display: flex;
+                        flex-direction: column-reverse;
+                        align-items: center;
+                        gap: 0px;
+                    }
+                        .ln-inner-sec.reverce-row{
+                          display: flex;
+                        flex-direction: column-reverse;
+                        align-items: center;
+                        gap: 0px;
+                        }
+                    .inner-sec-cont {
+                        width: 100%; /* Full width for better responsiveness */
+                        padding: 30px 20px;
+                    }
+                    /* Text styles */
+                    .inner-sec-title {
+                        font-size: 15px; 
+                        text-align: center; 
+                    }
+                    .inner-sec-main-heading {
+                        font-size: 22px; 
+                        text-align: center; 
+                        line-height: 1.3; 
+                    }
+                    .inner-sec-paragrahp p {
+                        font-size: 16px; 
+                        text-align: center; 
+                        margin: 10px 0;
+                    }
+
+                    .icon-content {
+                        font-size: 12px;
+                      color: #161519;
+                    }
+                    /* Image styles */
+                    .ln-inner-sec-img {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 10px;
+                            width: 100%;
+                        }
+                    .img-1{
+                          display: flex;
+                          flex-direction: row;
+                          gap: 10px;
+                    }
+                    /* Hover effect */
+                    span.bg-cs:hover {
+                        background: #E6AC7EB5;
+                        transition: background 0.5s; /* Adjust transition duration for smoother effect */
+                    }
+                    .right-side-img{
+                        display: flex;
+                        flex-direction: row;
+                        gap:10px;
+                      }
+                    .img-1 img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: contain;
+                    }
+                        .icon-content-img img{
+                          width:60px;
+                          height:60px;
+                        }
+                    .icon-content-data{
+                        padding: 10px;
+                         }
+
+                    }
+</style>
+{% schema %}
+{
+  "name": "Grid Images With Text",
+  "settings": [
+    {
+      "type": "text",
+      "id": "h4_title",
+      "default": "Heading",
+      "label": "Title Heading Text"
+    },
+    {
+      "type": "text",
+      "id": "sec_heading",
+      "default": "Heading",
+      "label": "Heading Text"
+    },
+    {
+      "type": "text",
+      "id": "Sec_bold_heading",
+      "default":"PREMIUM",
+      "label": "Bold Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "para_graph",
+      "default": "<p>Description Paragraph</p>",
+      "label": "Paragraph Text"
+    },
+      {
+        "type": "image_picker",
+        "id": "right_image",
+        "label": "Image-Picker"
+      },
+      {
+        "type": "image_picker",
+        "id": "right_image2",
+        "label": "Image-Picker"
+      },
+      {
+        "type": "image_picker",
+        "id": "right_image3",
+        "label": "Image-Picker"
+      },
+      {
+        "type": "image_picker",
+        "id": "right_image4",
+        "label": "Image-Picker"
+      },
+         {
+        "type": "image_picker",
+        "id": "icon_image",
+        "label": "image-picker"
+      },
+      {
+        "type": "richtext",
+        "id": "icon-para",
+        "default": "<p> Icon Paragraph</p>",
+        "label": "Icon-Paragraph"
+      },
+
+      {
+        "type": "image_picker",
+        "id": "icon_image2",
+        "label": "image-picker"
+      },
+      {
+        "type": "richtext",
+        "id": "icon-para2",
+        "default": "<p> Icon Paragraph</p>",
+        "label": "Icon-Paragraph"
+      },
+    {
+        "type": "image_picker",
+        "id": "icon_image3",
+        "label": "image-picker"
+      },
+      {
+        "type": "richtext",
+        "id": "icon-para3",
+        "default": "<p> Icon Paragraph</p>",
+        "label": "Icon-Paragraph"
+      },
+      {
+        "type": "url",
+        "id": "pia-button",
+        "label": "Button"
+      },
+    {
+        "type": "text",
+        "id": "txt-button",
+        "label": "Button Text"
+      },
+    {
+      "type": "checkbox",
+      "id": "reverse",
+      "label": "Image Grid First",
+      "default":false
+    }
+
+  ],
+
+  "presets": [
+    {
+      "name": "Grid Images With Text",
+      "settings": {
+      }
+    }
+  ]
+}
+{% endschema %}

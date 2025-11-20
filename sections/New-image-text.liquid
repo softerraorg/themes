@@ -1,0 +1,177 @@
+<div class="{{ section.settings.cus_class }} t4s-container custom-two-column">
+  <div class="left-column">
+    {% if section.settings.left_column_image != blank %}
+      <img src="{{ section.settings.left_column_image | img_url: '800x' }}" alt="">
+    {% endif %}
+  </div>
+  <div class="right-column">
+    <div class="text-container">
+      <span>{{ section.settings.right_column_heading }}</span>
+      <h3 class="bg-chnge">{{ section.settings.right_column_subheading }}</h3>
+
+      {% if section.settings.right_subb_heading != blank %}
+      <div class="right-sub-heading">
+           {{ section.settings.right_subb_heading }}
+      </div>
+        {% else %} {% endif %}
+        
+      <h3>{{ section.settings['right_column_scnd-heading'] }}</h3>
+      <div class="richtext-content">
+        {{ section.settings.right_column_text }}
+      </div>
+      {% if section.settings.button_link != blank %}
+      <a href="{{ section.settings.button_link }}" class="button">
+        {{ section.settings.button_text }}
+      </a>
+      {% else %} {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "New Image With Text",
+  "settings": [
+    {
+      "type": "text",
+      "id": "cus_class",
+      "label": "Custom Class"
+    },
+    {
+      "type": "image_picker",
+      "id": "left_column_image",
+      "label": "Left Column Image"
+    },
+    {
+      "type": "text",
+      "id": "right_column_heading",
+      "label": "Right Column Heading",
+      "default": "Your Heading"
+    },
+        {
+      "type": "text",
+      "id": "right_column_scnd-heading",
+      "label": "Second Subheading",
+      "default": "Your Subheading"
+    },
+    {
+      "type": "text",
+      "id": "right_column_subheading",
+      "label": "Right Column Subheading",
+      "default": "Your Subheading"
+    },
+    {
+  "type": "richtext",
+  "id": "right_subb_heading",
+  "label": "Sub Second Heading"
+},
+
+
+    {
+      "type": "richtext",
+      "id": "right_column_text",
+      "label": "Right Column Text",
+      "default": "<p>Insert your text here</p>"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Click Me"
+    }
+  ],
+  "presets": [
+    {
+      "name": "New Image With Text",
+      "category": "Custom Section",
+      "settings": {
+      }
+    }
+  ]
+}
+{% endschema %}
+<style>
+                           .custom-two-column {
+                           display: flex;
+                           align-items: center;
+                             margin:50px auto;
+                           justify-content: space-between;
+                         }
+
+                         .left-column img {
+                           width: 100%;
+                           max-width: 100%; /* Adjust based on your layout */
+                         }
+                         .left-column {
+                           flex: 1;
+                       }
+
+                         .right-column {
+                           flex: 1;
+                           width: 50%;
+                           padding-left: 20px; /* Spacing between columns */
+                         }
+                 .text-container span {
+                     font-size: 19px;
+                     font-weight: 300;
+                     line-height: 30px;
+                   color:#A98977;
+
+                 }
+          .richtext-content  p {
+              margin-bottom: 20px;
+              font-size: 16px;
+              line-height: 26px;
+              font-weight: 300;
+              color: #161519;
+          }
+            .text-container h3 {
+              color:#000;
+                font-size: 30px;
+                font-weight: 700;
+                line-height: 40px;
+            }
+          h3.bg-chnge{
+             font-weight: 300;
+          }
+             /* .text-container h3:hover {
+                   background: #E6AC7E;
+                   } */
+                       .right-column .text-container {
+                         max-width: 650px;
+                         margin: auto;
+                         text-align: center;
+                     }
+
+                     .button {
+                       display: inline-block;
+                       padding: 10px 20px;
+                       background-color:#A98977;
+                       color: white;
+                       text-decoration: none;
+                       border-radius: 5px;
+                       font-size: 17px;
+                       line-height: 27px;
+                   }
+         @media only screen and (max-width: 1100px) {
+          .custom-two-column {
+
+            flex-direction: column;
+        }
+           .right-column {
+          width: 100%;
+          padding: 25px;
+      }
+           .text-container h3 { 
+        font-size: 22px;
+    }
+           .text-container span {
+      font-size: 15px;
+  }
+         }
+</style>
