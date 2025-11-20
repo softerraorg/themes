@@ -1,0 +1,310 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "ss_contact_form_4_Pn3z7r": {
+      "type": "ss-contact-form-4",
+      "blocks": {
+        "heading_RzhPrc": {
+          "type": "heading",
+          "settings": {
+            "heading": "<h1>Contact form #4</h1>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 44,
+            "heading_size_mobile": 32,
+            "heading_height": 130,
+            "heading_max_width": 60,
+            "heading_mt": 0,
+            "heading_mt_mobile": 0,
+            "heading_color": "#121212"
+          }
+        },
+        "text_MVLqqV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Let your customers get in touch with you by filling out the contant form.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 16,
+            "text_size_mobile": 13,
+            "text_height": 150,
+            "text_max_width": 60,
+            "text_mt": 16,
+            "text_mt_mobile": 16,
+            "text_color": "#121212"
+          }
+        },
+        "text_field_cCcT74": {
+          "type": "text_field",
+          "settings": {
+            "name": "First name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "FIRST NAME*",
+            "type": "text",
+            "width": 50
+          }
+        },
+        "text_field_cUf6Na": {
+          "type": "text_field",
+          "settings": {
+            "name": "Last name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "LAST NAME*",
+            "type": "text",
+            "width": 50
+          }
+        },
+        "text_field_jPMGf7": {
+          "type": "text_field",
+          "settings": {
+            "name": "Email",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "EMAIL ADDRESS",
+            "type": "email",
+            "width": 100
+          }
+        },
+        "text_field_9rBCdX": {
+          "type": "text_field",
+          "settings": {
+            "name": "Company name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "COMPANY NAME",
+            "type": "text",
+            "width": 100
+          }
+        },
+        "text_field_pDn49f": {
+          "type": "text_field",
+          "settings": {
+            "name": "Phone number",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "YOUR ORDER NUMBER",
+            "type": "tel",
+            "width": 100
+          }
+        },
+        "textarea_MkjTBK": {
+          "type": "textarea",
+          "settings": {
+            "name": "Please share more details about your enquiry",
+            "required": false,
+            "title": "",
+            "label": "",
+            "placeholder": "MESSAGE",
+            "type": "textarea",
+            "width": 100
+          }
+        },
+        "bottom_text_94YpiR": {
+          "type": "bottom_text",
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 12,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "caption_max_width": 80,
+            "text_mt": 28,
+            "text_mt_mobile": 24,
+            "text_color": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RzhPrc",
+        "text_MVLqqV",
+        "text_field_cCcT74",
+        "text_field_cUf6Na",
+        "text_field_jPMGf7",
+        "text_field_9rBCdX",
+        "text_field_pDn49f",
+        "textarea_MkjTBK",
+        "bottom_text_94YpiR"
+      ],
+      "settings": {
+        "layout": "image_form",
+        "layout_mobile": "form_image",
+        "layout_gap": 16,
+        "layout_gap_mobile": 16,
+        "layout_mt": 48,
+        "layout_mt_mobile": 24,
+        "content_align": "center",
+        "content_align_mobile": "center",
+        "image_radius": 20,
+        "image_border_thickness": 0,
+        "form_padding_horizontal": 30,
+        "form_padding_horizontal_mobile": 18,
+        "form_padding_vertical": 40,
+        "form_padding_vertical_mobile": 30,
+        "form_radius": 20,
+        "form_border_thickness": 0,
+        "form_gap": 20,
+        "form_gap_mobile": 10,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 14,
+        "title_size_mobile": 14,
+        "title_height": 130,
+        "required_text": "*",
+        "required_custom": false,
+        "required_font": "josefin_sans_n4",
+        "required_size": 14,
+        "required_size_mobile": 14,
+        "required_height": 130,
+        "label_custom": false,
+        "label_font": "josefin_sans_n4",
+        "label_size": 12,
+        "label_size_mobile": 12,
+        "label_height": 130,
+        "label_mt": 8,
+        "label_mt_mobile": 8,
+        "input_custom": false,
+        "input_font": "josefin_sans_n4",
+        "input_size": 16,
+        "input_size_mobile": 16,
+        "input_height": 150,
+        "input_padding_horizontal": 26,
+        "input_padding_horizontal_mobile": 20,
+        "input_padding_vertical": 14,
+        "input_padding_vertical_mobile": 14,
+        "input_radius": 28,
+        "input_border_thickness": 1,
+        "input_mt": 10,
+        "input_mt_mobile": 10,
+        "checkbox_custom": false,
+        "checkbox_font": "josefin_sans_n4",
+        "checkbox_size": 16,
+        "checkbox_size_mobile": 14,
+        "checkbox_height": 130,
+        "checkbox_radius": 4,
+        "success_text": "Thank you!",
+        "success_text_custom": false,
+        "success_text_font": "josefin_sans_n4",
+        "success_text_size": 24,
+        "success_text_size_mobile": 20,
+        "success_text_height": 150,
+        "success_text_align": "center",
+        "success_text_align_mobile": "center",
+        "error_text_custom": false,
+        "error_text_font": "josefin_sans_n4",
+        "error_text_size": 16,
+        "error_text_size_mobile": 14,
+        "error_text_height": 150,
+        "error_text_align": "left",
+        "error_text_align_mobile": "left",
+        "submit": "SUBMIT",
+        "submit_custom": false,
+        "submit_font": "josefin_sans_n4",
+        "submit_size": 16,
+        "submit_size_mobile": 14,
+        "submit_height": 100,
+        "submit_padding_horizontal": 40,
+        "submit_padding_horizontal_mobile": 40,
+        "submit_padding_vertical": 16,
+        "submit_padding_vertical_mobile": 14,
+        "submit_radius": 100,
+        "submit_border_thickness": 0,
+        "submit_mt": 32,
+        "submit_mt_mobile": 30,
+        "form_bottom_text": "<p>*Fields marked with an asterisk are required.</p>",
+        "form_bottom_text_custom": false,
+        "form_bottom_text_font": "josefin_sans_n4",
+        "form_bottom_text_size": 12,
+        "form_bottom_text_size_mobile": 12,
+        "form_bottom_text_height": 150,
+        "form_bottom_text_mt": 50,
+        "form_bottom_text_mt_mobile": 40,
+        "form_bottom_text_align": "left",
+        "form_bottom_text_align_mobile": "left",
+        "image_border_color": "#121212",
+        "title_color": "#121212",
+        "required_color": "#121212",
+        "label_color": "#121212",
+        "form_bottom_text_color": "#121212",
+        "form_bg_color": "#ffffff",
+        "form_border_color": "#121212",
+        "input_color": "#121212",
+        "placeholder_color": "#121212",
+        "input_bg_color": "#ffffff",
+        "input_border_color": "#b3b3b3",
+        "input_border_hover_color": "#121212",
+        "input_active_color": "#121212",
+        "select_icon_color": "#676879",
+        "checkbox_color": "#121212",
+        "checkbox_checkmar_color": "#ffffff",
+        "checkbox_bg_color": "#ffffff",
+        "checkbox_bg_active_color": "#121212",
+        "checkbox_border_color": "#121212",
+        "checkbox_border_active_color": "#121212",
+        "submit_color": "#ffffff",
+        "submit_hover_color": "#ffffff",
+        "submit_bg_color": "#121212",
+        "submit_bg_hover_color": "#222222",
+        "submit_border_color": "#121212",
+        "submit_border_hover_color": "#121212",
+        "success_text_color": "#121212",
+        "error_text_color": "#c70a24",
+        "background_color": "#f3f3f3",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": false,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ss_contact_form_4_Pn3z7r",
+    "form"
+  ]
+}

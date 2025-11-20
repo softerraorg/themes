@@ -1,0 +1,352 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_RxFwRD": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "custom_liquid_jFgrUm": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id='ss-tabs-icon-insert-block'></div>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "buy_buttons_UfixBM": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "price",
+        "buy_buttons_UfixBM",
+        "description",
+        "variant_picker",
+        "quantity_selector"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": false,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "hide",
+        "media_position": "right",
+        "image_zoom": "none",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "1742494772e597f83f": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_Kkb7G7"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "ss_tabs_block_HVwWKV": {
+      "type": "ss-tabs-block",
+      "blocks": {
+        "tab_PfYpbK": {
+          "type": "tab",
+          "settings": {
+            "svg_color": "#121212",
+            "icon": "chat",
+            "question": "Product description",
+            "answer": "<p>Did you know our Organic Pumpkin Powder is a pet supplement which is considered a <strong>SuperFood. </strong>It can help all dogs with digestive issues like Constipation, Diarrhoea and \"Scooting\". </p><p>It is packed with <strong>Soluble Fibre, Vitamins, Minerals, Amino Acids, Antioxidants, Probiotics </strong>and so much more to support your pets gut health. </p><p>Your pets can enjoy our delicious Pumpkin Powder in 3 different ways.</p><p><strong>Mix it </strong>- Mix it through your pets wet/dry food to add additional flavour.</p><p><strong>Sprinkle it </strong>- As a garnish on top of your pets food.</p><p><strong>Puree </strong>- Just add a little warm water to create a delicious nutritious puree, it can be given directly off the spoon (our dogs favourite), used in enrichment bowls or frozen to create tasty snack sized treats. </p>",
+            "answer_html": "{{ product.description }}"
+          }
+        },
+        "tab_d8MBbf": {
+          "type": "tab",
+          "settings": {
+            "svg_color": "#b01e28",
+            "icon": "heart",
+            "question": "Benefits",
+            "answer": "<ul><li>Improves Digestion </li><li>Reduces Anal Gland Problems </li><li>Helps with Diarrhea & Constipation</li><li>Supports your pets Natural Immunity </li><li>Packed with Natural Fibre</li><li>Promotes Weight Loss </li><li>Improves Joint Health Support </li></ul>",
+            "answer_html": ""
+          }
+        },
+        "tab_kLxTqJ": {
+          "type": "tab",
+          "settings": {
+            "svg_color": "#67a518",
+            "icon": "plant",
+            "question": "Analytical Constituents",
+            "answer": "<ul><li>Crude Protein 7%</li><li>Crude Fat 2%</li><li>Total Carbon 73%</li><li>Crude Fibre 11% </li><li>Moisture 7%</li></ul>",
+            "answer_html": ""
+          }
+        },
+        "tab_ExYVhM": {
+          "type": "tab",
+          "settings": {
+            "svg_color": "#121212",
+            "icon": "shield",
+            "question": "What is your question?",
+            "answer": "<p>This is an answer</p>",
+            "answer_html": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_PfYpbK",
+        "tab_d8MBbf",
+        "tab_kLxTqJ",
+        "tab_ExYVhM"
+      ],
+      "settings": {
+        "close_other": false,
+        "open_default": false,
+        "subtitle": "",
+        "subtitle_color": "#121212",
+        "subtitle_font_size": 10,
+        "title": "",
+        "title_font_size": 10,
+        "title_color": "#121212",
+        "arrow_size": 14,
+        "arrow_color": "#121212",
+        "icon_width": 22,
+        "text_color": "#121212",
+        "question_font_size": 13,
+        "answer_color": "#121212",
+        "answer_font_size": 12,
+        "border_color": "#f2f2f2",
+        "background-color": "#ffffff",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "padding_x_desktop": 0,
+        "padding_x": 0,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "button_padding_y": 10
+      }
+    },
+    "ss_product_ingredients_5_WgnQLY": {
+      "type": "ss-product-ingredients-5",
+      "blocks": {
+        "card_LiFAf4": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/1_8be0eefa-7558-4e0f-8b81-c71d46e7bf18.png",
+            "image_url": "",
+            "title": "Pumpkin Powder",
+            "text": "<p> Pumpkin is naturally rich in fibre which has many benefits for your pets health, and adding pumpkin to their diet can help them get the fibre they need. Pumpkin is a great source of both soluble and insoluble fibre.<br/>These two types of fibre are important for digestion, as they help keep things moving along in their digestive tract.</p><p></p><p>Pumpkin is also jam-packed with other essential vitamins and minerals, such as Vitamin A and Vitamin C. These vitamins and minerals help boost your pup’s immune system and can even help with fur and coat health.</p><p></p><p>Not only does pumpkin help your pup with their digestive<br/>health, but it can also help them stay healthy overall. Pumpkin puree is an<br/>easy and delicious way to give your pup a boost of nutrition and fibre, so it’s<br/>definitely worth adding to their diet.</p>",
+            "ingredients": "Digestion, Anal Glands, Joint Health, Immunity, Constipation, Diarrhea, Heart Health,"
+          }
+        },
+        "card_R9QqWU": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        },
+        "card_m8jkDW": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        },
+        "card_YyB6J4": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        }
+      },
+      "block_order": [
+        "card_LiFAf4",
+        "card_R9QqWU",
+        "card_m8jkDW",
+        "card_YyB6J4"
+      ],
+      "settings": {
+        "layout_type": "grid",
+        "layout_type_mobile": "slider",
+        "heading": "<h2>Product ingredients</h2>",
+        "heading_custom": false,
+        "heading_font": "josefin_sans_n4",
+        "heading_size": 44,
+        "heading_size_mobile": 24,
+        "heading_height": 130,
+        "heading_align": "center",
+        "heading_align_mobile": "center",
+        "cards_gap": 30,
+        "cards_gap_mobile": 20,
+        "cards_view": 3,
+        "cards_view_mobile": 1.1,
+        "cards_mt": 36,
+        "cards_mt_mobile": 24,
+        "card_padding_horizontal": 20,
+        "card_padding_horizontal_mobile": 20,
+        "card_padding_vertical": 20,
+        "card_padding_vertical_mobile": 20,
+        "card_radius": 12,
+        "card_border_thickness": 0,
+        "image_ratio": "landscape",
+        "image_ratio_mobile": "landscape",
+        "card_content_align": "center",
+        "card_content_align_mobile": "center",
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 20,
+        "title_size_mobile": 18,
+        "title_height": 130,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 13,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 12,
+        "text_mt_mobile": 10,
+        "use_read_more": true,
+        "read_more": "read more",
+        "read_less": "read less",
+        "small_text_size": 100,
+        "ingredients_gap": 8,
+        "ingredients_gap_mobile": 8,
+        "ingredients_mt": 16,
+        "ingredients_mt_mobile": 16,
+        "ingredient_padding_horizontal": 10,
+        "ingredient_padding_horizontal_mobile": 10,
+        "ingredient_padding_vertical": 6,
+        "ingredient_padding_vertical_mobile": 6,
+        "ingredient_radius": 100,
+        "ingredient_border_thickness": 1,
+        "ingredient_custom": false,
+        "ingredient_font": "josefin_sans_n4",
+        "ingredient_size": 11,
+        "ingredient_size_mobile": 11,
+        "ingredient_height": 100,
+        "arrow_size": 48,
+        "arrow_size_mobile": 38,
+        "arrow_icon_size": 10,
+        "arrow_icon_size_mobile": 8,
+        "arrow_border_thickness": 0,
+        "arrow_radius": 100,
+        "arrow_hover_effect": "color",
+        "arrow_show_desktop": false,
+        "arrow_show_mobile": false,
+        "title_color": "#121212",
+        "text_color": "#121212",
+        "card_bg_color": "#ffffff",
+        "card_border_color": "#121212",
+        "ingredient_color": "#121212",
+        "ingredient_bg_color": "rgba(0,0,0,0)",
+        "ingredient_border_color": "#121212",
+        "arrow_color": "#ffffff",
+        "arrow_hover_color": "#121212",
+        "arrow_bg_color": "#121212",
+        "arrow_bg_hover_color": "#ffffff",
+        "arrow_border_color": "#c7c7c7",
+        "arrow_border_hover_color": "#c7c7c7",
+        "heading_color": "#121212",
+        "background_color": "#f3f3f3",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "1742494772e597f83f",
+    "ss_tabs_block_HVwWKV",
+    "ss_product_ingredients_5_WgnQLY"
+  ]
+}

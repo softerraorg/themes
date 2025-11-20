@@ -1,0 +1,835 @@
+{% comment %}
+  Logan Promise Section
+  Features: Image left/right, accordion blocks, flexible content blocks, decorative corner images
+{% endcomment %}
+
+<style>
+  .content-image-{{ section.id }}.logan-promise-section-custom-content {
+    position: relative;
+    background-color: {{ section.settings.background_color }};
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+    {% comment %} padding-left:0;
+    padding-right:0; {% endcomment %}
+    overflow: hidden;
+  }
+
+  .content-image-{{ section.id }} .decorative-image-top-custom-content {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    max-width: {{ section.settings.corner_image_size }}px;
+    height: auto;
+    z-index: 1;
+    opacity: {{ section.settings.corner_image_opacity | divided_by: 100.0 }};
+  }
+
+  .content-image-{{ section.id }} .decorative-image-bottom-custom-content {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    max-width: {{ section.settings.corner_image_size_btm }}px;
+    height: auto;
+    z-index: 1;
+    opacity: {{ section.settings.corner_image_opacity | divided_by: 100.0 }};
+  }
+
+  .content-image-{{ section.id }} .logan-promise-container-custom-content {
+    max-width: {{  section.settings.container_max_width }}px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    padding:0 20px;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-header-custom-content {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-title-custom-content {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    leading-trim: NONE;
+    line-height: 43.2px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: {{ section.settings.title_color }};
+    margin:0;
+    margin-bottom:14px;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-description-custom-content {
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: {{ section.settings.description_color }};
+    margin:0;
+  
+  }
+
+  .content-image-{{ section.id }} .logan-promise-content-custom-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: {{ section.settings.grid_gap }}px;
+    align-items: center;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-content-custom-content.image-right {
+    direction: rtl;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-content-custom-content.image-right > * {
+    direction: ltr;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-image-wrapper-custom-content {
+    width: 100%;
+  }
+
+  .content-image-{{ section.id }} .logan-promise-image-custom-content {
+    width: 100%;
+    height: auto;
+    border-radius: {{ section.settings.image_border_radius }}px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  }
+
+  .content-image-{{ section.id }} .logan-promise-blocks-custom-content {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  /* Accordion Block Styles */
+  .content-image-{{ section.id }} .promise-accordion-custom-content {
+    background-color: {{ section.settings.accordion_background }};
+    border: 1px solid {{ section.settings.accordion_border_color }};
+    border-radius: 4px;
+    overflow: hidden;
+    {% comment %} transition: all 0.3s ease; {% endcomment %}
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-header-custom-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15.5px 10px;
+    cursor: pointer;
+    {% comment %} transition: background-color 0.3s ease; {% endcomment %}
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-header-custom-content:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-icon-custom-content {
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-icon-custom-content svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-title-custom-content {
+    flex: 1;
+    color: {{ section.settings.accordion_title_color }};
+    margin: 0;
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    vertical-align: bottom;
+    text-transform: capitalize;
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-toggle-custom-content {
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    {% comment %} transition: transform 0.3s ease; {% endcomment %}
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-custom-content.active .promise-accordion-toggle-custom-content {
+    transform: rotate(180deg);
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-content-custom-content {
+    max-height: 0;
+    overflow: hidden;
+    {% comment %} transition: max-height 0.3s ease, padding 0.3s ease; {% endcomment %}
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-custom-content.active .promise-accordion-content-custom-content {
+    max-height: 500px;
+    padding: 0 20px 18px 20px;
+  }
+
+  .content-image-{{ section.id }} .promise-accordion-text-custom-content {
+    font-size: 14px;
+    line-height: 1.6;
+    color: {{ section.settings.accordion_text_color }};
+    margin: 0;
+  }
+
+  /* Heading Block Styles */
+  .content-image-{{ section.id }} .promise-heading-custom-content {
+      color: {{ section.settings.heading_color }};
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    margin:0;
+
+  }
+
+  /* Subheading Block Styles */
+  .content-image-{{ section.id }} .promise-subheading-custom-content {
+    color: {{ section.settings.subheading_color }};
+     font-family: "Inclusive Sans", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    margin:0;
+  }
+
+  /* Text Block Styles */
+  .content-image-{{ section.id }} .promise-text-custom-content {
+     font-family: "Inclusive Sans", sans-serif;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 28.8px;
+      letter-spacing: 0.6px;
+      text-align: center;
+      vertical-align: middle;
+      color: {{ section.settings.text_color }};
+   
+  }
+
+  /* Button Block Styles */
+  .content-image-{{ section.id }} .promise-button-wrapper-custom-content {
+    margin: 0 auto;
+  }
+
+  .content-image-{{ section.id }} .promise-button-custom-content {
+    display: inline-block;
+    padding: 24px 72px;
+    border-radius:24px;
+    background-color: {{ section.settings.button_background }};
+    color: {{ section.settings.button_text_color }};
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    text-decoration:none;
+  }
+
+ 
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+     .content-image-{{ section.id }} .logan-promise-header-custom-content {
+    margin-bottom: 18.5px;
+  }
+    .content-image-{{ section.id }}.logan-promise-section-custom-content {
+      padding-top:54px;
+      padding-bottom:38px;
+      {% comment %} padding-left:30px; {% endcomment %}
+      {% comment %} padding-right:28px; {% endcomment %}
+    }
+
+    .content-image-{{ section.id }} .decorative-image-top-custom-content,
+    .content-image-{{ section.id }} .decorative-image-bottom-custom-content {
+      display:none;
+      width: {{ section.settings.corner_image_size | divided_by: 1.5 }}px;
+    }
+
+    .content-image-{{ section.id }} .decorative-image-top-custom-content {
+      top: 10px;
+      left: 10px;
+    }
+
+    .content-image-{{ section.id }} .decorative-image-bottom-custom-content {
+      bottom: 0px;
+      right: 0px;
+    }
+
+    .content-image-{{ section.id }} .logan-promise-title-custom-content {
+
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 32px;
+      leading-trim: NONE;
+      line-height: 43.2px;
+      letter-spacing: 0%;
+      text-align: center;
+      vertical-align: middle;
+      text-transform: capitalize;
+      margin-bottom:14px;
+    }
+
+    .content-image-{{ section.id }} .logan-promise-description-custom-content {
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 21px;
+      letter-spacing: 0.6px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .content-image-{{ section.id }} .logan-promise-content-custom-content {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+
+    .content-image-{{ section.id }} .logan-promise-content-custom-content.image-right {
+      direction: ltr;
+    }
+
+    .content-image-{{ section.id }} .promise-accordion-header-custom-content {
+      padding: 15.5px 10px;
+    }
+
+    .content-image-{{ section.id }} .promise-accordion-title-custom-content {
+      font-size: 15px;
+    }
+
+    .content-image-{{ section.id }} .promise-accordion-custom-content.active .promise-accordion-content-custom-content {
+      padding: 0 16px 15px 48px;
+    }
+
+    .content-image-{{ section.id }} .promise-accordion-text-custom-content {
+      font-size: 13px;
+    }
+
+    .content-image-{{ section.id }} .promise-heading-custom-content {
+    
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 36px;
+      leading-trim: NONE;
+      line-height: 28.8px;
+      letter-spacing: 0.6px;
+      text-align: center;
+      vertical-align: middle;
+
+    }
+
+    .content-image-{{ section.id }} .promise-subheading-custom-content {
+      font-size: 16px;
+    }
+
+    .content-image-{{ section.id }} .promise-text-custom-content {
+      font-size: 16px;
+    }
+
+   
+  }
+</style>
+
+<section class="logan-promise-section-custom-content content-image-{{ section.id }}">
+  {%- comment -%} Decorative Corner Images {%- endcomment -%}
+  {% if section.settings.corner_image_top != blank %}
+    <img 
+      src="{{ section.settings.corner_image_top | image_url }}" 
+      alt="Decorative" 
+      class="decorative-image-top-custom-content"
+      loading="lazy"
+    >
+  {% endif %}
+
+  {% if section.settings.corner_image_bottom != blank %}
+    <img 
+      src="{{ section.settings.corner_image_bottom | image_url }}" 
+      alt="Decorative" 
+      class="decorative-image-bottom-custom-content"
+      loading="lazy"
+    >
+  {% endif %}
+
+  <div class="logan-promise-container-custom-content">
+    {%- comment -%} Header Section {%- endcomment -%}
+    {% if section.settings.title != blank or section.settings.description != blank %}
+      <div class="logan-promise-header-custom-content">
+        {% if section.settings.title != blank %}
+          <h2 class="logan-promise-title-custom-content">{{ section.settings.title }}</h2>
+        {% endif %}
+        {% if section.settings.description != blank %}
+          <p class="logan-promise-description-custom-content">{{ section.settings.description }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {%- comment -%} Content Section {%- endcomment -%}
+    <div class="logan-promise-content-custom-content {% if section.settings.image_position == 'right' %}image-right{% endif %}">
+      {%- comment -%} Image Side {%- endcomment -%}
+      <div class="logan-promise-image-wrapper-custom-content">
+        {% if section.settings.main_image != blank %}
+          <img 
+            src="{{ section.settings.main_image | image_url: width: 600 }}" 
+            alt="{{ section.settings.main_image.alt | default: section.settings.title }}"
+            class="logan-promise-image-custom-content"
+            loading="lazy"
+          >
+        {% else %}
+          <div style="background: #f0f0f0; aspect-ratio: 4/3; border-radius: {{ section.settings.image_border_radius }}px; display: flex; align-items: center; justify-content: center; color: #999;">
+            <span>Image Placeholder</span>
+          </div>
+        {% endif %}
+      </div>
+
+      {%- comment -%} Blocks Side {%- endcomment -%}
+      <div class="logan-promise-blocks-custom-content">
+        {% for block in section.blocks %}
+          
+          {% if block.type == 'accordion' %}
+            <div class="promise-accordion-custom-content" {{ block.shopify_attributes }} data-accordion>
+              <div class="promise-accordion-header-custom-content" onclick="toggleAccordionCustomContent(this)">
+                {% if block.settings.icon_image != blank %}
+                  <div class="promise-accordion-icon-custom-content">
+                    <img src="{{ block.settings.icon_image | image_url: width:25, height:25 }}">
+                  </div>
+                {% endif %}
+                <h3 class="promise-accordion-title-custom-content">{{ block.settings.title }}</h3>
+                <svg class="promise-accordion-toggle-custom-content" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="promise-accordion-content-custom-content">
+                <p class="promise-accordion-text-custom-content">{{ block.settings.content }}</p>
+              </div>
+            </div>
+
+          {% elsif block.type == 'heading' %}
+            <h2 class="promise-heading-custom-content" {{ block.shopify_attributes }}>
+              {{ block.settings.heading_text }}
+            </h2>
+
+          {% elsif block.type == 'subheading' %}
+            <h3 class="promise-subheading-custom-content" {{ block.shopify_attributes }}>
+              {{ block.settings.subheading_text }}
+            </h3>
+
+          {% elsif block.type == 'text' %}
+            <div class="promise-text-custom-content" {{ block.shopify_attributes }}>
+              {{ block.settings.text_content }}
+            </div>
+
+          {% elsif block.type == 'button' %}
+            <div class="promise-button-wrapper-custom-content" {{ block.shopify_attributes }}>
+              <a href="{{ block.settings.button_link }}" class="promise-button-custom-content">
+                {{ block.settings.button_text }}
+              </a>
+            </div>
+
+          {% endif %}
+
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function toggleAccordionCustomContent(header) {
+    const accordion = header.parentElement;
+    const allAccordions = document.querySelectorAll('.promise-accordion-custom-content');
+    
+    // Close all other accordions
+    allAccordions.forEach(acc => {
+      if (acc !== accordion) {
+        acc.classList.remove('active');
+      }
+    });
+    
+    // Toggle current accordion
+    accordion.classList.toggle('active');
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Image with content",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Header"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "The Logan Promise"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Naturally Simple. Completely Honest — That's Our Promise To You And Your Pets"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color",
+      "default": "#2D5F3F"
+    },
+    {
+      "type": "color",
+      "id": "description_color",
+      "label": "Description Color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#F9F7F4"
+    },
+    {
+      "type": "header",
+      "content": "Main Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Main Image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "image_border_radius",
+      "label": "Image Border Radius",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "container_max_width",
+      "label": "Container Max Width",
+      "min": 900,
+      "max": 1400,
+      "step": 10,
+      "unit": "px",
+      "default": 930
+    },
+    
+     {
+      "type": "range",
+      "id": "grid_gap",
+      "label": "Gap",
+      "min": 10,
+      "max": 110,
+      "step": 1,
+      "unit": "px",
+      "default": 106
+    },
+    {
+      "type": "header",
+      "content": "Decorative Corner Images"
+    },
+    {
+      "type": "image_picker",
+      "id": "corner_image_top",
+      "label": "Top Left Corner Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "corner_image_bottom",
+      "label": "Bottom Right Corner Image"
+    },
+    {
+      "type": "range",
+      "id": "corner_image_size",
+      "label": "Top Corner Image Size",
+      "min": 50,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "default": 100
+    },
+     {
+      "type": "range",
+      "id": "corner_image_size_btm",
+      "label": "Bottom Corner Image Size",
+      "min": 100,
+      "max": 320,
+      "step": 10,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "corner_image_opacity",
+      "label": "Corner Image Opacity",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Accordion Styling"
+    },
+    {
+      "type": "color",
+      "id": "accordion_background",
+      "label": "Accordion Background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "accordion_border_color",
+      "label": "Accordion Border Color",
+      "default": "#E5E5E5"
+    },
+    {
+      "type": "color",
+      "id": "accordion_title_color",
+      "label": "Accordion Title Color",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "accordion_text_color",
+      "label": "Accordion Text Color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Text Block Colors"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#2D5F3F"
+    },
+    {
+      "type": "color",
+      "id": "subheading_color",
+      "label": "Subheading Color",
+      "default": "#4A7C59"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Button Styling"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button Background",
+      "default": "#4A7C59"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_background",
+      "label": "Button Hover Background",
+      "default": "#2D5F3F"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#FFFFFF"
+    },
+     {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 60
+    }
+  ],
+  "blocks": [
+    {
+      "type": "accordion",
+      "name": "Accordion Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "No Fillers Or Nasties"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Content",
+          "default": "We believe in transparency and quality. Our products contain only natural ingredients with no artificial fillers, preservatives, or harmful additives."
+        },
+        {
+            "type": "image_picker",
+            "id": "icon_image",
+            "label":"Icon Image",
+        }
+       
+      ]
+    },
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading_text",
+          "label": "Heading Text",
+          "default": "Our Promise"
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "name": "Subheading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "subheading_text",
+          "label": "Subheading Text",
+          "default": "Quality You Can Trust"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text Block",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text_content",
+          "label": "Text Content",
+          "default": "<p>Add your paragraph text here. This block supports rich text formatting.</p>"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Learn More"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image with content",
+      "blocks": [
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "No Fillers Or Nasties",
+            "content": "We believe in transparency and quality. Our products contain only natural ingredients with no artificial fillers, preservatives, or harmful additives.",
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Human-Grade Ingredients",
+            "content": "Every ingredient we use meets human-grade quality standards. If it's not good enough for us, it's not good enough for your pet.",
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Pet Nutritionist Approved",
+            "content": "All our formulations are developed and approved by certified pet nutritionists to ensure optimal health benefits for your furry friends.",
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "100% Happiness Guarantee",
+            "content": "We stand behind our products. If you or your pet aren't completely satisfied, we'll make it right with our 100% money-back guarantee.",
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

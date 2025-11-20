@@ -1,0 +1,297 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "ss_tabs_block_73yJh": {
+      "type": "ss-tabs-block",
+      "disabled": false,
+      "settings": {
+        "header-e91d9dde188771acb2bbc1bc7d595737": null,
+        "header-7182de8cc684bbc4cdc4575787744cd8": null,
+        "header-72dd736e44d9aa67e5719c929966a820": null,
+        "close_other": false,
+        "open_default": false,
+        "subtitle": "",
+        "subtitle_color": "#121212",
+        "subtitle_font_size": 10,
+        "title": "",
+        "title_font_size": 10,
+        "title_color": "#121212",
+        "arrow_size": 14,
+        "arrow_color": "#121212",
+        "icon_width": 22,
+        "text_color": "#121212",
+        "question_font_size": 13,
+        "answer_color": "#121212",
+        "answer_font_size": 12,
+        "border_color": "#f2f2f2",
+        "header-44b8504da85253ed342539d37c584238": null,
+        "background-color": "#ffffff",
+        "header-9168733dd5023450f8c4f633335c8bce": null,
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "padding_x_desktop": 0,
+        "padding_x": 0,
+        "header-0bded56afd910ff71e640c7d641def5e": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "header-698a2e8e8212de55ebb2e54b65eaeb61": null,
+        "button_padding_y": 10,
+        "header-23109be0ec27bf96100c48d7b2de6480": null
+      },
+      "blocks": {
+        "tab_G8dnq": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#121212",
+            "icon": "chat",
+            "image": null,
+            "question": "Product description",
+            "answer": "<p>Did you know our Organic Pumpkin Powder is a pet supplement which is considered a <strong>SuperFood. </strong>It can help all dogs with digestive issues like Constipation, Diarrhoea and \"Scooting\". </p><p>It is packed with <strong>Soluble Fibre, Vitamins, Minerals, Amino Acids, Antioxidants, Probiotics </strong>and so much more to support your pets gut health. </p><p>Your pets can enjoy our delicious Pumpkin Powder in 3 different ways.</p><p><strong>Mix it </strong>- Mix it through your pets wet/dry food to add additional flavour.</p><p><strong>Sprinkle it </strong>- As a garnish on top of your pets food.</p><p><strong>Puree </strong>- Just add a little warm water to create a delicious nutritious puree, it can be given directly off the spoon (our dogs favourite), used in enrichment bowls or frozen to create tasty snack sized treats. </p>",
+            "answer_html": "{{ product.description }}"
+          }
+        },
+        "tab_cNYR3": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#b01e28",
+            "icon": "heart",
+            "image": null,
+            "question": "Benefits",
+            "answer": "<ul><li>Improves Digestion </li><li>Reduces Anal Gland Problems </li><li>Helps with Diarrhea & Constipation</li><li>Supports your pets Natural Immunity </li><li>Packed with Natural Fibre</li><li>Promotes Weight Loss </li><li>Improves Joint Health Support</li></ul>",
+            "answer_html": ""
+          }
+        },
+        "tab_Aexfa": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#247c0d",
+            "icon": "plant",
+            "image": null,
+            "question": "Analytical Constituents",
+            "answer": "<ul><li>Crude Protein 7%</li><li>Crude Fat 2%</li><li>Total Carbon 73%</li><li>Crude Fibre 11% </li><li>Moisture 7%</li></ul>",
+            "answer_html": ""
+          }
+        },
+        "tab_bkeLQ": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#bf9b30",
+            "icon": "shield",
+            "image": null,
+            "question": "How much to use",
+            "answer": "<p>Small Dog (1KG-11KG) - 0.5 tbsp  wwww</p><p>Medium Dog (11KG-22KG) - 1.0 tbsp</p><p>Large Dog (23KG-33KG) - 1.5 tbsp </p>",
+            "answer_html": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_G8dnq",
+        "tab_cNYR3",
+        "tab_Aexfa",
+        "tab_bkeLQ"
+      ]
+    },
+    "ss_product_ingredients_5_JmrL4": {
+      "type": "ss-product-ingredients-5",
+      "disabled": false,
+      "settings": {
+        "header-9875cf9652c54905970400cbe059b7a4": null,
+        "layout_type": "grid",
+        "layout_type_mobile": "slider",
+        "header-1f12b919823be2fd686a125fa6e3e9c6": null,
+        "heading": "<h2>Product Ingredients</h2>",
+        "heading_custom": false,
+        "heading_font": "josefin_sans_n4",
+        "heading_size": 44,
+        "heading_size_mobile": 24,
+        "heading_height": 130,
+        "heading_align": "center",
+        "heading_align_mobile": "center",
+        "header-3acf0a0adb1c0b7cbd717793b8b3ef68": null,
+        "cards_gap": 30,
+        "cards_gap_mobile": 20,
+        "cards_view": 3,
+        "cards_view_mobile": 1.1,
+        "cards_mt": 36,
+        "cards_mt_mobile": 24,
+        "header-9e165aa53c51355b24e4f0dc19d76dcc": null,
+        "card_padding_horizontal": 20,
+        "card_padding_horizontal_mobile": 20,
+        "card_padding_vertical": 20,
+        "card_padding_vertical_mobile": 20,
+        "card_radius": 12,
+        "card_border_thickness": 0,
+        "header-dcdb4d162aec842dc805776a0d0bcc4c": null,
+        "image_ratio": "landscape",
+        "image_ratio_mobile": "landscape",
+        "header-91ac6680d1689177bd81e99619b60bb1": null,
+        "card_content_align": "center",
+        "card_content_align_mobile": "center",
+        "header-fdfa9a51c61235dee7930ee642d54d3a": null,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 20,
+        "title_size_mobile": 18,
+        "title_height": 130,
+        "header-5b441f6ea2fef0f86bca926531f31549": null,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 13,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 12,
+        "text_mt_mobile": 10,
+        "header-55d311ff32b70586f92c9ccf34c8f2f0": null,
+        "use_read_more": true,
+        "read_more": "read more",
+        "read_less": "read less",
+        "small_text_size": 100,
+        "header-146e2fbb0c741edc51abe5cc9a1e0b2b": null,
+        "ingredients_gap": 8,
+        "ingredients_gap_mobile": 8,
+        "ingredients_mt": 16,
+        "ingredients_mt_mobile": 16,
+        "header-b54e75bda05efe8d14037d3e335a668b": null,
+        "ingredient_padding_horizontal": 10,
+        "ingredient_padding_horizontal_mobile": 10,
+        "ingredient_padding_vertical": 6,
+        "ingredient_padding_vertical_mobile": 6,
+        "ingredient_radius": 100,
+        "ingredient_border_thickness": 1,
+        "ingredient_custom": false,
+        "ingredient_font": "josefin_sans_n4",
+        "ingredient_size": 11,
+        "ingredient_size_mobile": 11,
+        "ingredient_height": 100,
+        "header-36482a5e5826fca295cf0086d2321a86": null,
+        "arrow_size": 48,
+        "arrow_size_mobile": 38,
+        "arrow_icon_size": 10,
+        "arrow_icon_size_mobile": 8,
+        "arrow_border_thickness": 0,
+        "arrow_radius": 100,
+        "arrow_hover_effect": "color",
+        "arrow_show_desktop": false,
+        "arrow_show_mobile": false,
+        "header-66a7508e93f83b60fd25534f0d1fd818": null,
+        "title_color": "#121212",
+        "text_color": "#121212",
+        "card_bg_color": "#ffffff",
+        "card_border_color": "#121212",
+        "header-4f9a5aa5bd9a42b2da1ff57702037401": null,
+        "ingredient_color": "#121212",
+        "ingredient_bg_color": "rgba(0,0,0,0)",
+        "ingredient_border_color": "#121212",
+        "header-491e31ea1bf9f66672615e035804f040": null,
+        "arrow_color": "#ffffff",
+        "arrow_hover_color": "#121212",
+        "arrow_bg_color": "#121212",
+        "arrow_bg_hover_color": "#ffffff",
+        "arrow_border_color": "#c7c7c7",
+        "arrow_border_hover_color": "#c7c7c7",
+        "header-cd839e8f9a80421f61953cd4d6e98f66": null,
+        "heading_color": "#121212",
+        "background_color": "#f3f3f3",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "header-df8e646ddb26ebffeb6633d4020e0001": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "header-a31e9cc4b216b8810c354b3cfb6ce7ae": null,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "header-37072bf1d7b84c963076204934d084b3": null,
+        "full_width": true,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      },
+      "blocks": {
+        "card_AqynT": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/4_98c7465e-505a-4f51-97f5-2efc125ed21a.png",
+            "image_url": "",
+            "title": "Pumpkin Powder",
+            "text": "<p>Pumpkin is naturally rich in fibre which has many benefits for your pets health, and adding pumpkin to their diet can help them get the fibre they need. Pumpkin is a great source of both soluble and insoluble fibre. These two types of fibre are important for digestion, as they help keep things moving along in their digestive tract.</p><p>Pumpkin is also jam-packed with other essential vitamins and minerals, such as Vitamin A and Vitamin C. These vitamins and minerals help boost your pup’s immune system and can even help with fur and<br/>coat health.</p>",
+            "ingredients": "Digestion, Anal Glands, Constipation, Diarrhea, Immune System, Joint Health"
+          }
+        },
+        "card_VYk68": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image": null,
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        },
+        "card_RYN7i": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image": null,
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        },
+        "card_B9YBk": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "image": null,
+            "image_url": "",
+            "title": "Title",
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "ingredients": "FOCUS, IMMUNITY, LONGEVITY, DE-STRESS"
+          }
+        }
+      },
+      "block_order": [
+        "card_AqynT",
+        "card_VYk68",
+        "card_RYN7i",
+        "card_B9YBk"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "1742494772e597f83f",
+    "ss_tabs_block_73yJh",
+    "ss_product_ingredients_5_JmrL4"
+  ]
+}

@@ -1,0 +1,454 @@
+{% comment %}
+  Customer Reviews Slider Section
+  - Displays customer reviews in a slider format using Splide.js
+  - Customizable background and card colors
+  - Navigation arrows with custom images
+  - Draggable and swipeable
+  - Arrows only show when there are more reviews than displayed
+{% endcomment %}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+<style>
+  .reviews-section-{{ section.id }} {
+    background-color: {{ section.settings.section_bg_color }};
+    padding: 140px 20px;
+  }
+
+  .reviews-container-{{ section.id }} {
+    max-width: 1409px;
+    margin: 0 auto;
+  }
+
+  .reviews-header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+.review-stars, .review-text, .review-date{
+margin-bottom:3px;
+}
+  .reviews-icon {
+    color: {{ section.settings.heading_color }};
+    margin-bottom: 6px;
+  }
+
+  .reviews-title {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    leading-trim: NONE;
+    line-height: 43.2px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: {{ section.settings.heading_color }};
+    margin: 0;
+    
+  }
+
+  .reviews-slider-{{ section.id }} {
+    position: relative;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__track {
+    padding: 0;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__list {
+    align-items: stretch;
+  }
+
+  .review-card-{{ section.id }} {
+    background-color: {{ section.settings.card_bg_color }};
+    padding: 42px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    min-height: 233px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
+  }
+
+  .review-stars {
+    font-size: 18px;
+    color: #F9BF00;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+  }
+
+  .review-text {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin:0;
+    margin-bottom: 7px;
+    flex-grow: 1;
+    color: #222222;
+  }
+
+  .review-date {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #525252;
+    margin:0;
+    margin-bottom: 7px;
+  }
+
+  .review-author {
+    font-family: "Barlow", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+    margin:0;
+  }
+
+  /* Custom Splide Arrow Styles */
+  .reviews-slider-{{ section.id }} .splide__arrow {
+    background: none;
+    border: none;
+    opacity: 1;
+    width: auto;
+    height: auto;
+    padding: 10px;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow svg {
+    fill: currentColor;
+    width: 40px;
+    height: 40px;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow:disabled {
+    opacity: 0.3;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow:hover:not(:disabled) {
+    opacity: 0.7;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow--prev {
+    left: -30px;
+  }
+
+  .reviews-slider-{{ section.id }} .splide__arrow--next {
+    right: -30px;
+  }
+
+  /* Hide arrows when not needed */
+  .reviews-section-{{ section.id }}.hide-arrows .splide__arrows {
+    display: none;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+     .reviews-section-{{ section.id }} {
+    padding-top: 63px;
+    padding-bottom:85px;
+    padding-left:20px;
+    padding-right:20px;
+  }
+  .review-card-{{ section.id }}{
+padding-right:7px;
+padding-bottom:40px;
+}
+    .reviews-title {
+        font-weight: 400;
+        font-size: 32px;
+        line-height: 43.2px;
+        letter-spacing: 0%;
+        text-align: center;
+        vertical-align: middle;
+        text-transform: capitalize;
+    }
+
+    .reviews-slider-{{ section.id }} .splide__arrow {
+      padding: 5px;
+    }
+
+    .reviews-slider-{{ section.id }} .splide__arrow svg,
+    .reviews-slider-{{ section.id }} .splide__arrow img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .reviews-slider-{{ section.id }} .splide__arrow--prev {
+      left: -16px;
+    }
+
+    .reviews-slider-{{ section.id }} .splide__arrow--next {
+      right: -16px;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .reviews-slider-{{ section.id }} .splide__arrow--prev {
+      left: -30px;
+    }
+
+    .reviews-slider-{{ section.id }} .splide__arrow--next {
+      right: -30px;
+    }
+  }
+</style>
+
+
+<div class="reviews-section-{{ section.id }}" id="reviewsSection{{ section.id }}">
+  <div class="reviews-container-{{ section.id }}">
+    {% if section.settings.show_heading %}
+    <div class="reviews-header">
+      <div class="reviews-icon">
+        <svg width="36" height="36" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13.4865 4.99541H3.38062C2.44555 4.99541 1.64835 5.32508 0.989011 5.98442C0.32967 6.64376 0 7.44096 0 8.37602V18.4819C0 19.417 0.32967 20.2142 0.989011 20.8735C1.64835 21.5329 2.44555 21.8625 3.38062 21.8625H7.91209L6.22178 30.6737C6.14985 31.0094 6.22777 31.3151 6.45554 31.5908C6.68332 31.8665 6.96503 32.0044 7.3007 32.0044H10.969C11.4486 32.0044 11.8861 31.8605 12.2817 31.5728C12.6773 31.2851 12.9471 30.9015 13.0909 30.422L16.4356 22.5459C16.7233 21.4669 16.8671 20.352 16.8671 19.2012V8.37602C16.8671 7.44096 16.5375 6.64376 15.8781 5.98442C15.2188 5.32508 14.4216 4.99541 13.4865 4.99541ZM32.6194 4.99541H22.5135C21.5784 4.99541 20.7812 5.32508 20.1219 5.98442C19.4625 6.64376 19.1329 7.44096 19.1329 8.37602V18.4819C19.1329 19.417 19.4625 20.2142 20.1219 20.8735C20.7812 21.5329 21.5784 21.8625 22.5135 21.8625H27.045L25.3187 30.6737C25.2707 31.0094 25.3546 31.3151 25.5704 31.5908C25.7862 31.8665 26.0739 32.0044 26.4336 32.0044H30.0659C30.5694 32.0044 31.019 31.8605 31.4146 31.5728C31.8102 31.2851 32.0799 30.9015 32.2238 30.422L35.5325 22.5459C35.8442 21.443 36 20.3281 36 19.2012V8.37602C36 7.44096 35.6703 6.64376 35.011 5.98442C34.3516 5.32508 33.5544 4.99541 32.6194 4.99541Z" fill="#346633"/>
+       </svg>
+      </div>
+      <h2 class="reviews-title">{{ section.settings.heading_text }}</h2>
+    </div>
+    {% endif %}
+
+    <div class="splide reviews-slider-{{ section.id }}" id="reviewsSlider{{ section.id }}">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for block in section.blocks %}
+            <li class="splide__slide" {{ block.shopify_attributes }}>
+              <div class="review-card-{{ section.id }}">
+                <div class="review-stars">
+                  {% for i in (1..block.settings.rating) %}★{% endfor %}
+                </div>
+                <p class="review-text">{{ block.settings.review_text }}</p>
+                <p class="review-date">{{ block.settings.review_date }}</p>
+                <p class="review-author">{{ block.settings.author_name }}</p>
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="splide__arrows">
+        <button class="splide__arrow splide__arrow--prev" aria-label="Previous reviews">
+          {% if section.settings.prev_arrow_image != blank %}
+            <img src="{{ section.settings.prev_arrow_image | image_url: width: 80 }}" alt="Previous">
+          {% else %}
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          {% endif %}
+        </button>
+        <button class="splide__arrow splide__arrow--next" aria-label="Next reviews">
+          {% if section.settings.next_arrow_image != blank %}
+            <img src="{{ section.settings.next_arrow_image | image_url: width: 80 }}" alt="Next">
+          {% else %}
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          {% endif %}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const sectionId = '{{ section.id }}';
+    const section = document.getElementById('reviewsSection' + sectionId);
+    const sliderElement = document.getElementById('reviewsSlider' + sectionId);
+    const totalCards = {{ section.blocks.size }};
+    const desktopPerPage = {{ section.settings.reviews_per_view }};
+
+    if (sliderElement) {
+      const splide = new Splide('#reviewsSlider' + sectionId, {
+        type: 'slide',
+        perPage: desktopPerPage,
+        perMove: 1,
+        gap: '60px',
+        padding: 0,
+        arrows: true,
+        pagination: false,
+        drag: true,
+        snap: true,
+        breakpoints: {
+          768: {
+            perPage: 1,
+            gap: '20px',
+          },
+          1024: {
+            perPage: 2,
+            gap: '30px',
+          }
+        }
+      });
+
+      // Hide arrows if not needed
+      splide.on('mounted', function() {
+        checkArrowsVisibility();
+      });
+
+      splide.on('resize', function() {
+        checkArrowsVisibility();
+      });
+
+      function checkArrowsVisibility() {
+        const currentPerPage = splide.options.perPage;
+        if (totalCards <= currentPerPage) {
+          section.classList.add('hide-arrows');
+        } else {
+          section.classList.remove('hide-arrows');
+        }
+      }
+
+      splide.mount();
+    }
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Customer Reviews Slider",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_heading",
+      "label": "Show Heading",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading_text",
+      "label": "Heading Text",
+      "default": "Our Customers Say It Best"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#4a7c59"
+    },
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background Color",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "color",
+      "id": "card_bg_color",
+      "label": "Review Card Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "reviews_per_view",
+      "label": "Reviews Per View",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "image_picker",
+      "id": "prev_arrow_image",
+      "label": "Previous Arrow Image (Optional)"
+    },
+    {
+      "type": "image_picker",
+      "id": "next_arrow_image",
+      "label": "Next Arrow Image (Optional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Star Rating",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "review_text",
+          "label": "Review Text",
+          "default": "Great product! Highly recommended."
+        },
+        {
+          "type": "text",
+          "id": "review_date",
+          "label": "Review Date",
+          "default": "September 28, 2024"
+        },
+        {
+          "type": "text",
+          "id": "author_name",
+          "label": "Author Name",
+          "default": "Customer Name"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Customer Reviews Slider",
+      "blocks": [
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "A great supplement! My 2 pups can be very fussy",
+            "review_date": "September 28, 2024",
+            "author_name": "Laura Fraser"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Love this! The digestive system and health",
+            "review_date": "September 28, 2024",
+            "author_name": "Veronica"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Bambi's white teeth This we use everyday to",
+            "review_date": "September 28, 2024",
+            "author_name": "Veronica"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

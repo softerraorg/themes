@@ -1,0 +1,568 @@
+{% comment %}
+  Logan's Hero Slider Section – Auto Animation + Smooth Infinite Loop
+{% endcomment %}
+
+<section class="hero-slider-section">
+  <div class="hero-slider">
+    {% for block in section.blocks %}
+      <div class="hero-slide">
+        <div class="hero-left" style="background-color: {{ block.settings.bg_color }}; position: relative;">
+          
+          {% assign desktop_img = block.settings.top_image_desktop | default: block.settings.top_image %}
+          {% assign mobile_img = block.settings.top_image_mobile | default: block.settings.top_image %}
+          
+          {% if desktop_img != blank %}
+            <div class="top-decor top-decor-desktop">
+              {{- desktop_img | image_url: width: 460 | image_tag: loading: 'lazy', alt: 'Decorative Image' -}}
+            </div>
+          {% endif %}
+
+          {% if mobile_img != blank %}
+            <div class="top-decor top-decor-mobile">
+              {{- mobile_img | image_url: width: 460 | image_tag: loading: 'lazy', alt: 'Decorative Image Mobile' -}}
+            </div>
+          {% endif %}
+
+          <div class="hero-left-inner fade-in">
+            {% if block.settings.heading != blank %}
+              <h2 class="hero-heading">{{ block.settings.heading }}</h2>
+            {% endif %}
+            {% if block.settings.subtext != blank %}
+              <p class="hero-subtext">{{ block.settings.subtext }}</p>
+            {% endif %}
+            {% if block.settings.button_text != blank %}
+              <a href="{{ block.settings.button_link }}" class="hero-btn">{{ block.settings.button_text }}</a>
+            {% endif %}
+          </div>
+        </div>
+
+        <div class="hero-right fade-in">
+          {% if block.settings.hero_image != blank %}
+            {{- block.settings.hero_image | image_url: width: 1000 | image_tag: loading: 'lazy', alt: 'Hero Image', widths: '375, 550, 750, 1000' -}}
+          {% endif %}
+        </div>
+
+        {% if block.settings.bottom_image != blank %}
+          <div class="bottom-decor-overlap">
+            {{- block.settings.bottom_image | image_url: width: 460 | image_tag: loading: 'lazy', alt: 'Bottom Decorative Image' -}}
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="slider-pagination"></div>
+
+  {% if section.settings.left_arrow != blank %}
+    <button class="arrow prev">
+      {{- section.settings.left_arrow | image_url: width: 60 | image_tag: loading: 'lazy', alt: 'Prev' -}}
+            </button>
+  {% endif %}
+
+  {% if section.settings.right_arrow != blank %}
+    <button class="arrow next">
+      {{- section.settings.right_arrow | image_url: width: 60 | image_tag: loading: 'lazy', alt: 'Next' -}}
+            </button>
+  {% endif %}
+</section>
+
+<style>
+.hero-slider-section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero-slider {
+  display: flex;
+  transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+  width: 100%;
+}
+
+.hero-slide {
+  display: flex;
+  min-width: 100%;
+  height: 900px;
+  position: relative;
+}
+
+.hero-left {
+  width: 41%;
+  max-width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 31px;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left-inner {
+  width: 100%;
+  max-width: 415px;
+  opacity: 0;
+  transform: translateY(30px) scale(0.98);
+  transition: all 0.9s ease-in-out;
+  z-index: 2;
+  position: relative;
+}
+
+.hero-right {
+  width: 59%;
+  {% comment %} max-width: 848px; {% endcomment %}
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  max-height: 900px;
+  object-fit: cover;
+  transform: scale(1.05);
+  transition: transform 1.8s ease-in-out;
+}
+
+.fade-in.active {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) !important;
+}
+
+.hero-slide.active .hero-right img {
+  transform: scale(1);
+}
+
+/* TEXT */
+.hero-heading {
+ font-family: "Chewy", system-ui;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 64px;
+letter-spacing: 0.6px;
+vertical-align: middle;
+  color: #000000;
+  margin:0;
+}
+
+.hero-subtext {
+font-family: "Inter Tight", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0.6px;
+vertical-align: middle;
+color: #3C3C3C;
+margin-top:18px;
+margin-bottom:18px;
+}
+
+.hero-btn {
+    font-family: "Chewy", system-ui;
+  background-color: #346633;
+  color: #fff;
+  padding: 41px 60px;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 16px;
+letter-spacing: 0.6px;
+text-align: center;
+vertical-align: middle;
+  display: inline-block;
+  border-radius:24px;
+  text-decoration:none;
+}
+
+
+
+/* TOP DECOR IMAGE */
+.top-decor {
+  width: 100%;
+  max-width: 460px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.top-decor img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+/* Desktop/Mobile Top Decor Toggle */
+.top-decor-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hero-left {
+  align-items:center;
+  }
+  .top-decor-desktop {
+    display: none;
+  }
+  .top-decor-mobile {
+    display: block;
+  }
+  .hero-subtext {
+margin-top:4px;
+margin-bottom:18px;
+}
+}
+
+/* BOTTOM DECOR IMAGE - OVERLAPPING BOTH SECTIONS */
+.bottom-decor-overlap {
+  width: 100%;
+  max-width: 350px;
+  position: absolute;
+  bottom: 0;
+  left: 37%;
+  transform: translateX(-65%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.bottom-decor-overlap img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+/* PAGINATION DOTS */
+.slider-pagination {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 2;
+}
+
+.pagination-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #EAE6E6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  padding: 0;
+}
+
+.pagination-dot.active {
+  background-color: #FFFFFF;
+  width: 14px;
+  height: 14px;
+}
+
+/* ARROWS */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 2;
+  padding: 0;
+}
+
+.arrow img {
+  width: 40px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.arrow img:hover {
+  transform: scale(1.1);
+}
+
+.arrow.prev { left: 25px; }
+.arrow.next { right: 25px; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-slide {
+    flex-direction: column;
+    height: auto;
+  }
+  .arrow {
+  top: 44%;
+}
+.hero-btn {
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 16px;
+padding:29px 62px;
+letter-spacing: 0.6px;
+text-align: center;
+vertical-align: middle;
+min-width:222px;
+}
+  .hero-left {
+    width: 100%;
+    padding: 61px 33px;
+    min-height:331px;
+  }
+
+  .hero-right {
+    width: 100%;
+  }
+
+  .hero-right img {
+    height:429px;
+  }
+
+  .hero-heading {
+font-weight: 400;
+font-size: 32px;
+line-height: 36px;
+letter-spacing: 0.6px;
+text-align: center;
+vertical-align: middle;
+margin:0;
+  }
+
+  .arrow img {
+    width: 35px;
+  }
+
+  .top-decor {
+    max-width: 300px;
+  }
+
+  .bottom-decor-overlap {
+    max-width: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hero-left-inner {
+    text-align:center;
+  }
+
+  .slider-pagination {
+    bottom: 15px;
+  }
+
+  .pagination-dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .pagination-dot.active {
+    width: 12px;
+    height: 12px;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const slides = document.querySelectorAll(".hero-slide");
+  const slider = document.querySelector(".hero-slider");
+  const next = document.querySelector(".next");
+  const prev = document.querySelector(".prev");
+  const paginationContainer = document.querySelector(".slider-pagination");
+  
+  const autoplayEnabled = {{ section.settings.autoplay | json }};
+  const autoplaySpeed = {{ section.settings.autoplay_speed | default: 5 }} * 1000;
+  
+  let index = 0;
+  let autoSlide;
+
+  // Create pagination dots
+  slides.forEach((_, idx) => {
+    const dot = document.createElement("button");
+    dot.classList.add("pagination-dot");
+    if (idx === 0) dot.classList.add("active");
+    dot.addEventListener("click", () => {
+      showSlide(idx);
+      resetAutoSlide();
+    });
+    paginationContainer.appendChild(dot);
+  });
+
+  const dots = document.querySelectorAll(".pagination-dot");
+
+  function showSlide(i) {
+    index = (i + slides.length) % slides.length; // infinite loop
+    slider.style.transform = `translateX(${-index * 100}%)`;
+    
+    slides.forEach((slide, idx) => {
+      slide.classList.toggle("active", idx === index);
+      slide.querySelectorAll(".fade-in").forEach(el => el.classList.remove("active"));
+    });
+
+    // Update pagination dots
+    dots.forEach((dot, idx) => {
+      dot.classList.toggle("active", idx === index);
+    });
+    
+    setTimeout(() => {
+      slides[index].querySelectorAll(".fade-in").forEach(el => el.classList.add("active"));
+    }, 300);
+  }
+
+  function startAutoSlide() {
+    if (autoplayEnabled) {
+      autoSlide = setInterval(() => {
+        showSlide(index + 1);
+      }, autoplaySpeed);
+    }
+  }
+
+  function resetAutoSlide() {
+    if (autoplayEnabled) {
+      clearInterval(autoSlide);
+      startAutoSlide();
+    }
+  }
+
+  if (next) {
+    next.addEventListener("click", () => {
+      showSlide(index + 1);
+      resetAutoSlide();
+    });
+  }
+
+  if (prev) {
+    prev.addEventListener("click", () => {
+      showSlide(index - 1);
+      resetAutoSlide();
+    });
+  }
+
+  showSlide(0);
+  startAutoSlide();
+});
+</script>
+
+{% schema %}
+{
+  "name": "Hero Slider Section",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Enable Auto-play",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_speed",
+      "label": "Auto-play Speed (seconds)",
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "image_picker",
+      "id": "left_arrow",
+      "label": "Left Arrow Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "right_arrow",
+      "label": "Right Arrow Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "top_image",
+          "label": "Top Decorative Image (Top-Left) - Both Desktop & Mobile"
+        },
+        {
+          "type": "image_picker",
+          "id": "top_image_desktop",
+          "label": "Top Decorative Image - Desktop Only (Optional - overrides above)"
+        },
+        {
+          "type": "image_picker",
+          "id": "top_image_mobile",
+          "label": "Top Decorative Image - Mobile Only (Optional - overrides above)"
+        },
+        {
+          "type": "image_picker",
+          "id": "bottom_image",
+          "label": "Bottom Decorative Image (Overlapping)"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Left Background Color",
+          "default": "#FAF3EC"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Natural supplements for healthier, happier pets."
+        },
+        {
+          "type": "textarea",
+          "id": "subtext",
+          "label": "Subtext",
+          "default": "Human-grade, vet-approved blends that help your pet thrive — naturally."
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Shop Now"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        {
+          "type": "image_picker",
+          "id": "hero_image",
+          "label": "Right Side Hero Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Slider Section",
+      "blocks": [
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

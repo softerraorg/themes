@@ -1,0 +1,548 @@
+{% comment %}
+  Comparison Table Section
+  Features: Customizable colors, SVG icons, responsive design
+{% endcomment %}
+
+<style>
+  .comparison-section-custom-table {
+    background-color: {{ section.settings.background_color }};
+    padding: 120px 0px;
+    text-align: center;
+  }
+
+  .comparison-container-custom-table {
+    max-width: 665px;
+    margin: 0 auto;
+  }
+
+  .comparison-title-custom-table {
+    color: {{ section.settings.title_color }};
+    font-family: "Chewy", system-ui;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 50px;
+        leading-trim: NONE;
+        line-height: 43.2px;
+        letter-spacing: 0%;
+        text-align: center;
+        vertical-align: middle;
+        text-transform: capitalize;
+       margin:0;
+       margin-bottom:23px;
+  }
+
+  .comparison-subtitle-custom-table {
+    color: {{ section.settings.subtitle_color }};
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    margin:0;
+    margin-bottom:37px;
+  }
+
+  .comparison-table-wrapper-custom-table {
+    background: transparent;
+    border-radius: 12px;
+    overflow: hidden;
+    max-width:565px;
+    margin:0 auto;
+  }
+
+  .comparison-header-labels-custom-table {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr 1fr;
+    margin-bottom: 0;
+    background: transparent;
+  }
+
+  .header-label-custom-table {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    background: transparent;
+    margin-bottom:13px;
+  }
+
+  .header-label-custom-table:first-child {
+    {% comment %} visibility: hidden; {% endcomment %}
+  }
+
+  .brand-logo-custom-table {
+    width: 100%;
+    max-width:108px;
+    height: auto;
+    max-height: 39px;
+    object-fit: contain;
+    margin-bottom: 0px;
+  }
+
+  .brand-name-custom-table {
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: 0.5px;
+  }
+
+  .other-brand-name-custom-table {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 20.8px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFAEF;
+  }
+
+  .comparison-table-custom-table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .comparison-row-custom-table {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr 1fr;
+  }
+
+  .comparison-row-custom-table:first-child {
+  }
+
+  .comparison-row-custom-table:first-child .comparison-cell-custom-table:first-child {
+  
+    border-top: 2px solid #EEEEEE4D;
+    border-top-left-radius: 11px;
+    {% comment %} visibility: hidden; {% endcomment %}
+  }
+
+  .comparison-row-custom-table:first-child .comparison-cell-custom-table:nth-child(2),
+  .comparison-row-custom-table:first-child .comparison-cell-custom-table:nth-child(3) {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+    color: #2d2d2d;
+  }
+
+  .comparison-cell-custom-table {
+    padding: 22px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70px;
+  }
+.comparison-cell-custom-table:first-child::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  height: 2px;
+  background-color: rgba(238, 238, 238, 0.3);
+}
+
+.comparison-row-custom-table:last-child .comparison-cell-custom-table:first-child::after {
+  display: none;
+}
+ .comparison-cell-custom-table:first-child {
+  justify-content: flex-start;
+  padding-left: 20px;
+  color: {{ section.settings.feature_text_color }};
+  background-color: {{ section.settings.feature_column_color }};
+  border-bottom: none; /* Change from 2px solid to none */
+  border-left: 2px solid #EEEEEE4D;
+  position: relative; /* Add this */
+  font-family: "Quicksand", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 20.8px;
+letter-spacing: 0.6px;
+vertical-align: middle;
+text-align:left;
+}
+
+  .comparison-row-custom-table:last-child .comparison-cell-custom-table:first-child {
+      border-bottom-left-radius:11px;
+       border-bottom:2px solid #EEEEEE4D;
+    {% comment %} border-bottom: none; {% endcomment %}
+  }
+
+  .comparison-cell-custom-table:nth-child(2) {
+    background-color: {{ section.settings.brand_column_color }};
+    border-left: 2px solid {{ section.settings.background_color }};
+    border-right: 1px solid {{ section.settings.background_color }};
+     border-bottom: none; /* Change to none */
+  position: relative; /* Add this */
+  }
+.comparison-cell-custom-table:nth-child(2)::after,
+.comparison-cell-custom-table:nth-child(3)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 2px;
+  background-color: {{ section.settings.background_color }};
+}
+
+.comparison-row-custom-table:last-child .comparison-cell-custom-table:nth-child(2)::after,
+.comparison-row-custom-table:last-child .comparison-cell-custom-table:nth-child(3)::after {
+  display: none;
+}
+  .comparison-cell-custom-table:nth-child(3) {
+    background-color: {{ section.settings.other_column_color }};
+    border-left: 1px solid {{ section.settings.background_color }};
+    border-bottom: 2px solid {{ section.settings.background_color }};
+    border-bottom: none; /* Change to none */
+  position: relative; /* Add this */
+  }
+
+  .comparison-row-custom-table:last-child .comparison-cell-custom-table:nth-child(2),
+  .comparison-row-custom-table:last-child .comparison-cell-custom-table:nth-child(3) {
+    border-bottom: none;
+  }
+
+.comparison-cell-custom-table svg{
+width: 24px;
+height: 24px;
+
+}
+@media (min-width: 768px) {
+  .comparison-cell-custom-table:first-child{
+  width:257px;
+  }
+  .comparison-cell-custom-table:nth-child(2), .comparison-cell-custom-table:nth-child(3){
+  width:155px;
+  }
+}
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .comparison-section-custom-table {
+      padding: 59px 20px 77px 20px;
+    }
+
+    .comparison-title-custom-table {
+    font-size: 32px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    max-width: 279px;
+     margin: 0 auto;
+     margin-bottom:12px;
+    }
+
+    .comparison-subtitle-custom-table {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 13px;
+        letter-spacing: 0.6px;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .comparison-header-labels-custom-table {
+      grid-template-columns: 1.3fr 1fr 1fr;
+    }
+
+    .brand-logo-custom-table {
+      width: 60px;
+      max-height: 24px;
+    }
+
+    .brand-name-custom-table,
+    .other-brand-name-custom-table {
+      font-size: 12px;
+    }
+
+    .comparison-row-custom-table {
+      grid-template-columns: 1.3fr 1fr 1fr;
+    }
+
+    .comparison-cell-custom-table {
+      padding: 16px 12px;
+      font-size: 12px;
+      min-height: 60px;
+    }
+
+    .comparison-cell-custom-table:first-child {
+font-weight: 400;
+font-size: 10px;
+line-height: 13.08px;
+letter-spacing: 0.38px;
+vertical-align: middle;
+padding-left:12px;
+min-width:161px;
+    }
+.comparison-cell-custom-table svg{
+width: 15.08955192565918px;
+height: 15.08955192565918px;
+
+}
+    .icon-check,
+    .icon-cross {
+      width: 22px;
+      height: 22px;
+    }
+  }
+</style>
+
+<section class="comparison-section-custom-table">
+  <div class="comparison-container-custom-table">
+    <h2 class="comparison-title-custom-table">
+      <span>{{ section.settings.title }}</span>
+    </h2>
+    <p class="comparison-subtitle-custom-table">
+      <span>{{ section.settings.subtitle }}</span>
+    </p>
+
+    <div class="comparison-table-wrapper-custom-table">
+      {%- comment -%} Header Labels Above Table {%- endcomment -%}
+      <div class="comparison-header-labels-custom-table">
+        <div class="header-label-custom-table" style="display:block;"></div>
+        <div class="header-label-custom-table">
+          {% if section.settings.brand_logo != blank %}
+            <img src="{{ section.settings.brand_logo | image_url: width: 160 }}" alt="{{ section.settings.brand_name }}" class="brand-logo-custom-table">
+          {% else %}
+          <span class="brand-name-custom-table">{{ section.settings.brand_name }}</span>
+          {% endif %}
+        </div>
+        <div class="header-label-custom-table">
+          <span class="other-brand-name-custom-table">{{ section.settings.other_brand_name }}</span>
+        </div>
+      </div>
+
+      {%- comment -%} Table Content {%- endcomment -%}
+      <div class="comparison-table-custom-table">
+        {%- comment -%} Feature Rows {%- endcomment -%}
+        {% for block in section.blocks %}
+          {% if block.type == 'header' %}
+            <div class="comparison-row-custom-table" {{ block.shopify_attributes }}>
+              <div class="comparison-cell-custom-table"><span></span></div>
+              <div class="comparison-cell-custom-table"><span>{{ section.settings.brand_name }}</span></div>
+              <div class="comparison-cell-custom-table"><span>{{ section.settings.other_brand_name }}</span></div>
+            </div>
+          {% elsif block.type == 'feature' %}
+            <div class="comparison-row-custom-table" {{ block.shopify_attributes }}>
+              <div class="comparison-cell-custom-table">
+                <span>{{ block.settings.feature_name }}</span>
+              </div>
+              <div class="comparison-cell-custom-table">
+                {% if block.settings.brand_has_feature %}
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.3789 4.86475L8.10858 19.135L1.62207 12.6485" stroke="#346633" stroke-width="3.24324" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                {% else %}
+                  <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.2103 12.0098L23.5633 2.65671C24.1719 2.04832 24.1719 1.06461 23.5633 0.456292C22.9549 -0.152097 21.9712 -0.152097 21.3628 0.456292L12.0097 9.80929L2.65692 0.456292C2.04824 -0.152097 1.0649 -0.152097 0.456511 0.456292C-0.15217 1.06468 -0.15217 2.04832 0.456511 2.65671L9.80922 12.0098L0.456584 21.3628C-0.152097 21.9712 -0.152097 22.9549 0.456584 23.5632C0.600896 23.7079 0.772384 23.8227 0.961193 23.9009C1.15 23.9792 1.35241 24.0193 1.55679 24.0191C1.95509 24.0191 2.35353 23.8667 2.657 23.5632L12.0097 14.2102L21.3628 23.5632C21.5072 23.7079 21.6787 23.8227 21.8675 23.9009C22.0563 23.9791 22.2587 24.0193 22.4631 24.0191C22.8613 24.0191 23.2598 23.8667 23.5633 23.5632C24.1719 22.9548 24.1719 21.9712 23.5633 21.3628L14.2103 12.0098Z" fill="#346633"/>
+                 </svg>
+                {% endif %}
+              </div>
+              <div class="comparison-cell-custom-table">
+                {% if block.settings.other_has_feature %}
+                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.3789 4.86475L8.10858 19.135L1.62207 12.6485" stroke="#346633" stroke-width="3.24324" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                {% else %}
+                  <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.2103 12.0098L23.5633 2.65671C24.1719 2.04832 24.1719 1.06461 23.5633 0.456292C22.9549 -0.152097 21.9712 -0.152097 21.3628 0.456292L12.0097 9.80929L2.65692 0.456292C2.04824 -0.152097 1.0649 -0.152097 0.456511 0.456292C-0.15217 1.06468 -0.15217 2.04832 0.456511 2.65671L9.80922 12.0098L0.456584 21.3628C-0.152097 21.9712 -0.152097 22.9549 0.456584 23.5632C0.600896 23.7079 0.772384 23.8227 0.961193 23.9009C1.15 23.9792 1.35241 24.0193 1.55679 24.0191C1.95509 24.0191 2.35353 23.8667 2.657 23.5632L12.0097 14.2102L21.3628 23.5632C21.5072 23.7079 21.6787 23.8227 21.8675 23.9009C22.0563 23.9791 22.2587 24.0193 22.4631 24.0191C22.8613 24.0191 23.2598 23.8667 23.5633 23.5632C24.1719 22.9548 24.1719 21.9712 23.5633 21.3628L14.2103 12.0098Z" fill="#346633"/>
+                    </svg>
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Comparison Table",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Why Pet Owners Choose Logan's"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Discover what sets our natural pet supplements apart."
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#4A7C59"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "header",
+      "content": "Brand Column"
+    },
+    {
+      "type": "text",
+      "id": "brand_name",
+      "label": "Brand Name",
+      "default": "LOGAN'S"
+    },
+    {
+      "type": "image_picker",
+      "id": "brand_logo",
+      "label": "Brand Logo"
+    },
+    {
+      "type": "color",
+      "id": "feature_column_color",
+      "label": "Feature Column Background",
+      "default": "#4A7C59"
+    },
+    {
+      "type": "color",
+      "id": "feature_text_color",
+      "label": "Feature Column Text Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "brand_column_color",
+      "label": "Brand Column Background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "header",
+      "content": "Other Brand Column"
+    },
+    {
+      "type": "text",
+      "id": "other_brand_name",
+      "label": "Other Brand Name",
+      "default": "Other Brands"
+    },
+    {
+      "type": "color",
+      "id": "other_column_color",
+      "label": "Other Column Background",
+      "default": "#F5F5F5"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "header",
+      "name": "Header Row",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "This creates the header row inside the table. Only one header block is needed."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Feature Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature_name",
+          "label": "Feature Name",
+          "default": "Feature Name"
+        },
+        {
+          "type": "checkbox",
+          "id": "brand_has_feature",
+          "label": "Your Brand Has Feature",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "other_has_feature",
+          "label": "Other Brand Has Feature",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Comparison Table",
+      "blocks": [
+        {
+          "type": "header"
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_name": "Vet Nutritionist approved",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_name": "Made in the UK",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_name": "Human-grade ingredients",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_name": "100% natural with no fillers",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_name": "Transparent sourcing",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

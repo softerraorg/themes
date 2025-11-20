@@ -1,0 +1,362 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "ss_contact_form_4_iX4NA": {
+      "type": "ss-contact-form-4",
+      "disabled": true,
+      "settings": {
+        "header-00544c5ea5fff7f2ddac5c7da74656eb": null,
+        "header-892a5d7b0bb1596cf2fa52226edded0e": null,
+        "layout": "image_form",
+        "layout_mobile": "form_image",
+        "layout_gap": 16,
+        "layout_gap_mobile": 16,
+        "layout_mt": 48,
+        "layout_mt_mobile": 24,
+        "header-2561054a61492c9173f8e8dfdc7b1a28": null,
+        "content_align": "center",
+        "content_align_mobile": "center",
+        "header-ba708e6d6514b36efdc66de2f52779e0": null,
+        "image": "shopify://shop_images/Dog_on_computer_-_Contact_us_form.png",
+        "image_radius": 20,
+        "image_border_thickness": 0,
+        "header-d81356b9a355ccb9d4f5bb3646036176": null,
+        "form_padding_horizontal": 30,
+        "form_padding_horizontal_mobile": 18,
+        "form_padding_vertical": 40,
+        "form_padding_vertical_mobile": 30,
+        "form_radius": 20,
+        "form_border_thickness": 0,
+        "form_gap": 20,
+        "form_gap_mobile": 10,
+        "header-f7ca1583ceaa195d43ad6a99ce4655ac": null,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 14,
+        "title_size_mobile": 12,
+        "title_height": 130,
+        "header-79e6d9ec4e80f5ae6329478951081d28": null,
+        "required_text": "*",
+        "required_custom": false,
+        "required_font": "josefin_sans_n4",
+        "required_size": 14,
+        "required_size_mobile": 14,
+        "required_height": 130,
+        "header-bcd781d6c2371ff203843a31e6656580": null,
+        "label_custom": false,
+        "label_font": "josefin_sans_n4",
+        "label_size": 12,
+        "label_size_mobile": 12,
+        "label_height": 130,
+        "label_mt": 8,
+        "label_mt_mobile": 8,
+        "header-22a64e47dd61b4def898779698511363": null,
+        "input_custom": false,
+        "input_font": "josefin_sans_n4",
+        "input_size": 16,
+        "input_size_mobile": 16,
+        "input_height": 150,
+        "input_padding_horizontal": 26,
+        "input_padding_horizontal_mobile": 20,
+        "input_padding_vertical": 14,
+        "input_padding_vertical_mobile": 14,
+        "input_radius": 28,
+        "input_border_thickness": 1,
+        "input_mt": 10,
+        "input_mt_mobile": 10,
+        "header-fe95e0faa5d6acd1e973b347ae3cc3c1": null,
+        "checkbox_custom": false,
+        "checkbox_font": "josefin_sans_n4",
+        "checkbox_size": 16,
+        "checkbox_size_mobile": 14,
+        "checkbox_height": 130,
+        "checkbox_radius": 4,
+        "header-13b62e0d87ee5d1b19babce464eeab5f": null,
+        "success_text": "Thank you for getting in touch. Someone will be in touch in due course.",
+        "success_text_custom": false,
+        "success_text_font": "josefin_sans_n4",
+        "success_text_size": 24,
+        "success_text_size_mobile": 20,
+        "success_text_height": 150,
+        "success_text_align": "center",
+        "success_text_align_mobile": "center",
+        "header-4113d1c06046bc9ffc4d44f804272604": null,
+        "error_text_custom": false,
+        "error_text_font": "josefin_sans_n4",
+        "error_text_size": 16,
+        "error_text_size_mobile": 14,
+        "error_text_height": 150,
+        "error_text_align": "left",
+        "error_text_align_mobile": "left",
+        "header-96dc77233a84c1f0a2462b2c6a6e5637": null,
+        "submit": "SUBMIT",
+        "submit_custom": false,
+        "submit_font": "josefin_sans_n4",
+        "submit_size": 16,
+        "submit_size_mobile": 14,
+        "submit_height": 100,
+        "submit_padding_horizontal": 40,
+        "submit_padding_horizontal_mobile": 40,
+        "submit_padding_vertical": 16,
+        "submit_padding_vertical_mobile": 14,
+        "submit_radius": 50,
+        "submit_border_thickness": 0,
+        "submit_mt": 32,
+        "submit_mt_mobile": 30,
+        "header-c73812af9b07ddf4bcd679f421908f88": null,
+        "form_bottom_text": "<p>*Fields marked with an asterisk are required.</p>",
+        "form_bottom_text_custom": false,
+        "form_bottom_text_font": "josefin_sans_n4",
+        "form_bottom_text_size": 12,
+        "form_bottom_text_size_mobile": 12,
+        "form_bottom_text_height": 150,
+        "form_bottom_text_mt": 50,
+        "form_bottom_text_mt_mobile": 40,
+        "form_bottom_text_align": "left",
+        "form_bottom_text_align_mobile": "left",
+        "header-983bd67c8d7756c93f91b180d6ab2867": null,
+        "image_border_color": "#121212",
+        "header-2fcc7628a40177543be1acb92b6be9f5": null,
+        "title_color": "#121212",
+        "required_color": "#121212",
+        "label_color": "#121212",
+        "form_bottom_text_color": "#121212",
+        "form_bg_color": "#ffffff",
+        "form_border_color": "#121212",
+        "header-70952809595f88abb8cb8ac39553c704": null,
+        "input_color": "#121212",
+        "placeholder_color": "#121212",
+        "input_bg_color": "#ffffff",
+        "input_border_color": "#b3b3b3",
+        "input_border_hover_color": "#121212",
+        "input_active_color": "#121212",
+        "select_icon_color": "#676879",
+        "header-d6554d712035d9e322b1185b95ae1382": null,
+        "checkbox_color": "#121212",
+        "checkbox_checkmar_color": "#ffffff",
+        "checkbox_bg_color": "#ffffff",
+        "checkbox_bg_active_color": "#121212",
+        "checkbox_border_color": "#121212",
+        "checkbox_border_active_color": "#121212",
+        "header-01bf805e939536c45fadf8b7d53108ce": null,
+        "submit_color": "#ffffff",
+        "submit_hover_color": "#ffffff",
+        "submit_bg_color": "#121212",
+        "submit_bg_hover_color": "#222222",
+        "submit_border_color": "#121212",
+        "submit_border_hover_color": "#121212",
+        "header-5610234edc18920074657748a12b801b": null,
+        "success_text_color": "#121212",
+        "error_text_color": "#c70a24",
+        "background_color": "#f3f3f3",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "header-7f934a4eddcfd031dd76525b1b19ecfc": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "header-f61287bd958a309fddde8a0a927c9e93": null,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "header-f185e804c9aafd24b22e66b0882077bd": null,
+        "background_image": null,
+        "full_width": false,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      },
+      "blocks": {
+        "heading_bgEhh": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "<h4>Thanks for getting in touch</h4>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 44,
+            "heading_size_mobile": 32,
+            "heading_height": 130,
+            "heading_max_width": 60,
+            "heading_mt": 0,
+            "heading_mt_mobile": 0,
+            "heading_color": "#121212"
+          }
+        },
+        "text_TQVn4": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>We will get back to you in due course</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 16,
+            "text_size_mobile": 14,
+            "text_height": 150,
+            "text_max_width": 60,
+            "text_mt": 16,
+            "text_mt_mobile": 16,
+            "text_color": "#121212"
+          }
+        },
+        "text_field_DWHFb": {
+          "type": "text_field",
+          "disabled": false,
+          "settings": {
+            "name": "First name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "FIRST NAME*",
+            "type": "text",
+            "width": 50
+          }
+        },
+        "text_field_7DHCt": {
+          "type": "text_field",
+          "disabled": false,
+          "settings": {
+            "name": "Last name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "LAST NAME*",
+            "type": "text",
+            "width": 50
+          }
+        },
+        "text_field_KLmtx": {
+          "type": "text_field",
+          "disabled": false,
+          "settings": {
+            "name": "Email",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "EMAIL ADDRESS*",
+            "type": "email",
+            "width": 100
+          }
+        },
+        "text_field_mDAAW": {
+          "type": "text_field",
+          "disabled": false,
+          "settings": {
+            "name": "Company name",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "COMPANY NAME",
+            "type": "text",
+            "width": 100
+          }
+        },
+        "text_field_w8zxR": {
+          "type": "text_field",
+          "disabled": false,
+          "settings": {
+            "name": "Phone number",
+            "required": true,
+            "title": "",
+            "label": "",
+            "placeholder": "YOUR ORDER NUMBER",
+            "type": "tel",
+            "width": 100
+          }
+        },
+        "textarea_hVytr": {
+          "type": "textarea",
+          "disabled": false,
+          "settings": {
+            "name": "Please share more details about your enquiry",
+            "required": false,
+            "title": "",
+            "label": "",
+            "placeholder": "MESSAGE",
+            "type": "textarea",
+            "width": 100
+          }
+        },
+        "bottom_text_Dwkxh": {
+          "type": "bottom_text",
+          "disabled": false,
+          "settings": {
+            "text": "",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 12,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "caption_max_width": 80,
+            "text_mt": 28,
+            "text_mt_mobile": 24,
+            "text_color": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "heading_bgEhh",
+        "text_TQVn4",
+        "text_field_DWHFb",
+        "text_field_7DHCt",
+        "text_field_KLmtx",
+        "text_field_mDAAW",
+        "text_field_w8zxR",
+        "textarea_hVytr",
+        "bottom_text_Dwkxh"
+      ]
+    },
+    "header": {
+      "disabled": false,
+      "settings": {
+        "mobile_logo_position": "center",
+        "menu_type_desktop": "mega",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": false,
+        "margin_bottom": 0,
+        "padding_top": 13,
+        "padding_bottom": 13
+      },
+      "blocks": {}
+    },
+    "ss_scrolling_announcement_bar_RePTcF": {
+      "disabled": false,
+      "settings": {
+        "ss_font_family": "barlow_n7",
+        "bg": "#fffaef",
+        "text_color": "#346633",
+        "padding_horizontal": 11.5,
+        "padding_vertical": 11.5
+      },
+      "blocks": {
+        "text_ktpQdz": {
+          "settings": {
+            "text": "14 Day money back guarantee"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_zrr8JX",
+    "header",
+    "ss_scrolling_announcement_bar_RePTcF",
+    "ss_contact_form_4_iX4NA",
+    "1742314504528932b9"
+  ]
+}

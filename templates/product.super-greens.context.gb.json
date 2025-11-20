@@ -1,0 +1,347 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.super-greens.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "ss_tabs_block_NUrHF": {
+      "type": "ss-tabs-block",
+      "disabled": false,
+      "settings": {
+        "header-5d4430c8c89f2f0dbc44ed3537d91cd4": null,
+        "header-c1d2e378fe0e571a1e2aff04882ad4b5": null,
+        "header-d34082aaa36f4947961d751f6fd6ed6e": null,
+        "close_other": true,
+        "open_default": false,
+        "subtitle": "",
+        "subtitle_color": "#121212",
+        "subtitle_font_size": 10,
+        "title": "",
+        "title_font_size": 10,
+        "title_color": "#121212",
+        "arrow_size": 14,
+        "arrow_color": "#121212",
+        "icon_width": 22,
+        "text_color": "#121212",
+        "question_font_size": 13,
+        "answer_color": "#121212",
+        "answer_font_size": 12,
+        "border_color": "#f2f2f2",
+        "header-6c122a72812e194c094f741916eaff03": null,
+        "background-color": "#ffffff",
+        "header-afc4e5b2203526bad05659b45c81c7ce": null,
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "padding_x_desktop": 0,
+        "padding_x": 0,
+        "header-a4ee78cb0551212cb43bfb6018075545": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "header-bd0cb091ca7abda0d33d601ee9192cac": null,
+        "button_padding_y": 10,
+        "header-8c74efefb6c743e7ba6fbbe66dd65811": null
+      },
+      "blocks": {
+        "tab_J9dqX": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#121212",
+            "icon": "chat",
+            "image": null,
+            "question": "Product Description",
+            "answer": "",
+            "answer_html": "{{ product.description }}"
+          }
+        },
+        "tab_hDjaM": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#b01e28",
+            "icon": "heart",
+            "image": null,
+            "question": "Benefits",
+            "answer": "<ul><li>Supports immune system</li><li> Gut health</li><li> Rich in antioxidants and essential vitamins for overall wellbeing.</li></ul>",
+            "answer_html": ""
+          }
+        },
+        "tab_cxpBk": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#bf9b30",
+            "icon": "shield",
+            "image": null,
+            "question": "How much to use",
+            "answer": "<p>Small Dog (1kg-12kg) - 1 tsp / 2.5g Daily </p><p>Medium Dog (12kg-24kg - 2 tsp / 5g Daily </p><p>Large Dog (24kg+) - 2-3 tsp / up to 7.5g Daily </p><p>We advise this to introduced gradually over a period if a week.</p>",
+            "answer_html": ""
+          }
+        },
+        "tab_VENje": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#67a518",
+            "icon": "plant",
+            "image": null,
+            "question": "Analytical Constituents",
+            "answer": "<ul><li>Crude Protein 34%</li><li>Crude Fat 3.3%</li><li>Total Ash 10.5%</li><li>Crude Fibre 17%</li><li>Moisture 8%</li></ul>",
+            "answer_html": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_J9dqX",
+        "tab_hDjaM",
+        "tab_cxpBk",
+        "tab_VENje"
+      ],
+      "name": "SS - Product Tabs"
+    },
+    "17479219631a8dd64c": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_bundle_Nyyxg": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-bundle/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": false,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_bundle_Nyyxg"
+      ]
+    },
+    "1743776552612d1cbc": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_qb_Vx4kF": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-qb/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": false,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_qb_Vx4kF"
+      ]
+    },
+    "ss_simple_faq_PKEYU": {
+      "type": "ss-simple-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "icon_color": "#ffffff",
+        "hover_color": "#efefef",
+        "question_color": "#ffffff",
+        "background_color": "#2e8b57",
+        "answer_color": "#000000",
+        "answer_bg_color": "#ffffff",
+        "questions-font-size": 1.5
+      },
+      "blocks": {
+        "text_xPgi3": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Do you offer free shipping?",
+            "answer": "<p>Yes, we provide free standard shipping on all orders over £20.00 which will be added automatically for you. For orders under £20.00 a shipping fee applies, which will be shown at checkout.</p>"
+          }
+        },
+        "text_nqBzA": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us.</p>"
+          }
+        },
+        "text_WV4Tq": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is your Super Greens Powder suitable for cats?",
+            "answer": "<p>Yes of course, this product is also suitable for cats. Simply adjust the serving size according to your cats weight.</p>"
+          }
+        },
+        "text_hBPaC": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What's the Super Greens Powder shelf life?",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness.</p>"
+          }
+        },
+        "text_J7WT8": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients do you use in your Super Greens Powder?",
+            "answer": "<p>Our Super Greens Powder contains a perfect blend of Broccoli Powder, Kale Powder, Spinach Powder and Spirulina Powder. At Logan’s, we use human-grade whole food ingredients for all our supplements. Our products do not contain any additives or preservatives.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_xPgi3",
+        "text_nqBzA",
+        "text_WV4Tq",
+        "text_hBPaC",
+        "text_J7WT8"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {
+        "text_rzVg6": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "YOUR DAILY DOSE OF LEAFY GREEN GOODNESS",
+            "text_style": "uppercase"
+          }
+        },
+        "price": {
+          "disabled": false,
+          "settings": {}
+        },
+        "buy_buttons_i3Ukp": {
+          "type": "buy_buttons",
+          "disabled": false,
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_rzVg6",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "price",
+        "description",
+        "variant_picker",
+        "buy_buttons_i3Ukp",
+        "quantity_selector"
+      ]
+    },
+    "related-products": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "1742494772e597f83f": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "disabled": false,
+          "settings": {}
+        },
+        "judge_me_reviews_featured_carousel_yyHXf": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": false,
+          "settings": {
+            "paragraph-6552686c439c7eb0a4799a82bba2b307": null,
+            "maxwidth": 1080,
+            "paragraph-d60dfeedd85f115c6e5ffeddeb272bea": null
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_Kkb7G7",
+        "judge_me_reviews_featured_carousel_yyHXf"
+      ]
+    },
+    "ss_product_ingredients_5_gkhKFQ": {
+      "settings": {
+        "heading": "<p>Super Greens - Ingredients </p>",
+        "small_text_size": 118,
+        "arrow_color": "#121212",
+        "full_width": true
+      },
+      "blocks": {
+        "card_gWwqyU": {
+          "settings": {
+            "image": "shopify://shop_images/3_ba152397-86b1-4925-846f-bf5ab6570d76.png",
+            "title": "Why Add Broccoli to Your Pet’s Diet?",
+            "text": "<p>Broccoli powder is packed with antioxidants, fiber, and essential nutrients that support your pet’s immune system, digestive health, and overall well-being. It's a natural way to boost vitamin intake and promote energy levels in dogs and cats.</p><p></p>",
+            "ingredients": "broccoli, antioxidant, anti-inflammatory, digestion, detox, immune support, superfood, vitamin c, fibre, pet nutrition"
+          }
+        },
+        "card_8TGbq": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/1_faa2bf34-ce03-4976-88b7-94a13310e24b.png",
+            "image_url": "",
+            "title": "Why Spinach Helps Boost Pet Vitality",
+            "text": "<p>Spinach powder is loaded with iron, antioxidants, and essential vitamins like A, C, and K that support healthy skin, coat, vision, and bone strength in pets. It’s a natural source of dietary fibre that promotes digestion and gut health while boosting energy and vitality. An easy way to add superfood benefits to your dog or cat’s daily routine.</p>",
+            "ingredients": "spinach, antioxidant, iron, digestion, vision, fibre, immune support, pet nutrition, superfood, energy"
+          }
+        },
+        "card_Aj7Yq": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/2_c24609c0-64ef-493a-867e-3caea62af642.png",
+            "image_url": "",
+            "title": "Kale’s Health Benefits for Dogs & Cats",
+            "text": "<p>Kale powder is a powerhouse of nutrients, packed with antioxidants, calcium, and vitamins A, C, and K. It helps support your pet’s immune function, bone health, and skin condition. Kale is also low in calories and rich in fiber, promoting healthy digestion and weight control — an ideal addition to your pet’s daily wellness routine.</p>",
+            "ingredients": "kale, antioxidant, calcium, vitamin A, vitamin C, vitamin K, bone health, digestion, immune support, low calorie, pet nutrition"
+          }
+        },
+        "card_pja3L": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/4_34e8db33-b4e0-4f54-93fd-be1b1d3d7278.png",
+            "image_url": "",
+            "title": "What Makes Spirulina So Powerful for Pets?",
+            "text": "<p>Spirulina powder is a nutrient-dense superfood loaded with protein, B vitamins, and essential minerals. It helps support immune health, reduce inflammation, and improve coat shine. Spirulina’s natural detoxifying properties also promote overall well-being, making it a powerful supplement for dogs and cats of all ages.</p>",
+            "ingredients": "spirulina, superfood, immune support, inflammation, detox, protein, B vitamins, coat health, pet wellness, natural supplement"
+          }
+        }
+      },
+      "block_order": [
+        "card_gWwqyU",
+        "card_8TGbq",
+        "card_Aj7Yq",
+        "card_pja3L"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "ss_tabs_block_NUrHF",
+    "17479219631a8dd64c",
+    "1743776552612d1cbc",
+    "related-products",
+    "1742494772e597f83f",
+    "ss_product_ingredients_5_gkhKFQ",
+    "ss_simple_faq_PKEYU"
+  ]
+}

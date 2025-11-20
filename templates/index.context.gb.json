@@ -1,0 +1,1787 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "hero_slider_HiT3E": {
+      "type": "hero-slider",
+      "disabled": false,
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 10,
+        "left_arrow": "shopify://shop_images/Button_-_Next_slide.svg",
+        "right_arrow": "shopify://shop_images/Button_-_Next_slide_1.svg"
+      },
+      "blocks": {
+        "slide_wFxJ9": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "top_image": "shopify://shop_images/Mask_group_4.png",
+            "top_image_desktop": "shopify://shop_images/background.svg",
+            "top_image_mobile": null,
+            "bottom_image": "shopify://shop_images/sr7-img.png",
+            "bg_color": "#faf3ec",
+            "heading": "Natural supplements for healthier, happier pets.",
+            "subtext": "Human-grade, vet-approved blends that help your pet thrive — naturally.",
+            "button_text": "Shop All",
+            "button_link": "",
+            "hero_image": "shopify://shop_images/Rectangle_4.jpg"
+          }
+        },
+        "slide_nQi8E": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "top_image": "shopify://shop_images/Mask_group_4.png",
+            "top_image_desktop": "shopify://shop_images/background.svg",
+            "top_image_mobile": null,
+            "bottom_image": "shopify://shop_images/sr7-img.png",
+            "bg_color": "#faf3ec",
+            "heading": "Comfort for Sensitive Tummies",
+            "subtext": "Soothe and support your pet’s digestion the natural way.",
+            "button_text": "Shop All",
+            "button_link": "",
+            "hero_image": "shopify://shop_images/Rectangle_4_2.png"
+          }
+        },
+        "slide_7TdAH": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "top_image": "shopify://shop_images/Mask_group_4.png",
+            "top_image_desktop": "shopify://shop_images/background.svg",
+            "top_image_mobile": null,
+            "bottom_image": "shopify://shop_images/sr7-img.png",
+            "bg_color": "#faf3ec",
+            "heading": "Nature’s Remedy for Digestion & Gut Health",
+            "subtext": "Packed with natural fiber to keep your pet’s tummy happy",
+            "button_text": "Shop All",
+            "button_link": "",
+            "hero_image": "shopify://shop_images/Rectangle_4_3.png"
+          }
+        }
+      },
+      "block_order": [
+        "slide_wFxJ9",
+        "slide_nQi8E",
+        "slide_7TdAH"
+      ],
+      "name": "Hero Slider Section"
+    },
+    "ss_hero_1_xB3GB": {
+      "type": "ss-hero-1",
+      "disabled": true,
+      "settings": {
+        "header-65ffbab9bbde3e0614515925a2b397ac": null,
+        "fixed_height": "fixed_height",
+        "hero_fixed_height": 760,
+        "hero_fixed_height_mobile": 450,
+        "vertical_alignment": "flex-start",
+        "vertical_alignment_mobile": "flex-start",
+        "horizontal_alignment": "center",
+        "horizontal_alignment_mobile": "center",
+        "interval": 5,
+        "header-83bcaa07cef7d488ca89d83b58c3ff15": null,
+        "image_radius": 0,
+        "image_overlay": 0.4,
+        "header-15417bf467a3d0428b01a0a2cc8c92ad": null,
+        "title": "<h1>Logan's Pet Supplements </h1>",
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 72,
+        "title_size_mobile": 42,
+        "title_height": 110,
+        "header-83ad77c46fdb3e39006730e19a1ce894": null,
+        "subtitle": "<p>Wholesome, human grade ingredients, Pet Nutritionist approve your pets will love</p>",
+        "subtitle_custom": false,
+        "subtitle_font": "josefin_sans_n4",
+        "subtitle_size": 16,
+        "subtitle_size_mobile": 16,
+        "subtitle_height": 150,
+        "subtitle_mt": 20,
+        "header-52886d5822ecc92af0a9c3cd12eef569": null,
+        "buttons_mt": 32,
+        "buttons_gap": 16,
+        "header-8c6e944cd9b33efbd712c7996f83f1cd": null,
+        "button": "",
+        "button_url": "shopify://collections/all",
+        "header-05ed17301fae58921216d346bc56c535": null,
+        "second_button": "Shop all",
+        "second_button_url": "shopify://collections/all",
+        "button_custom": false,
+        "button_font": "josefin_sans_n4",
+        "button_size": 16,
+        "button_size_mobile": 16,
+        "button_height": 100,
+        "button_padding_vertical": 16,
+        "button_padding_vertical_mobile": 10,
+        "button_padding_horizontal": 32,
+        "button_padding_horizontal_mobile": 36,
+        "button_radius": 56,
+        "button_border_thickness": 0,
+        "header-19a6f342113622c70aae23157f4c4a83": null,
+        "button_color": "#121212",
+        "button_hover_color": "#ffffff",
+        "button_bg_color": "#ffffff",
+        "button_bg_hover_color": "#121212",
+        "button_border_color": "#121212",
+        "button_border_hover_color": "#121212",
+        "header-3d4dbf3a67e10f72e84e12c03ec16516": null,
+        "second_button_color": "#121212",
+        "second_button_hover_color": "#ffffff",
+        "second_button_bg_color": "#ffffff",
+        "second_button_bg_hover_color": "#121212",
+        "second_button_border_color": "#121212",
+        "second_button_border_hover_color": "#121212",
+        "header-4039bbe599adb1319f0d5a2f33b91fe7": null,
+        "title_color": "#ffffff",
+        "subtitle_color": "#ffffff",
+        "image_overlay_color": "#121212",
+        "background_color": "",
+        "header-785ea31e436fa53454fd400c54bc2ade": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "header-389995b852c59bb54eb14ebb3221d432": null,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "header-ada7778aebaa1e18be58aabd78701af5": null,
+        "full_width": true,
+        "content_width": 1200,
+        "section_radius": 0,
+        "lazy_load": false
+      },
+      "blocks": {
+        "slide_mHL3w": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/All_5_Homepage_banner_desktop.jpg",
+            "image_mobile": "shopify://shop_images/All_5_Homepage_banner_Mobile.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "slide_mHL3w"
+      ],
+      "name": "SS - Hero #1"
+    },
+    "custom_featured_collection_pMzeG": {
+      "type": "custom-featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "all-products",
+        "products_to_show": 10,
+        "header-6d8c11b0d715bb3186b7d050fd3d3e56": null,
+        "title": "Support your pet’s health — naturally",
+        "heading_size": "h1",
+        "description": "<p>Wholesome, natural supplements trusted by pet owners across the UK.<br/><br/></p>",
+        "show_description": false,
+        "description_style": "body",
+        "header-dc6e597418469d02c14776db83f6933c": null,
+        "columns_desktop": 5,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-6b314473-5ee6-4853-b9f4-5ea8ca8be46b",
+        "header-7e58327b9c2f2fe4101cd52346a1daae": null,
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "header-407c0d2c1f865d07488b6f85813e946d": null,
+        "prev_button_image": "shopify://shop_images/Button_-_Next_slide.svg",
+        "next_button_image": "shopify://shop_images/Button_-_Next_slide_1.svg",
+        "header-d8712a53d1e0bb4a229fa94eb32a99a2": null,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "header-8d0354e5b9e41d2516c37676be4ce84a": null,
+        "padding_top": 78,
+        "padding_bottom": 40
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Display Colllection"
+    },
+    "collection_slider_splide_cEeTL": {
+      "type": "collection-slider-splide",
+      "disabled": false,
+      "settings": {
+        "collection": "all-products",
+        "products_to_show": 13,
+        "header-591fc3bd59dd1f4470ca1a7ad1c74e72": null,
+        "slider_type": "loop",
+        "columns_desktop": 5,
+        "slides_to_scroll": 1,
+        "gap_desktop": 20,
+        "gap_mobile": 12,
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "transition_speed": 600,
+        "show_pagination": false,
+        "header-5002d86c35d0bdb6f00c57f6bdd59008": null,
+        "prev_button_image": "shopify://shop_images/Button_-_Next_slide.svg",
+        "next_button_image": "shopify://shop_images/Button_-_Next_slide_1.svg",
+        "header-d53e462f321fdbf30abf2cb562c36ca8": null,
+        "title": "Support your pet’s health — naturally",
+        "heading_size": "h1",
+        "description": "<p>Wholesome, natural supplements trusted by pet owners across the UK.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "header-319d3689024b0402874e5fe373684972": null,
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "header-683b73fb8d0d086bc008c1f73b70f001": null,
+        "columns_mobile": "1",
+        "header-be7837fa7b7c44346be92280610f3c33": null,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-6b314473-5ee6-4853-b9f4-5ea8ca8be46b",
+        "header-c1954e11b61aadc23c6eeefc93029a89": null,
+        "padding_top": 78,
+        "padding_bottom": 40
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Collection Slider"
+    },
+    "featured_cards_mBNeM": {
+      "type": "featured-cards",
+      "disabled": false,
+      "settings": {
+        "padding_top": 40,
+        "padding_bottom": 40
+      },
+      "blocks": {
+        "feature_card_qEthR": {
+          "type": "feature_card",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_1.svg",
+            "title": "Made in Britain",
+            "background_color": "#fffaef"
+          }
+        },
+        "feature_card_FTMJE": {
+          "type": "feature_card",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Frame.svg",
+            "title": "Vet Approved",
+            "background_color": "#fffaef"
+          }
+        },
+        "feature_card_NpFnx": {
+          "type": "feature_card",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1.svg",
+            "title": "Human Grade Ingredients",
+            "background_color": "#fffaef"
+          }
+        },
+        "feature_card_3LQ3b": {
+          "type": "feature_card",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_2.svg",
+            "title": " No Fillers or Additives",
+            "background_color": "#fffaef"
+          }
+        }
+      },
+      "block_order": [
+        "feature_card_qEthR",
+        "feature_card_FTMJE",
+        "feature_card_NpFnx",
+        "feature_card_3LQ3b"
+      ],
+      "name": "Feature Cards"
+    },
+    "custom_text_image_NPQ68": {
+      "type": "custom-text-image",
+      "disabled": false,
+      "settings": {
+        "background_image": "shopify://shop_images/Vector_4.png",
+        "background_color": "#ffffff",
+        "mobile_background_color": "#fffaef",
+        "corner_image_desktop": "shopify://shop_images/birds_0f4649db-b5c5-41e9-b83d-e6fbde37c97e.svg",
+        "corner_image_mobile": "shopify://shop_images/Frame_60.png",
+        "corner_image_width": 60,
+        "heading": "Your best friend deserves the best",
+        "text": "<p>We believe pets aren't 'just pets' – they're family. That's why every Logical's supplement is made from human-grade ingredients and is Pet Nutritionist approved, giving your pet the natural goodness they deserve.</p>",
+        "main_image_desktop": "shopify://shop_images/Group_514932_1.png",
+        "main_image_mobile": "shopify://shop_images/Group_514931.png",
+        "layout": "text-left",
+        "padding_top": 40,
+        "padding_bottom": 122
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Custom Image Text"
+    },
+    "comparison_table_FVdXp": {
+      "type": "comparison-table",
+      "disabled": false,
+      "settings": {
+        "title": "Why Pet Owners Choose Logan's",
+        "subtitle": "Discover what sets our natural pet supplements apart.",
+        "background_color": "#346633",
+        "title_color": "#ffffff",
+        "subtitle_color": "#ffffff",
+        "header-b69915e991871bc22be6e705ef790bdf": null,
+        "brand_name": "LOGAN'S",
+        "brand_logo": "shopify://shop_images/Mask_group_6.png",
+        "feature_column_color": "#346633",
+        "feature_text_color": "#ffffff",
+        "brand_column_color": "#ffffff",
+        "header-c454730c1eebefe7ee7cdd6ee7d588e4": null,
+        "other_brand_name": "Other Brands",
+        "other_column_color": "#f9f4e9"
+      },
+      "blocks": {
+        "feature_d3FjJ": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "feature_name": "Vet Nutritionist approved",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        "feature_gF7TY": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "feature_name": "Made in the UK",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        "feature_6LJd6": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "feature_name": "Human-grade ingredients",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        "feature_tz8YD": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "feature_name": "100% natural with no fillers",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        },
+        "feature_PtAJr": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "feature_name": "Transparent sourcing",
+            "brand_has_feature": true,
+            "other_has_feature": false
+          }
+        }
+      },
+      "block_order": [
+        "feature_d3FjJ",
+        "feature_gF7TY",
+        "feature_6LJd6",
+        "feature_tz8YD",
+        "feature_PtAJr"
+      ],
+      "name": "Comparison Table"
+    },
+    "image_with_content_Jeya7": {
+      "type": "image-with-content",
+      "disabled": false,
+      "settings": {
+        "header-28da360cbb03df2c726e0f837dbb2b86": null,
+        "title": "The Logan Promise",
+        "description": "Naturally Simple. Completely Honest — That's Our Promise To You And Your Pets",
+        "title_color": "#346633",
+        "description_color": "#121212",
+        "header-d794a5b74af9c39d58d74792deab66a3": null,
+        "background_color": "#fffdf7",
+        "header-2b08f3e246812cff3277c7a138000916": null,
+        "main_image": "shopify://shop_images/Rectangle_2035.png",
+        "image_position": "left",
+        "image_border_radius": 0,
+        "container_max_width": 1130,
+        "grid_gap": 106,
+        "header-91135f696b175fc773cd57078c66bdb3": null,
+        "corner_image_top": "shopify://shop_images/springs.svg",
+        "corner_image_bottom": "shopify://shop_images/sr7-img_1.png",
+        "corner_image_size": 120,
+        "corner_image_size_btm": 310,
+        "corner_image_opacity": 100,
+        "header-a273a0ff4e60ec8217a0903bee6ce0ad": null,
+        "accordion_background": "#fffdf7",
+        "accordion_border_color": "#346633",
+        "accordion_title_color": "#000000",
+        "accordion_text_color": "#121212",
+        "header-da7304f2a7af3753bfc026e08eec9baf": null,
+        "heading_color": "#346633",
+        "subheading_color": "#7a7a7a",
+        "text_color": "#7a7a7a",
+        "header-4750c40f8d1b0634e66192eee7b3c476": null,
+        "button_background": "#346633",
+        "button_hover_background": "#346633",
+        "button_text_color": "#ffffff",
+        "padding_top": 120,
+        "padding_bottom": 70
+      },
+      "blocks": {
+        "accordion_GcmTD": {
+          "type": "accordion",
+          "disabled": false,
+          "settings": {
+            "title": "No Fillers Or Nasties",
+            "content": "We believe in transparency and quality. Our products contain only natural ingredients with no artificial fillers, preservatives, or harmful additives.",
+            "icon_image": "shopify://shop_images/Frame_1_50bd6bf3-6876-4806-8d2c-7dc69fd859c3.svg"
+          }
+        },
+        "accordion_6P899": {
+          "type": "accordion",
+          "disabled": false,
+          "settings": {
+            "title": "Human-Grade Ingredients",
+            "content": "Every ingredient we use meets human-grade quality standards. If it's not good enough for us, it's not good enough for your pet.",
+            "icon_image": "shopify://shop_images/Group_1_be9e2f99-a51c-4949-a05e-c7a94525f265.svg"
+          }
+        },
+        "accordion_VqnEK": {
+          "type": "accordion",
+          "disabled": false,
+          "settings": {
+            "title": "Pet Nutritionist Approved",
+            "content": "All our formulations are developed and approved by certified pet nutritionists to ensure optimal health benefits for your furry friends.",
+            "icon_image": "shopify://shop_images/Frame_2.svg"
+          }
+        },
+        "accordion_Fx98m": {
+          "type": "accordion",
+          "disabled": false,
+          "settings": {
+            "title": "100% Happiness Guarantee",
+            "content": "We stand behind our products. If you or your pet aren't completely satisfied, we'll make it right with our 100% money-back guarantee.",
+            "icon_image": "shopify://shop_images/Frame_3.svg"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_GcmTD",
+        "accordion_6P899",
+        "accordion_VqnEK",
+        "accordion_Fx98m"
+      ],
+      "name": "Image with content"
+    },
+    "subscribe_and_save_C9fnh": {
+      "type": "subscribe-and-save",
+      "disabled": false,
+      "settings": {
+        "background_color": "#346633",
+        "heading": "Subscribe & Save",
+        "subheading": "Order once — we’ll take care of the rest.",
+        "main_image_desktop": "shopify://shop_images/Frame_21.png",
+        "main_image_mobile": "shopify://shop_images/Frame_21_2.png",
+        "corner_image_top_left": "shopify://shop_images/Mask_group_15.png",
+        "corner_image_bottom_right": "shopify://shop_images/Mask_group_16.png",
+        "corner_image_size": 255,
+        "bottom_text": "The more you buy, the more you save — simple as that",
+        "padding_top": 119,
+        "padding_bottom": 94
+      },
+      "blocks": {
+        "benefit_point_qfKVU": {
+          "type": "benefit_point",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_3.svg",
+            "title": "Save Every Month",
+            "description": " Enjoy 10% off every delivery, automatically applied"
+          }
+        },
+        "benefit_point_fbr9i": {
+          "type": "benefit_point",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_3.svg",
+            "title": "Complete Control",
+            "description": "Pause, cancel, or change anytime — it’s entirely flexible."
+          }
+        },
+        "benefit_point_bYydL": {
+          "type": "benefit_point",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_3.svg",
+            "title": "Delivered Like Clockwork",
+            "description": "We deliver on the same date each month."
+          }
+        },
+        "benefit_point_R3rQB": {
+          "type": "benefit_point",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/Group_3.svg",
+            "title": "Buy Once, We Do the Rest",
+            "description": "Set it up once and never run out again."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_point_qfKVU",
+        "benefit_point_fbr9i",
+        "benefit_point_bYydL",
+        "benefit_point_R3rQB"
+      ],
+      "name": "Subscribe & Save"
+    },
+    "image_with_content_Wfjdq": {
+      "type": "image-with-content",
+      "disabled": false,
+      "settings": {
+        "header-46e31e51b8f7657aa094925a601060ee": null,
+        "title": "",
+        "description": "",
+        "title_color": "#2d5f3f",
+        "description_color": "#666666",
+        "header-f4e19e7580711a817e816176eb935727": null,
+        "background_color": "#f9f7f4",
+        "header-df5659b2fa921daeb5c29e9884b40cc5": null,
+        "main_image": "shopify://shop_images/Rectangle_2035_1.png",
+        "image_position": "left",
+        "image_border_radius": 0,
+        "container_max_width": 1240,
+        "grid_gap": 23,
+        "header-5e302f57a77eb952fae6bb8bf799992b": null,
+        "corner_image_top": "shopify://shop_images/sr7-img_2.png",
+        "corner_image_bottom": "shopify://shop_images/sr7-img_2.png",
+        "corner_image_size": 120,
+        "corner_image_size_btm": 120,
+        "corner_image_opacity": 60,
+        "header-5372d4130e79c8646251bd84d27282d6": null,
+        "accordion_background": "#ffffff",
+        "accordion_border_color": "#e5e5e5",
+        "accordion_title_color": "#333333",
+        "accordion_text_color": "#666666",
+        "header-96d8e31e94f30d3ef64452ab50dee0f9": null,
+        "heading_color": "#346633",
+        "subheading_color": "#7a7a7a",
+        "text_color": "#666666",
+        "header-5ee24ed99614d0352901fe2dc43cd18a": null,
+        "button_background": "#346633",
+        "button_hover_background": "#2d5f3f",
+        "button_text_color": "#ffffff",
+        "padding_top": 120,
+        "padding_bottom": 120
+      },
+      "blocks": {
+        "heading_htGTy": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading_text": "Trade Accounts"
+          }
+        },
+        "subheading_BM9BY": {
+          "type": "subheading",
+          "disabled": false,
+          "settings": {
+            "subheading_text": "Partner with Logan’s"
+          }
+        },
+        "text_kwwN4": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text_content": "<p>We love working with independent retailers, groomers, and pet professionals who share our values.<br/>Join our growing trade community and enjoy exclusive pricing, dependable UK delivery, and a partnership built on honesty, care, and quality.</p>"
+          }
+        },
+        "button_nCYgJ": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "button_text": "Apply Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_htGTy",
+        "subheading_BM9BY",
+        "text_kwwN4",
+        "button_nCYgJ"
+      ],
+      "name": "Image with content"
+    },
+    "customer_reviews_slider_9gMAr": {
+      "type": "customer-reviews-slider",
+      "disabled": false,
+      "settings": {
+        "show_heading": true,
+        "heading_text": "Our Customers Say It Best",
+        "heading_color": "#346633",
+        "section_bg_color": "#f5f5f5",
+        "card_bg_color": "#ffffff",
+        "reviews_per_view": 3,
+        "prev_arrow_image": "shopify://shop_images/Button_-_Next_slide.svg",
+        "next_arrow_image": "shopify://shop_images/Button_-_Next_slide_1.svg"
+      },
+      "blocks": {
+        "review_Wg6cw": {
+          "type": "review",
+          "disabled": false,
+          "settings": {
+            "rating": 5,
+            "review_text": "A great supplement! My 2 pups can be very fussy",
+            "review_date": "September 28, 2024",
+            "author_name": "Laura Fraser"
+          }
+        },
+        "review_YtKLV": {
+          "type": "review",
+          "disabled": false,
+          "settings": {
+            "rating": 5,
+            "review_text": "Love this! The digestive system and health",
+            "review_date": "September 28, 2024",
+            "author_name": "Veronica"
+          }
+        },
+        "review_gDkBk": {
+          "type": "review",
+          "disabled": false,
+          "settings": {
+            "rating": 1,
+            "review_text": "Bambi's white teeth This we use everyday to",
+            "review_date": "September 28, 2024",
+            "author_name": "Veronica"
+          }
+        }
+      },
+      "block_order": [
+        "review_Wg6cw",
+        "review_YtKLV",
+        "review_gDkBk"
+      ],
+      "name": "Customer Reviews Slider"
+    },
+    "custom_faq_me7X7": {
+      "type": "custom-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "You have questions? We have the answers.",
+        "subheading": "We're here to help your pets live their best lives.",
+        "section_bg_color": "#fffdf7",
+        "corner_image": "shopify://shop_images/birds_0f4649db-b5c5-41e9-b83d-e6fbde37c97e.svg",
+        "heading_color": "#222222",
+        "icon_color": "#4a7c59",
+        "hover_color": "#4a7c59",
+        "question_color": "#333333",
+        "background_color": "#f3f3f3",
+        "answer_color": "#4f4f4f",
+        "answer_bg_color": "#f3f3f3"
+      },
+      "blocks": {
+        "text_hrP6L": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients are used in your supplements?",
+            "answer": "<p>We use only 100% natural foods, selected and approved by our pet nutritionist. Our ingredients undergo rigorous testing to ensure they contain no hidden nasties or additives.</p>"
+          }
+        },
+        "text_yTpMt": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Are your supplements suitable for cats?",
+            "answer": "<p>Yes, our supplements are formulated to be safe and beneficial for cats. However, we recommend consulting with your veterinarian before starting any new supplement regimen.</p>"
+          }
+        },
+        "text_nbLp8": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Would there be any side effect on my pet if used daily?",
+            "answer": "<p>Our supplements are made from natural ingredients and are safe for daily use. However, every pet is different, so we recommend monitoring your pet and consulting with your vet if you notice any changes.</p>"
+          }
+        },
+        "text_XKQpd": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is the shelf life of your products?",
+            "answer": "<p>Answer richtext</p>"
+          }
+        },
+        "text_6ThWC": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>Answer richtext</p>"
+          }
+        },
+        "text_B7J4G": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Are your supplements suitable for puppies and seniors?",
+            "answer": "<p>Answer richtext</p>"
+          }
+        },
+        "text_6jzmA": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your subscription policy?",
+            "answer": "<p>Answer richtext</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_hrP6L",
+        "text_yTpMt",
+        "text_nbLp8",
+        "text_XKQpd",
+        "text_6ThWC",
+        "text_B7J4G",
+        "text_6jzmA"
+      ],
+      "name": "Custom FAQ"
+    },
+    "instagram_gallery_slider_Qz6Ut": {
+      "type": "instagram-gallery-slider",
+      "disabled": false,
+      "settings": {
+        "show_heading": true,
+        "heading_text": "Let's be pet-pals on Instagram",
+        "heading_color": "#346633",
+        "section_bg_color": "#ffffff",
+        "corner_image_top_left": "shopify://shop_images/dashes_background.svg",
+        "corner_image_bottom_right": "shopify://shop_images/sr7-img_4.png",
+        "header-d9011329c6300bc83489e373128d2047": null,
+        "prev_arrow_image": "shopify://shop_images/Button_-_Next_slide.svg",
+        "next_arrow_image": "shopify://shop_images/Button_-_Next_slide_1.svg",
+        "header-6ff24ac5f62d56fcf54b70bf414c9798": null,
+        "show_button": true,
+        "button_text": "Follow Us",
+        "button_link": "/",
+        "button_bg_color": "#346633",
+        "button_text_color": "#ffffff"
+      },
+      "blocks": {
+        "instagram_post_W4jjJ": {
+          "type": "instagram_post",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_2027.png",
+            "link_url": ""
+          }
+        },
+        "instagram_post_8HgzJ": {
+          "type": "instagram_post",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_2028.png",
+            "link_url": ""
+          }
+        },
+        "instagram_post_aRXkX": {
+          "type": "instagram_post",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_2029.png",
+            "link_url": ""
+          }
+        },
+        "instagram_post_n9Drf": {
+          "type": "instagram_post",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_2030.png",
+            "link_url": ""
+          }
+        },
+        "instagram_post_Tkn4W": {
+          "type": "instagram_post",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_2031.png",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "instagram_post_W4jjJ",
+        "instagram_post_8HgzJ",
+        "instagram_post_aRXkX",
+        "instagram_post_n9Drf",
+        "instagram_post_Tkn4W"
+      ],
+      "name": "Instagram Gallery"
+    },
+    "ss_slider_7_aKYXH": {
+      "type": "ss-slider-7",
+      "disabled": true,
+      "settings": {
+        "header-805ea072e3234f78b682632223d3dbae": null,
+        "header-30ea9ae5e034ac2dbe8d4892c1cef422": null,
+        "slider_view": 4,
+        "slider_view_mobile": 1.3,
+        "slider_gap": 30,
+        "slider_gap_mobile": 30,
+        "slider_mt": 20,
+        "slider_mt_mobile": 20,
+        "header-e3894a6e40556dceda77674ed9d0aeb2": null,
+        "card_padding_top": 10,
+        "card_padding_top_mobile": 10,
+        "card_padding_bottom": 10,
+        "card_padding_bottom_mobile": 10,
+        "card_radius": 12,
+        "card_border_thickness": 1,
+        "card_shadow": true,
+        "card_height": true,
+        "header-1bca127a122fe17b459b74b0df550547": null,
+        "content_horizontal_align": "center",
+        "content_horizontal_align_mobile": "center",
+        "content_padding_horizontal": 20,
+        "content_padding_horizontal_mobile": 10,
+        "header-37d557f894025e35cb850695421163cc": null,
+        "tag_custom": false,
+        "tag_font": "josefin_sans_n4",
+        "tag_size": 12,
+        "tag_size_mobile": 12,
+        "tag_height": 130,
+        "header-9b102ee062141de7481e6b3c36b678fd": null,
+        "heading_custom": false,
+        "heading_font": "josefin_sans_n4",
+        "heading_size": 28,
+        "heading_size_mobile": 28,
+        "heading_height": 90,
+        "heading_mt": 12,
+        "heading_mt_mobile": 12,
+        "header-41c461137392783a1428691c402c8c1f": null,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 17,
+        "text_size_mobile": 10,
+        "text_height": 100,
+        "text_mt": 20,
+        "text_mt_mobile": 20,
+        "header-9b45b3fc10018513a23f5272c58c9d14": null,
+        "image_mt": 20,
+        "image_mt_mobile": 20,
+        "image_radius": 12,
+        "image_border_thickness": 0,
+        "image_padding_horizontal": 30,
+        "image_padding_horizontal_mobile": 30,
+        "image_ratio": "square",
+        "image_ratio_mobile": "square",
+        "header-1b08547cd39096001fe3216fb5fd70e0": null,
+        "pagination_padding_vertical": 10,
+        "pagination_padding_vertical_mobile": 10,
+        "pagination_padding_horizontal": 10,
+        "pagination_padding_horizontal_mobile": 10,
+        "pagination_radius": 10,
+        "pagination_border_thickness": 0,
+        "pagination_custom": false,
+        "pagination_font": "josefin_sans_n4",
+        "pagination_size": 16,
+        "pagination_size_mobile": 16,
+        "pagination_height": 130,
+        "pagination_show_desktop": true,
+        "pagination_show_mobile": true,
+        "header-44bc23fa51da33065f466df8f7fa9591": null,
+        "arrow_size": 48,
+        "arrow_size_mobile": 48,
+        "arrow_icon_size": 8,
+        "arrow_icon_size_mobile": 8,
+        "arrow_border_thickness": 1,
+        "arrow_radius": 100,
+        "arrow_hover_effect": "color",
+        "arrow_show_desktop": true,
+        "arrow_show_mobile": true,
+        "header-222a06a7da851bae6a65e127fc5affa7": null,
+        "pagination_bg_color": "#ffffff",
+        "pagination_border_color": "#000000",
+        "pagination_color": "#121212",
+        "header-e16b87016d412e61c99fe7dde08109d5": null,
+        "arrow_color": "#000000",
+        "arrow_hover_color": "#000000",
+        "arrow_bg_color": "#f8f8f8",
+        "arrow_bg_hover_color": "#fafafa",
+        "arrow_border_color": "#eaeaea",
+        "arrow_border_hover_color": "#cbcbcb",
+        "header-9097e0bee520992a36634cb52c6311d7": null,
+        "background_color": "#f5f5f5",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "header-c5fbf493ee3884bb827bc40d14697d8d": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "header-986a98c39df7c3994f5c7f2bd595398f": null,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "header-5653721e2c2ee8c40f63dc7bab566b1b": null,
+        "full_width": false,
+        "content_width": 120,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      },
+      "blocks": {
+        "card_Jmqqy": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "tag": "Shop Digestion",
+            "heading": "<h5>Pumpkin Powder</h5>",
+            "text": "",
+            "image": "shopify://shop_images/1.png",
+            "url": "shopify://products/organic-pumpkin-powder",
+            "header-0d7a4b8e47e336445a4a582f821d24bd": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#121212",
+            "heading_color": "#121212",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#121212"
+          }
+        },
+        "card_aBU6K": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "tag": "Shop Dental Hygiene",
+            "heading": "<h5>Seaweed Powder</h5>",
+            "text": "",
+            "image": "shopify://shop_images/1_7efd1074-e66d-492e-b33d-4b5cea06a602.png",
+            "url": "shopify://products/organic-seaweed-powder",
+            "header-3185a4daf96ffe1097858cde3f407533": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#121212",
+            "heading_color": "#1d1d1f",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#000000"
+          }
+        },
+        "card_KLYHa": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "tag": "Shop Gut Health",
+            "heading": "<h3>Slippery Elm Bark Powder</h3>",
+            "text": "",
+            "image": "shopify://shop_images/1_280e0233-bec9-417a-9c1d-1edfb193b3d4.png",
+            "url": "shopify://products/slippery-elm-bark-powder",
+            "header-75cb0400fea37353043ac2dcd00a97ac": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#121212",
+            "heading_color": "#1d1d1f",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#000000"
+          }
+        },
+        "card_UiWwt": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "tag": "Shop Immunity",
+            "heading": "<h3>Whole Goats Milk Powder</h3>",
+            "text": "",
+            "image": "shopify://shop_images/1_71bd14b1-7605-4032-a788-10910240b72a.png",
+            "url": "shopify://products/whole-goats-milk-powder",
+            "header-13f9a07892e5a7f24cca1b3323177681": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#121212",
+            "heading_color": "#1d1d1f",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#000000"
+          }
+        },
+        "card_yihGE": {
+          "type": "card",
+          "disabled": false,
+          "settings": {
+            "tag": "Shop Overall Wellness",
+            "heading": "<h3>Super Greens Powder</h3>",
+            "text": "",
+            "image": "shopify://shop_images/IMG-6259.png",
+            "url": "shopify://products/super-greens-powder",
+            "header-b16694afe2c9df28a13787b57666ac6f": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#6e6e73",
+            "heading_color": "#1d1d1f",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#000000"
+          }
+        },
+        "card_nfrHx": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "tag": "NEW",
+            "heading": "<h3>Card Heading</h3>",
+            "text": "<p>Card Text</p>",
+            "image": null,
+            "url": "",
+            "header-e70c534249e50424371eb0dce5afc365": null,
+            "card_bg_color": "#ffffff",
+            "card_border_color": "#000000",
+            "tag_color": "#6e6e73",
+            "heading_color": "#1d1d1f",
+            "text_color": "#1d1d1f",
+            "image_border_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "card_Jmqqy",
+        "card_aBU6K",
+        "card_KLYHa",
+        "card_UiWwt",
+        "card_yihGE",
+        "card_nfrHx"
+      ]
+    },
+    "rich_text_4jDKR": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "header-01648fc6210e861ba982695a3d68f165": null,
+        "padding_top": 20,
+        "padding_bottom": 20
+      },
+      "blocks": {
+        "heading_Fcr7b": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "Where your beloved pet",
+            "heading_size": "h1"
+          }
+        },
+        "text_ngbyF": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>has <strong>gut issues, diarrhoea & constipation, plaque & tarter build up, fussy drinkers, joint issues </strong>or simply need a daily dose of nutritious goodness. Logans have you covered.</p>"
+          }
+        },
+        "button_WUMfk": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "header-e65ed74e354d347c5a6ab70e26656184": null,
+            "button_label": "Shop by condition",
+            "button_link": "shopify://collections/all-products",
+            "button_style_secondary": false,
+            "header-5391226d12f493059a85a13165b15401": null,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Fcr7b",
+        "text_ngbyF",
+        "button_WUMfk"
+      ]
+    },
+    "ss_comparison_table_6_UBbX9": {
+      "type": "ss-comparison-table-6",
+      "disabled": true,
+      "custom_css": [
+        "/* Increase heading image size */.comparison-table__heading-image,[class*=\"template--24954516930895__ss_comparison_table_6_UBbX9\"] .comparison-table__heading-image {width: 180px !important; height: auto !important; max-width: 100% !important;}",
+        " /* For mobile devices */@media screen and (max-width: 768px) {.comparison-table__heading-image, [class*=\"template--24954516930895__ss_comparison_table_6_UBbX9\"] .comparison-table__heading-image {width: 140px !important; }}"
+      ],
+      "settings": {
+        "header-562df40e75fae9342971f907859cd6d9": null,
+        "body_gap": 32,
+        "body_gap_mobile": 32,
+        "header-5878e8abc068c62461349812dc189298": null,
+        "content_horizontal_align": "start",
+        "content_horizontal_align_mobile": "center",
+        "header-16b30d2c05c69c4ea581bb2e2867387f": null,
+        "heading": "<p><strong>Logan's vs Other brands</strong></p>",
+        "heading_custom": false,
+        "heading_font": "josefin_sans_n4",
+        "heading_size": 48,
+        "heading_size_mobile": 28,
+        "heading_height": 100,
+        "header-19b5b09225dd461991526b12e3c1cf7b": null,
+        "text": "<p>\"<em>Your best friend deserves the best\"</em></p>",
+        "text_custom": true,
+        "text_font": "gluten_n4",
+        "text_size": 18,
+        "text_size_mobile": 18,
+        "text_height": 160,
+        "text_mt": 20,
+        "header-9222331fc0f7164ca5a83c6e334f194f": null,
+        "list_mt": 50,
+        "list_mt_mobile": 32,
+        "list_gap": 30,
+        "list_gap_mobile": 30,
+        "list_hide_mobile": true,
+        "header-f59613cc51dbf1ca523119a77a4d87fe": null,
+        "icon": "shopify://shop_images/person-stands-on-rocks-poking-out-of-the-ocean-shoreline.jpg",
+        "icon_size": 50,
+        "icon_size_mobile": 28,
+        "icon_margin_right": 16,
+        "header-5e7624622058929f1d34f7f82aa14b39": null,
+        "list_text_custom": false,
+        "list_text_font": "josefin_sans_n4",
+        "list_text_size": 20,
+        "list_text_size_mobile": 18,
+        "list_text_height": 150,
+        "header-4e7f2570dc0918bb4a62acfb1dc41859": null,
+        "button": "Shop Now",
+        "button_url": "shopify://collections/all",
+        "button_custom": false,
+        "button_font": "josefin_sans_n4",
+        "button_size": 30,
+        "button_size_mobile": 20,
+        "button_height": 100,
+        "button_width": 300,
+        "button_mt": 50,
+        "button_mt_mobile": 32,
+        "button_padding_vertical": 60,
+        "button_padding_vertical_mobile": 20,
+        "button_padding_horizontal": 40,
+        "button_padding_horizontal_mobile": 30,
+        "button_radius": 50,
+        "button_border_thickness": 0,
+        "button_style": "non_outline",
+        "button_position_mobile": "bottom",
+        "header-0e45b6fc2bc6ab2619e6513473af8a8e": null,
+        "table_columns": 2,
+        "table_mt_mobile": 32,
+        "table_column_active": "1",
+        "table_radius": 16,
+        "table_border_thickness": 1,
+        "header-db25170dd3437ad7a24312017f6f4a79": null,
+        "table_heading_image_size": 120,
+        "table_heading_image_size_mobile": 160,
+        "header-25deef98d492b9e6c3aa9d585eda4816": null,
+        "first_heading": "SECTION STORE",
+        "first_heading_image": "shopify://shop_images/Logan_s_New_Logo_7.png",
+        "second_heading": "Other brands",
+        "second_heading_image": null,
+        "third_heading": "Third",
+        "third_heading_image": null,
+        "four_heading": "Fourth",
+        "four_heading_image": null,
+        "table_heading_custom": false,
+        "table_heading_font": "assistant_n4",
+        "table_heading_size": 20,
+        "table_heading_size_mobile": 16,
+        "table_heading_height": 100,
+        "table_heading_align": "center",
+        "table_heading_padding_horizontal": 18,
+        "table_heading_padding_horizontal_mobile": 18,
+        "table_heading_padding_vertical": 18,
+        "table_heading_padding_vertical_mobile": 18,
+        "header-058c8721dda7f47b9a1861fae352bbce": null,
+        "table_row_padding_horizontal": 14,
+        "table_row_padding_horizontal_mobile": 14,
+        "table_row_padding_vertical": 16,
+        "table_row_padding_vertical_mobile": 16,
+        "header-cfdc61d23939a61d55edcc073c252cc1": null,
+        "table_row_heading_width_mobile": 70,
+        "table_row_heading_custom": false,
+        "table_row_heading_font": "assistant_n4",
+        "table_row_heading_size": 16,
+        "table_row_heading_size_mobile": 16,
+        "table_row_heading_height": 130,
+        "table_row_heading_align": "left",
+        "header-48c22f29d8b8df47383718ff72ba09c6": null,
+        "table_row_text_custom": false,
+        "table_row_text_font": "assistant_n4",
+        "table_row_text_size": 20,
+        "table_row_text_size_mobile": 16,
+        "table_row_text_height": 130,
+        "table_row_text_align": "center",
+        "header-6713ddf0e5fde3a6b52fb195819f6baf": null,
+        "table_row_image_size": 24,
+        "table_row_image_size_mobile": 30,
+        "header-c5a10e502472747c18ab5aa41acba6cc": null,
+        "heading_color": "#000000",
+        "text_color": "#000000",
+        "icon_color": "#000000",
+        "list_text_color": "#000000",
+        "header-f2e1565fca5afd0a3925689330d03b15": null,
+        "button_color": "#ffffff",
+        "button_hover_color": "#dad0ff",
+        "button_bg_color": "#346633",
+        "button_bg_hover_color": "#16142b",
+        "button_border_color": "#16142b",
+        "button_border_hover_color": "#16142b",
+        "header-65d7f50fed47702ca58e8601ac2d7984": null,
+        "table_border_color": "#121212",
+        "table_active_border_color": "#ffffff",
+        "table_heading_color": "#1a192e",
+        "table_heading_active_color": "#ffffff",
+        "table_heading_bg_active_color": "#346633",
+        "table_column_active_bg_color": "#346633",
+        "table_row_heading_color": "#1a192e",
+        "table_row_text_color": "#1a192e",
+        "table_row_active_text_color": "#ffffff",
+        "header-fdb74818bce24a02e56972e812732561": null,
+        "background_color": "#f5f5f5",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "header-cb279af298ef4ca054f7f785dbf84552": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "header-3f92a81e2b9236638c01932f7ed7e85a": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "header-55d739522071237bb0dbc6c4b23c06df": null,
+        "full_width": false,
+        "content_width": 130,
+        "border_thickness": 0,
+        "lazy": true
+      },
+      "blocks": {
+        "table_row_XxKM4": {
+          "type": "table_row",
+          "disabled": false,
+          "settings": {
+            "row_heading": "Only the best whole ingredients used",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        },
+        "table_row_wxrCi": {
+          "type": "table_row",
+          "disabled": false,
+          "settings": {
+            "row_heading": "Made in the UK",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        },
+        "table_row_ifJx3": {
+          "type": "table_row",
+          "disabled": false,
+          "settings": {
+            "row_heading": "Made from Human Grade Ingredients",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        },
+        "table_row_mPBkP": {
+          "type": "table_row",
+          "disabled": false,
+          "settings": {
+            "row_heading": "Pet Nutritionist Approved",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        },
+        "table_row_n9gJQ": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_heading": "",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        },
+        "table_row_yKTVD": {
+          "type": "table_row",
+          "disabled": false,
+          "settings": {
+            "row_heading": "Delicious Taste",
+            "first_column": "",
+            "first_column_image": null,
+            "first_column_icon": "check",
+            "second_column": "",
+            "second_column_image": null,
+            "second_column_icon": "cross",
+            "third_column": "",
+            "third_column_image": null,
+            "third_column_icon": "none",
+            "four_column": "",
+            "four_column_image": null,
+            "four_column_icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "table_row_XxKM4",
+        "table_row_wxrCi",
+        "table_row_ifJx3",
+        "table_row_mPBkP",
+        "table_row_n9gJQ",
+        "table_row_yKTVD"
+      ]
+    },
+    "ss_back_to_top_button_NQmfb": {
+      "type": "ss-back-to-top-button",
+      "disabled": true,
+      "settings": {
+        "hide_on_mobile": false,
+        "show_when_precent_of_page": 80,
+        "pos": "right",
+        "bg_color": "#121212",
+        "border_color": "#121212",
+        "arrow_color": "#ffffff",
+        "button_size": 54,
+        "arrow_size": 30,
+        "horizontal_dst_to_edge": 20,
+        "vertical_dst_to_edge": 20
+      },
+      "blocks": {},
+      "block_order": []
+    },
+    "multicolumn_RzHtV": {
+      "type": "multicolumn",
+      "disabled": true,
+      "custom_css": [
+        "/* Change on April 03, 2025 by Hayden B., at Shopify – Theme Support */.multicolumn__title {justify-content: center;}",
+        " /* End of Change by Hayden B, at Shopify – Theme Support */"
+      ],
+      "settings": {
+        "title": "The Logan Promise",
+        "heading_size": "h1",
+        "header-17c69a17639977d8cadd5b0e2ffe0523": null,
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "header-2023c8cfdb6adde4ae4f6b0cb17ef199": null,
+        "button_label": "",
+        "button_link": "",
+        "header-7ce88cdde71dea084fe404e3553c4ad2": null,
+        "columns_desktop": 1,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "color_scheme": "",
+        "header-4c2b24bf607cd44063b1c21e496a988f": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-29708d367f67b34a5f4bab2d8a4b1c95": null,
+        "padding_top": 36,
+        "padding_bottom": 36
+      },
+      "blocks": {
+        "column_Gpnn4": {
+          "type": "column",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/1_bd211cc3-631b-4e8e-93a5-69a87f64979a.png",
+            "title": "",
+            "text": "<p>We are so confident that your pets will love our supplements that if you are <strong>not completely satisfied</strong> or see no change in their condition after 14 days, we will give you a <strong>full refund</strong>, no questions asked. </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_iBme3": {
+          "type": "column",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/4_62030740-33c9-4541-bff0-ff4c53763c7d.png",
+            "title": "",
+            "text": "<p>Our <strong>pet nutritionist</strong> has approved all our products, so you can ensure only the <strong>very best ingredients</strong> are in our pet supplements.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xG3J4": {
+          "type": "column",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/3_a144fb19-3103-4f6e-b1fb-481e06f126f5.png",
+            "title": "",
+            "text": "<p>We source only the <strong>finest ingredients </strong>in all our pet supplements which are all <strong>100% human grade</strong>.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_iCEkV": {
+          "type": "column",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/2_35f12f41-0ee7-4bb8-87a6-74b3edbbb4c4.png",
+            "title": "",
+            "text": "<p>We have ensured that no <strong>fillers</strong>, <strong>additives</strong>, or <strong>artificial flavourings </strong>have been added to our supplements through <strong>clinical testing.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Gpnn4",
+        "column_iBme3",
+        "column_xG3J4",
+        "column_iCEkV"
+      ]
+    },
+    "1743434499d03ab601": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "judge_me_reviews_featured_carousel_Trf4y": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": false,
+          "settings": {
+            "paragraph-f64b61ffc79fe9e1cee5a77ee3490385": null,
+            "maxwidth": 1080,
+            "paragraph-480f23bc12e1799f8cd4d7acbd875f69": null
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_Trf4y"
+      ]
+    },
+    "ss_scrolling_logo_cloud_ajjjG": {
+      "type": "ss-scrolling-logo-cloud",
+      "disabled": true,
+      "settings": {
+        "ss-title": "Our Trusted Partners",
+        "heading_custom": false,
+        "heading_font": "assistant_n4",
+        "header_size": 30,
+        "header_align": "center",
+        "header-3aad031bb05a8dd1cd59353fdf6a4740": null,
+        "scrolling_velocity": 10,
+        "pause_hover": true,
+        "shadow": true,
+        "sliders_mt": 16,
+        "logo_padding_top": 0,
+        "logo_padding_bottom": 0,
+        "slider_gap": 30,
+        "slider_gap_mobile": 30,
+        "slider_direction": "left",
+        "header-9567712d4cf93cb66cff61d021ce0b3d": null,
+        "icon_width": 200,
+        "header-c24f5859719ee369293606a0c20d4e32": null,
+        "header_color": "#121212",
+        "border_color": "#ffffff",
+        "background-color": "#ffffff",
+        "slider-background-color": "#ffffff",
+        "header-92b067737e25b445276d9b35764af2ef": null,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "header-ac4d8d71b16bb0f99bc12d8a7dbc83ce": null,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "header-af25378e6212cc26ecf35693024a38c8": null,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0,
+        "lazy": true
+      },
+      "blocks": {
+        "slide_QjxDb": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-424bbacd24e4af8edc4ae4ac72dab6a8": null,
+            "image": "shopify://shop_images/Tassladen.png",
+            "link": "https://tasseladden.no/"
+          }
+        },
+        "slide_MBmRT": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-d992461674d095bc3e38d5737785bc03": null,
+            "image": "shopify://shop_images/RhondaRaw_300_x_300_px.png",
+            "link": "https://rhonddaraw.co.uk/"
+          }
+        },
+        "slide_ipGww": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-42bb9ce23ee339dfa670b5d29f7b5827": null,
+            "image": "shopify://shop_images/le.petshop_300_x_300_px.png",
+            "link": "https://www.ledogshopconcept.com/"
+          }
+        },
+        "slide_nXXKA": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-887b2deedf7785a0eee31d7c9286dfa7": null,
+            "image": "shopify://shop_images/House_of_pets_300_x_300_px.png",
+            "link": "https://www.houseofpetsandgroomers.co.uk/"
+          }
+        },
+        "slide_UdrQq": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-73cb51ebe98391235bda1932f760f1ac": null,
+            "image": "shopify://shop_images/Coco_s_pet_pantry.jpg",
+            "link": "https://www.facebook.com/cocospetspantry5x2/"
+          }
+        },
+        "slide_4U3qA": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-89ff0a545b4b999f21f96eaefe76f89e": null,
+            "image": "shopify://shop_images/The_Pooch_Pantry.jpg",
+            "link": "https://www.thepoochpantry.com/"
+          }
+        },
+        "slide_79jAU": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-d4d3d1b5472f911f9c8a25877939872a": null,
+            "image": "shopify://shop_images/Pets_Care.jpg",
+            "link": "https://petsandcare.co.uk/"
+          }
+        }
+      },
+      "block_order": [
+        "slide_QjxDb",
+        "slide_MBmRT",
+        "slide_ipGww",
+        "slide_nXXKA",
+        "slide_UdrQq",
+        "slide_4U3qA",
+        "slide_79jAU"
+      ]
+    },
+    "custom_newsletter_94MeT": {
+      "type": "custom-newsletter",
+      "disabled": false,
+      "settings": {
+        "header-2c4e3ccabe5692ff55a4ca3e46cc65b1": null,
+        "top_bg_color": "#ffffff",
+        "bottom_bg_color": "#f3f3f3",
+        "header-2feed304ab6f3f0b93175a01a9e2b1ab": null,
+        "main_image": "shopify://shop_images/30186_1.png",
+        "corner_image": "shopify://shop_images/sr7-img_2.png",
+        "header-3d3dc23a3eaeefec228ef3e889cf5d5f": null,
+        "decorative_text": "",
+        "decorative_text_color": "#8db859",
+        "header-d718b6c59b690d4a1bbac187d676f400": null,
+        "heading": "Sign Up, Save Big, Stay Logan's",
+        "heading_color": "#2d5016",
+        "subheading": "Join our newsletter for pawsome deals, and updates",
+        "subheading_color": "#333333",
+        "header-bc997f145cd47032bd04d327ad31d130": null,
+        "placeholder_text": "Your email address",
+        "input_bg_color": "#ffffff",
+        "input_text_color": "#333333",
+        "button_text": "Subscribe",
+        "button_bg_color": "#346633",
+        "button_text_color": "#ffffff",
+        "success_message": "Thanks for subscribing!",
+        "header-52dd5fb7900506e3c9e4b0e60c6770ca": null,
+        "container_width": 1200,
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Custom Newsletter"
+    },
+    "curve_divider_QAz3R": {
+      "type": "curve-divider",
+      "disabled": false,
+      "settings": {
+        "header-bf3d2b9f985dca08b41760d9c4034bea": null,
+        "curve_color": "#346633",
+        "svg_height": 35,
+        "flip_horizontal": false,
+        "flip_vertical": true,
+        "header-6a405203c1a3c5ebe93e8b07e332af42": null,
+        "background_color": "#ffffff",
+        "header-5516c565b0126ea11874d1970e5eb202": null,
+        "padding_top": 0,
+        "padding_bottom": 0
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Curve Divider"
+    },
+    "ss_simple_faq_QCP6iT": {
+      "disabled": true,
+      "settings": {
+        "heading": "You have questions? we have the answers.",
+        "hover_color": "#ffffff",
+        "background_color": "#4d8c4d",
+        "questions-font-size": 1.8
+      },
+      "blocks": {
+        "text_nwT3C": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients are used in your supplements?",
+            "answer": "<p>We use only 100% natural foods, selected and approved by our pet nutritionist. Our ingredients undergo rigorous testing to ensure they contain no hidden nasties or additives. </p>"
+          }
+        },
+        "text_4PWQY": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Are your supplements suitable for cats?",
+            "answer": "<p>Yes of course, our supplements are suitable for both cat & dogs – including all breeds and size, its important to read our guide to ensure the correct dosage is given. This can be found under the usage section of each product page. Please consult with your expert vet for any concerns, and allergies.</p>"
+          }
+        },
+        "text_zRWw3": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Would there be any side effect on my pet if used daily?",
+            "answer": "<p>Our pet supplements are made from natural, whole foods, and are generally well-tolerated by most pets. However, there is a possibility of adverse reactions, such as digestive upset like diarrhoea or vomiting, particularly if the supplement is introduced too quickly or in a high dose<br/>initially.</p><p>It is advisable to start with a smaller dose and gradually increase to the recommended dosage while observing your pet for any adverse reactions.</p><p>A pet nutritionist has been consulted to ensure the finest ingredients are used and to minimize the risk of side effects. Additionally.</p><p>If your pet has pre-existing medical conditions or is on medication, it is<br/>recommended to consult with your veterinarian before adding new supplements to their diet.</p>"
+          }
+        },
+        "text_FjD9kV": {
+          "settings": {
+            "question": "What is the shelf life of your products?",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness.</p>"
+          }
+        },
+        "text_RRR3Vh": {
+          "settings": {
+            "answer": "<p>Yes, we provide free standard shipping on all orders over £20.00 which will be added automatically for you.  For orders under £20.00 a shipping fee applies, which will be shown at checkout.</p>"
+          }
+        },
+        "text_XnUXwL": {
+          "settings": {
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_nwT3C",
+        "text_4PWQY",
+        "text_zRWw3",
+        "text_FjD9kV",
+        "text_RRR3Vh",
+        "text_XnUXwL"
+      ]
+    }
+  },
+  "order": [
+    "hero_slider_HiT3E",
+    "ss_hero_1_xB3GB",
+    "custom_featured_collection_pMzeG",
+    "collection_slider_splide_cEeTL",
+    "featured_cards_mBNeM",
+    "custom_text_image_NPQ68",
+    "comparison_table_FVdXp",
+    "image_with_content_Jeya7",
+    "subscribe_and_save_C9fnh",
+    "image_with_content_Wfjdq",
+    "customer_reviews_slider_9gMAr",
+    "custom_faq_me7X7",
+    "instagram_gallery_slider_Qz6Ut",
+    "ss_slider_7_aKYXH",
+    "rich_text_4jDKR",
+    "ss_comparison_table_6_UBbX9",
+    "ss_back_to_top_button_NQmfb",
+    "multicolumn_RzHtV",
+    "1743434499d03ab601",
+    "ss_simple_faq_QCP6iT",
+    "ss_scrolling_logo_cloud_ajjjG",
+    "custom_newsletter_94MeT",
+    "curve_divider_QAz3R"
+  ]
+}

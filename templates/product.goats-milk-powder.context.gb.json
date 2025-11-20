@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.goats-milk-powder.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "17436004342473bf28": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_qb_HiDKW": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-qb/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": true,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_qb_HiDKW"
+      ]
+    },
+    "ss_simple_faq_aXpVr": {
+      "type": "ss-simple-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "Got questions? We have the answers.",
+        "icon_color": "#ffffff",
+        "hover_color": "#efefef",
+        "question_color": "#ffffff",
+        "background_color": "#4682b4",
+        "answer_color": "#000000",
+        "answer_bg_color": "#ffffff",
+        "questions-font-size": 1.5
+      },
+      "blocks": {
+        "text_Umkj9": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients do you use in your Goats Milk?",
+            "answer": "<p>Our goats milk only contains powdered whole goat milk. At Logan’s, we use human-grade whole food ingredients for all our supplements. Our products do not contain any additives or preservatives.</p>"
+          }
+        },
+        "text_gcrnd": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is Whole Goats Milk Powder suitable for cats?",
+            "answer": "<p>Yes of course, this product is suitable for cats. Simply adjust the serving size according to your cats weight.</p>"
+          }
+        },
+        "text_GpQnf": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us.</p>"
+          }
+        },
+        "text_hWPeN": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Do I just add this to my pets kibble?",
+            "answer": "<p>You can use our Whole Goats Milk Powder in two ways:</p><p>Sprinkle directly onto your pets food – (adds moisture, probiotics & flavour)</p><p>Add 1 tbsp of whole goats milk powder to 1 cup of warm water; this will create 235mls of yummy goodness that you furry friend will find irresistible and boost their hydration.</p>"
+          }
+        },
+        "text_qCg4i": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is whole goats milk suitable for dogs with conditions such as Pancreatitis?",
+            "answer": "<p>Great question, unfortunately due to the high fat content in Whole Goats Milk it is not suitable for dogs who are on a low fat diet.<br/><br/></p>"
+          }
+        },
+        "text_bKhpW": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is the shelf life of your Goats Milk Powder?",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness. Please store in a cool, dry place. </p>"
+          }
+        },
+        "text_kBjrd": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What's the shelf life of Goats Milk once made into a liquid?",
+            "answer": "<p>Once reconstituted, you can keep your Goats Milk in the fridge and use within 3-4 days.  </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Umkj9",
+        "text_gcrnd",
+        "text_GpQnf",
+        "text_hWPeN",
+        "text_qCg4i",
+        "text_bKhpW",
+        "text_kBjrd"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {
+        "price": {
+          "disabled": true,
+          "settings": {}
+        },
+        "shop_shop_login_button_app_block_DAtLi": {
+          "type": "shopify://apps/shop/blocks/shop-login-button-app-block/7cab7c4a-1dfc-4b7e-8e53-31f104f2fa4e",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "price",
+        "buy_buttons_UfixBM",
+        "shop_shop_login_button_app_block_DAtLi",
+        "description",
+        "variant_picker",
+        "quantity_selector"
+      ]
+    },
+    "1742494772e597f83f": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_featured_carousel_8YrfK": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "paragraph-ee6b1816532daf99575204b3b5dde3bb": null,
+            "maxwidth": 1080,
+            "paragraph-969b1d2c97239ca4c093db9b90c8b3a1": null
+          }
+        },
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "disabled": false,
+          "settings": {}
+        },
+        "judge_me_reviews_medals_ETpGj": {
+          "type": "shopify://apps/judge-me-reviews/blocks/medals/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "paragraph-1abf5cc174df6a643f2c40a46dad9501": null,
+            "paragraph-efebbaa9a4d1c20fddaaa0287af265ad": null
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_8YrfK",
+        "judge_me_reviews_review_widget_Kkb7G7",
+        "judge_me_reviews_medals_ETpGj"
+      ]
+    },
+    "ss_tabs_block_HVwWKV": {
+      "settings": {},
+      "blocks": {
+        "tab_PfYpbK": {
+          "settings": {
+            "answer": ""
+          }
+        },
+        "tab_d8MBbf": {
+          "settings": {
+            "answer": "<ul><li>Strengthens immune system</li><li>Easily digestible</li><li>Improves skin& coat</li><li>Natural hydration</li><li>Strengthens teeth & bones</li><li>Reduces inflammation</li><li>Loaded with Probiotics</li></ul>"
+          }
+        },
+        "tab_ExYVhM": {
+          "settings": {
+            "svg_color": "#bf9b30",
+            "question": "How much to use",
+            "answer": "<p>Small Dog (1kg-12kg) - 1 tsp daily</p><p>Medium Dog (12kgk-24kg) - 2 tsp daily</p><p>Large Dog (24kg+) - 2-4 tsp daily</p><p>As this is powder you only use what you need, reducing wastage.</p>",
+            "answer_html": ""
+          }
+        },
+        "tab_kLxTqJ": {
+          "settings": {
+            "answer": "<ul><li>Crude Protein 26%</li><li>Crude Fat 31%</li><li>Crude Fibre 1%</li><li>Crude Ash 6%</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_PfYpbK",
+        "tab_d8MBbf",
+        "tab_ExYVhM",
+        "tab_kLxTqJ"
+      ]
+    },
+    "ss_product_ingredients_5_WgnQLY": {
+      "settings": {
+        "layout_type_mobile": "grid",
+        "heading_size_mobile": 24,
+        "heading_align_mobile": "center",
+        "card_padding_horizontal_mobile": 10,
+        "card_border_thickness": 1,
+        "card_content_align": "center",
+        "card_content_align_mobile": "center",
+        "title_size_mobile": 20,
+        "margin_horizontal_mobile": 0,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true
+      },
+      "blocks": {
+        "card_LiFAf4": {
+          "settings": {
+            "image": "shopify://shop_images/Goats_milk_powder.png",
+            "title": "What Makes Goat’s Milk a Pet Superfood?",
+            "text": "<p>Rich in probiotics, protein, and essential vitamins, Goat’s Milk is a natural digestive aid and immune booster. It promotes hydration and nutrient absorption, making it a versatile supplement for overall wellness in both cats and dogs.</p>",
+            "ingredients": "goat milk, probiotics, hydration, digestion, immune support, gut health, vitamins, nutrients, natural supplement"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "17436004342473bf28",
+    "1742494772e597f83f",
+    "ss_tabs_block_HVwWKV",
+    "ss_product_ingredients_5_WgnQLY",
+    "ss_simple_faq_aXpVr"
+  ]
+}

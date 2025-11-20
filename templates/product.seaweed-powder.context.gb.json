@@ -1,0 +1,217 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.seaweed-powder.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "17436081996323ebd6": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_qb_wLq9N": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-qb/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": true,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_qb_wLq9N"
+      ]
+    },
+    "ss_simple_faq_DDJKg": {
+      "type": "ss-simple-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "Got questions? We have the answers.",
+        "icon_color": "#ffffff",
+        "hover_color": "#efefef",
+        "question_color": "#ffffff",
+        "background_color": "#3cb371",
+        "answer_color": "#000000",
+        "answer_bg_color": "#ffffff",
+        "questions-font-size": 1.5
+      },
+      "blocks": {
+        "text_wWbkw": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients do you use in your Seaweed Powder?",
+            "answer": "<p>Our Seaweed Powder contains 100% Ascophyllum Nodosum. </p>"
+          }
+        },
+        "text_BxL9a": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us.</p>"
+          }
+        },
+        "text_E8dYn": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is seaweed powder suitable for cats?",
+            "answer": "<p>Yes of course, this product is suitable for cats. Simply adjust the serving size according to your cats weight.</p>"
+          }
+        },
+        "text_jNEcL": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What's the shelf life of seaweed powder?",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wWbkw",
+        "text_BxL9a",
+        "text_E8dYn",
+        "text_jNEcL"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {
+        "text_hbyz9": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "text_cRQDK": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "Natures Plaque remover",
+            "text_style": "uppercase"
+          }
+        },
+        "price": {
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "text_hbyz9",
+        "title",
+        "text_cRQDK",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "price",
+        "buy_buttons_UfixBM",
+        "description",
+        "variant_picker",
+        "quantity_selector"
+      ]
+    },
+    "1742494772e597f83f": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_featured_carousel_jDFwn": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "paragraph-aac3a23e2dfbd35aff79206ad516da10": null,
+            "maxwidth": 1080,
+            "paragraph-ec9f6622aeb02be1881d5b14a3808404": null
+          }
+        },
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "disabled": false,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_jDFwn",
+        "judge_me_reviews_review_widget_Kkb7G7"
+      ]
+    },
+    "ss_tabs_block_HVwWKV": {
+      "settings": {},
+      "blocks": {
+        "tab_PfYpbK": {
+          "settings": {
+            "answer": ""
+          }
+        },
+        "tab_d8MBbf": {
+          "settings": {
+            "answer": "<ul><li>Prevents plaque & tartar forming</li><li>Reduces bad breath</li><li>Promotes healthy gums</li><li>Supports healthy thyrod function</li><li>Rich in minerals </li><li>Boosts immune system </li><li>Improves skin & coat</li></ul>"
+          }
+        },
+        "tab_ExYVhM": {
+          "settings": {
+            "svg_color": "#bf9b30",
+            "question": "How much to use",
+            "answer": "<p>Small Dog (1kg-10kg) - 0.5-1 tsp daily </p><p>Medium Dog (10kg-25kg) - 1-2 tsp daily</p><p>Large Dog (25kg-45kg) - 2-3 tsp daily</p>",
+            "answer_html": ""
+          }
+        },
+        "tab_kLxTqJ": {
+          "settings": {
+            "answer": "<ul><li>Carbohydrates 45-60%</li><li>Moisture 10-15%</li><li>Protein 5-10%</li><li>Fat 2-4%</li><li>Ash 19-23%</li><li>Alginic Acid 15-26%</li><li>Mannitol 8-15%</li><li>Laminarin 2-7%</li><li>Fucoidan 2-7%</li><li>Methylpentosans 4-8%</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_PfYpbK",
+        "tab_d8MBbf",
+        "tab_ExYVhM",
+        "tab_kLxTqJ"
+      ]
+    },
+    "ss_product_ingredients_5_WgnQLY": {
+      "settings": {
+        "layout_type_mobile": "grid",
+        "card_border_thickness": 1
+      },
+      "blocks": {
+        "card_LiFAf4": {
+          "settings": {
+            "image": "shopify://shop_images/Seaweed_Powder.png",
+            "title": "Why Add Seaweed to Your Pet’s Routine?",
+            "text": "<p>This marine superfood supports your pet’s dental hygiene and thyroid health naturally. Seaweed helps reduce plaque buildup, freshens breath, and is a natural source of iodine, supporting metabolism and coat condition.</p><p> </p>",
+            "ingredients": "seaweed, dental health, fresh breath, plaque removal, iodine, thyroid support, coat condition, metabolism, marine supplement"
+          }
+        }
+      },
+      "block_order": [
+        "card_LiFAf4",
+        "card_R9QqWU",
+        "card_m8jkDW",
+        "card_YyB6J4"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "17436081996323ebd6",
+    "1742494772e597f83f",
+    "ss_tabs_block_HVwWKV",
+    "ss_product_ingredients_5_WgnQLY",
+    "ss_simple_faq_DDJKg"
+  ]
+}

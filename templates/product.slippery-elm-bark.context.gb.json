@@ -1,0 +1,201 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.slippery-elm-bark.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "1743608499ec0576ac": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_qb_YArKb": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-qb/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": true,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_qb_YArKb"
+      ]
+    },
+    "ss_simple_faq_YcQB7": {
+      "type": "ss-simple-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "Got questions? We have the answers.",
+        "icon_color": "#ffffff",
+        "hover_color": "#efefef",
+        "question_color": "#ffffff",
+        "background_color": "#a18f77",
+        "answer_color": "#000000",
+        "answer_bg_color": "#ffffff",
+        "questions-font-size": 1.5
+      },
+      "blocks": {
+        "text_y9cjA": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is Slippery Elm Bark?",
+            "answer": "<p>Slippery Elm (<em>Ulmus rubra</em>) is a tree native to the central and eastern United States and Ontario, Canada.</p><p>The tree's inner bark is a traditional holistic medicine remedy that has been utilized for centuries to help with various conditions such as fevers, wounds, upset stomachs, aches, pains, and sore throats.</p><p>When combined with water, the bark produces mucilage, a healing and calming agent. This makes it a perfect supplement for our pets.</p>"
+          }
+        },
+        "text_BpDhw": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us.</p>"
+          }
+        },
+        "text_hCcY3": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is Slippery Elm Bark Powder suitable for cats?",
+            "answer": "<p>Yes of course, this product is also suitable for cats. Simply adjust the serving size according to your cats weight.</p>"
+          }
+        },
+        "text_98CDk": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What's the shelf life of Slippery Elm Bark Powder",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_y9cjA",
+        "text_BpDhw",
+        "text_hCcY3",
+        "text_98CDk"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {
+        "text_L8qPm": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "Natures \"Swiss Army Knife\" of Supplements",
+            "text_style": "uppercase"
+          }
+        },
+        "price": {
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "text_L8qPm",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "price",
+        "buy_buttons_UfixBM",
+        "description",
+        "variant_picker",
+        "quantity_selector"
+      ]
+    },
+    "1742494772e597f83f": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_featured_carousel_UyADg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "paragraph-04190e7d0dbcc3db15d42c8ee3266bcc": null,
+            "maxwidth": 1080,
+            "paragraph-7f9f470f57aea7a4495eefb00ff69eed": null
+          }
+        },
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "disabled": false,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_UyADg",
+        "judge_me_reviews_review_widget_Kkb7G7"
+      ]
+    },
+    "ss_tabs_block_HVwWKV": {
+      "settings": {},
+      "blocks": {
+        "tab_PfYpbK": {
+          "settings": {
+            "answer": ""
+          }
+        },
+        "tab_d8MBbf": {
+          "settings": {
+            "answer": "<ul><li>Improves Digestion</li><li>Aids coughs and sore throats</li><li>Reduces Inflammation</li><li>Smooths minor skin irritation</li><li>100% Natural Ingredient</li><li>Lab assessed for purity</li><li>Packed with Vitamins A, C and K</li><li>Rich in Fibre and Magnesium</li></ul>"
+          }
+        },
+        "tab_ExYVhM": {
+          "settings": {
+            "svg_color": "#bf9b30",
+            "question": "How much to use",
+            "answer": "<p>Small Dog (10kg) - 1 tsp daily</p><p>Medium Dog (10kg-20kg) - up to 2 tsp daily</p><p>Large Dog (20kg-30kg - up to 3 tsp daily</p>"
+          }
+        },
+        "tab_kLxTqJ": {
+          "settings": {
+            "answer": "<ul><li>Protein 7%</li><li>Crude Fat 1.8%</li><li>Crude Fibre 17%</li><li>Crude Ash 10%</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_PfYpbK",
+        "tab_d8MBbf",
+        "tab_ExYVhM",
+        "tab_kLxTqJ"
+      ]
+    },
+    "ss_product_ingredients_5_WgnQLY": {
+      "settings": {
+        "layout_type_mobile": "grid",
+        "card_border_thickness": 1
+      },
+      "blocks": {
+        "card_LiFAf4": {
+          "settings": {
+            "image": "shopify://shop_images/1_ff5c4a42-69bf-4b44-83cc-3613dfe2013d.png",
+            "title": "How Slippery Elm Supports Digestive Comfort",
+            "text": "<p>Slippery Elm Bark contains mucilage that forms a soothing gel when mixed with water, coating the digestive tract and helping reduce inflammation. It’s ideal for pets with sensitive stomachs, providing gentle relief during periods of gut upset.</p>",
+            "ingredients": "slippery elm, gut health, anti-inflammatory, upset stomach, mucilage, natural remedy, gentle digestion, sensitive stomach, digestive coating"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "1743608499ec0576ac",
+    "1742494772e597f83f",
+    "ss_tabs_block_HVwWKV",
+    "ss_product_ingredients_5_WgnQLY",
+    "ss_simple_faq_YcQB7"
+  ]
+}

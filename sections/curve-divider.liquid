@@ -1,0 +1,168 @@
+{% comment %}
+  Curve Divider Section
+  Displays a customizable SVG curve divider
+{% endcomment %}
+
+<div class="curve-divider-section" style="
+  background-color: {{ section.settings.background_color }};
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+">
+  <div class="curve-divider-wrapper">
+    <svg 
+      class="curve-divider-svg" 
+      width="100%" 
+      height="{{ section.settings.svg_height }}" 
+      viewBox="0 0 1440 35" 
+      fill="none" 
+      xmlns="http://www.w3.org/2000/svg"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+    >
+      <path d="M780.353 34.4035C759.432 35.2337 739.413 31.3135 719.35 27.2778L717.9 26.9854C703.867 24.1566 689.804 21.3213 675.383 20.0581C650.911 17.9167 626.596 21.2261 602.349 24.5269C594.31 25.6219 586.27 26.716 578.238 27.6099C545.628 31.2413 511.705 30.7792 479.028 27.9997C474.967 27.6604 470.921 27.2705 466.867 26.8446C460.344 26.1552 453.82 25.3597 447.297 24.5641C427.239 22.1184 407.181 19.6717 387.018 20.3036C377.649 20.5996 368.326 21.5526 359.025 22.7582C353.507 23.473 347.997 24.2744 342.488 25.0757C325.8 27.5038 309.112 29.9309 292.275 29.9418C274.131 29.9542 256.265 27.1219 238.444 24.2972C214.963 20.5744 191.556 16.8648 167.73 19.6972C153.85 21.3445 140.075 23.6824 126.3 26.0192C104.23 29.7657 82.1677 33.5098 59.7 34.4035C38.7861 35.2337 18.7655 31.3135 -1.30005 27.2778V0H1440V27.2778C1439.52 27.1804 1439.03 27.0829 1438.55 26.9854C1424.52 24.1566 1410.45 21.3213 1396.03 20.0581C1371.56 17.9167 1347.25 21.2261 1323 24.5269C1314.96 25.6219 1306.92 26.716 1298.89 27.6099C1266.28 31.2413 1232.35 30.7792 1199.68 27.9997C1195.62 27.6604 1191.57 27.2705 1187.52 26.8446C1180.99 26.1552 1174.47 25.3597 1167.95 24.5641C1147.89 22.1184 1127.83 19.6717 1107.66 20.3036C1098.3 20.5996 1088.98 21.5526 1079.67 22.7582C1074.16 23.473 1068.65 24.2744 1063.14 25.0757C1046.45 27.5038 1029.76 29.9309 1012.92 29.9418C994.783 29.9542 976.916 27.1219 959.096 24.2972C935.611 20.5744 912.209 16.8648 888.378 19.6972C874.498 21.3445 860.723 23.6824 846.952 26.0192C824.876 29.7657 802.815 33.5098 780.353 34.4035Z" 
+      fill="{{ section.settings.curve_color }}" />
+    </svg>
+  </div>
+</div>
+
+<style>
+  .curve-divider-section {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    font-size: 0;
+    line-height: 0;
+  }
+
+  .curve-divider-wrapper {
+    position: relative;
+    width: 100%;
+    line-height: 0;
+    font-size: 0;
+    bottom:-2px;
+  }
+
+  .curve-divider-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    vertical-align: bottom;
+    position: relative;
+  }
+
+  {% if section.settings.flip_horizontal %}
+  .curve-divider-svg {
+    transform: scaleX(-1);
+    z-index:1;
+    margin-bottom:-1px;
+  }
+  {% endif %}
+
+  {% if section.settings.flip_vertical %}
+  .curve-divider-svg {
+    transform: scaleY(-1) {% if section.settings.flip_horizontal %}scaleX(-1){% endif %};
+  }
+  {% endif %}
+
+  @media (max-width: 768px) {
+    .curve-divider-wrapper {
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 250%;
+    }
+    
+    .curve-divider-svg {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 450px) {
+    .curve-divider-wrapper {
+      width: 320%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Curve Divider",
+  "tag": "section",
+  "class": "section-curve-divider",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Curve Settings"
+    },
+    {
+      "type": "color",
+      "id": "curve_color",
+      "label": "Curve Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "svg_height",
+      "min": 20,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Curve Height",
+      "default": 35
+    },
+    {
+      "type": "checkbox",
+      "id": "flip_horizontal",
+      "label": "Flip Horizontally",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "flip_vertical",
+      "label": "Flip Vertically",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "transparent"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Curve Divider"
+    }
+  ]
+}
+{% endschema %}

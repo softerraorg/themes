@@ -1,0 +1,238 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.pumpkin-powder.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "174359031276f0739c": {
+      "type": "apps",
+      "disabled": false,
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "pumper_bundles_quantity_breaks_app_block_qb_gwbtV": {
+          "type": "shopify://apps/pumper-bundles-quantity-breaks/blocks/app-block-qb/0856870d-2aca-4b1e-a662-cf1797f61270",
+          "disabled": true,
+          "settings": {
+            "selected_product": "{{product}}",
+            "using_page_builder": false
+          }
+        }
+      },
+      "block_order": [
+        "pumper_bundles_quantity_breaks_app_block_qb_gwbtV"
+      ]
+    },
+    "ss_simple_faq_K7CQW": {
+      "type": "ss-simple-faq",
+      "disabled": false,
+      "settings": {
+        "heading": "Got questions? We have the answers.",
+        "icon_color": "#ffffff",
+        "hover_color": "#efefef",
+        "question_color": "#ffffff",
+        "background_color": "#ffb347",
+        "answer_color": "#000000",
+        "answer_bg_color": "#ffffff",
+        "questions-font-size": 1.5
+      },
+      "blocks": {
+        "text_AjAaw": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What ingredients are used in Pumpkin Powder?",
+            "answer": "<p>Our Pumpkin Powder contains 100% Cucurbita Pepo. <br/><br/></p>"
+          }
+        },
+        "text_EK36R": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What is your refund policy?",
+            "answer": "<p>If you're not completely satisfied with your purchase, you can return it within 14 days for a full refund. Please ensure the item is unused and in its original packaging. To arrange return of an item please contact us.</p>"
+          }
+        },
+        "text_HHwnD": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "Is Pumpkin Powder suitable for cats?",
+            "answer": "<p>Yes of course, this product is also suitable for cats. Simply adjust the serving size according to your cats weight.</p>"
+          }
+        },
+        "text_nEjKw": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "How do I use Pumpkin Powder?",
+            "answer": "<p>Our Pumpkin Powder can be used in 3 ways:</p><p>Blend into your pet's meal, wet or dry, as a nutritional boost.</p><p>Sprinkle it on top of your pet's food as a garnish</p><p>To make a tasty and healthy puree, simply add water. This versatile mixture can be consumed as is, added to enrichment bowls, or frozen for convenient snacks.</p>"
+          }
+        },
+        "text_TG8wU": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "question": "What's the shelf life of pumpkin powder?",
+            "answer": "<p>All our supplements come with a shelf life of 12 months. Our pouches are designed that these can be resealed which will lock in the goodness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_AjAaw",
+        "text_EK36R",
+        "text_HHwnD",
+        "text_nEjKw",
+        "text_TG8wU"
+      ]
+    },
+    "main": {
+      "settings": {
+        "media_position": "left"
+      },
+      "blocks": {
+        "text_Tr7XW": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "No more \"Scooting\"",
+            "text_style": "uppercase"
+          }
+        },
+        "description": {
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons_GQpYDj": {
+          "disabled": false,
+          "settings": {
+            "show_dynamic_checkout": false
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_Tr7XW",
+        "judge_me_reviews_preview_badge_RxFwRD",
+        "custom_liquid_jFgrUm",
+        "description",
+        "variant_picker",
+        "price",
+        "buy_buttons_GQpYDj",
+        "quantity_selector"
+      ]
+    },
+    "1742494772e597f83f": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_featured_carousel_6RAeh": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "paragraph-6d6adfc16b71a44c335797470b97a709": null,
+            "maxwidth": 1080,
+            "paragraph-b72f7e440f9c30bb23b78861b9778c10": null
+          }
+        },
+        "judge_me_reviews_review_widget_Kkb7G7": {
+          "disabled": false,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_6RAeh",
+        "judge_me_reviews_review_widget_Kkb7G7"
+      ]
+    },
+    "ss_tabs_block_HVwWKV": {
+      "settings": {
+        "close_other": true
+      },
+      "blocks": {
+        "tab_PfYpbK": {
+          "settings": {
+            "icon": "chat",
+            "answer": "<p>Our Organic Pumpkin powder is a pet supplement and superfood. It aids in digestive issues like constipation, diarrhoea, and scooting. Rich in fibre, vitamins, minerals, amino acids, antioxidants, and probiotics, promoting a healthy gut.</p><p>Pumpkin is naturally rich in fibre which offers numerous benefits for your pup’s health. Incorporating pumpkin into their diet can assist in meeting their fibre requirements. Pumpkin serves as a valuable source of both soluble and insoluble fibre, essential for digestion by promoting smooth movement in the digestive tract.</p><p>Incorporating pumpkin into your pup's diet provides the necessary fibers for a healthy digestive system. Pumpkin is rich in essential vitamins like Vitamin A and Vitamin C, which support your pup's immune system and enhance fur and coat health.</p><p>Each pouch contains 200g, daily feeding guidance is on back of the packaging and is dependent on dogs weight.</p>"
+          }
+        },
+        "tab_d8MBbf": {
+          "settings": {
+            "svg_color": "#b01e28",
+            "icon": "heart",
+            "question": "Benefits",
+            "answer": "<ul><li>Improves digestion </li><li>Reduce anal gland problems</li><li>Help constipation and diarrhoea</li><li>Promotes weight management</li><li>Helps with joints</li><li>packed with natural fibre</li></ul>"
+          }
+        },
+        "tab_kLxTqJ": {
+          "settings": {
+            "svg_color": "#bf9b30",
+            "icon": "shield",
+            "question": "Usage",
+            "answer": "<p>Small Dog (1kg-11kg) - 0.5 tbsp daily</p><p>Medium Dog (11kg-22kg) - 1 tbsp daily</p><p>Large Dog (23kg-33kg) - 1.5 tbsp daily</p><p>Our Pumpkin Powder can be used in three different ways: </p><p><span style=\"text-decoration:underline\"><strong>Mix it.</strong></span> Mix it through your pet's wet/dry food as a supplement.</p><p><span style=\"text-decoration:underline\"><strong>Sprinkle it</strong></span> as a garnish on top of your pets food</p><p><span style=\"text-decoration:underline\"><strong>Puree</strong></span> Just add water to create a delicious nutritious puree, which can be given used directly, put onto enrichment bowls, it can be frozen into snack sized treats.</p><p> </p>"
+          }
+        },
+        "tab_3C3P7": {
+          "type": "tab",
+          "disabled": false,
+          "settings": {
+            "svg_color": "#67a518",
+            "icon": "plant",
+            "image": null,
+            "question": "Analytical Constituents",
+            "answer": "<ul><li>Crude Protein 7%</li><li>Crude Fat 2%</li><li>Total Carbon 73%</li><li>Crude Fibre 11%</li><li>Moisture 7%</li></ul>",
+            "answer_html": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_PfYpbK",
+        "tab_d8MBbf",
+        "tab_kLxTqJ",
+        "tab_3C3P7"
+      ]
+    },
+    "ss_product_ingredients_5_gkhKFQ": {
+      "settings": {
+        "layout_type_mobile": "grid",
+        "card_padding_horizontal_mobile": 10,
+        "card_border_thickness": 1,
+        "card_content_align": "center",
+        "card_content_align_mobile": "center",
+        "title_size_mobile": 20
+      },
+      "blocks": {
+        "card_gWwqyU": {
+          "settings": {
+            "image": "shopify://shop_images/1_6a334572-23a9-4fbb-9546-f232f3a1a1bf.png",
+            "text": "<p>Pumpkin is rich in natural fiber, making it excellent for supporting digestive health in pets. It helps regulate bowel movements, relieve constipation or diarrhea, and can reduce anal gland issues. A gentle, effective aid for sensitive stomachs.</p>",
+            "title": "Why Add Pumpkin to Your Pet’s Diet?",
+            "ingredients": "pumpkin, digestion, gut health, fiber, stool consistency, constipation relief, diarrhea control, anal gland support, natural remedy"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "main",
+    "174359031276f0739c",
+    "related-products",
+    "1742494772e597f83f",
+    "ss_tabs_block_HVwWKV",
+    "ss_product_ingredients_5_gkhKFQ",
+    "ss_simple_faq_K7CQW"
+  ]
+}

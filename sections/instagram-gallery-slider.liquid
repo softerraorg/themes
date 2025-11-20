@@ -1,0 +1,510 @@
+{% comment %}
+  Instagram Gallery Section
+  - Displays Instagram images in a slider format using Splide.js
+  - Customizable background color
+  - Decorative corner images (desktop only)
+  - Draggable and swipeable
+{% endcomment %}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+<style>
+  .instagram-section-{{ section.id }} {
+    background-color: {{ section.settings.section_bg_color }};
+    padding-top:114px;
+    padding-bottom:77px;
+    padding-right:10px;
+    padding-left:10px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .instagram-corner-top-left {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    z-index: 1;
+    max-width: 114px;
+    max-height:81px;
+  }
+
+  .instagram-corner-top-left img {
+    width: 100%;
+    height: 81px;
+    display: block;
+  }
+
+  .instagram-corner-bottom-right {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    z-index: 1;
+    max-width: 168px;
+    max-height:313px;
+  }
+
+  .instagram-corner-bottom-right img {
+    width: 100%;
+    height: 313px;
+    display: block;
+  }
+
+  .instagram-container-{{ section.id }} {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .instagram-header {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .instagram-title {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    leading-trim: NONE;
+    line-height: 39px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    color: {{ section.settings.heading_color }};
+    margin: 0;
+  }
+
+  .instagram-slider-{{ section.id }} {
+    position: relative;
+    margin-bottom: 35px;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__track {
+    padding: 0;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__list {
+    align-items: stretch;
+  }
+
+  .instagram-slide-item {
+    border-radius: 35px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    aspect-ratio: 1 / 1;
+    position: relative;
+  }
+
+  .instagram-slide-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .instagram-slide-item a {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Custom Splide Arrow Styles */
+  .instagram-slider-{{ section.id }} .splide__arrows {
+    display: none;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow {
+    background: none;
+    border: none;
+    opacity: 1;
+    width: auto;
+    height: auto;
+    padding: 10px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow svg {
+    fill: {{ section.settings.heading_color }};
+    width: 40px;
+    height: 40px;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow:disabled {
+    opacity: 0.3;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow:hover:not(:disabled) {
+    opacity: 0.7;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow--prev {
+    left: -60px;
+  }
+
+  .instagram-slider-{{ section.id }} .splide__arrow--next {
+    right: -60px;
+  }
+
+  .instagram-cta {
+    text-align: center;
+    margin-bottom:91px;
+  }
+
+  .instagram-button {
+    display: inline-block;
+    padding: 10px 52px;
+    background-color: {{ section.settings.button_bg_color }};
+    color: {{ section.settings.button_text_color }};
+    text-decoration: none;
+    border-radius: 18px;
+   font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 39px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    vertical-align: middle;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .instagram-section-{{ section.id }} {
+      padding: 40px 5px;
+    }
+ .instagram-cta {
+    margin-bottom:0;
+  }
+    .instagram-corner-top-left,
+    .instagram-corner-bottom-right {
+      display: none;
+    }
+
+    .instagram-title {
+      font-size: 32px;
+      padding-left:10px;
+      padding-right:10px;
+    }
+
+    .instagram-slider-{{ section.id }} {
+      margin-bottom: 30px;
+    }
+
+    .instagram-button {
+
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow {
+      padding: 5px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow img {
+      width: 35px;
+      height: 35px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow--prev {
+      left: -40px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow--next {
+      right: -40px;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .instagram-corner-top-left {
+      max-width: 100px;
+    }
+
+    .instagram-corner-bottom-right {
+      max-width: 150px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow--prev {
+      left: -50px;
+    }
+
+    .instagram-slider-{{ section.id }} .splide__arrow--next {
+      right: -50px;
+    }
+  }
+</style>
+
+<div class="instagram-section-{{ section.id }}" id="instagramSection{{ section.id }}">
+  {% if section.settings.corner_image_top_left != blank %}
+  <div class="instagram-corner-top-left">
+    <img src="{{ section.settings.corner_image_top_left | image_url }}" alt="Decorative corner">
+  </div>
+  {% endif %}
+
+  {% if section.settings.corner_image_bottom_right != blank %}
+  <div class="instagram-corner-bottom-right">
+    <img src="{{ section.settings.corner_image_bottom_right | image_url }}" alt="Decorative corner">
+  </div>
+  {% endif %}
+
+  <div class="instagram-container-{{ section.id }}">
+    {% if section.settings.show_heading %}
+    <div class="instagram-header">
+      <h2 class="instagram-title">{{ section.settings.heading_text }}</h2>
+    </div>
+    {% endif %}
+
+    <div class="splide instagram-slider-{{ section.id }}" id="instagramSlider{{ section.id }}">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for block in section.blocks %}
+            <li class="splide__slide" {{ block.shopify_attributes }}>
+              <div class="instagram-slide-item">
+                {% if block.settings.link_url != blank %}
+                  <a href="{{ block.settings.link_url }}" target="_blank" rel="noopener noreferrer">
+                    {% if block.settings.image != blank %}
+                      <img src="{{ block.settings.image | image_url: width: 600 }}" alt="{{ block.settings.image.alt | escape }}" loading="lazy">
+                    {% else %}
+                      <img src="https://via.placeholder.com/400x400?text=Instagram+Post" alt="Instagram post placeholder">
+                    {% endif %}
+                  </a>
+                {% else %}
+                  {% if block.settings.image != blank %}
+                    <img src="{{ block.settings.image | image_url: width: 600 }}" alt="{{ block.settings.image.alt | escape }}" loading="lazy">
+                  {% else %}
+                    <img src="https://via.placeholder.com/400x400?text=Instagram+Post" alt="Instagram post placeholder">
+                  {% endif %}
+                {% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="splide__arrows">
+        <button class="splide__arrow splide__arrow--prev" aria-label="Previous">
+          {% if section.settings.prev_arrow_image != blank %}
+            <img src="{{ section.settings.prev_arrow_image | image_url: width: 100 }}" alt="Previous">
+          {% else %}
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          {% endif %}
+        </button>
+        <button class="splide__arrow splide__arrow--next" aria-label="Next">
+          {% if section.settings.next_arrow_image != blank %}
+            <img src="{{ section.settings.next_arrow_image | image_url: width: 100 }}" alt="Next">
+          {% else %}
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          {% endif %}
+        </button>
+      </div>
+    </div>
+
+    {% if section.settings.show_button and section.settings.button_text != blank %}
+    <div class="instagram-cta">
+      <a href="{{ section.settings.button_link }}" class="instagram-button" target="_blank" rel="noopener noreferrer">
+        {{ section.settings.button_text }}
+      </a>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const sectionId = '{{ section.id }}';
+    const sliderElement = document.getElementById('instagramSlider' + sectionId);
+
+    if (sliderElement) {
+      const splide = new Splide('#instagramSlider' + sectionId, {
+        type: 'loop',
+        perPage: 5,
+        perMove: 1,
+        gap: '36px',
+        padding: 0,
+        arrows: true,
+        pagination: false,
+        drag: true,
+        autoplay: true,
+        interval: 3000,
+        pauseOnHover: true,
+        breakpoints: {
+          768: {
+            perPage: 2,
+            gap: '9px',
+          },
+          1024: {
+            perPage: 3,
+            gap: '18px',
+          },
+          1280: {
+            perPage: 4,
+            gap: '20px',
+          }
+        }
+      });
+
+      splide.mount();
+    }
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Instagram Gallery",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_heading",
+      "label": "Show Heading",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading_text",
+      "label": "Heading Text",
+      "default": "Let's be pet-pals on Instagram"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#346633"
+    },
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background Color",
+      "default": "#f9f6f1"
+    },
+    {
+      "type": "image_picker",
+      "id": "corner_image_top_left",
+      "label": "Top Left Corner Image (Desktop Only)",
+      "info": "Decorative image for top left corner"
+    },
+    {
+      "type": "image_picker",
+      "id": "corner_image_bottom_right",
+      "label": "Bottom Right Corner Image (Desktop Only)",
+      "info": "Decorative image for bottom right corner"
+    },
+    {
+      "type": "header",
+      "content": "Slider Navigation Arrows"
+    },
+    {
+      "type": "image_picker",
+      "id": "prev_arrow_image",
+      "label": "Previous Arrow Image (Optional)",
+      "info": "Upload custom image for previous arrow"
+    },
+    {
+      "type": "image_picker",
+      "id": "next_arrow_image",
+      "label": "Next Arrow Image (Optional)",
+      "info": "Upload custom image for next arrow"
+    },
+    {
+      "type": "header",
+      "content": "Call to Action Button"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_button",
+      "label": "Show Button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Follow Us"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link",
+      "default": "/",
+      "info": "Link to your Instagram profile"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#346633"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "instagram_post",
+      "name": "Instagram Post",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link URL",
+          "info": "Optional: Link to Instagram post"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Instagram Gallery",
+      "blocks": [
+        {
+          "type": "instagram_post"
+        },
+        {
+          "type": "instagram_post"
+        },
+        {
+          "type": "instagram_post"
+        },
+        {
+          "type": "instagram_post"
+        },
+        {
+          "type": "instagram_post"
+        },
+        {
+          "type": "instagram_post"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

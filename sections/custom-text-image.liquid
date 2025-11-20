@@ -1,0 +1,412 @@
+{% schema %}
+{
+  "name": "Custom Image Text",
+  "tag": "section",
+  "class": "custom-image-text-section-wrapper",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#FFF9E6"
+    },
+     {
+      "type": "color",
+      "id": "mobile_background_color",
+      "label": "Background Color",
+      "default": "#FFF9E6"
+    },
+    
+    {
+      "type": "image_picker",
+      "id": "corner_image_desktop",
+      "label": "Corner Image (Desktop - Top Right)"
+    },
+    {
+      "type": "image_picker",
+      "id": "corner_image_mobile",
+      "label": "Corner Image (Mobile - Top Left)"
+    },
+    {
+      "type": "range",
+      "id": "corner_image_width",
+      "min": 30,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Corner Image Width",
+      "default": 60
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your best friend deserves the best"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>We believe pets aren't 'just pets' – they're family. That's why every Logical's supplement is made from human-grade ingredients and is Pet Nutritionist approved, giving your pet the natural goodness they deserve.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image_desktop",
+      "label": "Main Image (Desktop)"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image_mobile",
+      "label": "Main Image (Mobile)"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Desktop Layout",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Text Left - Image Right"
+        },
+        {
+          "value": "text-right",
+          "label": "Text Right - Image Left"
+        }
+      ],
+      "default": "text-left"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 60
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Image Text",
+      "settings": {
+        "heading": "Your best friend deserves the best",
+        "text": "<p>We believe pets aren't 'just pets' – they're family. That's why every Logical's supplement is made from human-grade ingredients and is Pet Nutritionist approved, giving your pet the natural goodness they deserve.</p>",
+        "background_color": "#FFF9E6"
+      }
+    }
+  ]
+}
+{% endschema %}
+
+{% style %}
+  .custom-image-text-section {
+    position: relative;
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+    background-color: {{ section.settings.background_color }};
+    overflow: hidden;
+  }
+
+  .custom-image-text-section__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  .custom-image-text-section__background img {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    display: flex;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+  .custom-image-text-section__corner-image {
+    position: absolute;
+    width: {{ section.settings.corner_image_width }}px;
+    height: auto;
+    z-index: 2;
+  }
+
+  .custom-image-text-section__corner-image--desktop {
+    top: 20px;
+    right: 20px;
+    display: none;
+  }
+
+  .custom-image-text-section__corner-image--mobile {
+    top: 0px;
+    left: 0px;
+    display: block;
+  }
+
+  @media screen and (min-width: 768px) {
+    .custom-image-text-section__corner-image--desktop {
+      display: block;
+      top: 30px;
+      right: 40px;
+    }
+
+    .custom-image-text-section__corner-image--mobile {
+      display: none;
+    }
+  }
+
+  .custom-image-text-section__container {
+    position: relative;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    z-index: 1;
+  }
+
+  .custom-image-text-section__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 768px) {
+    .custom-image-text-section__grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+    }
+   
+     .custom-image-text-section__grid{
+        padding-top:52px;
+     }
+
+    .custom-image-text-section__grid.text-right {
+      direction: rtl;
+    }
+
+    .custom-image-text-section__grid.text-right > * {
+      direction: ltr;
+    }
+  }
+
+  .custom-image-text-section__content {
+    max-width: 596px;
+    padding-left:53px;
+  }
+
+  @media screen and (max-width: 767px) {
+    .custom-image-text-section__content {
+      text-align: left;
+      padding-left:0;
+      order: 1;
+    }
+  }
+
+
+
+  /* .custom-image-text-section__heading::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 2px;
+    background-color: #2d5016;
+    margin-top: 10px;
+  } */
+
+  .custom-image-text-section__text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+  }
+
+  .custom-image-text-section__text p {
+    margin: 0 0 15px 0;
+  }
+
+  .custom-image-text-section__text p:last-child {
+    margin-bottom: 0;
+  }
+
+  .custom-image-text-section__image-wrapper {
+    position: relative;
+    max-width: 395px;
+    margin: 0 auto;
+  }
+
+
+
+  .custom-image-text-section__image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .custom-image-text-section__heading {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 28.8px;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+    color: #346633;
+    }
+   .custom-image-text-section__text {
+        font-family: "Barlow", sans-serif;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 28.8px;
+        letter-spacing: 0.6px;
+        vertical-align: middle;
+        color: #3B3B3B;
+    }
+.custom-image-text-section__heading{
+    margin:0;
+    margin-bottom:23px;
+    border-bottom: 2px solid #346633;
+    padding-bottom:11px;
+    width: max-content;
+}
+  @media screen and (max-width: 767px) {
+      .custom-image-text-section__image-wrapper {
+      order: 2;
+    }
+    .custom-image-text-section__heading{
+    border-bottom: none;
+
+}
+    .custom-image-text-section {
+    background-color: {{ section.settings.mobile_background_color }};
+    padding-bottom:51px;
+    padding-top:0px
+
+  }
+  .custom-image-text-section__container{
+    padding-top:52px;
+    padding-left:33px;
+    padding-right:40px;
+  }
+    .custom-image-text-section__heading {
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 28.8px;
+letter-spacing: 0.6px;
+text-align: center;
+vertical-align: middle;
+max-width:318px;
+margin:0 auto;
+    }
+     .custom-image-text-section__text {
+
+font-size: 12px;
+line-height: 20px;
+letter-spacing: 0.6px;
+text-align: center;
+vertical-align: middle;
+    }
+
+    .custom-image-text-section__corner-image {
+      width: 261px;
+    }
+    .custom-image-text-section__heading::after {
+  content: '';
+  display: inline-block;
+  width: 231px;
+  height: 25px;
+  background-image: url('https://cdn.shopify.com/s/files/1/0925/1880/9935/files/Vector_15.svg?v=1761990945')!important;
+  background-size: cover!important;
+  background-repeat: no-repeat!important;
+  background-position: center!important;
+  margin-left: 10px; /* optional spacing */
+  background:transparent;
+}
+
+  }
+{% endstyle %}
+
+<div class="custom-image-text-section">
+  {% if section.settings.background_image != blank %}
+    <div class="custom-image-text-section__background">
+      <img 
+        src="{{ section.settings.background_image | image_url: width: 1920 }}" 
+        alt="Background"
+        loading="lazy"
+      >
+    </div>
+  {% endif %}
+
+  {% if section.settings.corner_image_desktop != blank %}
+    <img 
+      src="{{ section.settings.corner_image_desktop | image_url: width: 300 }}" 
+      alt="Corner decoration"
+      class="custom-image-text-section__corner-image custom-image-text-section__corner-image--desktop"
+      loading="lazy"
+    >
+  {% endif %}
+
+  {% if section.settings.corner_image_mobile != blank %}
+    <img 
+      src="{{ section.settings.corner_image_mobile | image_url: width: 300 }}" 
+      alt="Corner decoration"
+      class="custom-image-text-section__corner-image custom-image-text-section__corner-image--mobile"
+      loading="lazy"
+    >
+  {% endif %}
+
+  <div class="custom-image-text-section__container">
+    <div class="custom-image-text-section__grid {{ section.settings.layout }}">
+      <div class="custom-image-text-section__content">
+        {% if section.settings.heading != blank %}
+          <h2 class="custom-image-text-section__heading">{{ section.settings.heading }}</h2>
+        {% endif %}
+        
+        {% if section.settings.text != blank %}
+          <div class="custom-image-text-section__text">
+            {{ section.settings.text }}
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="custom-image-text-section__image-wrapper">
+        {% if section.settings.main_image_desktop != blank or section.settings.main_image_mobile != blank %}
+          <picture>
+            {% if section.settings.main_image_mobile != blank %}
+              <source 
+                media="(max-width: 767px)" 
+                srcset="{{ section.settings.main_image_mobile | image_url: width: 800 }}"
+              >
+            {% endif %}
+            <img 
+              src="{{ section.settings.main_image_desktop | default: section.settings.main_image_mobile | image_url: width: 900 }}" 
+              alt="{{ section.settings.heading }}"
+              class="custom-image-text-section__image"
+              loading="lazy"
+            >
+          </picture>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
