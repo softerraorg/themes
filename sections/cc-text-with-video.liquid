@@ -1,0 +1,278 @@
+{% style %}
+
+.cc-txt-wth-img-main-conatiner {
+  background-color: {{ section.settings.bg_color }};
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+}
+
+.cc-txt-wth-img-ineer-wrapper {
+  display: flex;
+  gap: 7.5px;
+}
+
+.cc-txt-wth-img-left-side {
+  width: 60%;
+  background-color: #F4EED7;
+  padding: 24px;
+}
+
+.cc-txt-wth-img-right-side {
+  width: 40%;
+  position: relative;
+}
+
+.cc-txt-wth-img-video-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.cc-txt-wth-img-video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dark overlay */
+.cc-video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: {{ section.settings.video_opacity }};
+  pointer-events: none;
+}
+
+/* Overlay image top-right */
+.cc-video-overlay-image {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+}
+
+.cc-video-overlay-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.cc-img-wth-txt-frst-heading h2 {
+  padding-top: 60px;
+}
+
+.cc-img-wth-txt-scnd-heading h2 {
+  color: #161919;
+}
+
+.cc-img-wth-txt-description p {
+  padding-top: 30px;
+}
+.cc-video-overlay-image img {
+    width: 145px;
+    height: auto;
+}
+
+@media screen and (max-width:989px) {
+  .cc-txt-wth-img-main-conatiner {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  .cc-img-wth-txt-frst-heading h2 {
+    font-size: 11.6px;
+    padding-top: 32px;
+  }
+  .cc-img-wth-txt-scnd-heading h2 {
+    padding-top: 3.2px;
+  }
+  .cc-img-wth-txt-description p {
+    padding-top: 16px;
+  }
+  .cc-txt-wth-img-ineer-wrapper {
+    gap: 4px;
+  }
+}
+
+@media screen and (max-width:768px) {
+  .cc-txt-wth-img-main-conatiner {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  .cc-video-overlay-image {
+    top: 16px;
+    right: 16px;
+  }
+  .cc-video-overlay-image img {
+    width: 77px;
+}
+}
+
+@media screen and (max-width: 600px) {
+  .cc-txt-wth-img-ineer-wrapper {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+  .cc-txt-wth-img-right-side {
+    width: 100%;
+  }
+  .cc-txt-wth-img-left-side {
+    width: 100%;
+  }
+  .cc-img-wth-txt-scnd-heading h2 {
+    padding-top: 3.2px;
+  }
+  .cc-img-wth-txt-frst-heading h2 {
+    font-size: 12px;
+    padding-top: 32px;
+  }
+}
+
+{% endstyle %}
+
+<div class="cc-txt-wth-img-main-conatiner">
+  <div class="cc-txt-wth-img-ineer-wrapper cc-page-width">
+    
+    <div class="cc-txt-wth-img-left-side">
+      <div class="cc-carrer-container">
+        <a class="cc-blk-btn" href="{{ section.settings.career_link }}">{{ section.settings.cc_career }}</a>
+      </div>
+      <div class="cc-img-wth-txt-frst-heading">
+        <h2 class="cc-grn-heading-21px">{{ section.settings.heading_first }}</h2>
+      </div>
+      <div class="cc-img-wth-txt-scnd-heading">
+        <h2 class="cc-blk-heading-36px">{{ section.settings.heading_second }}</h2>
+      </div>
+      <div class="cc-img-wth-txt-description cc-para-15px">
+        <p>{{ section.settings.description }}</p>
+      </div>
+    </div>
+
+    <div class="cc-txt-wth-img-right-side">
+      <div class="cc-txt-wth-img-video-container">
+        {% if section.settings.video != blank %}
+          {{ section.settings.video 
+            | video_tag: autoplay: true, muted: true, loop: true, controls: false, playsinline: true 
+          }}
+          <div class="cc-video-overlay"></div>
+        {% endif %}
+        
+        {% if section.settings.overlay_image != blank %}
+          <div class="cc-video-overlay-image">
+            <img src="{{ section.settings.overlay_image | image_url }}" alt="Overlay">
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Text With Video",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#FBF8EF"
+    },
+    {
+      "type": "text",
+      "id": "cc_career",
+      "label": "Carrer Label"
+    },
+    {
+      "type": "url",
+      "id": "career_link",
+      "label": "Career Link"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_first",
+      "label": "First Heading",
+      "default": "WELCOME TO CAFÉ CALIBRE"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_second",
+      "label": "Second Heading",
+      "default": "Join the Café Calibre Family"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Behind every cup of coffee</p>"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Select Your Video"
+    },
+    {
+      "type": "image_picker",
+      "id": "overlay_image",
+      "label": "Overlay Image (Top Right)"
+    },
+    {
+      "type": "range",
+      "id": "video_opacity",
+      "label": "Video Darkness Overlay",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "default": 0.3
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Text With Video"
+    }
+  ]
+}
+{% endschema %}

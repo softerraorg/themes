@@ -1,0 +1,547 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "cc_img_video_xbRghP": {
+      "type": "cc-img-video",
+      "name": "CC Image Video",
+      "settings": {
+        "left_video_url": "https://cdn.shopify.com/videos/c/o/v/d0ed1a30466e4f1c89026e331a139271.mp4",
+        "left_video_text": "Dulwich Hill",
+        "sub_title": "FOOD TO FEED",
+        "main_title": "<p>THE <strong>Soul</strong></p>",
+        "info_text_main": "Your spot in Dulwich Hill for specialty coffee and dishes. Serving breakfast, lunch, and dinner with high-quality ingredients and service.",
+        "left_autoplay": true,
+        "left_loop": true,
+        "right_video_url": "https://cdn.shopify.com/videos/c/o/v/84847472369f4d8aa6b9e84bf9b7cdf1.mp4",
+        "right_video_text": "Macquarie Park",
+        "right_sub_title": "FOOD TO FEED",
+        "right_main_title": "<p>THE <strong>Soul</strong></p>",
+        "right_info_text_main": "Your spot in Dulwich Hill for specialty coffee and dishes. Serving breakfast, lunch, and dinner with high-quality ingredients and service.",
+        "right_autoplay": true,
+        "right_loop": true,
+        "left_button1_text": "ORDER NOW",
+        "left_button1_link": "https://orders.wowapps.com/order/cafecalibre",
+        "left_button2_text": "RESERVATION",
+        "left_button2_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+        "left_button3_text": "SEE MENU",
+        "left_button3_link": "shopify://pages/menu-page",
+        "right_button1_text": "ORDER NOW",
+        "right_button1_link": "https://orders.wowapps.com/order/cafecalibre",
+        "right_button2_text": "RESERVATION",
+        "right_button2_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+        "right_button3_text": "SEE MENU",
+        "right_button3_link": "shopify://pages/menu-page",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "cc_food_feed_img_text_kpbpCw": {
+      "type": "cc-food-feed-img-text",
+      "name": "CC Food Feed Img Text",
+      "settings": {
+        "bg_video": "shopify://files/videos/5223106-hd_1920_1080_25fps.mp4",
+        "image_logo": "shopify://shop_images/Primary-Logo_1-1_png.png",
+        "food_heading": "Food to Feed The Soul",
+        "food_subheading": "<p>From the start, we’ve offered speciality coffees and a diverse menu of freshly prepared, gourmet dishes for breakfast, lunch, and dinner.</p>",
+        "know_text": "<p>DISCOVER OUR DISHES</p>",
+        "btn_url": "shopify://pages/home",
+        "story_text": "<p>story</p>",
+        "story_url": "",
+        "Calibre_title": "WELCOME TO CAFÉ CALIBRE",
+        "discover_heading": "Discover Our Story",
+        "discover_subheading": "<p>Café Calibre opened its doors in February 2021 in Dulwich Hill, founded by brothers-in-law Messi and Sam. Driven by a shared passion for creating exceptional dining experiences, they envisioned a space that blends the warmth of a café with the sophistication of a restaurant. From the start, we’ve offered speciality coffees and a diverse menu of freshly prepared, gourmet dishes for breakfast, lunch, and dinner.<br/>At Café Calibre, we focus on high-quality ingredients, family values, and a welcoming atmosphere. We want every guest to feel like part of the family, enjoying gourmet food, exceptional coffee, and heartfelt service rooted in quality, sustainability, and community.</p>",
+        "padding_top_desktop": 123,
+        "padding_bottom_desktop": 123,
+        "padding_top_tablet": 66,
+        "padding_bottom_tablet": 65,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48
+      }
+    },
+    "cc_our_restaurant_hFDchb": {
+      "type": "cc-our-restaurant",
+      "blocks": {
+        "calender_days_KUnmtt": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Sunday - Tuesday</h4>",
+            "times_text": "<p>7am - 3pm</p>"
+          }
+        },
+        "calender_days_kxQBNE": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Wednesday - Thursday</h4>",
+            "times_text": "<p>7am - 8pm</p>"
+          }
+        },
+        "calender_days_3D8HKJ": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Friday - Saturday</h4>",
+            "times_text": "<p>7am - 9:30pm</p>"
+          }
+        }
+      },
+      "block_order": [
+        "calender_days_KUnmtt",
+        "calender_days_kxQBNE",
+        "calender_days_3D8HKJ"
+      ],
+      "name": "Clibre Restaurant Section",
+      "settings": {
+        "restaurants_text": "<p>Restaurants</p>",
+        "restaurants_url": "",
+        "restaurant_title": "<p>CAFÉ CALIBRE</p>",
+        "restaurant_heading": "Our Restaurants",
+        "restaurant_subheading": "<p>At Café Calibre, we invite you into a cosy, welcoming environment where artisanal coffee and fresh, locally sourced ingredients take centre stage. We serve a diverse selection of gourmet dishes for breakfast, lunch, and dinner, crafted with care and precision. <br/>From hearty breakfasts to flavourful lunches and elegant dinners, there’s something for every time of day. Whether you’re meeting friends, enjoying a family meal, or savouring a quiet moment, Café Calibre provides the perfect setting for an unforgettable dining experience.</p>",
+        "restaurant_image": "shopify://shop_images/image_1_1.png",
+        "padding_top_desktop": 123,
+        "padding_bottom_desktop": 123,
+        "padding_top_tablet": 66,
+        "padding_bottom_tablet": 65,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48
+      }
+    },
+    "cc_two_videos_text_i8tNMw": {
+      "type": "cc-two-videos-text",
+      "blocks": {
+        "iwt_YxXV6Q": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_3.png",
+            "cc-iwt-icon": "shopify://shop_images/SVG.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Dulwich Hill",
+            "cc-iwt-block-subheading": "Your go-to spot in Dulwich Hill for specialty coffee and a variety of delicious dishes. Serving breakfast, lunch, and dinner, we offer high-quality ingredients.",
+            "button-1_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+            "button-2_link": "shopify://pages/venue-dulwich-hill",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        },
+        "iwt_rWY7RH": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_2.png",
+            "cc-iwt-icon": "shopify://shop_images/SVG.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Macquarie Park",
+            "cc-iwt-block-subheading": "Serving breakfast, lunch, and dinner, we offer high-quality ingredients and exceptional service in a warm, inviting café atmosphere, perfect for any time of day.",
+            "button-1_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+            "button-2_link": "shopify://pages/venue-macquarie-park",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        }
+      },
+      "block_order": [
+        "iwt_YxXV6Q",
+        "iwt_rWY7RH"
+      ],
+      "name": "CC Two Iwt",
+      "settings": {
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cc_custom_product_qAwC4K": {
+      "type": "cc-custom-product",
+      "name": "CC Products Custom",
+      "settings": {
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65,
+        "content_type": "collection",
+        "featured_collection": "best-sellers",
+        "products_to_show": 3,
+        "button-black_link": "#",
+        "cc-product-black-btn-text": "Best Sellers",
+        "cc-product-heading-green": "CAFÉ CALIBRE",
+        "cc-product-heading-black": "Discover our best sellers",
+        "cc-product-para": "Customer favorites crafted with love and quality ingredients, guaranteed to satisfy every craving.",
+        "button-green_link": "#",
+        "cc-product-green-btn-text": "VIEW FULL MENU"
+      }
+    },
+    "cc_review_slider_DXzEmU": {
+      "type": "cc-review-slider",
+      "blocks": {
+        "reviews_HyBqxY": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Very friendly staff, nice inside and outside seating and great menu. Brekkie was excellent today and coffee tasty. A great asset to Dulwich Hill/ Arlington.</p>",
+            "customer_name": "Charlotte foodsofchar"
+          }
+        },
+        "reviews_mYnckN": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_8hCPdN": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_HcrtnG": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_HyBqxY",
+        "reviews_mYnckN",
+        "reviews_8hCPdN",
+        "reviews_HcrtnG"
+      ],
+      "name": "CC Review Slider",
+      "settings": {
+        "cc_feedback": "Customer Feedback",
+        "feedback_link": "",
+        "first_heading": "CAFÉ CALIBRE",
+        "second_heading": "What Our Guests Say",
+        "review_button": "GIVE US A REVIEW!",
+        "review_link": "",
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cc_image_gallery_etjMaW": {
+      "type": "cc-image-gallery",
+      "blocks": {
+        "left_group_ayjYUU": {
+          "type": "left_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_36.png",
+            "top_left_width": 125,
+            "top_left_width_768": 70,
+            "top_left_width_600": 35,
+            "top_right": "shopify://shop_images/Rectangle_38.png",
+            "top_right_width": 420,
+            "top_right_width_768": 225,
+            "top_right_width_600": 115,
+            "bottom_left": "shopify://shop_images/Rectangle_43.png",
+            "bottom_left_width": 225,
+            "bottom_left_width_768": 125,
+            "bottom_left_width_600": 65,
+            "bottom_right": "shopify://shop_images/Rectangle_39.png",
+            "bottom_right_width": 320,
+            "bottom_right_width_768": 170,
+            "bottom_right_width_600": 85
+          }
+        },
+        "middle_image_Fbik4P": {
+          "type": "middle_image",
+          "settings": {
+            "middle": "shopify://shop_images/Rectangle_40.png",
+            "middle_width": 275,
+            "middle_width_768": 145,
+            "middle_width_600": 75
+          }
+        },
+        "right_group_qcPCQd": {
+          "type": "right_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_43.png",
+            "top_left_width": 270,
+            "top_left_width_768": 145,
+            "top_left_width_600": 70,
+            "top_right": "shopify://shop_images/Rectangle_45.png",
+            "top_right_width": 275,
+            "top_right_width_768": 150,
+            "top_right_width_600": 80,
+            "bottom_left": "shopify://shop_images/Rectangle_41.png",
+            "bottom_left_width": 165,
+            "bottom_left_width_768": 90,
+            "bottom_left_width_600": 45,
+            "bottom_right": "shopify://shop_images/Rectangle_44.png",
+            "bottom_right_width": 240,
+            "bottom_right_width_768": 130,
+            "bottom_right_width_600": 150
+          }
+        }
+      },
+      "block_order": [
+        "left_group_ayjYUU",
+        "middle_image_Fbik4P",
+        "right_group_qcPCQd"
+      ],
+      "name": "CC Image Gallery",
+      "settings": {
+        "heading_first": "Share your moments",
+        "heading_second": "#cafecalibre",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 16,
+        "padding_top_mobile": 8,
+        "padding_bottom_mobile": 8
+      }
+    },
+    "section_T7gyBF": {
+      "type": "section",
+      "blocks": {
+        "image_zUwt8w": {
+          "type": "image",
+          "settings": {
+            "custom_class": "",
+            "link": "",
+            "image_ratio": "square",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_LtHGrb": {
+          "type": "group",
+          "settings": {
+            "custom_class": "",
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_RVMiL6": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "custom_class": "",
+                "text": "<h2>Our signature product.</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_VmwwM7": {
+              "type": "text",
+              "settings": {
+                "custom_class": "",
+                "text": "<p>Made with care and unconditionally loved by our customers, this signature bestseller exceeds all expectations.</p>",
+                "width": "fit-content",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_6jeYeN": {
+              "type": "button",
+              "settings": {
+                "label": "Shop now",
+                "link": "shopify://collections/all",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_RVMiL6",
+            "text_VmwwM7",
+            "button_6jeYeN"
+          ]
+        }
+      },
+      "block_order": [
+        "image_zUwt8w",
+        "group_LtHGrb"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "custum_class": "",
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "test_section_ikHyWF": {
+      "type": "test-section",
+      "name": "Image with Text",
+      "settings": {
+        "image_alt": "",
+        "image_position": "left",
+        "image_width": 50,
+        "text_width": 50,
+        "image_fit": "cover",
+        "image_border_radius": 0,
+        "heading": "Image with Text Heading",
+        "heading_tag": "h2",
+        "heading_size": 36,
+        "heading_size_mobile": 28,
+        "heading_weight": "600",
+        "heading_color": "#000000",
+        "heading_line_height": 1.2,
+        "heading_spacing": 16,
+        "text": "<p>Add your text content here. You can use rich text formatting.</p>",
+        "text_size": 16,
+        "text_size_mobile": 14,
+        "text_color": "#333333",
+        "text_line_height": 1.6,
+        "text_spacing": 24,
+        "text_alignment": "left",
+        "button_label": "",
+        "button_link": "",
+        "button_background": "#000000",
+        "button_text_color": "#ffffff",
+        "button_background_hover": "#333333",
+        "button_text_color_hover": "#ffffff",
+        "button_font_size": 16,
+        "button_font_weight": "600",
+        "button_padding_vertical": 12,
+        "button_padding_horizontal": 24,
+        "button_border_radius": 0,
+        "button_border_width": 0,
+        "button_border_color": "#000000",
+        "section_width": "page-width",
+        "container_width": 1200,
+        "vertical_alignment": "center",
+        "gap_between": 32,
+        "gap_between_mobile": 16,
+        "mobile_stack_order": "image-first",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_left_desktop": 20,
+        "padding_right_desktop": 20,
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 24,
+        "padding_left_mobile": 16,
+        "padding_right_mobile": 16,
+        "color_scheme": "",
+        "background_color": ""
+      }
+    }
+  },
+  "order": [
+    "cc_img_video_xbRghP",
+    "cc_food_feed_img_text_kpbpCw",
+    "cc_our_restaurant_hFDchb",
+    "cc_two_videos_text_i8tNMw",
+    "cc_custom_product_qAwC4K",
+    "cc_review_slider_DXzEmU",
+    "cc_image_gallery_etjMaW",
+    "section_T7gyBF",
+    "test_section_ikHyWF"
+  ]
+}

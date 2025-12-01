@@ -1,0 +1,2607 @@
+{% comment %} {% comment %}
+Section: Two Column Image Video
+File: sections/cc-img-video.liquid
+{% endcomment %}
+
+<div class="cc-img-video-section" 
+  style="padding-top: {{ section.settings.padding_top }}px; 
+         padding-bottom: {{ section.settings.padding_bottom }}px;">
+
+<div class="cc-img-video-container">
+ <div class="cc-img-video-wrapper">
+   
+<!-- Left Video Column -->
+<div class="cc-img-video-column cc-img-video-left-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.left_video_url %}
+      <!-- Show video if video URL is provided -->
+      <div class="cc-img-video-video-wrapper">
+        <div class="cc-img-video-video-container">
+          {% if section.settings.left_video_url contains 'youtube.com' or section.settings.left_video_url contains 'youtu.be' %}
+            {% if section.settings.left_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.left_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.left_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+            <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% elsif section.settings.left_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.left_video_url | split: '/' | last %}
+            <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% else %}
+             <video class="cc-img-video-native" 
+                    controls 
+                    {% if section.settings.left_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.left_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.left_video_url }}" type="video/mp4">
+               Your browser does not support the video tag.
+             </video>
+          {% endif %}
+        </div>
+        
+         {% if section.settings.left_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.left_video_text }}
+               </div>
+               
+               
+               
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         {% endif %}
+           
+     
+      </div>
+    {% elsif section.settings.left_video_thumbnail %}
+      <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+      <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.left_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.left_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.left_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.left_video_text }}
+             </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+       
+         </div>
+       {% else %}
+      <!-- Show placeholder if neither video nor image is provided -->
+      <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+          <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Left Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+<!-- Right Video Column -->
+<div class="cc-img-video-column cc-img-video-right-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.right_video_url %}
+         <!-- Show video if video URL is provided -->
+         <div class="cc-img-video-video-wrapper">
+           <div class="cc-img-video-video-container">
+          {% if section.settings.right_video_url contains 'youtube.com' or section.settings.right_video_url contains 'youtu.be' %}
+            {% if section.settings.right_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.right_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.right_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+               <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+          {% elsif section.settings.right_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.right_video_url | split: '/' | last %}
+               <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+             {% else %}
+               <video class="cc-img-video-native" 
+                      controls 
+                    {% if section.settings.right_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.right_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.right_video_url }}" type="video/mp4">
+                 Your browser does not support the video tag.
+               </video>
+             {% endif %}
+           </div>
+           
+         {% if section.settings.right_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.right_video_text }}
+               </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         
+          {% endif %}
+         
+        
+         </div>
+    {% elsif section.settings.right_video_thumbnail %}
+         <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+         <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.right_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.right_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.right_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.right_video_text }}
+             </div>
+                    <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+      
+         </div>
+       {% else %}
+         <!-- Show placeholder if neither video nor image is provided -->
+         <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+             <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Right Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+ </div>
+</div>
+</div>
+
+<style>
+.cc-img-video-section {
+width: 100%;
+position: relative;
+
+}
+
+
+
+.cc-img-video-wrapper {
+display: flex;
+align-items: stretch;
+gap: 0;
+}
+
+.cc-img-video-column {
+flex: 0 0 50%;
+height: 600px;
+transition: flex 0.3s ease;
+cursor: pointer;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column {
+ transition: flex 0.8s ease-out;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 30%;
+}
+
+
+
+
+.cc-img-video-column:hover .cc-img-video-overlay {
+    /* background: linear-gradient(to right, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.4) 30%, rgba(255, 255, 255, 0.1) 60%, transparent 100%); */
+    backdrop-filter: blur(0px);
+    background: linear-gradient(90deg, rgba(235, 226, 208, 0.8) 25%, rgba(235, 226, 208, 0) 100%), rgba(235, 226, 208, 0.1);
+}
+
+.cc-img-video-column:hover::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(to right, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 10%, rgba(0, 0, 0, 0.05) 20%, rgba(0, 0, 0, 0.01) 25%, transparent 30%);
+backdrop-filter: blur(1px);
+pointer-events: none;
+z-index: 1;
+}
+
+.cc-img-video-column:hover .cc-img-video-text {
+color: #fff;
+background: #161919;
+{% comment %} transform: translateX(-88%); {% endcomment %}
+}
+
+.cc-img-video-column:hover .cc-img-video-buttons {
+opacity: 1;
+visibility: visible;
+}
+
+
+.cc-img-video-content {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+position: relative;
+width: 100%;
+height: 600px;
+overflow: hidden;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+width: 100%;
+height: 600px;
+object-fit: cover;
+display: block;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-video-container {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-iframe {
+width: 100%;
+height: 600px;
+border: none;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-overlay {
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: transparent; 
+opacity: 1;
+ z-index: 5;
+ height: 100% !important;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+}
+
+.cc-img-video-text {
+   font-family: 'Sweet Sans Pro';
+  font-size: 24px;
+ line-height: 16px;
+ font-weight: 300;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+  text-transform: uppercase;
+ text-align: center;
+ color: #296B45;
+ padding: 12px 24px;
+  background: #FDF4D8;
+ width: max-content;
+ margin: 122px auto 0;
+transition: all 0.3s ease;
+position: relative;
+z-index: 6;
+} 
+
+.cc-img-video-buttons {
+ /* position: absolute; */
+ /* top: 40px; */
+ /* left: 30%; */
+ /* transform: translateX(-50%); */
+ display: flex;
+ /* flex-direction: column; */
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ margin-bottom: 122px;
+ justify-content: center;
+ /* transform: translateX(-88%); */
+}
+.cc-img-video-content-animation-wrapper {
+ transition: transform 0.4s ease-out;
+ transform: translateX(0);
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ height: 100%;
+}
+.cc-img-video-buttons a.cc-green-btn:hover {
+    background: #FDF4D8;
+    color: #296b45;
+}
+.cc-img-video-buttons a.cc-transparent-btn:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border:none;
+}
+.cc-img-video-buttons a.cc-bottom-border:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border-color: #fff;
+}
+@media (min-width: 768px) {
+.cc-img-video-column:hover .cc-img-video-content-animation-wrapper {
+ transform: translateX(-24%);
+}
+}
+
+
+.cc-img-video-placeholder {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+width: 100%;
+height: 600px;
+background: #f8f8f8;
+border: 2px dashed #ddd;
+color: #999;
+}
+
+.cc-img-video-placeholder-icon {
+margin-bottom: 16px;
+}
+
+.cc-img-video-placeholder-text {
+font-size: 18px;
+font-weight: 500;
+}
+
+.cc-img-video-image-link {
+display: block;
+width: 100%;
+height: 100%;
+text-decoration: none;
+}
+
+
+@media (max-width: 1024px) {
+
+.cc-img-video-column {
+height: 320px;
+}
+
+
+
+.cc-img-video-content {
+height: 320px;
+}
+
+.cc-img-video-video-container {
+height: 320px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+height: 320px;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+height: 320px;
+}
+
+.cc-img-video-iframe {
+height: 320px;
+}
+
+.cc-img-video-placeholder {
+height: 320px;
+}
+
+.cc-img-video-text {
+ font-size: 12px;
+ line-height: 12px; 
+ padding: 6px 12px;
+ width: max-content;
+ margin: 70px auto 0;
+}
+
+.cc-img-video-buttons {
+ bottom: 65px;
+ gap: 8px;
+ margin-left: 10%;
+}
+
+
+}
+
+@media (max-width: 600px) {
+.cc-img-video-column {
+flex: 0 0 50% !important;
+transition: none;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-text { 
+ margin: 65px auto 0;
+}
+.cc-img-video-column:hover .cc-img-video-text { 
+ transform: none;
+}
+.cc-img-video-buttons a {
+ font-size: 7.5px;
+ padding: 2px 5px;
+ margin: 0 !important;
+ left: 0;
+}
+.cc-img-video-buttons {
+  gap: 8px;
+ margin-left: 0;
+ left: 10px !important;
+ transform: none;
+}
+}
+</style>
+
+{% schema %}
+{
+"name": "CC Image Video",
+"tag": "section",
+"class": "cc-img-video-section-wrapper",
+"settings": [
+ {
+   "type": "header",
+"content": "Left Column Video Settings"
+},
+{
+"type": "url",
+"id": "left_video_url",
+"label": "Left Video URL",
+"info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "left_video_thumbnail",
+"label": "Left Video Thumbnail Image",
+"info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "left_video_text",
+"label": "Left Video Overlay Text",
+"placeholder": "Enter text to display over left video"
+},
+{
+ "type": "checkbox",
+ "id": "left_autoplay",
+ "label": "Autoplay Left Video",
+ "default": true,
+ "info": "Only works for direct video files, not YouTube/Vimeo"
+},
+{
+ "type": "checkbox",
+ "id": "left_loop",
+ "label": "Loop Left Video",
+ "default": true,
+ "info": "Only works for direct video files"
+ },
+ {
+   "type": "header",
+"content": "Right Column Video Settings"
+ },
+ {
+   "type": "url",
+"id": "right_video_url",
+"label": "Right Video URL",
+   "info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "right_video_thumbnail",
+"label": "Right Video Thumbnail Image",
+   "info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "right_video_text",
+"label": "Right Video Overlay Text",
+"placeholder": "Enter text to display over right video"
+ },
+ {
+   "type": "checkbox",
+ "id": "right_autoplay",
+ "label": "Autoplay Right Video",
+ "default": true,
+   "info": "Only works for direct video files, not YouTube/Vimeo"
+ },
+ {
+   "type": "checkbox",
+ "id": "right_loop",
+ "label": "Loop Right Video",
+ "default": true,
+   "info": "Only works for direct video files"
+ },
+{
+ "type": "header",
+ "content": "Left Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "left_button1_text",
+ "label": "Left Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter left button 1 text"
+},
+{
+ "type": "url",
+ "id": "left_button1_link",
+ "label": "Left Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "left_button2_text",
+ "label": "Left Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter left button 2 text"
+},
+{
+ "type": "url",
+ "id": "left_button2_link",
+ "label": "Left Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "left_button3_text",
+ "label": "Left Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter left button 3 text"
+},
+{
+ "type": "url",
+ "id": "left_button3_link",
+ "label": "Left Button 3 Link"
+},
+{
+ "type": "header",
+ "content": "Right Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "right_button1_text",
+ "label": "Right Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter right button 1 text"
+},
+{
+ "type": "url",
+ "id": "right_button1_link",
+ "label": "Right Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "right_button2_text",
+ "label": "Right Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter right button 2 text"
+},
+{
+ "type": "url",
+ "id": "right_button2_link",
+ "label": "Right Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "right_button3_text",
+ "label": "Right Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter right button 3 text"
+},
+{
+ "type": "url",
+ "id": "right_button3_link",
+ "label": "Right Button 3 Link"
+},
+ {
+   "type": "header",
+   "content": "Spacing"
+ },
+ {
+   "type": "range",
+   "id": "padding_top",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Top Padding (px)"
+ },
+ {
+   "type": "range",
+   "id": "padding_bottom",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Bottom Padding (px)"
+ }
+],
+"presets": [
+ {
+   "name": "CC Image Video",
+   "settings": {
+     "padding_top": 40,
+     "padding_bottom": 40
+   }
+ }
+]
+}
+{% endschema %}
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+const columns = document.querySelectorAll('.cc-img-video-column');
+
+columns.forEach(column => {
+ column.addEventListener('mouseenter', function() {
+   // Remove all classes first
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+   
+   // Add hovered class to current column
+   this.classList.add('hovered');
+   
+   // Add not-hovered class to other columns
+   columns.forEach(col => {
+     if (col !== this) {
+       col.classList.add('not-hovered');
+     }
+   });
+ });
+ 
+ column.addEventListener('mouseleave', function() {
+   // Remove all classes to return to default state
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+ });
+});
+});
+</script> {% endcomment %}
+
+
+
+
+{% comment %}
+Section: Two Column Image Video
+File: sections/cc-img-video.liquid
+{% endcomment %}
+
+{% comment %} <div class="cc-img-video-section" 
+  style="padding-top: {{ section.settings.padding_top }}px; 
+         padding-bottom: {{ section.settings.padding_bottom }}px;">
+
+<div class="cc-img-video-container">
+ <div class="cc-img-video-wrapper">
+   
+<!-- Left Video Column -->
+<div class="cc-img-video-column cc-img-video-left-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.left_video_url %}
+      <!-- Show video if video URL is provided -->
+      <div class="cc-img-video-video-wrapper">
+        <div class="cc-img-video-video-container">
+          {% if section.settings.left_video_url contains 'youtube.com' or section.settings.left_video_url contains 'youtu.be' %}
+            {% if section.settings.left_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.left_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.left_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+            <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% elsif section.settings.left_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.left_video_url | split: '/' | last %}
+            <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% else %}
+             <video class="cc-img-video-native" 
+                    controls 
+                    {% if section.settings.left_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.left_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.left_video_url }}" type="video/mp4">
+               Your browser does not support the video tag.
+             </video>
+          {% endif %}
+        </div>
+        
+         {% if section.settings.left_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.left_video_text }}
+               </div>
+               <div class="cc-video-banner-both-title">
+               <div class="cc-video-banner-sub-title-wrapper">
+                {% if section.settings.sub_title !=blank %}
+                <h2>{{ section.settings.sub_title }}</h2>
+                {% endif %}
+               </div>
+
+               <div class="cc-video-banner-main-title-wrapper">
+                <h1>{{ section.settings.main_title }}</h1>
+               </div>
+               </div>
+
+               <div class="cc-video-banner-info-text-wrapper">
+                {% if section.settings.info_text_main !=blank %}
+                  <p>{{ section.settings.info_text_main }}</p>
+                {% endif %}
+               </div>
+               
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         {% endif %}
+           
+     
+      </div>
+    {% elsif section.settings.left_video_thumbnail %}
+      <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+      <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.left_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.left_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.left_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.left_video_text }}
+             </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+       
+         </div>
+       {% else %}
+      <!-- Show placeholder if neither video nor image is provided -->
+      <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+          <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Left Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+<!-- Right Video Column -->
+<div class="cc-img-video-column cc-img-video-right-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.right_video_url %}
+         <!-- Show video if video URL is provided -->
+         <div class="cc-img-video-video-wrapper">
+           <div class="cc-img-video-video-container">
+          {% if section.settings.right_video_url contains 'youtube.com' or section.settings.right_video_url contains 'youtu.be' %}
+            {% if section.settings.right_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.right_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.right_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+               <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+          {% elsif section.settings.right_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.right_video_url | split: '/' | last %}
+               <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+             {% else %}
+               <video class="cc-img-video-native" 
+                      controls 
+                    {% if section.settings.right_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.right_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.right_video_url }}" type="video/mp4">
+                 Your browser does not support the video tag.
+               </video>
+             {% endif %}
+           </div>
+           
+         {% if section.settings.right_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.right_video_text }}
+               </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         
+          {% endif %}
+         
+        
+         </div>
+    {% elsif section.settings.right_video_thumbnail %}
+         <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+         <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.right_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.right_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.right_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.right_video_text }}
+             </div>
+                    <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+      
+         </div>
+       {% else %}
+         <!-- Show placeholder if neither video nor image is provided -->
+         <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+             <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Right Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+ </div>
+</div>
+</div>
+
+<style>
+.cc-img-video-section {
+width: 100%;
+position: relative;
+
+}
+
+
+
+.cc-img-video-wrapper {
+display: flex;
+align-items: stretch;
+gap: 0;
+}
+
+.cc-img-video-column {
+flex: 0 0 50%;
+height: 600px;
+transition: flex 0.3s ease;
+cursor: pointer;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column {
+ transition: flex 0.8s ease-out;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 30%;
+}
+
+
+
+
+.cc-img-video-column:hover .cc-img-video-overlay {
+    /* background: linear-gradient(to right, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.4) 30%, rgba(255, 255, 255, 0.1) 60%, transparent 100%); */
+    backdrop-filter: blur(0px);
+    background: linear-gradient(90deg, rgba(235, 226, 208, 0.8) 25%, rgba(235, 226, 208, 0) 100%), rgba(235, 226, 208, 0.1);
+}
+
+.cc-img-video-column:hover::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(to right, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 10%, rgba(0, 0, 0, 0.05) 20%, rgba(0, 0, 0, 0.01) 25%, transparent 30%);
+backdrop-filter: blur(1px);
+pointer-events: none;
+z-index: 1;
+}
+
+.cc-img-video-column:hover .cc-img-video-text {
+color: #fff;
+background: #161919;
+{% comment %} transform: translateX(-88%); {% endcomment %}
+}
+
+.cc-img-video-column:hover .cc-img-video-buttons {
+opacity: 1;
+visibility: visible;
+}
+
+.cc-img-video-column:hover .cc-video-banner-sub-title-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+.cc-video-banner-sub-title-wrapper{
+  /* position: absolute; */
+ /* top: 40px; */
+ /* left: 30%; */
+ /* transform: translateX(-50%); */
+ display: flex;
+ /* flex-direction: column; */
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: center;
+ /* transform: translateX(-88%); */
+}
+.cc-video-banner-sub-title-wrapper h2 {
+  font-family: 'Sweet Sans Pro';
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 300;
+  color: #161919;
+  text-transform: uppercase;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.cc-img-video-column:hover .cc-video-banner-main-title-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+.cc-video-banner-main-title-wrapper{
+  /* position: absolute; */
+ /* top: 40px; */
+ /* left: 30%; */
+ /* transform: translateX(-50%); */
+ display: flex;
+ /* flex-direction: column; */
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: center;
+ /* transform: translateX(-88%); */
+}
+.cc-video-banner-main-title-wrapper h1 {
+  font-family: 'Sweet Sans Pro';
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 400;
+  color: #296B45;
+  font-style: italic;
+  margin: 0;
+}
+
+.cc-img-video-column:hover .cc-video-banner-info-text-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cc-video-banner-info-text-wrapper{
+  /* position: absolute; */
+ /* top: 40px; */
+ /* left: 30%; */
+ /* transform: translateX(-50%); */
+ display: flex;
+ /* flex-direction: column; */
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: center;
+ /* transform: translateX(-88%); */
+}
+.cc-video-banner-info-text-wrapper p {
+  font-family: 'Sweet Sans Pro';
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 300;
+  color: #161919;
+  margin: 0;
+  max-width: 400px;
+}
+.cc-img-video-content {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+position: relative;
+width: 100%;
+height: 600px;
+overflow: hidden;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+width: 100%;
+height: 600px;
+object-fit: cover;
+display: block;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-video-container {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-iframe {
+width: 100%;
+height: 600px;
+border: none;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-overlay {
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: transparent; 
+opacity: 1;
+ z-index: 5;
+ height: 100% !important;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+}
+
+.cc-img-video-text {
+   font-family: 'Sweet Sans Pro';
+  font-size: 24px;
+ line-height: 16px;
+ font-weight: 300;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+  text-transform: uppercase;
+ text-align: center;
+ color: #296B45;
+ padding: 12px 24px;
+  background: #FDF4D8;
+ width: max-content;
+ margin: 122px auto 0;
+transition: all 0.3s ease;
+position: relative;
+z-index: 6;
+} 
+
+.cc-img-video-buttons {
+ /* position: absolute; */
+ /* top: 40px; */
+ /* left: 30%; */
+ /* transform: translateX(-50%); */
+ display: flex;
+ /* flex-direction: column; */
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ margin-bottom: 122px;
+ justify-content: center;
+ /* transform: translateX(-88%); */
+}
+.cc-img-video-content-animation-wrapper {
+ transition: transform 0.4s ease-out;
+ transform: translateX(0);
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ height: 100%;
+}
+.cc-img-video-buttons a.cc-green-btn:hover {
+    background: #FDF4D8;
+    color: #296b45;
+}
+.cc-img-video-buttons a.cc-transparent-btn:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border:none;
+}
+.cc-img-video-buttons a.cc-bottom-border:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border-color: #fff;
+}
+@media (min-width: 768px) {
+.cc-img-video-column:hover .cc-img-video-content-animation-wrapper {
+ transform: translateX(-24%);
+}
+}
+
+
+.cc-img-video-placeholder {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+width: 100%;
+height: 600px;
+background: #f8f8f8;
+border: 2px dashed #ddd;
+color: #999;
+}
+
+.cc-img-video-placeholder-icon {
+margin-bottom: 16px;
+}
+
+.cc-img-video-placeholder-text {
+font-size: 18px;
+font-weight: 500;
+}
+
+.cc-img-video-image-link {
+display: block;
+width: 100%;
+height: 100%;
+text-decoration: none;
+}
+
+
+@media (max-width: 1024px) {
+
+.cc-img-video-column {
+height: 320px;
+}
+
+
+
+.cc-img-video-content {
+height: 320px;
+}
+
+.cc-img-video-video-container {
+height: 320px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+height: 320px;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+height: 320px;
+}
+
+.cc-img-video-iframe {
+height: 320px;
+}
+
+.cc-img-video-placeholder {
+height: 320px;
+}
+
+.cc-img-video-text {
+ font-size: 12px;
+ line-height: 12px; 
+ padding: 6px 12px;
+ width: max-content;
+ margin: 70px auto 0;
+}
+
+.cc-img-video-buttons {
+ bottom: 65px;
+ gap: 8px;
+ margin-left: 10%;
+}
+
+
+}
+
+@media (max-width: 600px) {
+.cc-img-video-column {
+flex: 0 0 50% !important;
+transition: none;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-text { 
+ margin: 65px auto 0;
+}
+.cc-img-video-column:hover .cc-img-video-text { 
+ transform: none;
+}
+.cc-img-video-buttons a {
+ font-size: 7.5px;
+ padding: 2px 5px;
+ margin: 0 !important;
+ left: 0;
+}
+.cc-img-video-buttons {
+  gap: 8px;
+ margin-left: 0;
+ left: 10px !important;
+ transform: none;
+}
+}
+</style>
+
+{% schema %}
+{
+"name": "CC Image Video",
+"tag": "section",
+"class": "cc-img-video-section-wrapper",
+"settings": [
+ {
+   "type": "header",
+"content": "Left Column Video Settings"
+},
+{
+"type": "url",
+"id": "left_video_url",
+"label": "Left Video URL",
+"info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "left_video_thumbnail",
+"label": "Left Video Thumbnail Image",
+"info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "left_video_text",
+"label": "Left Video Overlay Text",
+"placeholder": "Enter text to display over left video"
+},
+{
+ "type": "text",
+ "id": "sub_title",
+ "label": "Sub Title",
+ "default": "FOOD TO FEED THE"
+},
+{
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "SOUL"
+    },
+    {
+      "type": "text",
+      "id": "info_text_main",
+      "label": "Main Information Text",
+      "default": "Your spot in Dulwich Hill for specialty coffee and."
+    },
+{
+ "type": "checkbox",
+ "id": "left_autoplay",
+ "label": "Autoplay Left Video",
+ "default": true,
+ "info": "Only works for direct video files, not YouTube/Vimeo"
+},
+{
+ "type": "checkbox",
+ "id": "left_loop",
+ "label": "Loop Left Video",
+ "default": true,
+ "info": "Only works for direct video files"
+ },
+ {
+   "type": "header",
+"content": "Right Column Video Settings"
+ },
+ {
+   "type": "url",
+"id": "right_video_url",
+"label": "Right Video URL",
+   "info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "right_video_thumbnail",
+"label": "Right Video Thumbnail Image",
+   "info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "right_video_text",
+"label": "Right Video Overlay Text",
+"placeholder": "Enter text to display over right video"
+ },
+ {
+   "type": "checkbox",
+ "id": "right_autoplay",
+ "label": "Autoplay Right Video",
+ "default": true,
+   "info": "Only works for direct video files, not YouTube/Vimeo"
+ },
+ {
+   "type": "checkbox",
+ "id": "right_loop",
+ "label": "Loop Right Video",
+ "default": true,
+   "info": "Only works for direct video files"
+ },
+{
+ "type": "header",
+ "content": "Left Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "left_button1_text",
+ "label": "Left Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter left button 1 text"
+},
+{
+ "type": "url",
+ "id": "left_button1_link",
+ "label": "Left Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "left_button2_text",
+ "label": "Left Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter left button 2 text"
+},
+{
+ "type": "url",
+ "id": "left_button2_link",
+ "label": "Left Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "left_button3_text",
+ "label": "Left Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter left button 3 text"
+},
+{
+ "type": "url",
+ "id": "left_button3_link",
+ "label": "Left Button 3 Link"
+},
+{
+ "type": "header",
+ "content": "Right Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "right_button1_text",
+ "label": "Right Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter right button 1 text"
+},
+{
+ "type": "url",
+ "id": "right_button1_link",
+ "label": "Right Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "right_button2_text",
+ "label": "Right Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter right button 2 text"
+},
+{
+ "type": "url",
+ "id": "right_button2_link",
+ "label": "Right Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "right_button3_text",
+ "label": "Right Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter right button 3 text"
+},
+{
+ "type": "url",
+ "id": "right_button3_link",
+ "label": "Right Button 3 Link"
+},
+ {
+   "type": "header",
+   "content": "Spacing"
+ },
+ {
+   "type": "range",
+   "id": "padding_top",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Top Padding (px)"
+ },
+ {
+   "type": "range",
+   "id": "padding_bottom",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Bottom Padding (px)"
+ }
+],
+"presets": [
+ {
+   "name": "CC Image Video",
+   "settings": {
+     "padding_top": 40,
+     "padding_bottom": 40
+   }
+ }
+]
+}
+{% endschema %}
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+const columns = document.querySelectorAll('.cc-img-video-column');
+
+columns.forEach(column => {
+ column.addEventListener('mouseenter', function() {
+   // Remove all classes first
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+   
+   // Add hovered class to current column
+   this.classList.add('hovered');
+   
+   // Add not-hovered class to other columns
+   columns.forEach(col => {
+     if (col !== this) {
+       col.classList.add('not-hovered');
+     }
+   });
+ });
+ 
+ column.addEventListener('mouseleave', function() {
+   // Remove all classes to return to default state
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+ });
+});
+});
+</script> {% endcomment %}
+
+
+<div class="cc-img-video-section" 
+  style="padding-top: {{ section.settings.padding_top }}px; 
+         padding-bottom: {{ section.settings.padding_bottom }}px;">
+
+<div class="cc-img-video-container">
+ <div class="cc-img-video-wrapper">
+   
+<!-- Left Video Column -->
+<div class="cc-img-video-column cc-img-video-left-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.left_video_url %}
+      <!-- Show video if video URL is provided -->
+      <div class="cc-img-video-video-wrapper">
+        <div class="cc-img-video-video-container">
+          {% if section.settings.left_video_url contains 'youtube.com' or section.settings.left_video_url contains 'youtu.be' %}
+            {% if section.settings.left_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.left_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.left_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+            <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% elsif section.settings.left_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.left_video_url | split: '/' | last %}
+            <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                    frameborder="0" 
+                    allowfullscreen
+                    class="cc-img-video-iframe">
+            </iframe>
+          {% else %}
+             <video class="cc-img-video-native" 
+                    controls 
+                    {% if section.settings.left_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.left_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.left_video_url }}" type="video/mp4">
+               Your browser does not support the video tag.
+             </video>
+          {% endif %}
+        </div>
+        
+         {% if section.settings.left_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.left_video_text }}
+               </div>
+               <div class="cc-video-banner-both-title">
+               <div class="cc-video-banner-sub-title-wrapper">
+                {% if section.settings.sub_title !=blank %}
+                <h2>{{ section.settings.sub_title }}</h2>
+                {% endif %}
+               </div>
+
+               <div class="cc-video-banner-main-title-wrapper">
+                <h1>{{ section.settings.main_title }}</h1>
+               </div>
+               </div>
+
+               <div class="cc-video-banner-info-text-wrapper">
+                {% if section.settings.info_text_main !=blank %}
+                  <p>{{ section.settings.info_text_main }}</p>
+                {% endif %}
+               </div>
+               
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         {% endif %}
+           
+     
+      </div>
+    {% elsif section.settings.left_video_thumbnail %}
+      <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+      <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.left_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.left_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.left_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.left_video_text }}
+             </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.left_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.left_button1_link | default: '#' }}">{{ section.settings.left_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.left_button2_link | default: '#' }}">{{ section.settings.left_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.left_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.left_button3_link | default: '#' }}">{{ section.settings.left_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+       
+         </div>
+       {% else %}
+      <!-- Show placeholder if neither video nor image is provided -->
+      <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+          <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Left Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+<!-- Right Video Column -->
+<div class="cc-img-video-column cc-img-video-right-column">
+     <div class="cc-img-video-content">
+    {% if section.settings.right_video_url %}
+         <!-- Show video if video URL is provided -->
+         <div class="cc-img-video-video-wrapper">
+           <div class="cc-img-video-video-container">
+          {% if section.settings.right_video_url contains 'youtube.com' or section.settings.right_video_url contains 'youtu.be' %}
+            {% if section.settings.right_video_url contains 'youtu.be' %}
+              {% assign video_id = section.settings.right_video_url | split: '/' | last | split: '?' | first %}
+            {% else %}
+              {% assign video_id = section.settings.right_video_url | split: 'v=' | last | split: '&' | first %}
+            {% endif %}
+               <iframe src="https://www.youtube.com/embed/{{ video_id }}?controls=1&modestbranding=1" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+          {% elsif section.settings.right_video_url contains 'vimeo.com' %}
+            {% assign video_id = section.settings.right_video_url | split: '/' | last %}
+               <iframe src="https://player.vimeo.com/video/{{ video_id }}?badge=0&autopause=0&player_id=0&app_id=58479" 
+                       frameborder="0" 
+                       allowfullscreen
+                       class="cc-img-video-iframe">
+               </iframe>
+             {% else %}
+               <video class="cc-img-video-native" 
+                      controls 
+                    {% if section.settings.right_autoplay %}autoplay{% endif %} 
+                    {% if section.settings.right_loop %}loop{% endif %} 
+                    muted
+                    playsinline>
+               <source src="{{ section.settings.right_video_url }}" type="video/mp4">
+                 Your browser does not support the video tag.
+               </video>
+             {% endif %}
+           </div>
+           
+         {% if section.settings.right_video_text %}
+           <div class="cc-img-video-overlay cc-img-video-video-overlay">
+             <div class="cc-img-video-content-animation-wrapper">
+               <div class="cc-img-video-text cc-img-video-video-text">
+                 {{ section.settings.right_video_text }}
+               </div>
+               <div class="cc-video-banner-both-title">
+               <div class="cc-video-banner-sub-title-wrapper">
+                {% if section.settings.right_sub_title !=blank %}
+                <h2>{{ section.settings.right_sub_title }}</h2>
+                {% endif %}
+               </div>
+
+               <div class="cc-video-banner-main-title-wrapper">
+                <h1>{{ section.settings.right_main_title }}</h1>
+               </div>
+               </div>
+
+               <div class="cc-video-banner-info-text-wrapper">
+                {% if section.settings.right_info_text_main !=blank %}
+                  <p>{{ section.settings.right_info_text_main }}</p>
+                {% endif %}
+               </div>
+                   <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           </div>
+         
+          {% endif %}
+         
+        
+         </div>
+    {% elsif section.settings.right_video_thumbnail %}
+         <!-- Show video thumbnail as fallback if video is not provided but video thumbnail is available -->
+         <div class="cc-img-video-image-wrapper">
+        <img src="{{ section.settings.right_video_thumbnail | img_url: '800x600' }}" 
+             alt="{{ section.settings.right_video_thumbnail.alt | escape }}"
+                class="cc-img-video-image"
+                loading="lazy">
+           
+         {% if section.settings.right_video_text %}
+             <div class="cc-img-video-overlay cc-img-video-image-overlay">
+               <div class="cc-img-video-text cc-img-video-image-text">
+               {{ section.settings.right_video_text }}
+             </div>
+                    <div class="cc-img-video-buttons">
+             {% if section.settings.right_button1_text != blank %}
+               <a class="cc-green-btn" href="{{ section.settings.right_button1_link | default: '#' }}">{{ section.settings.right_button1_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button2_text != blank %}
+               <a class="cc-transparent-btn" href="{{ section.settings.right_button2_link | default: '#' }}">{{ section.settings.right_button2_text }}</a>
+             {% endif %}
+             {% if section.settings.right_button3_text != blank %}
+               <a class="cc-bottom-border" href="{{ section.settings.right_button3_link | default: '#' }}">{{ section.settings.right_button3_text }}</a>
+             {% endif %}
+           </div>
+             </div>
+           {% endif %}
+         
+      
+         </div>
+       {% else %}
+         <!-- Show placeholder if neither video nor image is provided -->
+         <div class="cc-img-video-placeholder cc-img-video-video-placeholder">
+           <svg width="80" height="80" viewBox="0 0 80 80" fill="none" class="cc-img-video-placeholder-icon">
+             <rect width="80" height="80" fill="#E5E5E5"/>
+             <polygon points="30,25 30,55 55,40" fill="#999"/>
+           </svg>
+        <span class="cc-img-video-placeholder-text">Add Right Video</span>
+         </div>
+       {% endif %}
+     </div>
+   </div>
+   
+ </div>
+</div>
+</div>
+
+<style>
+.cc-img-video-section {
+width: 100%;
+position: relative;
+
+}
+
+
+
+.cc-img-video-wrapper {
+display: flex;
+align-items: stretch;
+gap: 0;
+}
+
+.cc-img-video-column {
+flex: 0 0 50%;
+height: 600px;
+transition: flex 0.3s ease;
+cursor: pointer;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column {
+ transition: flex 0.8s ease-out;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 70%;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 30%;
+}
+
+
+
+
+.cc-img-video-column:hover .cc-img-video-overlay {
+    backdrop-filter: blur(0px);
+    background: linear-gradient(90deg, rgba(235, 226, 208, 0.8) 25%, rgba(235, 226, 208, 0) 100%), rgba(235, 226, 208, 0.1);
+}
+
+.cc-img-video-column:hover::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(to right, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 10%, rgba(0, 0, 0, 0.05) 20%, rgba(0, 0, 0, 0.01) 25%, transparent 30%);
+backdrop-filter: blur(1px);
+pointer-events: none;
+z-index: 1;
+}
+
+.cc-img-video-column:hover .cc-img-video-text {
+color: #fff;
+background: #161919;
+}
+
+.cc-img-video-column:hover .cc-img-video-buttons {
+opacity: 1;
+visibility: visible;
+}
+
+.cc-img-video-column:hover .cc-video-banner-sub-title-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+.cc-video-banner-sub-title-wrapper{
+ display: flex;
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: flex-start;
+ padding-left: 0;
+}
+.cc-video-banner-sub-title-wrapper h2 {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    font-family: 'Sweet Sans Pro Medium';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #161919;
+}
+.cc-img-video-column:hover .cc-video-banner-main-title-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+.cc-video-banner-main-title-wrapper{
+ display: flex;
+ gap: 0;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: flex-start;
+ padding-left: 0;
+ margin-top: -8px;
+}
+.cc-video-banner-main-title-wrapper h1 {
+    margin: 0;
+    font-family: 'Sweet Sans Pro Medium';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #161919;
+}
+.cc-video-banner-main-title-wrapper strong {
+    font-family: 'Fairwater Script Bold';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 90px;
+    line-height: 79%;
+    text-transform: capitalize;
+    color: #296B45;
+}
+.cc-img-video-column:hover .cc-video-banner-info-text-wrapper {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cc-video-banner-info-text-wrapper{
+ display: flex;
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: flex-start;
+ padding-left: 0;
+ margin-top: 12px;
+}
+.cc-video-banner-info-text-wrapper p {
+  font-family: 'Sweet Sans Pro';
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 300;
+  color: #161919;
+  margin: 0;
+  max-width: 450px;
+}
+.cc-img-video-content {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+position: relative;
+width: 100%;
+height: 600px;
+overflow: hidden;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+width: 100%;
+height: 600px;
+object-fit: cover;
+display: block;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-video-container {
+position: relative;
+width: 100%;
+height: 600px;
+}
+
+.cc-img-video-iframe {
+width: 100%;
+height: 600px;
+border: none;
+transition: none;
+transform: none;
+}
+
+.cc-img-video-overlay {
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: transparent; 
+opacity: 1;
+ z-index: 5;
+ height: 100% !important;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ padding: 60px 40px;
+}
+
+.cc-img-video-text {
+   font-family: 'Sweet Sans Pro';
+  font-size: 18px;
+ line-height: 18px;
+ font-weight: 300;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+  text-transform: uppercase;
+ text-align: center;
+ color: #296B45;
+ padding: 10px 20px;
+  background: #FDF4D8;
+ width: max-content;
+ margin: 0 auto;
+transition: all 0.3s ease;
+position: relative;
+z-index: 6;
+} 
+.cc-img-video-column:hover .cc-img-video-text {
+    margin: 0;
+}
+.cc-img-video-buttons {
+ display: flex;
+ gap: 12px;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 7;
+ justify-content: flex-start;
+ padding-left: 0;
+ margin-top: 20px;
+}
+.cc-img-video-content-animation-wrapper {
+    transition: transform 0.4s ease-out;
+    transform: translateX(0);
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    height: 100%;
+    gap: 30px;
+    justify-content: center;
+}
+
+.cc-video-banner-both-title {
+ display: flex;
+ flex-direction: column;
+ gap: 0;
+ margin-top: 0;
+}
+
+.cc-img-video-buttons a.cc-green-btn:hover {
+    background: #FDF4D8;
+    color: #296b45;
+}
+.cc-img-video-buttons a.cc-transparent-btn:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border:none;
+}
+.cc-img-video-buttons a.cc-bottom-border:hover {
+    background: rgba(253, 244, 216, 0.3);
+    backdrop-filter: blur(1.5px);
+    border-color: #fff;
+}
+@media (min-width: 768px) {
+.cc-img-video-column:hover .cc-img-video-content-animation-wrapper {
+ transform: translateX(4%);
+}
+}
+
+
+.cc-img-video-placeholder {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+width: 100%;
+height: 600px;
+background: #f8f8f8;
+border: 2px dashed #ddd;
+color: #999;
+}
+
+.cc-img-video-placeholder-icon {
+margin-bottom: 16px;
+}
+
+.cc-img-video-placeholder-text {
+font-size: 18px;
+font-weight: 500;
+}
+
+.cc-img-video-image-link {
+display: block;
+width: 100%;
+height: 100%;
+text-decoration: none;
+}
+
+
+@media (max-width: 1024px) {
+
+.cc-img-video-column {
+height: 320px;
+}
+
+.cc-img-video-content {
+height: 320px;
+}
+
+.cc-img-video-video-container {
+height: 320px;
+}
+
+.cc-img-video-image-wrapper,
+.cc-img-video-video-wrapper {
+height: 320px;
+}
+
+.cc-img-video-image,
+.cc-img-video-native {
+height: 320px;
+}
+
+.cc-img-video-iframe {
+height: 320px;
+}
+
+.cc-img-video-placeholder {
+height: 320px;
+}
+
+.cc-img-video-overlay {
+ padding: 40px 20px;
+}
+
+.cc-img-video-text {
+ font-size: 14px;
+ line-height: 14px; 
+ padding: 8px 16px;
+ margin-top: 65px;
+}
+
+.cc-video-banner-sub-title-wrapper h2 {
+  font-size: 20px;
+}
+
+.cc-video-banner-main-title-wrapper h1 {
+  font-size: 32px;
+}
+
+.cc-video-banner-info-text-wrapper p {
+  font-size: 13px;
+}
+
+.cc-img-video-buttons {
+ gap: 8px;
+ margin-top: 12px;
+}
+.cc-video-banner-main-title-wrapper strong {
+    font-size: 51.2px;
+    line-height: 110%;
+}
+
+
+}
+
+@media (max-width: 600px) {
+.cc-img-video-column {
+flex: 0 0 50% !important;
+transition: none;
+}
+
+.cc-img-video-column:hover {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-column.not-hovered {
+flex: 0 0 50% !important;
+}
+
+.cc-img-video-overlay {
+ padding: 30px 15px;
+}
+
+.cc-img-video-text { 
+ font-size: 11px;
+ line-height: 11px;
+ padding: 6px 12px;
+}
+
+.cc-img-video-column:hover .cc-img-video-text { 
+ transform: none;
+}
+
+.cc-video-banner-sub-title-wrapper h2 {
+  font-size: 16px;
+}
+
+.cc-video-banner-main-title-wrapper h1 {
+  font-size: 24px;
+}
+
+.cc-video-banner-main-title-wrapper {
+ margin-top: -4px;
+}
+
+.cc-video-banner-info-text-wrapper {
+ margin-top: 8px;
+}
+
+.cc-video-banner-info-text-wrapper p {
+  font-size: 11px;
+}
+
+.cc-img-video-buttons a {
+ font-size: 7.5px;
+ padding: 2px 5px;
+ margin: 0 !important;
+}
+
+.cc-img-video-buttons {
+  gap: 6px;
+ margin-top: 8px;
+}
+
+.cc-img-video-column:hover .cc-img-video-content-animation-wrapper {
+ transform: translateX(0);
+}
+.cc-video-banner-main-title-wrapper strong {
+    font-size: 35px;
+}
+.cc-img-video-content-animation-wrapper {
+    justify-content: space-around;
+    gap: 0;
+}
+}
+</style>
+
+{% schema %}
+{
+"name": "CC Image Video",
+"tag": "section",
+"class": "cc-img-video-section-wrapper",
+"settings": [
+ {
+   "type": "header",
+"content": "Left Column Video Settings"
+},
+{
+"type": "url",
+"id": "left_video_url",
+"label": "Left Video URL",
+"info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "left_video_thumbnail",
+"label": "Left Video Thumbnail Image",
+"info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "left_video_text",
+"label": "Left Video Overlay Text",
+"placeholder": "Enter text to display over left video"
+},
+{
+ "type": "text",
+ "id": "sub_title",
+ "label": "Left Sub Title",
+ "default": "FOOD TO FEED"
+},
+{
+      "type": "richtext",
+      "id": "main_title",
+      "label": "Left Main Title",
+      "default": "<h1>THE SOUL<h1>"
+    },
+    {
+      "type": "text",
+      "id": "info_text_main",
+      "label": "Left Main Information Text",
+      "default": "Your spot in Dulwich Hill for specialty coffee and."
+    },
+{
+ "type": "checkbox",
+ "id": "left_autoplay",
+ "label": "Autoplay Left Video",
+ "default": true,
+ "info": "Only works for direct video files, not YouTube/Vimeo"
+},
+{
+ "type": "checkbox",
+ "id": "left_loop",
+ "label": "Loop Left Video",
+ "default": true,
+ "info": "Only works for direct video files"
+ },
+ {
+   "type": "header",
+"content": "Right Column Video Settings"
+ },
+ {
+   "type": "url",
+"id": "right_video_url",
+"label": "Right Video URL",
+   "info": "Supports YouTube, Vimeo, and direct video file URLs"
+ },
+ {
+   "type": "image_picker",
+"id": "right_video_thumbnail",
+"label": "Right Video Thumbnail Image",
+   "info": "Optional: Custom thumbnail to show before video plays"
+ },
+ {
+   "type": "text",
+"id": "right_video_text",
+"label": "Right Video Overlay Text",
+"placeholder": "Enter text to display over right video"
+ },
+ {
+ "type": "text",
+ "id": "right_sub_title",
+ "label": "Right Sub Title",
+ "default": "FOOD TO FEED"
+},
+{
+      "type": "richtext",
+      "id": "right_main_title",
+      "label": "Right Main Title",
+      "default": "<h1>THE SOUL</h1>"
+    },
+    {
+      "type": "text",
+      "id": "right_info_text_main",
+      "label": "Right Main Information Text",
+      "default": "Your spot in Dulwich Hill for specialty coffee and."
+    },
+ {
+   "type": "checkbox",
+ "id": "right_autoplay",
+ "label": "Autoplay Right Video",
+ "default": true,
+   "info": "Only works for direct video files, not YouTube/Vimeo"
+ },
+ {
+   "type": "checkbox",
+ "id": "right_loop",
+ "label": "Loop Right Video",
+ "default": true,
+   "info": "Only works for direct video files"
+ },
+{
+ "type": "header",
+ "content": "Left Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "left_button1_text",
+ "label": "Left Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter left button 1 text"
+},
+{
+ "type": "url",
+ "id": "left_button1_link",
+ "label": "Left Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "left_button2_text",
+ "label": "Left Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter left button 2 text"
+},
+{
+ "type": "url",
+ "id": "left_button2_link",
+ "label": "Left Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "left_button3_text",
+ "label": "Left Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter left button 3 text"
+},
+{
+ "type": "url",
+ "id": "left_button3_link",
+ "label": "Left Button 3 Link"
+},
+{
+ "type": "header",
+ "content": "Right Column Button Settings"
+},
+{
+ "type": "text",
+ "id": "right_button1_text",
+ "label": "Right Button 1 Text",
+ "default": "ORDER NOW",
+ "placeholder": "Enter right button 1 text"
+},
+{
+ "type": "url",
+ "id": "right_button1_link",
+ "label": "Right Button 1 Link"
+},
+{
+ "type": "text",
+ "id": "right_button2_text",
+ "label": "Right Button 2 Text",
+ "default": "RESERVATION",
+ "placeholder": "Enter right button 2 text"
+},
+{
+ "type": "url",
+ "id": "right_button2_link",
+ "label": "Right Button 2 Link"
+},
+{
+ "type": "text",
+ "id": "right_button3_text",
+ "label": "Right Button 3 Text",
+ "default": "SEE MENU",
+ "placeholder": "Enter right button 3 text"
+},
+{
+ "type": "url",
+ "id": "right_button3_link",
+ "label": "Right Button 3 Link"
+},
+ {
+   "type": "header",
+   "content": "Spacing"
+ },
+ {
+   "type": "range",
+   "id": "padding_top",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Top Padding (px)"
+ },
+ {
+   "type": "range",
+   "id": "padding_bottom",
+   "min": 0,
+   "max": 100,
+   "step": 4,
+   "default": 40,
+   "label": "Bottom Padding (px)"
+ }
+],
+"presets": [
+ {
+   "name": "CC Image Video",
+   "settings": {
+     "padding_top": 40,
+     "padding_bottom": 40
+   }
+ }
+]
+}
+{% endschema %}
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+const columns = document.querySelectorAll('.cc-img-video-column');
+
+columns.forEach(column => {
+ column.addEventListener('mouseenter', function() {
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+   
+   this.classList.add('hovered');
+   
+   columns.forEach(col => {
+     if (col !== this) {
+       col.classList.add('not-hovered');
+     }
+   });
+ });
+ 
+ column.addEventListener('mouseleave', function() {
+   columns.forEach(col => {
+     col.classList.remove('hovered', 'not-hovered');
+   });
+ });
+});
+});
+</script>

@@ -1,0 +1,169 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "Title",
+          "settings": {
+            "custom_class": "",
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-primary--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "cc_video_banner_rmmbBn": {
+      "type": "cc-video-banner",
+      "name": "CC Video Banner Pages",
+      "settings": {
+        "desktop_video": "shopify://files/videos/5498709-hd_1920_1080_25fps (1)_3c59f0e6-1d09-4298-bb99-737ef5c831ae.mp4",
+        "heading": "<p>Welcome to</p>",
+        "heading_span": "<p>Café Calibre</p>",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "cc_story_philosophy_KWCyEr": {
+      "type": "cc-story-philosophy",
+      "name": "Story Philosophy Section",
+      "settings": {
+        "main_bg_image": "shopify://shop_images/Patterns_1.png",
+        "bg_image": "shopify://files/videos/redpandacompress_Our Story.mp4",
+        "image_logo": "shopify://shop_images/Frame_62_25a2e309-5250-430a-841b-96ef96a08f5b.png",
+        "philosophy_text": "<p>Story</p>",
+        "philosophy_url": "",
+        "Calibre_title": "WELCOME TO CAFÉ CALIBRE",
+        "story_heading": "Our Story",
+        "story_subheading": "<p>At Café Calibre, we believe in more than just serving food and coffee—we create experiences that feed the soul. Established in 2020 by brothers Jayden and Steven Sean, Café Calibre was born out of a shared passion for crafting warm, inviting spaces where people can connect over exceptional coffee and seasonal dishes.<br/><br/>What started as a dream in Dulwich Hill has grown into a place celebrated for its cozy atmosphere, thoughtfully prepared menus, and dedication to quality. Whether you’re joining us for a quick coffee, a leisurely brunch, or an intimate dinner, our team is here to make every moment special.</p>",
+        "story_heading_2": "Our Philosophy",
+        "story_subheading_2": "<p>We pride ourselves on sourcing the freshest local ingredients and pairing them with specialty coffee roasted to perfection. Every detail—from the food to the design of our spaces—reflects our commitment to quality, sustainability, and creating an experience that feels like home.<br/><br/>Our cafes are designed as community hubs where creativity thrives, relationships grow, and memorable moments are made.</p>",
+        "padding_top_desktop": 90,
+        "padding_bottom_desktop": 90,
+        "padding_top_tablet": 50,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48
+      }
+    },
+    "cc_text_with_video_RTkfL8": {
+      "type": "cc-text-with-video",
+      "name": "CC Text With Video",
+      "settings": {
+        "bg_color": "#fbf8ef",
+        "cc_career": "Career",
+        "career_link": "",
+        "heading_first": "WELCOME TO CAFÉ CALIBRE",
+        "heading_second": "Join the Café Calibre Family",
+        "description": "<p>Behind every cup of coffee and every dish is a passionate team that loves what they do. If you’re an original thinker who enjoys making someone’s day a little brighter, we’d love to hear from you.</p>",
+        "video": "shopify://files/videos/4255438-hd_2048_1080_25fps (2).mp4",
+        "overlay_image": "shopify://shop_images/Frame_62_1.png",
+        "video_opacity": 0.5,
+        "padding_top_desktop": 93,
+        "padding_bottom_desktop": 93,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50
+      }
+    },
+    "cc_two_videos_text_A7VhPE": {
+      "type": "cc-two-videos-text",
+      "blocks": {
+        "iwt_pmnPwf": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365_jpg_webp.png",
+            "cc-iwt-video": "shopify://files/videos/vid1.mp4",
+            "cc-iwt-icon": "shopify://shop_images/Container_d092d2c4-e7d2-47a9-9234-96dbc3b78f51.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Dulwich Hill",
+            "cc-iwt-block-subheading": "Your go-to spot in Dulwich Hill for specialty coffee and a variety of delicious dishes. Serving breakfast, lunch, and dinner, we offer high-quality ingredients.",
+            "button-1_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+            "button-2_link": "shopify://pages/venue-dulwich-hill",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        },
+        "iwt_JUFyd8": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_1.png",
+            "cc-iwt-video": "shopify://files/videos/hero.mp4",
+            "cc-iwt-icon": "shopify://shop_images/Container_d092d2c4-e7d2-47a9-9234-96dbc3b78f51.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Macquarie Park",
+            "cc-iwt-block-subheading": "Serving breakfast, lunch, and dinner, we offer high-quality ingredients and exceptional service in a warm, inviting café atmosphere, perfect for any time of day.",
+            "button-1_link": "https://bookings.wowapps.com/make-booking/cafecalibre",
+            "button-2_link": "shopify://pages/venue-macquarie-park",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        }
+      },
+      "block_order": [
+        "iwt_pmnPwf",
+        "iwt_JUFyd8"
+      ],
+      "name": "CC Two Iwt",
+      "settings": {
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    }
+  },
+  "order": [
+    "main",
+    "cc_video_banner_rmmbBn",
+    "cc_story_philosophy_KWCyEr",
+    "cc_text_with_video_RTkfL8",
+    "cc_two_videos_text_A7VhPE"
+  ]
+}

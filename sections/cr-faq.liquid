@@ -1,0 +1,297 @@
+{% schema %}
+{
+  "name": "Cr FAQs",
+  "settings": [
+    {
+      "type": "text",
+      "id": "cr_faq_main_heading",
+      "label": "Main Heading"
+    }, 
+    {
+      "type": "text",
+      "id": "cr_faq_sub_heading",
+      "label": "Sub Heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 30
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq_block",
+      "name": "FAQ Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "faq_question",
+          "label": "Question",
+          "default": "What is the best way to brew coffee?"
+        },
+        {
+          "type": "textarea",
+          "id": "faq_answer",
+          "label": "Answer",
+          "default": "You can brew your coffee using a drip method or French press."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cr FAQs",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+.cr-faq-section {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+}
+
+.cr-faq-block {
+    background-color: #87d6db26;
+    padding: 17px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    transition: background-color .3s;
+    display: flex;
+    flex-direction: column;
+}
+.cr-faq-block.open {
+    background: rgba(135, 214, 219, 0.05);
+}
+
+{% comment %} .cr-faq-block:hover {
+    background-color: #87D6DB0D;
+} {% endcomment %}
+
+.cr-faq-question {
+    font-family: Sweet Sans Pro;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 140%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.cr-faq-answer {
+    font-family: Sweet Sans Pro;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    display: none;
+    margin-top: 15px;
+    padding-left: 55px;
+    transition: all .3s ease;
+}
+
+.cr-faq-block.open .cr-faq-answer {
+    display: block;
+}
+
+.cr-faq-icon {
+    font-size: 16px;
+    transition: transform .3s;
+    color: #fff;
+    background-color: #000;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+ }
+
+.cr-faq-block.open .cr-faq-icon {
+    transform: rotate(180deg);
+}
+
+.cr-faqs-container {
+    padding-top: 60px;
+}
+.cr-faq-section.cc-page-width h2 {
+    padding-bottom: 6px;
+}
+
+@media screen and (max-width:768px) {
+    .cr-faq-section {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    
+    .cr-faqs-container {
+        padding-top: 32px;
+    }
+    
+    .cr-faq-icon {
+        font-size: 9.6px;
+        width: 16px;
+        height: 16px;
+        padding: 0px;
+    }
+        span.cr-faq-icon svg {
+    width: 12px;
+    height: 12px; 
+}
+    .cr-faq-question {
+        gap: 12.8px;
+        font-size: 9.6px;
+    }
+    
+    .cr-faq-answer {
+        font-size: 9.6px;
+        margin-top: 9px;
+        padding-left: 28px;
+    }
+    .cr-faq-section.cc-page-width h2 {
+    padding-bottom: 4px;
+}
+}
+
+@media screen and (max-width: 600px) {
+  .cr-faq-block {
+     padding: 8px;
+    margin-bottom: 5px; 
+}
+    .cr-faq-question {
+        font-size: 16px;
+    }
+    .cr-faq-section.cc-page-width h2 {
+    padding-bottom: 6px;
+}
+    .cr-faq-answer {
+        font-size: 14px;
+    }
+    span.cr-faq-icon svg {
+    width: 9px;
+    height: 9px; 
+}
+span.cr-faq-icon { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cr-faq-section.cc-page-width h2 {
+    padding-bottom: 8px;
+}
+}
+</style>
+
+<div class="cr-faq-section cc-page-width">
+  <h2 class="cr-blue-heading-21px">{{ section.settings.cr_faq_main_heading }}</h2>
+  <p class="cr-blk-heading-36px">{{ section.settings.cr_faq_sub_heading }}</p>
+  <div class="cr-faqs-container">
+    {% for block in section.blocks %}
+      <div class="cr-faq-block">
+        <div class="cr-faq-question">
+          <span class="cr-faq-icon"></span>
+          <span>{{ block.settings.faq_question }}</span>
+        </div>
+        <div class="cr-faq-answer">{{ block.settings.faq_answer }}</div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const faqBlocks = document.querySelectorAll('.cr-faq-block');
+
+  const plusSVG = `
+  <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0_134_1354)">
+  <path d="M3.0625 9.5H15.4375" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.25 3.3125V15.6875" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <defs>
+  <clipPath id="clip0_134_1354">
+  <rect width="18" height="18" fill="white" transform="translate(0.25 0.5)"/>
+  </clipPath>
+  </defs>
+  </svg>`;
+
+  const minusSVG = `
+  <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0_134_1360)">
+  <path d="M3.0625 9H15.4375" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <defs>
+  <clipPath id="clip0_134_1360">
+  <rect width="18" height="18" fill="white" transform="translate(0.25)"/>
+  </clipPath>
+  </defs>
+  </svg>`;
+
+  faqBlocks.forEach(block => {
+    const question = block.querySelector('.cr-faq-question');
+    const icon = block.querySelector('.cr-faq-icon');
+
+    // Default icon: plus
+    icon.innerHTML = plusSVG;
+
+    question.addEventListener('click', () => {
+      const isOpen = block.classList.contains('open');
+
+      // Close all other blocks
+      faqBlocks.forEach(otherBlock => {
+        if (otherBlock !== block) {
+          otherBlock.classList.remove('open');
+          otherBlock.querySelector('.cr-faq-icon').innerHTML = plusSVG;
+        }
+      });
+
+      // Toggle clicked block
+      if (isOpen) {
+        block.classList.remove('open');
+        icon.innerHTML = plusSVG;
+      } else {
+        block.classList.add('open');
+        icon.innerHTML = minusSVG;
+      }
+    });
+  });
+});
+</script>

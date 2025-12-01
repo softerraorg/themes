@@ -1,0 +1,310 @@
+{% style %}
+
+.cc-image-gallery-main-conatiner {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+}
+
+.cc-image-gallery-headings-container {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* .cc-image-gallery-images-main-conatiner {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  justify-content: space-between; 
+  overflow: hidden;
+} */
+.cc-image-gallery-images-main-conatiner {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    justify-content: space-between;
+    overflow: hidden;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.cc-left-stack,
+.cc-right-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+}
+
+.cc-left-top,
+.cc-left-bottom,
+.cc-right-top,
+.cc-right-bottom {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.cc-left-top { align-items: end; }
+.cc-left-bottom { align-items: start; }
+.cc-right-top { align-items: end; }
+.cc-right-bottom { align-items: start; }
+
+.cc-middle-single {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.cc-image-block img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Default width (desktop) */
+.cc-image-block {
+  width: var(--desktop-width);
+}
+
+/* 768px width override */
+@media (max-width: 768px) {
+
+    .cc-image-gallery-main-conatiner {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+}
+  .cc-image-block {
+    width: var(--width-768);
+  }
+  .cc-left-top, .cc-left-bottom, .cc-right-top, .cc-right-bottom {
+    gap: 8px;
+}
+.cc-image-gallery-images-main-conatiner {
+  gap: 8px;
+}
+}
+
+/* 600px width override */
+@media (max-width: 420px) {
+  .cc-image-block {
+    width: var(--width-600);
+  }
+    .cc-left-top, .cc-left-bottom, .cc-right-top, .cc-right-bottom {
+    gap: 5px;
+}
+.cc-image-gallery-images-main-conatiner {
+  gap: 5px;
+}
+}
+{% endstyle %}
+
+<div class="cc-image-gallery-main-conatiner">
+  <div class="cc-image-gallery-inner-wrapper">
+
+    <div class="cc-image-gallery-headings-container">
+      <h2 class="cc-blk-heading-36px">{{ section.settings.heading_first }}</h2>
+      <h2 class="cc-grn-heading-21px">{{ section.settings.heading_second }}</h2>
+    </div>
+
+    <div class="cc-image-gallery-images-main-conatiner">
+
+      {% for block in section.blocks %}
+        {% case block.type %}
+
+          {% when 'left_group' %}
+          <div class="cc-left-stack">
+            <div class="cc-left-top">
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.top_left_width }}px; --width-768:{{ block.settings.top_left_width_768 }}px; --width-600:{{ block.settings.top_left_width_600 }}px;">
+                {% if block.settings.top_left != blank %}
+                  {{ block.settings.top_left | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.top_right_width }}px; --width-768:{{ block.settings.top_right_width_768 }}px; --width-600:{{ block.settings.top_right_width_600 }}px;">
+                {% if block.settings.top_right != blank %}
+                  {{ block.settings.top_right | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+            </div>
+            <div class="cc-left-bottom">
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.bottom_left_width }}px; --width-768:{{ block.settings.bottom_left_width_768 }}px; --width-600:{{ block.settings.bottom_left_width_600 }}px;">
+                {% if block.settings.bottom_left != blank %}
+                  {{ block.settings.bottom_left | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.bottom_right_width }}px; --width-768:{{ block.settings.bottom_right_width_768 }}px; --width-600:{{ block.settings.bottom_right_width_600 }}px;">
+                {% if block.settings.bottom_right != blank %}
+                  {{ block.settings.bottom_right | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+          {% when 'middle_image' %}
+          <div class="cc-middle-single">
+            <div class="cc-image-block"
+                 style="--desktop-width:{{ block.settings.middle_width }}px; --width-768:{{ block.settings.middle_width_768 }}px; --width-600:{{ block.settings.middle_width_600 }}px;">
+              {% if block.settings.middle != blank %}
+                {{ block.settings.middle | image_url: width: 1280 | image_tag }}
+              {% endif %}
+            </div>
+          </div>
+
+          {% when 'right_group' %}
+          <div class="cc-right-stack">
+            <div class="cc-right-top">
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.top_left_width }}px; --width-768:{{ block.settings.top_left_width_768 }}px; --width-600:{{ block.settings.top_left_width_600 }}px;">
+                {% if block.settings.top_left != blank %}
+                  {{ block.settings.top_left | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.top_right_width }}px; --width-768:{{ block.settings.top_right_width_768 }}px; --width-600:{{ block.settings.top_right_width_600 }}px;">
+                {% if block.settings.top_right != blank %}
+                  {{ block.settings.top_right | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+            </div>
+            <div class="cc-right-bottom">
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.bottom_left_width }}px; --width-768:{{ block.settings.bottom_left_width_768 }}px; --width-600:{{ block.settings.bottom_left_width_600 }}px;">
+                {% if block.settings.bottom_left != blank %}
+                  {{ block.settings.bottom_left | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+              <div class="cc-image-block"
+                   style="--desktop-width:{{ block.settings.bottom_right_width }}px; --width-768:{{ block.settings.bottom_right_width_768 }}px; --width-600:{{ block.settings.bottom_right_width_600 }}px;">
+                {% if block.settings.bottom_right != blank %}
+                  {{ block.settings.bottom_right | image_url: width: 1280 | image_tag }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+        {% endcase %}
+      {% endfor %}
+
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Image Gallery",
+  "settings": [
+    { "type": "inline_richtext", "id": "heading_first", "label": "First Heading" },
+    { "type": "inline_richtext", "id": "heading_second", "label": "Second Heading" },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "blocks": [
+    {
+      "type": "left_group",
+      "name": "Left Group",
+      "settings": [
+        { "type": "image_picker", "id": "top_left", "label": "Top Left Image" },
+        { "type": "range", "id": "top_left_width", "label": "Top Left Width", "min": 50, "max": 400, "step": 5, "default": 200 },
+        { "type": "range", "id": "top_left_width_768", "label": "Top Left Width at 768px", "min": 30, "max": 400, "step": 5, "default": 150 },
+        { "type": "range", "id": "top_left_width_600", "label": "Top Left Width at 600px", "min": 30, "max": 400, "step": 5, "default": 120 },
+
+        { "type": "image_picker", "id": "top_right", "label": "Top Right Image" },
+        { "type": "range", "id": "top_right_width", "label": "Top Right Width", "min": 50, "max": 420, "step": 5, "default": 200 },
+        { "type": "range", "id": "top_right_width_768", "label": "Top Right Width at 768px", "min": 30, "max": 420, "step": 5, "default": 150 },
+        { "type": "range", "id": "top_right_width_600", "label": "Top Right Width at 600px", "min": 30, "max": 420, "step": 5, "default": 120 },
+
+        { "type": "image_picker", "id": "bottom_left", "label": "Bottom Left Image" },
+        { "type": "range", "id": "bottom_left_width", "label": "Bottom Left Width", "min": 100, "max": 500, "step": 5, "default": 300 },
+        { "type": "range", "id": "bottom_left_width_768", "label": "Bottom Left Width at 768px", "min": 30, "max": 500, "step": 5, "default": 200 },
+        { "type": "range", "id": "bottom_left_width_600", "label": "Bottom Left Width at 600px", "min": 30, "max": 500, "step": 5, "default": 150 },
+
+        { "type": "image_picker", "id": "bottom_right", "label": "Bottom Right Image" },
+        { "type": "range", "id": "bottom_right_width", "label": "Bottom Right Width", "min": 100, "max": 500, "step": 5, "default": 300 },
+        { "type": "range", "id": "bottom_right_width_768", "label": "Bottom Right Width at 768px", "min": 30, "max": 500, "step": 5, "default": 200 },
+        { "type": "range", "id": "bottom_right_width_600", "label": "Bottom Right Width at 600px", "min": 30, "max": 500, "step": 5, "default": 150 }
+      ]
+    },
+    {
+      "type": "middle_image",
+      "name": "Middle Image",
+      "settings": [
+        { "type": "image_picker", "id": "middle", "label": "Middle Image" },
+        { "type": "range", "id": "middle_width", "label": "Width", "min": 100, "max": 500, "step": 5, "default": 300 },
+        { "type": "range", "id": "middle_width_768", "label": "Width at 768px", "min": 30, "max": 500, "step": 5, "default": 200 },
+        { "type": "range", "id": "middle_width_600", "label": "Width at 600px", "min": 30, "max": 500, "step": 5, "default": 150 }
+      ]
+    },
+    {
+      "type": "right_group",
+      "name": "Right Group",
+      "settings": [
+        { "type": "image_picker", "id": "top_left", "label": "Top Left Image" },
+        { "type": "range", "id": "top_left_width", "label": "Top Left Width", "min": 50, "max": 400, "step": 5, "default": 200 },
+        { "type": "range", "id": "top_left_width_768", "label": "Top Left Width at 768px", "min": 30, "max": 400, "step": 5, "default": 150 },
+        { "type": "range", "id": "top_left_width_600", "label": "Top Left Width at 600px", "min": 30, "max": 400, "step": 5, "default": 120 },
+
+        { "type": "image_picker", "id": "top_right", "label": "Top Right Image" },
+        { "type": "range", "id": "top_right_width", "label": "Top Right Width", "min": 50, "max": 400, "step": 5, "default": 200 },
+        { "type": "range", "id": "top_right_width_768", "label": "Top Right Width at 768px", "min": 30, "max": 400, "step": 5, "default": 150 },
+        { "type": "range", "id": "top_right_width_600", "label": "Top Right Width at 600px", "min": 30, "max": 400, "step": 5, "default": 120 },
+
+        { "type": "image_picker", "id": "bottom_left", "label": "Bottom Left Image" },
+        { "type": "range", "id": "bottom_left_width", "label": "Bottom Left Width", "min": 100, "max": 500, "step": 5, "default": 300 },
+        { "type": "range", "id": "bottom_left_width_768", "label": "Bottom Left Width at 768px", "min": 30, "max": 500, "step": 5, "default": 200 },
+        { "type": "range", "id": "bottom_left_width_600", "label": "Bottom Left Width at 600px", "min": 30, "max": 500, "step": 5, "default": 150 },
+
+        { "type": "image_picker", "id": "bottom_right", "label": "Bottom Right Image" },
+        { "type": "range", "id": "bottom_right_width", "label": "Bottom Right Width", "min": 100, "max": 500, "step": 5, "default": 300 },
+        { "type": "range", "id": "bottom_right_width_768", "label": "Bottom Right Width at 768px", "min": 30, "max": 500, "step": 5, "default": 200 },
+        { "type": "range", "id": "bottom_right_width_600", "label": "Bottom Right Width at 600px", "min": 30, "max": 500, "step": 5, "default": 150 }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "CC Image Gallery" }
+  ]
+}
+{% endschema %}

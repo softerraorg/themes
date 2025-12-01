@@ -1,0 +1,391 @@
+{% schema %}
+{
+  "name": "CR Dedication Quality",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main heading"
+    },
+    {
+      "type": "text",
+      "id": "sub_heading",
+      "label": "Sub heading"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "url",
+      "id": "left_video",
+      "label": "Left video",
+    },
+    {
+      "type": "url",
+      "id": "bottom_video_1",
+      "label": "Bottom video 1",
+    },
+    {
+      "type": "image_picker",
+      "id": "bottom_img_2",
+      "label": "Bottom image 2"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "original",
+      "name": "Original Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "original_heading",
+          "label": "Original heading"
+        },
+        {
+          "type": "text",
+          "id": "original_subheading",
+          "label": "Original subheading"
+        },
+        {
+          "type": "image_picker",
+          "id": "original_img_icon",
+          "label": "Bottom image icon"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CR Dedication Quality"
+    }
+  ]
+}
+{% endschema %}
+<!-- sections/callibre-quality.liquid -->
+<div class="cr-dedication-quality">
+  <div class="cr-wrapper-quality">
+    <div class="cc-page-width">
+    <!-- Section 1 -->
+    <div class="cr-section-1">
+      <div class="cr-left-img">
+        {% if section.settings.left_video != blank %}
+          <video
+            id="cr-main-left-video"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="{{ section.settings.left_video }}" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        {% endif %}
+      </div>
+      <div class="cr-right-text">
+        {% if section.settings.sub_heading != blank %}
+          <div class="cr-sub-heading">
+            <h3 class="cr-blue-heading-21px">{{ section.settings.sub_heading }}</h3>
+          </div>
+        {% endif %}
+        {% if section.settings.heading != blank %}
+          <div class="cr-heading-main">
+            <h2 class="cr-blk-heading-36px">{{ section.settings.heading }}</h2>
+          </div>
+        {% endif %}
+        {% if section.settings.description != blank %}
+          <div class="cr-description">
+            {{ section.settings.description }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+    <div class="cr-main-section-2-and-3">
+    <!-- Section 2 -->
+    <div class="cr-section-2">
+      <div class="cr-images-sec">
+        {% if section.settings.bottom_video_1 != blank %}
+          <div class="cr-left-img-sec2">
+            <video
+              id="cr-left-video-sec2"
+              autoplay
+              muted
+              loop
+              playsinline
+            >
+              <source src="{{ section.settings.bottom_video_1 }}" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        {% endif %}
+        {% if section.settings.bottom_img_2 != blank %}
+          <div class="cr-right-img-sec2">
+            <img
+              id="cr-right-img-sec2"
+              src="{{ section.settings.bottom_img_2 | img_url: 'master' }}"
+              alt="Bottom image 2"
+              loading="lazy"
+            >
+          </div>
+        {% endif %}
+      </div>
+    </div>
+    <!-- Section 3 - Blocks -->
+    <div class="cr-section-3">
+      {% for block in section.blocks %}
+        <div class="cr-original-sec-block" {{ block.shopify_attributes }}>
+          {% if block.settings.original_img_icon != blank %}
+            <div class="cr-left-img-original">
+              <img
+                id="cr-logo"
+                src="{{ block.settings.original_img_icon | img_url: 'master' }}"
+                alt="Original icon"
+                loading="lazy"
+              >
+            </div>
+          {% endif %}
+          <div class="cr-right-text-quality">
+            {% if block.settings.original_heading != blank %}
+              <h2 class="cr-heading-original">{{ block.settings.original_heading }}</h2>
+            {% endif %}
+            {% if block.settings.original_subheading != blank %}
+              <h3 class="cr-subheading-original">{{ block.settings.original_subheading }}</h3>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+    </div>
+  </div>
+</div>
+</div>
+<style>
+*{
+  margin: 0px;
+  padding: 0px;
+}
+/* Main Container */
+.cr-dedication-quality {
+  width: 100%;
+  overflow-x: hidden;
+}
+.cr-wrapper-quality {
+  padding: 123px 0px;
+}
+/* Section 1 */
+.cr-section-1 {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+.cr-left-img {
+    max-width: 532.5px;
+    width: 44%;
+    height: 360px;
+}
+.cr-left-img video#cr-main-left-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cr-right-text {
+  padding: 24px 0px;
+  width: 56%;
+  max-width: 740.25px;
+}
+ 
+.cr-right-text h2 {
+  margin: 0 0 30px 0;
+  color: #333;
+}
+/* Section 2 */
+.cr-section-2 {
+  margin-bottom: 48px;
+}
+.cr-images-sec {
+  display: flex;
+  gap: 7.5px;
+  width: 100%;
+}
+.cr-left-img-sec2,
+.cr-right-img-sec2{
+  height: 180px;
+}
+.cr-left-img-sec2 {
+  width: 65.4%;
+  max-width: 862.24px;
+}
+.cr-right-img-sec2 {
+  width: 34.6%;
+  max-width: 451.1px;
+}
+.cr-left-img-sec2 video,
+.cr-right-img-sec2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Section 3 */
+.cr-section-3 {
+  display: flex;
+  gap: 24px;
+}
+.cr-original-sec-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-right: 24px;
+    border-right: 1.5px solid #00000026;
+}
+.cr-original-sec-block:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+.cr-left-img-original img,
+img#cr-logo {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  display: block;
+}
+.cr-left-img-original {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.cr-heading-original {
+  font-family: 'Sweet Sans Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 13.5px;
+  line-height: 16px;
+  letter-spacing: -0.27px;
+  color: #040404;
+  padding-bottom: 9px;
+  margin: 0px;
+}
+.cr-subheading-original {
+  font-family: 'Sweet Sans Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12.75px;
+  line-height: 150%;
+  color: #040404;
+  margin: 0px;
+}
+.cr-description p {
+  margin: 0px;
+}
+/* ============================= */
+/* 📱 Tablet (max-width: 768px) */
+/* ============================= */
+@media screen and (max-width: 768px) {
+  .cr-wrapper-quality {
+    padding: 65px 0px;
+  }
+  .cr-section-1 {
+    gap: 25px;
+    margin-bottom: 25.6px;
+  }
+  .cr-right-text {
+    width: 59%;
+    max-width: 394px;
+    padding: 12.8px 0px;
+  }
+  .cr-left-img {
+    width: 41%;
+    max-width: 284px;
+     height: 198.8px;
+  }
+  .cr-left-img-sec2 {
+    height: 96px;
+  }
+  .cr-right-img-sec2 {
+    height: 96px;
+  }
+  .cr-section-2 {
+    margin-bottom: 25.6px;
+  }
+  .cr-sub-heading h3 {
+    padding-bottom: 3.2px;
+  }
+  .cr-right-text h2 {
+    margin-bottom: 16px;
+  }
+  .cr-description p {
+    margin: 0px;
+  }
+  .cr-left-img-original {
+    width: 22.4px;
+    height: 22.4px;
+  }
+  .cr-images-sec {
+    gap: 4px;
+  }
+  .cr-section-3 {
+    gap: 16px;
+  }
+  .cr-original-sec-block {
+    gap: 9.4px;
+  }
+  .cr-heading-original{
+    font-size: 10px;
+    padding-bottom: 4.8px;
+  }
+  h3.cr-subheading-original {
+    font-size: 6.8px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .cr-section-1 {
+    flex-direction: column-reverse;
+  }
+  .cr-right-text {
+    width: 100%;
+    max-width:100%;
+  }
+  .cr-left-img {
+    width: 100%;
+    max-width: 100%;
+  }
+  .cr-sub-heading h3 {
+    padding-bottom: 8px;
+  }
+  .cr-right-text h2 {
+    margin-bottom: 12px;
+  }
+  .cr-section-3 {
+    flex-direction: column;
+    gap: 12.8px;
+  }
+  .cr-original-sec-block {
+    gap: 9.6px;
+    border: none;
+    padding: 0px;
+  }
+  h3.cr-subheading-original {
+    font-size: 14px;
+  }
+  .cr-main-section-2-and-3 {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 25.6px;
+  }
+  .cr-section-2 {
+    margin-bottom: 0px;
+  }
+  .cr-images-sec {
+    gap: 4px;
+  }
+  .cr-left-img-sec2 {
+    width: 35%;
+    max-width: 100%;
+  }
+  .cr-right-img-sec2 {
+    width: 75%;
+    max-width: 100%;
+  }
+}
+</style>

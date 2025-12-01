@@ -1,0 +1,596 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cr_video_banner_Cy7b8g": {
+      "type": "cr-video-banner",
+      "name": "CR Video Banner",
+      "settings": {
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "video": "shopify://files/videos/redpandacompress_Roasters (1).mp4",
+        "main_title": "Calibre",
+        "sub_title": "COFFEE ROASTER",
+        "info_text_main": "WHERE QUALITY MEET FLAVOR.",
+        "info_text": "<p>Discover our hand-picked collection of exquisite coffee, roasted to perfection for a rich, flavorful taste.</p>",
+        "button_text": "START SHOPPING",
+        "button_url": "#",
+        "button_text_2": "SCROLL",
+        "button_url_2": "#cr-featured-prod-main-id",
+        "section_height_desktop": 45,
+        "section_height_mobile": 90
+      }
+    },
+    "cr_dedication_quality_db6Ky4": {
+      "type": "cr-dedication-quality",
+      "blocks": {
+        "original_RRjqXR": {
+          "type": "original",
+          "settings": {
+            "original_heading": "Original coffee",
+            "original_subheading": "Savour the taste of our expertly roasted, premium coffee beans that bring out the best in every cup.",
+            "original_img_icon": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png"
+          }
+        },
+        "original_K7h87B": {
+          "type": "original",
+          "settings": {
+            "original_heading": "20+ Single Origin Blends",
+            "original_subheading": "Enjoy a range of 20 unique blends, crafted to satisfy every coffee lover’s preference.",
+            "original_img_icon": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png"
+          }
+        },
+        "original_w4wNXB": {
+          "type": "original",
+          "settings": {
+            "original_heading": "Pleasant ambient",
+            "original_subheading": "Relax in a welcoming atmosphere designed to complement your coffee experience.",
+            "original_img_icon": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png"
+          }
+        },
+        "original_JEYa4D": {
+          "type": "original",
+          "settings": {
+            "original_heading": "Handpicked Quality",
+            "original_subheading": "Our beans are carefully sourced and selected to ensure only the finest quality reaches your cup.",
+            "original_img_icon": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png"
+          }
+        }
+      },
+      "block_order": [
+        "original_RRjqXR",
+        "original_K7h87B",
+        "original_w4wNXB",
+        "original_JEYa4D"
+      ],
+      "name": "CR Dedication Quality",
+      "settings": {
+        "heading": "CALIBRE Coffee roaster",
+        "sub_heading": "CALIBRE Coffee roaster",
+        "description": "<p>Calibre is a coffee roasting company built on a foundation of passion, flavour, and quality.<br/><br/>Run by two brothers-in-law who share a deep love for coffee, Calibre is dedicated to sourcing and roasting beans that are not only ethically produced but also bursting with exceptional taste. With their industry expertise and commitment to sustainability, they deliver coffee that sets a new standard of excellence.<br/><br/>Whether you’re a coffee enthusiast or just want a great cup of joe, Calibre is your trusted choice for the finest roasted beans.</p>",
+        "left_video": "https://cdn.shopify.com/videos/c/o/v/63ab79e22e4742a0a5a61ff8e5706386.mp4",
+        "bottom_video_1": "https://cdn.shopify.com/videos/c/o/v/1cc705d76e65486f85de0f32d5ea8a26.mp4",
+        "bottom_img_2": "shopify://shop_images/span.cards-grid__overlay.png"
+      }
+    },
+    "cr_featured_products_VxTb48": {
+      "type": "cr-featured-products",
+      "name": "CR Featured Products",
+      "settings": {
+        "padding_top_desktop": 70,
+        "padding_bottom_desktop": 125,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 38,
+        "padding_bottom_mobile": 38,
+        "featured_collection": "frontpage",
+        "products_to_show": 5,
+        "products_per_row": 3,
+        "cc-product-heading-blue": "great coffee is our passion",
+        "cc-product-heading-black": "ADVENTURE IN EVERY CUP",
+        "cc-product-para": "Explore our Single Origin range: Limited releases from the world’s best coffee regions.",
+        "cc-product-blue-btn-text": "VIEW All",
+        "button-blue_link": "https://cafecalibre.myshopify.com/collections/all",
+        "tag_position": "top-right",
+        "show_tags": true,
+        "show_price": false
+      }
+    },
+    "cr_why_ccr_T6eRL4": {
+      "type": "cr-why-ccr",
+      "name": "Cr Why CCR",
+      "settings": {
+        "bg-img": "shopify://shop_images/Background_9ae4b280-def3-4d54-b314-bf542b5048a8.png",
+        "cr-tw-bg-blue-heading": "CALIBRE Coffee roaster",
+        "cr-tw-bg-black-heading": "WHY CALIBRE COFFEE ROASTERS?",
+        "cr-tw-bg-p-1": "At Calibre Coffee Roasters, we’re passionate about delivering the finest coffee experience. Our beans are ethically sourced from sustainable farms, ensuring top-quality flavour while supporting eco-friendly practices.",
+        "cr-tw-bg-p-2": "We take pride in our meticulous roasting process, which brings out the unique characteristics of each bean, resulting in rich, full-bodied flavours in every cup. Whether you’re a coffee enthusiast or a casual drinker, choosing Calibre means enjoying expertly crafted coffee with a commitment to quality, sustainability, and community."
+      }
+    },
+    "cr_bullets_img_EmWXPe": {
+      "type": "cr-bullets-img",
+      "blocks": {
+        "bullets_kLcTh7": {
+          "type": "bullets",
+          "settings": {
+            "bullet-img": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png",
+            "bullet-block-heading": "ETHICALLY SOURCED",
+            "bullet-block-subheading": "We partner with sustainable farms around the world to source only the highest quality coffee beans, ensuring ethical practices every step of the way."
+          }
+        },
+        "bullets_gGMhqM": {
+          "type": "bullets",
+          "settings": {
+            "bullet-img": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png",
+            "bullet-block-heading": "PRECISION ROASTING",
+            "bullet-block-subheading": "Our roasting process is carefully controlled to enhance the natural flavors and characteristics of each batch, guaranteeing a perfect roast every time."
+          }
+        },
+        "bullets_hA9PHd": {
+          "type": "bullets",
+          "settings": {
+            "bullet-img": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png",
+            "bullet-block-heading": "FRESHNESS GUARANTEED",
+            "bullet-block-subheading": "We roast in small batches to maintain freshness, so you can enjoy a cup of coffee that’s as vibrant and flavorful as the day it was roasted."
+          }
+        },
+        "bullets_URnm9n": {
+          "type": "bullets",
+          "settings": {
+            "bullet-img": "shopify://shop_images/image_532_31faae5e-b695-4fe5-97f4-bdbdec3d0de8.png",
+            "bullet-block-heading": "CRAFTED WITH PASSION",
+            "bullet-block-subheading": "From bean to brew, every step is taken with care to provide you with an exceptional coffee experience that’s second to none."
+          }
+        }
+      },
+      "block_order": [
+        "bullets_kLcTh7",
+        "bullets_gGMhqM",
+        "bullets_hA9PHd",
+        "bullets_URnm9n"
+      ],
+      "name": "Cr Cofee Img",
+      "settings": {
+        "horizental-video": "shopify://files/videos/4820118-hd_2048_1080_25fps.mp4",
+        "cr-bullets-img-blue-heading": "Frequently Questions",
+        "cr-bullets-img-black-heading": "We care about the quality of our products",
+        "cr-bullets-img-p": "At Calibre, every bean is roasted with precision and passion. We are committed to delivering rich flavours, exceptional aromas, and a smooth coffee experience you can savour.",
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cr_faq_Gang4j": {
+      "type": "cr-faq",
+      "blocks": {
+        "faq_block_NmV43A": {
+          "type": "faq_block",
+          "settings": {
+            "faq_question": "WHEN DO YOU ROAST?",
+            "faq_answer": "You can brew your coffee using a drip method or French press."
+          }
+        },
+        "faq_block_zdBAX9": {
+          "type": "faq_block",
+          "settings": {
+            "faq_question": "HOW DO I BREW MY COFFEE?",
+            "faq_answer": "Curious about how to brew your coffee or use that new brew method? You can visit each coffee’s product page for videos of how we brewed that specific coffee on filter and espresso. These videos are found on underneath the Story section of each coffee page."
+          }
+        },
+        "faq_block_gdmrWP": {
+          "type": "faq_block",
+          "settings": {
+            "faq_question": "WHAT IS THE BEST WAY TO STORE MY COFFEE?",
+            "faq_answer": "Curious about how to brew your coffee or use that new brew method? You can visit each coffee’s product page for videos of how we brewed that specific coffee on filter and espresso. These videos are found on underneath the Story section of each coffee page."
+          }
+        },
+        "faq_block_RaCkhq": {
+          "type": "faq_block",
+          "settings": {
+            "faq_question": "WHAT IS THE ROAST LEVEL & PROFILE?",
+            "faq_answer": "Curious about how to brew your coffee or use that new brew method? You can visit each coffee’s product page for videos of how we brewed that specific coffee on filter and espresso. These videos are found on underneath the Story section of each coffee page."
+          }
+        }
+      },
+      "block_order": [
+        "faq_block_NmV43A",
+        "faq_block_zdBAX9",
+        "faq_block_gdmrWP",
+        "faq_block_RaCkhq"
+      ],
+      "name": "Cr FAQs",
+      "settings": {
+        "cr_faq_main_heading": "Frequently Questions",
+        "cr_faq_sub_heading": "Discover our Coffee roaster secrets.",
+        "padding_top_desktop": 50,
+        "padding_bottom_desktop": 50,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30
+      }
+    },
+    "cr_sym_gallery_mtNAy7": {
+      "type": "cr-sym-gallery",
+      "blocks": {
+        "image_block_tEzbgU": {
+          "type": "image_block",
+          "settings": {
+            "left_image": "shopify://shop_images/img-gallery-eleanor-01-1.png"
+          }
+        },
+        "image_block_a3hkkB": {
+          "type": "image_block",
+          "settings": {
+            "left_image": "shopify://shop_images/img-gallery-eleanor-01-1_1.png"
+          }
+        },
+        "right_images_block_K3TBGL": {
+          "type": "right_images_block",
+          "settings": {
+            "right_top_image": "shopify://shop_images/img-gallery-eleanor-01-2.png",
+            "right_bottom_image": "shopify://shop_images/img-gallery-eleanor-01-3_1.png"
+          }
+        },
+        "right_images_block_pJThC9": {
+          "type": "right_images_block",
+          "settings": {
+            "right_top_image": "shopify://shop_images/img-gallery-eleanor-01-4.png",
+            "right_bottom_image": "shopify://shop_images/img-gallery-eleanor-01-2.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_tEzbgU",
+        "image_block_a3hkkB",
+        "right_images_block_K3TBGL",
+        "right_images_block_pJThC9"
+      ],
+      "name": "CR Share Your Moments",
+      "settings": {
+        "share_heading": "Share your moments",
+        "share_subheading": "#CalibreCoffeeRoasters",
+        "padding_top_desktop": 124,
+        "padding_bottom_desktop": 124,
+        "padding_top_tablet": 68,
+        "padding_bottom_tablet": 68,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 68,
+        "left_image_width_desktop": 325,
+        "left_image_width_tablet": 170,
+        "left_image_width_mobile": 96,
+        "right_image_width_desktop": 325,
+        "right_image_width_tablet": 170,
+        "right_image_width_mobile": 96
+      }
+    },
+    "cc_img_video_KBx6VW": {
+      "type": "cc-img-video",
+      "disabled": true,
+      "name": "CC Image Video",
+      "settings": {
+        "left_video_url": "https://cdn.shopify.com/videos/c/o/v/d0ed1a30466e4f1c89026e331a139271.mp4",
+        "left_video_thumbnail": "shopify://shop_images/Dulwich_Hill.png",
+        "left_video_text": "Dulwich Hill",
+        "sub_title": "FOOD TO FEED",
+        "main_title": "<h1>THE SOUL<h1>",
+        "info_text_main": "Your spot in Dulwich Hill for specialty coffee and.",
+        "left_autoplay": true,
+        "left_loop": true,
+        "right_video_url": "https://cdn.shopify.com/videos/c/o/v/84847472369f4d8aa6b9e84bf9b7cdf1.mp4",
+        "right_video_thumbnail": "shopify://shop_images/Macquarie_Park.png",
+        "right_video_text": "Macquarie Park",
+        "right_sub_title": "FOOD TO FEED",
+        "right_main_title": "<h1>THE SOUL</h1>",
+        "right_info_text_main": "Your spot in Dulwich Hill for specialty coffee and.",
+        "right_autoplay": true,
+        "right_loop": true,
+        "left_button1_text": "ORDER NOW",
+        "left_button1_link": "",
+        "left_button2_text": "RESERVATION",
+        "left_button2_link": "",
+        "left_button3_text": "SEE MENU",
+        "left_button3_link": "",
+        "right_button1_text": "ORDER NOW",
+        "right_button1_link": "",
+        "right_button2_text": "RESERVATION",
+        "right_button2_link": "",
+        "right_button3_text": "SEE MENU",
+        "right_button3_link": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "cc_food_feed_img_text_p68ecL": {
+      "type": "cc-food-feed-img-text",
+      "disabled": true,
+      "name": "CC Food Feed Img Text",
+      "settings": {
+        "bg_video": "shopify://files/videos/5223106-hd_1920_1080_25fps.mp4",
+        "image_logo": "shopify://shop_images/Frame_62_25a2e309-5250-430a-841b-96ef96a08f5b.png",
+        "food_heading": "Food to Feed The Soul",
+        "food_subheading": "<p>From the start, we’ve offered speciality coffees and a diverse menu of freshly prepared, gourmet dishes for breakfast, lunch, and dinner.</p>",
+        "know_text": "<p>KNOW OUR COFFEE</p>",
+        "btn_url": "",
+        "story_text": "<p>Story</p>",
+        "story_url": "",
+        "Calibre_title": "WELCOME TO CAFÉ CALIBRE",
+        "discover_heading": "Discover Our Story",
+        "discover_subheading": "<p>Café Calibre opened its doors in February 2021 in Dulwich Hill, founded by brothers-in-law Messi and Sam. Driven by a shared passion for creating exceptional dining experiences, they envisioned a space that blends the warmth of a café with the sophistication of a restaurant. From the start, we’ve offered speciality coffees and a diverse menu of freshly prepared, gourmet dishes for breakfast, lunch, and dinner.<br/><br/>At Café Calibre, we focus on high-quality ingredients, family values, and a welcoming atmosphere. We want every guest to feel like part of the family, enjoying gourmet food, exceptional coffee, and heartfelt service rooted in quality, sustainability, and community.</p>",
+        "padding_top_desktop": 123,
+        "padding_bottom_desktop": 123,
+        "padding_top_tablet": 66,
+        "padding_bottom_tablet": 65,
+        "padding_top_mobile": 16,
+        "padding_bottom_mobile": 16
+      }
+    },
+    "cc_our_restaurant_bJKY88": {
+      "type": "cc-our-restaurant",
+      "blocks": {
+        "calender_days_yrEwaM": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Sunday - Tuesday</h4>",
+            "times_text": "<p>7am - 3pm</p>"
+          }
+        },
+        "calender_days_ftchxL": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Wednesday - Thursday</h4>",
+            "times_text": "<p>7am - 8pm</p>"
+          }
+        },
+        "calender_days_FGeqb8": {
+          "type": "calender_days",
+          "settings": {
+            "days_text": "<h4>Friday - Saturday</h4>",
+            "times_text": "<p>7am - 9:30pm</p>"
+          }
+        }
+      },
+      "block_order": [
+        "calender_days_yrEwaM",
+        "calender_days_ftchxL",
+        "calender_days_FGeqb8"
+      ],
+      "disabled": true,
+      "name": "Clibre Restaurant Section",
+      "settings": {
+        "restaurants_text": "<p>Restaurants</p>",
+        "restaurants_url": "",
+        "restaurant_title": "<p>CAFÉ CALIBRE</p>",
+        "restaurant_heading": "Our Restaurants",
+        "restaurant_subheading": "<p>At Café Calibre, we invite you into a cosy, welcoming environment where artisanal coffee and fresh, locally sourced ingredients take centre stage. We serve a diverse selection of gourmet dishes for breakfast, lunch, and dinner, crafted with care and precision.</p><p>From hearty breakfasts to flavourful lunches and elegant dinners, there’s something for every time of day. Whether you’re meeting friends, enjoying a family meal, or savouring a quiet moment, Café Calibre provides the perfect setting for an unforgettable dining experience.</p>",
+        "restaurant_image": "shopify://shop_images/image_1_1.png",
+        "padding_top_desktop": 123,
+        "padding_bottom_desktop": 123,
+        "padding_top_tablet": 66,
+        "padding_bottom_tablet": 65,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48
+      }
+    },
+    "cc_two_videos_text_FidjYk": {
+      "type": "cc-two-videos-text",
+      "blocks": {
+        "iwt_q76hzr": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365_jpg_webp.png",
+            "cc-iwt-video": "shopify://files/videos/vid1.mp4",
+            "cc-iwt-icon": "shopify://shop_images/Container_d092d2c4-e7d2-47a9-9234-96dbc3b78f51.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Dulwich Hill",
+            "cc-iwt-block-subheading": "Your go-to spot in Dulwich Hill for specialty coffee and a variety of delicious dishes. Serving breakfast, lunch, and dinner, we offer high-quality ingredients.",
+            "button-1_link": "",
+            "button-2_link": "",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        },
+        "iwt_jMbpyA": {
+          "type": "iwt",
+          "settings": {
+            "cc-iwt-img": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_1.png",
+            "cc-iwt-video": "shopify://files/videos/hero.mp4",
+            "cc-iwt-icon": "shopify://shop_images/Container_d092d2c4-e7d2-47a9-9234-96dbc3b78f51.png",
+            "cc-iwt-icon-txt": "Sydney",
+            "cc-iwt-block-heading": "Macquarie Park",
+            "cc-iwt-block-subheading": "Serving breakfast, lunch, and dinner, we offer high-quality ingredients and exceptional service in a warm, inviting café atmosphere, perfect for any time of day.",
+            "button-1_link": "",
+            "button-2_link": "",
+            "cc-iwt-block-btn-1-txt": "RESERVE A TABLE",
+            "cc-iwt-block-btn-2-txt": "View Venue"
+          }
+        }
+      },
+      "block_order": [
+        "iwt_q76hzr",
+        "iwt_jMbpyA"
+      ],
+      "disabled": true,
+      "name": "CC Two Iwt",
+      "settings": {
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cc_custom_product_mcwYyj": {
+      "type": "cc-custom-product",
+      "disabled": true,
+      "name": "CC Products Custom",
+      "settings": {
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50,
+        "content_type": "collection",
+        "featured_collection": "best-sellers",
+        "products_to_show": 4,
+        "button-black_link": "#",
+        "cc-product-black-btn-text": "Best Sellers",
+        "cc-product-heading-green": "CAFÉ CALIBRE",
+        "cc-product-heading-black": "Discover our best sellers",
+        "cc-product-para": "Customer favorites crafted with love and quality ingredients, guaranteed to satisfy every craving.",
+        "button-green_link": "#",
+        "cc-product-green-btn-text": "VIEW FULL MENU"
+      }
+    },
+    "cc_review_slider_B3dT68": {
+      "type": "cc-review-slider",
+      "blocks": {
+        "reviews_9yNpTy": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Very friendly staff, nice inside and outside seating and great menu. Brekkie was excellent today and coffee tasty. A great asset to Dulwich Hill/ Arlington.</p>",
+            "customer_name": "Charlotte foodsofchar"
+          }
+        },
+        "reviews_FgEfbB": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_WNwLE8": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_7xTP46": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_9yNpTy",
+        "reviews_FgEfbB",
+        "reviews_WNwLE8",
+        "reviews_7xTP46"
+      ],
+      "disabled": true,
+      "name": "CC Review Slider",
+      "settings": {
+        "cc_feedback": "Customer Feedback",
+        "feedback_link": "",
+        "first_heading": "CAFÉ CALIBRE",
+        "second_heading": "What Our Guests Say",
+        "review_button": "GIVE US A REVIEW!",
+        "review_link": "",
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cc_image_gallery_zwzTc9": {
+      "type": "cc-image-gallery",
+      "blocks": {
+        "left_group_JgjVxc": {
+          "type": "left_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_36.png",
+            "top_left_width": 125,
+            "top_left_width_768": 70,
+            "top_left_width_600": 35,
+            "top_right": "shopify://shop_images/Rectangle_38.png",
+            "top_right_width": 420,
+            "top_right_width_768": 225,
+            "top_right_width_600": 115,
+            "bottom_left": "shopify://shop_images/Rectangle_37.png",
+            "bottom_left_width": 225,
+            "bottom_left_width_768": 125,
+            "bottom_left_width_600": 65,
+            "bottom_right": "shopify://shop_images/Rectangle_39.png",
+            "bottom_right_width": 320,
+            "bottom_right_width_768": 170,
+            "bottom_right_width_600": 85
+          }
+        },
+        "middle_image_AdABjY": {
+          "type": "middle_image",
+          "settings": {
+            "middle": "shopify://shop_images/Rectangle_40.png",
+            "middle_width": 275,
+            "middle_width_768": 145,
+            "middle_width_600": 75
+          }
+        },
+        "right_group_yfhfzM": {
+          "type": "right_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_43.png",
+            "top_left_width": 270,
+            "top_left_width_768": 145,
+            "top_left_width_600": 70,
+            "top_right": "shopify://shop_images/Rectangle_45.png",
+            "top_right_width": 275,
+            "top_right_width_768": 150,
+            "top_right_width_600": 80,
+            "bottom_left": "shopify://shop_images/Rectangle_41.png",
+            "bottom_left_width": 165,
+            "bottom_left_width_768": 90,
+            "bottom_left_width_600": 45,
+            "bottom_right": "shopify://shop_images/Rectangle_44.png",
+            "bottom_right_width": 240,
+            "bottom_right_width_768": 130,
+            "bottom_right_width_600": 150
+          }
+        }
+      },
+      "block_order": [
+        "left_group_JgjVxc",
+        "middle_image_AdABjY",
+        "right_group_yfhfzM"
+      ],
+      "disabled": true,
+      "name": "CC Image Gallery",
+      "settings": {
+        "heading_first": "Share your moments",
+        "heading_second": "#cafecalibre",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 50
+      }
+    }
+  },
+  "order": [
+    "cr_video_banner_Cy7b8g",
+    "cr_dedication_quality_db6Ky4",
+    "cr_featured_products_VxTb48",
+    "cr_why_ccr_T6eRL4",
+    "cr_bullets_img_EmWXPe",
+    "cr_faq_Gang4j",
+    "cr_sym_gallery_mtNAy7",
+    "cc_img_video_KBx6VW",
+    "cc_food_feed_img_text_p68ecL",
+    "cc_our_restaurant_bJKY88",
+    "cc_two_videos_text_FidjYk",
+    "cc_custom_product_mcwYyj",
+    "cc_review_slider_B3dT68",
+    "cc_image_gallery_zwzTc9"
+  ]
+}

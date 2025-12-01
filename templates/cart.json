@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cart-section": {
+      "type": "main-cart",
+      "blocks": {
+        "cart-page-title": {
+          "type": "_cart-title",
+          "static": true,
+          "settings": {
+            "title": "Shoppingg Cart",
+            "show_count": false,
+            "type_preset": "paragraph",
+            "alignment": "center",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "cart-page-items": {
+          "type": "_cart-products",
+          "static": true,
+          "settings": {
+            "gap": 24,
+            "image_ratio": "portrait",
+            "dividers": true,
+            "vendor": false,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "cart-page-summary": {
+          "type": "_cart-summary",
+          "static": true,
+          "settings": {
+            "extend_summary": false,
+            "inherit_color_scheme": false,
+            "color_scheme": "scheme-1",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0
+          },
+          "blocks": {}
+        }
+      },
+      "settings": {
+        "section_width": "full-width",
+        "color_scheme": "",
+        "padding-block-start": 100,
+        "padding-block-end": 100
+      }
+    },
+    "cr_featured_products_iT3jwd": {
+      "type": "cr-featured-products",
+      "name": "CR Featured Products",
+      "settings": {
+        "padding_top_desktop": 70,
+        "padding_bottom_desktop": 125,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 65,
+        "padding_top_mobile": 38,
+        "padding_bottom_mobile": 66,
+        "featured_collection": "frontpage",
+        "products_to_show": 3,
+        "products_per_row": 3,
+        "cc-product-heading-blue": "",
+        "cc-product-heading-black": "Don’t miss...",
+        "cc-product-para": "",
+        "cc-product-blue-btn-text": "VIEW All",
+        "button-blue_link": "",
+        "tag_position": "top-right",
+        "show_tags": true,
+        "show_price": false
+      }
+    }
+  },
+  "order": [
+    "cart-section",
+    "cr_featured_products_iT3jwd"
+  ]
+}

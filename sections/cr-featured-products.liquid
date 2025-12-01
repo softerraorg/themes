@@ -1,0 +1,810 @@
+{% schema %}
+{
+  "name": "CR Featured Products",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_tablet",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Tablet",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_tablet",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Tablet",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    },
+    {
+      "type": "collection",
+      "id": "featured_collection",
+      "label": "Featured Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "label": "Number of Products to Show",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "products_per_row",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "label": "Products Per Row",
+      "default": 3
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_image",
+      "label": "Fallback Image (if product has no image)"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-blue",
+      "label": "CC PRODUCT HEADING BLUE"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-black",
+      "label": "CC PRODUCT HEADING BLACK"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-para",
+      "label": "CC PRODUCT PARA"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-blue-btn-text",
+      "label": "CC PRODUCT blue BTN TXT"
+    },
+    {
+      "type": "url",
+      "id": "button-blue_link",
+      "label": "btn blue Link"
+    },
+    {
+      "type": "select",
+      "id": "tag_position",
+      "label": "Product Tag Position",
+      "options": [
+        {
+          "value": "top-left",
+          "label": "Top Left"
+        },
+        {
+          "value": "top-right",
+          "label": "Top Right"
+        },
+        {
+          "value": "bottom-left",
+          "label": "Bottom Left"
+        },
+        {
+          "value": "bottom-right",
+          "label": "Bottom Right"
+        }
+      ],
+      "default": "top-right"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tags",
+      "label": "Show Product Tags",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_price",
+      "label": "Show Product Price",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "CR Featured Products"
+    }
+  ]
+}
+{% endschema %}
+
+<div id="cr-featured-prod-main-id" class="cr-featured-prod-main ">
+  <div class="cc-page-width cr-featured-prod-wrapper">
+    <div class="cr-featured-prod-container">
+      <!-- Headings Section -->
+      <div class="cr-featured-prod-headings">
+        <div class="cr-featured-prod-left">
+          <h3 class="cr-blue-heading-21px cr-featured-prod-blue-heading-21px">{{ section.settings['cc-product-heading-blue'] }}</h3>
+          <h2 class="cr-blk-heading-36px cr-featured-prod-blk-heading-36px">{{ section.settings['cc-product-heading-black'] }}</h2>
+          <p class="cr-para-15px cr-featured-prod-para-15px">{{ section.settings['cc-product-para'] }}</p>
+        </div>
+        <div class="cr-featured-prod-button">
+             {% if section.settings.button-blue_link %}
+          <a class="cr-featured-prod-btn-blue" href="{{ section.settings.button-blue_link }}">
+            {{- section.settings['cc-product-blue-btn-text'] -}}
+          </a>
+        {% endif %}
+        </div>
+      </div>
+      
+      <div class="cr-featured-prod-blocks">
+        {% if section.settings.featured_collection != blank %}
+          {% assign collection = collections[section.settings.featured_collection] %}
+          {% assign products_limit = section.settings.products_to_show %}
+          
+          {% for product in collection.products limit: products_limit %}
+            <div class="cr-featured-prod-block">
+              
+              <!-- Product Image -->
+              <div class="cr-featured-prod-image">
+                {% comment %}First, check if product has any media{% endcomment %}
+                {% assign has_media = false %}
+                
+                {% comment %}Loop through product media to find video or image{% endcomment %}
+                {% for media in product.media limit: 1 %}
+                  {% assign has_media = true %}
+                  
+                  {% comment %}If it's a video, display video element{% endcomment %}
+                  {% if media.media_type == 'video' %}
+                    <video class="cr-featured-prod-video" muted loop preload="metadata" playsinline>
+                      {% if media.sources.size > 0 %}
+                        {% for source in media.sources %}
+                          <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                        {% endfor %}
+                      {% else %}
+                        <source src="{{ media.url }}" type="video/mp4">
+                      {% endif %}
+                    </video>
+                    
+                  {% comment %}If it's an image, display image element{% endcomment %}
+                  {% elsif media.media_type == 'image' %}
+                    <img src="{{ media | image_url: width: 400 }}" 
+                         alt="{{ media.alt | escape | default: product.title }}"
+                         loading="lazy">
+                         
+                  {% comment %}Fallback for other media types{% endcomment %}
+                  {% else %}
+                    <img src="{{ media | image_url: width: 400 }}" 
+                         alt="{{ product.title }}"
+                         loading="lazy">
+                  {% endif %}
+                {% endfor %}
+                
+                {% comment %}If no media in product.media, fallback to featured_image{% endcomment %}
+                {% unless has_media %}
+                  {% if product.featured_image %}
+                    <img src="{{ product.featured_image | image_url: width: 400 }}" 
+                         alt="{{ product.featured_image.alt | escape }}"
+                         loading="lazy">
+                  {% elsif section.settings.fallback_image %}
+                    <img src="{{ section.settings.fallback_image | image_url: width: 400 }}" 
+                         alt="Product image"
+                         loading="lazy">
+                  {% else %}
+                    <div class="cr-featured-prod-no-image">
+                      <p>No image available</p>
+                    </div>
+                  {% endif %}
+                {% endunless %}
+
+                <!-- Product Tags -->
+                {% if section.settings.show_tags %}
+                  <div class="cr-featured-prod-tags cr-featured-prod-tags-{{ section.settings.tag_position }}">
+                    {% for tag in product.tags %}
+                      {% if tag == 'NEW' or tag == 'BESTSELLER' or tag == 'SALE' or tag == 'LIMITED' %}
+                        <span class="cr-featured-prod-tag cr-featured-prod-tag-{{ tag | downcase }}">{{ tag }}</span>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+              
+              <!-- Product Headings Section -->
+              <div class="cr-featured-prod-block-headings">
+                <!-- Title - Always visible -->
+                <h3 class="cr-featured-prod-block-heading">
+                  <a href="{{ product.url }}" class="cr-featured-prod-title-link">
+                    {{ product.title }}
+                    <span class="cr-featured-prod-hover-arrow"><svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.07539 16.1745L16.9246 1.32526M16.9246 1.32526L4.19671 1.32527M16.9246 1.32526L16.9246 14.0532" stroke="#161919" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</span>
+                  </a>
+                </h3>
+                
+                <!-- Content that slides down on hover -->
+                <div class="cr-featured-prod-content-accordion">
+                  <div class="cr-featured-prod-text-content">
+                    <p class="cr-featured-prod-block-disc">{{ product.description | strip_html | truncate: 150 }}</p>
+
+                    {% if section.settings.show_price %}
+                      <div class="cr-featured-prod-block-price">
+                        {% if product.compare_at_price > product.price %}
+                          <span class="cr-featured-prod-price-compare">{{ product.compare_at_price | money }}</span>
+                          <span class="cr-featured-prod-price-sale">{{ product.price | money }}</span>
+                        {% else %}
+                          <span class="cr-featured-prod-price-regular">{{ product.price | money }}</span>
+                        {% endif %}
+                      </div>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          {% endfor %}
+        {% else %}
+          <div class="cr-featured-prod-block">
+            <div class="cr-featured-prod-image">
+              <div class="cr-featured-prod-no-image">
+                <p>Please select a collection</p>
+              </div>
+            </div>
+          </div>
+        {% endif %}
+          {% if section.settings.button-blue_link %}
+        <a class="cr-featured-prod-btn-blue-mobile" href="{{ section.settings.button-blue_link }}">
+          {{- section.settings['cc-product-blue-btn-text'] -}}
+        </a>
+        {%endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.cr-featured-prod-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    position: relative;
+}
+.cr-featured-prod-headings h3 {
+    padding-bottom: 6px;
+}
+.cr-featured-prod-headings h2 {
+    padding-bottom: 15px;
+}
+
+.cr-featured-prod-blocks {
+    display: grid;
+    grid-template-columns: repeat({{ section.settings.products_per_row }}, 1fr);
+    gap: 7.5px;
+}
+.cr-featured-prod-block {
+    position: relative;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+{% comment %} .cr-featured-prod-wrapper{
+    padding: 0px 60px;
+} {% endcomment %}
+
+/* Product Tags */
+.cr-featured-prod-tags {
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 3px;
+    align-items: end;
+}
+
+.cr-featured-prod-tags-top-left {
+    top: 12px;
+    left: 12px;
+}
+
+.cr-featured-prod-tags-top-right {
+    top: 12px;
+    right: 12px;
+}
+
+.cr-featured-prod-tags-bottom-left {
+    bottom: 12px;
+    left: 12px;
+}
+
+.cr-featured-prod-tags-bottom-right {
+    bottom: 12px;
+    right: 12px;
+}
+
+.cr-featured-prod-tag {
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 9px;
+    line-height: 11px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.375px;
+    text-transform: uppercase;
+    color: #161919;
+    background: #FFE500;
+    padding: 5px 9px;
+    white-space: nowrap;
+    width: max-content;
+}
+
+/* Product Block Headings - Updated for Reversed Accordion Effect */
+.cr-featured-prod-block-headings { 
+background: rgba(255, 255, 255, 0.7);
+    position: absolute;
+    bottom: 0px;
+    width: 96% !important;
+    padding: 18px;
+    margin-bottom: 7.5px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    min-height : 120px;
+}
+
+/* Product Title - Always visible */
+h3.cr-featured-prod-block-heading {
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    text-transform: uppercase;
+    color: #161919;
+    padding-bottom: 10.5px;
+    margin: 0;
+    transition: padding-bottom 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Hover Arrow */
+.cr-featured-prod-hover-arrow {
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.3s ease;  
+}
+
+/* Show arrow on hover */
+.cr-featured-prod-block:hover .cr-featured-prod-hover-arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Product Title Link */
+.cr-featured-prod-title-link {
+    color: inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.cr-featured-prod-title-link:hover {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Accordion Content Container - DEFAULT OPEN STATE */
+.cr-featured-prod-content-accordion {
+    max-height: 200px; /* Default open - shows content */
+    overflow: hidden;
+    opacity: 1; /* Visible by default */
+    transform: translateY(0); /* Normal position */
+    transition: max-height 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                opacity 0.4s ease,
+                transform 0.4s ease;
+}
+
+/* Hover State - COLLAPSE Accordion */
+.cr-featured-prod-block:hover .cr-featured-prod-content-accordion {
+    max-height: 0; /* Collapse on hover */
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+/* Hover State - Increase title padding when content collapses */
+.cr-featured-prod-block:hover h3.cr-featured-prod-block-heading {
+    padding-bottom: 0; /* Larger padding on hover */
+}
+
+.cr-featured-prod-block:hover .cr-featured-prod-block-headings{
+      padding: 7px;
+      min-height:auto;
+}
+.cr-featured-prod-text-content p{
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 150%;
+    color: #161919;
+    margin: 0;
+}
+.cr-featured-prod-text-content {
+    display: flex;
+    gap: 36px;
+   
+}
+.cr-featured-prod-block-price {
+    background: #000;
+    width: 108px;
+    padding: 8px 15px;
+    color: #fff;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 10.5px;
+     text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: flex;
+    height: 38px;
+    margin-top: auto;
+    align-items: center;
+    justify-content: center;
+}
+.cr-featured-prod-button a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 18px;
+    gap: 7.5px;
+    width: 90px;
+    height: 36px;
+    background: #87D6DB;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.cr-featured-prod-headings {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+.cr-featured-prod-button {
+     justify-content: flex-end;
+    display: flex;
+    margin-top: auto;
+}
+/* Dynamic Padding for Desktop */
+.cr-featured-prod-main {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  background: #fff;
+     {% comment %} background-image: url("https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Patterns_3.png?v=1758126323");
+        background-repeat: no-repeat;
+  background-position: right;    
+  background-size: contain;  {% endcomment %}
+}
+ a.cr-featured-prod-btn-blue-mobile {
+    display: none;
+}
+
+/* Tablet Media Query - Same reversed hover effects */
+@media screen and (max-width: 768px) {
+  .cr-featured-prod-main {
+    padding-top: {{ section.settings.padding_top_tablet }}px;
+    padding-bottom: {{ section.settings.padding_bottom_tablet }}px;
+  }
+  .cr-featured-prod-headings h3 {
+    padding-bottom: 3px;
+}
+.cr-featured-prod-headings h2 {
+    padding-bottom: 8px;
+}
+.cr-featured-prod-headings { 
+    padding-bottom: 16px;
+}
+a.cr-featured-prod-btn-blue { 
+    padding: 0px 2px; 
+    width: 48px;
+    height: 20px;  
+    font-size: 6.5px; 
+}
+h3.cr-featured-prod-block-heading {
+    font-size: 12px;
+    line-height: 15px;
+    padding-bottom: 5px;
+}
+ 
+.cr-featured-prod-block-headings {
+     position: absolute;
+    bottom: 0px;
+    width: 98% !important;
+    padding: 13px ;
+    margin-bottom: 4px;
+        min-height : 76px;
+}
+ 
+
+/* Accordion adjustments for tablet - DEFAULT OPEN */
+.cr-featured-prod-content-accordion {
+    max-height: 120px; /* Open by default */
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* COLLAPSE on hover/touch for tablet */
+.cr-featured-prod-block:hover .cr-featured-prod-content-accordion,
+.cr-featured-prod-block:active .cr-featured-prod-content-accordion {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-5px);
+}
+
+/* Increase padding on hover/touch for tablet */
+
+
+.cr-featured-prod-text-content p {
+    font-size: 7.2px;
+}
+
+.cr-featured-prod-block-price {
+    background: #000;
+    width: max-content;
+    padding: 4.8px 11px;
+     font-size: 8.8px;
+    height: 20px;
+}
+
+.cr-featured-prod-text-content {
+    gap: 19px;
+}
+{% comment %} .cr-featured-prod-wrapper{
+    padding: 0px 32px;
+} {% endcomment %}
+
+/* Adjust grid for tablet - show 2 products per row */
+.cr-featured-prod-blocks {
+    {% comment %} grid-template-columns: repeat(2, 1fr); {% endcomment %}
+     grid-template-columns: repeat({{ section.settings.products_per_row }}, 1fr);
+}
+
+/* Adjust tag sizes for tablet */
+.cr-featured-prod-tag {
+    font-size: 6px;
+    padding: 3px 5px;
+}
+.cr-featured-prod-tags-top-right {
+    top: 6px;
+    right: 6px;
+}
+span.cr-featured-prod-hover-arrow svg {
+    width: 12px;
+}
+}
+
+/* Mobile Media Query - Same reversed hover effects */
+@media screen and (max-width: 600px)  {
+  .cr-featured-prod-main {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  .cr-featured-prod-headings h3 {
+    padding-bottom: 8px;
+}
+.cr-featured-prod-headings h2 {
+    padding-bottom: 12px;
+}
+h3.cr-featured-prod-block-heading {
+    font-size: 17px;
+    line-height: 19px;
+    padding-bottom: 7px;
+}
+a.cr-featured-prod-btn-blue-mobile {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+     gap: 7.5px;
+    width: 95px;
+    height: 33px;
+    background: #87D6DB;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14.5px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 32px !important;
+    margin: auto;
+}
+.cr-featured-prod-blocks {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+  a.cr-featured-prod-btn-blue{
+    display: none;
+}
+{% comment %} .cr-featured-prod-wrapper{
+    padding: 0px 24px;
+} {% endcomment %}
+.cr-featured-prod-block {
+    width: 100%;
+}
+ 
+.cr-featured-prod-text-content p {
+    font-size: 10.61px;
+}
+ 
+.cr-featured-prod-block-price {
+    font-size: 12.97px;
+}
+.cr-featured-prod-block-headings {
+    width: 96% !important;
+    margin-bottom: 5.9px;
+        min-height : 54px;
+}
+
+/* Mobile - Content visible by default, collapses on touch/tap */
+.cr-featured-prod-content-accordion {
+    max-height: 150px; /* Open by default */
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* COLLAPSE on touch/tap for mobile */
+.cr-featured-prod-block:hover .cr-featured-prod-content-accordion,
+.cr-featured-prod-block:active .cr-featured-prod-content-accordion,
+.cr-featured-prod-block:focus .cr-featured-prod-content-accordion {
+    max-height: 0; /* Collapse on touch */
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+/* Increase padding on touch/tap for mobile */
+{% comment %} .cr-featured-prod-block:hover h3.cr-featured-prod-block-heading,
+.cr-featured-prod-block:active h3.cr-featured-prod-block-heading,
+.cr-featured-prod-block:focus h3.cr-featured-prod-block-heading {
+    padding-bottom: 15px; /* Larger padding on touch */
+} {% endcomment %}
+
+/* Adjust tag sizes for mobile */
+.cr-featured-prod-tag {
+    font-size: 6px;
+    padding: 3px 6px;
+}
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const productBlocks = document.querySelectorAll('.cr-featured-prod-block');
+    console.log('Found featured product blocks:', productBlocks.length);
+    
+    productBlocks.forEach((block, index) => {
+        const video = block.querySelector('.cr-featured-prod-video');
+        const iframe = block.querySelector('iframe.cr-featured-prod-video');
+        const image = block.querySelector('img');
+        
+        console.log(`Featured Product ${index + 1}:`, {
+            hasVideo: !!video,
+            hasIframe: !!iframe,
+            hasImage: !!image,
+            videoSrc: video ? (video.querySelector('source')?.src || 'Direct src') : 'No video',
+            imageSrc: image ? image.src : 'No image'
+        });
+        
+        // Handle HTML5 video elements
+        if (video && video.tagName === 'VIDEO') {
+            console.log(`Featured Product ${index + 1}: Setting up HTML5 video`);
+            
+            // Ensure video is paused by default
+            video.pause();
+            video.currentTime = 0;
+            
+            // Add load event listeners
+            video.addEventListener('loadeddata', function() {
+                console.log(`Featured Video ${index + 1} loaded successfully`);
+            });
+            
+            video.addEventListener('error', function(e) {
+                console.error(`Featured Video ${index + 1} error:`, e);
+            });
+            
+            // Hover functionality for HTML5 video
+            block.addEventListener('mouseenter', function() {
+                console.log(`Hovering on featured product ${index + 1} - playing HTML5 video`);
+                video.currentTime = 0;
+                const playPromise = video.play();
+                
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        console.log(`Featured Video ${index + 1} playing successfully`);
+                    }).catch(error => {
+                        console.error(`Featured Video ${index + 1} play failed:`, error);
+                    });
+                }
+            });
+            
+            block.addEventListener('mouseleave', function() {
+                console.log(`Left featured product ${index + 1} - pausing HTML5 video`);
+                video.pause();
+                video.currentTime = 0;
+            });
+        }
+        
+        // Handle iframe videos (YouTube/Vimeo)
+        if (iframe) {
+            console.log(`Featured Product ${index + 1}: Found iframe video`);
+            
+            block.addEventListener('mouseenter', function() {
+                console.log(`Hovering on featured product ${index + 1} - iframe video (limited control)`);
+            });
+            
+            block.addEventListener('mouseleave', function() {
+                console.log(`Left featured product ${index + 1} - iframe video`);
+            });
+        }
+    });
+});
+</script>

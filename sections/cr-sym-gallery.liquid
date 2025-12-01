@@ -1,0 +1,383 @@
+{% schema %}
+{
+  "name": "CR Share Your Moments",
+  "settings": [
+    { 
+      "type": "text",
+      "id": "share_heading",
+      "label": "Share Heading"
+    },
+    {
+      "type": "text",
+      "id": "share_subheading",
+      "label": "Share Subheading"
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top (Desktop)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom (Desktop)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_top_tablet",
+      "label": "Padding Top (Tablet)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_tablet",
+      "label": "Padding Bottom (Tablet)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "header",
+      "content": "Image Widths"
+    },
+    {
+      "type": "range",
+      "id": "left_image_width_desktop",
+      "label": "Left Image Width (Desktop)",
+      "min": 200,
+      "max": 600,
+      "step": 5,
+      "unit": "px",
+      "default": 325
+    },
+    {
+      "type": "range",
+      "id": "left_image_width_tablet",
+      "label": "Left Image Width (Tablet)",
+      "min": 100,
+      "max": 400,
+      "step": 5,
+      "unit": "px",
+      "default": 170
+    },
+    {
+      "type": "range",
+      "id": "left_image_width_mobile",
+      "label": "Left Image Width (Mobile)",
+      "min": 0,
+      "max": 300,
+      "step": 3,
+      "unit": "px",
+      "default": 96
+    },
+    {
+      "type": "range",
+      "id": "right_image_width_desktop",
+      "label": "Right Images Width (Desktop)",
+      "min": 200,
+      "max": 600,
+      "step": 5,
+      "unit": "px",
+      "default": 325
+    },
+    {
+      "type": "range",
+      "id": "right_image_width_tablet",
+      "label": "Right Images Width (Tablet)",
+      "min": 100,
+      "max": 400,
+      "step": 5,
+      "unit": "px",
+      "default": 170
+    },
+    {
+      "type": "range",
+      "id": "right_image_width_mobile",
+      "label": "Right Images Width (Mobile)",
+      "min": 0,
+      "max": 300,
+      "step": 3,
+      "unit": "px",
+      "default": 96
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_block",
+      "name": "Left Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "left_image",
+          "label": "Left Image"
+        }
+      ]
+    },
+    {
+      "type": "right_images_block",
+      "name": "Right Images",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "right_top_image",
+          "label": "Right Top Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "right_bottom_image",
+          "label": "Right Bottom Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CR Share Your Moments"
+    }
+  ]
+}
+{% endschema %}
+<div class="cc-main-share-moments-section">
+  <div class="cc-sec-share-moments-wrepper">
+    <!-- Headings -->
+    <div class="cc-share-moments-discreption-top">
+      <div class="cc-share-moments-top-heading">
+        <h2>{{ section.settings.share_heading }}</h2>
+      </div>
+      <div class="cc-share-moments-top-subheading">
+        <p>{{ section.settings.share_subheading }}</p>
+      </div>
+    </div>
+    <!-- Gallery -->
+    <div class="cc-main-share-moments-gallerys">
+      <!-- Left Images -->
+      <div class="cc-sec-moments-full-images-left">
+        {% for block in section.blocks %}
+          {% if block.type == 'image_block' and block.settings.left_image != blank %}
+            <div class="main-left-images">
+              <img src="{{ block.settings.left_image | image_url }}" alt="Left Image">
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <!-- Right Top + Bottom Images -->
+      <div class="cc-main-moments-two-images-right">
+        <div class="cc-sec-moments-two-images">
+          {% for block in section.blocks %}
+            {% if block.type == 'right_images_block' %}
+              {% if block.settings.right_top_image != blank %}
+                <div class="cc-sec-moments-top-image-right">
+                  <img src="{{ block.settings.right_top_image | image_url }}" alt="Right Top Image">
+                </div>
+              {% endif %}
+              {% if block.settings.right_bottom_image != blank %}
+                <div class="cc-sec-moments-top-image-right">
+                  <img src="{{ block.settings.right_bottom_image | image_url }}" alt="Right Bottom Image">
+                </div>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Styles -->
+<style>
+  .cc-sec-share-moments-wrepper {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+  
+  .cc-main-share-moments-section {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  }
+  
+  .cc-share-moments-top-heading h2{
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 120%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #161919;
+  }
+  
+  .cc-share-moments-top-subheading p{
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 22.5px;
+    line-height: 150%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #87D6DB;
+  }
+  
+  .cc-main-share-moments-gallerys {
+    padding-top: 36px;
+    display: flex;
+    gap: 7.5px;
+  }
+  .cc-sec-moments-full-images-left {
+    display: flex;
+    gap: 7.5px;
+    width: 50%;
+  }
+  .main-left-images {
+    width: 100%;
+    max-width: {{ section.settings.left_image_width_desktop }}px;
+  }
+  .cc-sec-moments-full-images-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .cc-main-moments-two-images-right{
+    width: 50%;
+  }
+  
+  .cc-sec-moments-two-images {
+    display: grid;
+    gap: 7.5px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cc-sec-moments-top-image-right {
+    width: 100%;
+    max-width: {{ section.settings.right_image_width_desktop }}px;
+    height: 225px;
+  }
+  .cc-sec-moments-top-image-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 768px) {
+    .cc-sec-share-moments-wrepper {
+        margin: 0 auto;
+        width: 100%;
+        max-width: 704px;
+    }
+    
+    .cc-share-moments-top-heading h2 {
+      font-size: 19.2px;
+    }
+    
+    .cc-share-moments-top-subheading p {
+      font-size: 12px;
+    }
+    
+    .cc-main-share-moments-section {
+      padding-top: {{ section.settings.padding_top_tablet }}px;
+      padding-bottom: {{ section.settings.padding_bottom_tablet }}px;
+    }
+    
+    .cc-main-share-moments-gallerys {
+      padding-top: 19px;
+      gap: 4px;
+    }
+    
+    .cc-sec-moments-full-images-left {
+      gap: 4px;
+    }
+    
+    .cc-sec-moments-two-images {
+      gap: 4px;
+    }
+    
+    .main-left-images {
+      width: 100%;
+      max-width: {{ section.settings.left_image_width_tablet }}px;
+    }
+    
+    .cc-sec-moments-top-image-right {
+      width: 100%;
+      max-width: {{ section.settings.right_image_width_tablet }}px;
+      height: 120px;
+    }
+  }
+  @media screen and (max-width: 600px) {
+    .cc-sec-share-moments-wrepper {
+      padding: 0px;
+    }
+    .cc-share-moments-top-heading h2 {
+      font-size: 20px;
+    }
+    
+    .cc-share-moments-top-subheading p {
+      padding-top: 8px;
+      font-size: 12px;
+    }
+    .cc-main-share-moments-section {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    
+    .main-left-images {
+      width: 100%;
+    }
+    
+    .cc-sec-moments-top-image-right {
+      width: 100%;
+      height: 100%;
+    }
+    
+    .cc-main-share-moments-gallerys {
+      gap: 2.22px;
+      padding-top: 19.2px;
+    }
+    
+    .cc-sec-moments-full-images-left {
+      gap: 2.22px;
+    }
+    
+  .cc-sec-moments-two-images {
+    gap: 2.22px;
+    height: 100%;
+}
+  }
+</style>

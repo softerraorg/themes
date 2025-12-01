@@ -1,0 +1,201 @@
+{% style %}
+
+.cc-video-baner-video-container {
+  position: relative;
+}
+
+.cc-video-baner-video-container video {
+  object-fit: cover;
+  width: 100%;
+  height: 480px;
+  display: block;
+}
+
+.cc-video-baner-overlay {
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(235, 226, 208, 0.8) 25%, rgba(235, 226, 208, 0) 100%), rgba(235, 226, 208, 0.1);
+  pointer-events: none;
+}
+
+.cc-video-baner-inner-wrapper {
+  position: relative; 
+}
+
+.cc-video-baner-heading-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: start;     
+  z-index: 2;
+}
+
+.cc-video-baner-heading-container h2 {
+  font-family: 'Sweet Sans Pro';
+  font-size: 30px;
+  line-height: 150%;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #161919;
+  font-style: normal;
+  margin: 0;
+}
+
+.cc-video-baner-heading-container h2 span {
+  display: block;
+  font-size: 72px;
+  line-height: 150%;
+  font-weight: 700;
+  padding-top: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+  .cc-video-baner-heading-container h2 {
+    font-size: 16px;
+  }
+  .cc-video-baner-heading-container h2 span {
+    font-size: 38.4px;
+    padding-top: 1rem;
+  }
+  .cc-video-baner-video-container video {
+    height: 256px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+
+  .cc-video-baner_mobile-video-container video {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .cc-video-baner_mobile-inner-wrapper { 
+    position: relative; 
+  }
+
+  .cc-video-baner_mobile-heading-container {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    width: 100%;
+    max-width: 100%;
+    text-align: start; 
+    z-index: 2;
+    box-sizing: border-box;
+    padding: 0 32px;
+  }
+
+  .cc-video-baner_mobile-heading-container h2 {
+    font-family: 'Sweet Sans Pro';
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #161919;
+    font-style: normal;
+    margin: 0;
+  }
+
+  .cc-video-baner_mobile-heading-container h2 span {
+    display: block;
+    font-size: 38.4px;
+    line-height: 150%;
+    font-weight: 700;
+    padding-top: 1rem;
+  }
+}
+
+{% endstyle %}
+
+{% comment %} Desktop View {% endcomment %}
+<div class="cc-video-baner-main-container">
+  <div class="cc-video-baner-inner-wrapper">
+    <div class="cc-video-baner-video-container">
+      {% if section.settings.desktop_video != blank %}
+        {{ section.settings.desktop_video 
+          | video_tag: autoplay: true, muted: true, loop: true, controls: false, playsinline: true 
+        }}
+      {% endif %}
+      <div class="cc-video-baner-overlay"></div>
+    </div>
+    <div class="cc-video-baner-heading-container cc-page-width">
+      <h2>{{ section.settings.heading }}<span>{{ section.settings.heading_span }}</span></h2>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Video Banner Pages",
+  "settings": [
+    {
+      "type": "video",
+      "id": "desktop_video",
+      "label": "Select Desktop Video"
+    },
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "heading_span",
+      "label": "Heading Span"
+    },
+  
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Video Banner Pages"
+    }
+  ]
+}
+{% endschema %}

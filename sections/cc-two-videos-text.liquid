@@ -1,0 +1,493 @@
+{% schema %}
+{
+  "name": "CC Two Iwt",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "blocks": [
+    {
+      "name": "iwt",
+      "type": "iwt",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "cc-iwt-img",
+          "label": "CC IWT IMAGE"
+        },
+        {
+          "type": "video",
+          "id": "cc-iwt-video",
+          "label": "CC IWT HOVER VIDEO"
+        },
+        {
+          "type": "image_picker",
+          "id": "cc-iwt-icon",
+          "label": "CC IWT icon"
+        },
+        {
+          "type": "text",
+          "id": "cc-iwt-icon-txt",
+          "label": "CC IWT icon text"
+        },
+        {
+          "type": "text",
+          "id": "cc-iwt-block-heading",
+          "label": "CC IWT BLOCK HEADING"
+        },
+        {
+          "type": "text",
+          "id": "cc-iwt-block-subheading",
+          "label": "CC IWT BLOCK SUBHEADING"
+        },
+        {
+          "type": "url",
+          "id": "button-1_link",
+          "label": "btn 1 Link"
+        },
+        {
+          "type": "url",
+          "id": "button-2_link",
+          "label": "btn 2 Link"
+        },
+        {
+          "type": "text",
+          "id": "cc-iwt-block-btn-1-txt",
+          "label": "CC IWT BLOCK BUTTON 1 TEXT"
+        },
+        {
+          "type": "text",
+          "id": "cc-iwt-block-btn-2-txt",
+          "label": "CC IWT BLOCK BUTTON 2 TEXT"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Two Iwt"
+    }
+  ]
+}
+{% endschema %}
+<!-- HTML Structure -->
+<div class="cc-two-iwt-main">
+  <div class="cc-two-iwt-wrapper cc-page-width">
+    <div class="cc-two-iwt-container">
+      <div class="cc-two-iwt-blocks">
+        {% for block in section.blocks %}
+          <div class="cc-two-iwt-block">
+            
+            <!-- Image Section -->
+            <div class="cc-two-iwt-image">
+              <img src="{{ block.settings.cc-iwt-img | image_url }}" width="" height="" class="cc-iwt-static-image">
+              {% if block.settings.cc-iwt-video %}
+                <video class="cc-iwt-hover-video" muted loop preload="metadata" playsinline style="object-fit:cover;">
+                  {% if block.settings.cc-iwt-video.sources %}
+                    {% for source in block.settings.cc-iwt-video.sources %}
+                      <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                    {% endfor %}
+                  {% else %}
+                    <source src="{{ block.settings.cc-iwt-video }}" type="video/mp4">
+                  {% endif %}
+                </video>
+              {% endif %}
+            </div>
+            
+            <!-- Icon with Text Section -->
+            <div class="cc-two-iwt-icon-with-txt">
+              <img src="{{ block.settings.cc-iwt-icon | image_url: width: 20, height: 20 }}" width="" height="">
+              <p>{{ block.settings['cc-iwt-icon-txt'] }}</p>
+            </div>
+            
+            <!-- Headings Section -->
+            <div class="cc-two-iwt-headings">
+              <h2>{{ block.settings['cc-iwt-block-heading'] }}</h2>
+              <p>{{ block.settings['cc-iwt-block-subheading'] }}</p>
+            </div>
+            
+            <!-- Buttons Section -->
+            <div class="cc-two-iwt-buttons">
+              <a class="cc-btn-1" href="{{ block.settings.button-1_link }}">
+                {{- block.settings['cc-iwt-block-btn-1-txt'] -}}
+              </a>
+              <a class="cc-btn-2" href="{{ block.settings.button-2_link }}">
+                {{- block.settings['cc-iwt-block-btn-2-txt'] -}}
+              </a>
+            </div>
+            
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  /* Base Styles */
+  h2, p {
+    margin: 0;
+  }
+  /* Main Container */
+  {% comment %} .cc-two-iwt-wrapper {
+    padding: 0px 60px;
+  } {% endcomment %}
+  .cc-two-iwt-blocks {
+    display: flex;
+    gap: 7.5px;
+  }
+  .cc-two-iwt-block {
+    width: 50%;
+  }
+  /* Image Container with Video Hover */
+  .cc-two-iwt-image {
+    position: relative;
+    overflow: hidden;
+  }
+  .cc-iwt-static-image,
+  .cc-iwt-hover-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: opacity 0.3s ease;
+  }
+  .cc-iwt-hover-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    /* Hide all video controls completely */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+  }
+  /* Ensure no video controls appear */
+  .cc-iwt-hover-video::-webkit-media-controls {
+    display: none !important;
+  }
+  .cc-iwt-hover-video::-webkit-media-controls-panel {
+    display: none !important;
+  }
+  .cc-iwt-hover-video::-webkit-media-controls-play-button {
+    display: none !important;
+  }
+  .cc-iwt-hover-video::-webkit-media-controls-start-playback-button {
+    display: none !important;
+  }
+  .cc-iwt-hover-video::-moz-media-controls {
+    display: none !important;
+  }
+  .cc-iwt-hover-video::-ms-media-controls {
+    display: none !important;
+  }
+  {% comment %} .cc-two-iwt-image:hover .cc-iwt-static-image {
+    opacity: 0;
+  }
+  .cc-two-iwt-image:hover .cc-iwt-hover-video {
+    opacity: 1;
+  } {% endcomment %}
+  /* Icon with Text */
+  .cc-two-iwt-icon-with-txt {
+    display: flex;
+    gap: 7.5px;
+    padding: 15px 0px;
+  }
+  .cc-two-iwt-icon-with-txt img {
+    width: 11.1px;
+    object-fit: contain;
+    height: auto;
+  }
+  .cc-two-iwt-icon-with-txt p {
+    font-size: 10.5px;
+    padding-top: 4px;
+  }
+  /* Headings */
+  .cc-two-iwt-headings h2 {
+    font-family: Sweet Sans Pro;
+    font-weight: 500;
+    font-size: 22.5px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    padding-bottom: 15px;
+  }
+  .cc-two-iwt-headings p {
+    font-family: Sweet Sans Pro;
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 150%;
+    padding-bottom: 15px;
+  }
+  /* Buttons Container */
+  .cc-two-iwt-buttons {
+    display: flex;
+    gap: 7.5px;
+  }
+  /* Button 1 Styles */
+.cc-btn-1 {
+    background: white;
+    border: 1px solid #296B45;
+    width: max-content;
+    padding: 8px 17px;
+    color: #296B45;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-transform: uppercase;
+     line-height: 150%;
+}
+  .cc-btn-1{
+    background: #296B45;
+    border: 1px solid #296B45;
+    color: #fff;
+  }
+  /* Button 2 Styles */
+  .cc-btn-2 {
+    background: white;
+    border: 1px solid #296B45;
+    width: max-content;
+    padding: 10px 18px;
+    color: #296B45;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+     font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-transform: uppercase;
+     line-height: 150%;
+  }
+ 
+/* Dynamic Padding for Desktop */
+.cc-two-iwt-main {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+}
+  /* Mobile Responsive Styles */
+  @media screen and (max-width: 768px) {
+    .cc-two-iwt-main {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+    {% comment %} .cc-two-iwt-wrapper {
+      padding: 0px 32px;
+    } {% endcomment %}
+    .cc-two-iwt-icon-with-txt {
+      gap: 4px;
+      padding: 8px 0px;
+    }
+    .cc-two-iwt-icon-with-txt p {
+      font-size: 5.5px;
+      padding-top: 4px;
+    }
+    .cc-two-iwt-icon-with-txt img {
+      width: 5.9px;
+    }
+    .cc-two-iwt-headings h2 {
+      font-size: 12px;
+      padding-bottom: 8px;
+    }
+    .cc-two-iwt-headings p {
+      font-size: 7.2px;
+      padding-bottom: 8px;
+    }
+    .cc-btn-1 {
+      font-size: 5.2px;
+      padding: 5.6px 9.6px;
+      display: flex;
+      align-items: center;
+    }
+    .cc-btn-2 {
+      font-size: 5.2px;
+      padding: 5.6px 9.6px;
+      display: flex;
+      align-items: center;
+    }
+    .cc-two-iwt-buttons {
+      gap: 4px;
+    }
+  }
+  @media screen and (max-width: 600px){ 
+{% comment %} .cc-two-iwt-wrapper {
+      padding: 0px 24px;
+    } {% endcomment %}
+     .cc-two-iwt-block {
+    width: 100%;
+  }
+     .cc-two-iwt-blocks {
+    flex-direction: column;
+    gap: 32px;
+  }
+    .cc-two-iwt-icon-with-txt p {
+      font-size: 10px;
+     padding-top: 0px;
+    }
+    .cc-two-iwt-icon-with-txt{
+     display: flex;
+    align-items: center;
+    }
+    .cc-two-iwt-icon-with-txt img {
+    width: 8.8px;
+    height: 11.18px;
+    }
+    .cc-btn-1 {
+      font-size: 12px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+    }
+    .cc-btn-2 {
+      font-size: 12px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+    }
+    .cc-two-iwt-headings h2 {
+      font-size: 20px;
+      padding-bottom: 8px;
+    }
+    .cc-two-iwt-headings p {
+      font-size: 14px;
+      padding-bottom: 8px;
+    }
+}
+</style>
+<script>
+  // Get all buttons for both btn-1 and btn-2 classes
+  const buttons1 = document.querySelectorAll('.cc-btn-1');
+  const buttons2 = document.querySelectorAll('.cc-btn-2');
+  const allButtons = [...buttons1, ...buttons2];
+  // Set default active state - first btn-1 button
+  if (buttons1.length > 0) {
+    // Remove active class from all buttons first
+    allButtons.forEach((btn) => btn.classList.remove('active'));
+    // Set first btn-1 button as active
+    buttons1[0].classList.add('active');
+  }
+  // Add click event listener to all buttons
+  allButtons.forEach((button) => {
+    button.addEventListener('click', function() {
+      // Remove active class from ALL buttons (both groups)
+      allButtons.forEach((btn) => btn.classList.remove('active'));
+      // Add active class to clicked button
+      this.classList.add('active');
+    });
+  });
+  // Video hover functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const imageContainers = document.querySelectorAll('.cc-two-iwt-image');
+    
+    imageContainers.forEach(container => {
+      const video = container.querySelector('.cc-iwt-hover-video');
+      const image = container.querySelector('.cc-iwt-static-image');
+      
+      if (video && image) {
+        // Function to set video dimensions to match image
+        function setVideoDimensions() {
+          const imageRect = image.getBoundingClientRect();
+          const imageHeight = image.offsetHeight;
+          const imageWidth = image.offsetWidth;
+          
+          // Set video to exact image dimensions
+          video.style.width = imageWidth + 'px';
+          video.style.height = imageHeight + 'px';
+        }
+        // Set dimensions when image loads
+        if (image.complete) {
+          setVideoDimensions();
+        } else {
+          image.addEventListener('load', setVideoDimensions);
+        }
+        // Update on window resize
+        window.addEventListener('resize', setVideoDimensions);
+        // Ensure video is loaded
+        video.addEventListener('loadeddata', function() {
+          console.log('Video loaded successfully');
+          setVideoDimensions();
+        });
+        // Add error handling
+        video.addEventListener('error', function(e) {
+          console.log('Video error:', e);
+        });
+        container.addEventListener('mouseenter', function() {
+          console.log('Mouse enter - attempting to play video');
+          video.currentTime = 0;
+          const playPromise = video.play();
+          
+          if (playPromise !== undefined) {
+            playPromise.then(() => {
+              console.log('Video playing successfully');
+            }).catch(error => {
+              console.log('Video play failed:', error);
+            });
+          }
+        });
+        
+        container.addEventListener('mouseleave', function() {
+          console.log('Mouse leave - pausing video');
+          video.pause();
+          video.currentTime = 0;
+        });
+        // Test if video element exists
+        console.log('Video element found:', video);
+        console.log('Video src:', video.querySelector('source')?.src || 'No source found');
+      } else {
+        console.log('No video element found in container');
+      }
+    });
+  });
+</script>

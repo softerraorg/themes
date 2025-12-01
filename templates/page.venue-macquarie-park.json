@@ -1,0 +1,307 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "Title",
+          "settings": {
+            "custom_class": "",
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-primary--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "cc_video_banner_WpcW43": {
+      "type": "cc-video-banner",
+      "name": "CC Video Banner Pages",
+      "settings": {
+        "desktop_video": "shopify://files/videos/redpandacompress_Mac Park (1).mp4",
+        "heading": "<p>Welcome to Café Calibre</p>",
+        "heading_span": "<p>Macquarie Park</p>",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "cc_richtext_with_video_R8dWTi": {
+      "type": "cc-richtext-with-video",
+      "name": "CC Richtext With Video",
+      "settings": {
+        "heading_first": "WELCOME TO CAFÉ CALIBRE",
+        "heading_second": "Macquarie Park",
+        "description": "<p>Where every cup of coffee comes with a warm welcome and a familiar smile. Serving breakfast, lunch, and dinner, we offer high-quality ingredients and exceptional service in a warm, inviting café atmosphere, perfect for any time of day.</p>",
+        "video": "shopify://files/videos/4255438-hd_2048_1080_25fps (3).mp4",
+        "video_opacity": 0.4,
+        "overlay_iamge": "shopify://shop_images/Frame_62_1.png",
+        "padding_top_desktop": 95,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "cc_booking_contact_8VxkdL": {
+      "type": "cc-booking-contact",
+      "blocks": {
+        "cc_open_hours_block_xzyQBK": {
+          "type": "cc_open_hours_block",
+          "settings": {
+            "heading": "OPEN HOURS",
+            "day_1": "Sunday - Tuesday",
+            "time_1": "7:00 AM - 3:00 PM",
+            "day_2": "Wednesday - Thursday",
+            "time_2": "7:00 AM - 8:00 PM",
+            "day_3": "Friday - Saturday",
+            "time_3": "7am - 9:30pm"
+          }
+        },
+        "cards_with_button_UyJeYc": {
+          "type": "cards_with_button",
+          "settings": {
+            "heading": "LOCATION",
+            "image": "shopify://shop_images/StaticMapService.GetMapImage_63c5c86b-ff0b-461b-b16d-e9153f1373f5.png",
+            "image_heading": "Sydney",
+            "text": "<p>66 Constitution Rd, Dulwich Hill NSW 2203</p>",
+            "button_text": "Map & Directions",
+            "button_url": "https://www.google.com/maps/place/3%2F2+Saunders+Cl,+Macquarie+Park+NSW+2113,+Australia/@-33.7789628,151.1142514,17z/data=!4m5!3m4!1s0x6b12a674a37fdff3:0xb6a124fbeec153b2!8m2!3d-33.7790055!4d151.1158807?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D"
+          }
+        },
+        "cards_with_button_zxUHx6": {
+          "type": "cards_with_button",
+          "settings": {
+            "heading": "RESERVATIONS",
+            "image": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_1_eb192a5a-6f95-4d8a-ab0c-6ec7ad3326f5.png",
+            "image_heading": "",
+            "text": "<p>Groups of up to 13 people can book online and walk-ins are always welcome.</p>",
+            "button_text": "Book A Table",
+            "button_url": "https://bookings.wowapps.com/make-booking/cafecalibre"
+          }
+        },
+        "cards_with_button_J377Kp": {
+          "type": "cards_with_button",
+          "settings": {
+            "heading": "GROUP BOOKINGS",
+            "image": "shopify://shop_images/Picture_DSC00486-1-2048x1365.jpg.webp_1_eb192a5a-6f95-4d8a-ab0c-6ec7ad3326f5.png",
+            "image_heading": "",
+            "text": "<p>Contact us to make a reservation for groups of 13 people or more. +61 2 9550 9830</p>",
+            "button_text": "Enquire Now",
+            "button_url": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "cc_open_hours_block_xzyQBK",
+        "cards_with_button_UyJeYc",
+        "cards_with_button_zxUHx6",
+        "cards_with_button_J377Kp"
+      ],
+      "name": "CC Booking Contact",
+      "settings": {
+        "padding_top_desktop": 92,
+        "padding_bottom_desktop": 92,
+        "padding_top_tablet": 50,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48
+      }
+    },
+    "cc_richtext_story_ptGR84": {
+      "type": "cc-richtext-story",
+      "name": "CC Story Richtext",
+      "settings": {
+        "bg_color": "#fbf8ef",
+        "cc_career": "Story",
+        "career_link": "",
+        "heading_first": "WELCOME TO CAFÉ CALIBRE",
+        "heading_second": "Our Story",
+        "description": "<p>At Café Calibre, we believe in more than just serving food and coffee—we create experiences that feed the soul. Established in 2020 by brothers Jayden and Steven Sean, Café Calibre was born out of a shared passion for crafting warm, inviting spaces where people can connect over exceptional coffee and seasonal dishes.<br/><br/>What started as a dream in Dulwich Hill has grown into a place celebrated for its cozy atmosphere, thoughtfully prepared menus, and dedication to quality. Whether you’re joining us for a quick coffee, a leisurely brunch, or an intimate dinner, our team is here to make every moment special.</p>",
+        "padding_top_desktop": 95,
+        "padding_bottom_desktop": 95,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50
+      }
+    },
+    "cc_review_slider_x79g6U": {
+      "type": "cc-review-slider",
+      "blocks": {
+        "reviews_THLJED": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Very friendly staff, nice inside and outside seating and great menu. Brekkie was excellent today and coffee tasty. A great asset to Dulwich Hill/ Arlington.</p>",
+            "customer_name": "Charlotte foodsofchar"
+          }
+        },
+        "reviews_PG9H66": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_Ga6Nah": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        },
+        "reviews_JjwRkL": {
+          "type": "reviews",
+          "settings": {
+            "reviews_stars": "★★★★★",
+            "description": "<p>Love this breakfast place near Dulwich neighbourhood. The staff are chill and friendly. Very helpful. Will definitely go back here.</p>",
+            "customer_name": "Soph Troncoso"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_THLJED",
+        "reviews_PG9H66",
+        "reviews_Ga6Nah",
+        "reviews_JjwRkL"
+      ],
+      "name": "CC Review Slider",
+      "settings": {
+        "cc_feedback": "Customer Feedback",
+        "feedback_link": "",
+        "first_heading": "CAFÉ CALIBRE",
+        "second_heading": "What Our Guests Say",
+        "review_button": "GIVE US A REVIEW!",
+        "review_link": "",
+        "padding_top_desktop": 125,
+        "padding_bottom_desktop": 125,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 65
+      }
+    },
+    "cc_image_gallery_hNQRcW": {
+      "type": "cc-image-gallery",
+      "blocks": {
+        "left_group_JgjVxc": {
+          "type": "left_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_36.png",
+            "top_left_width": 125,
+            "top_left_width_768": 70,
+            "top_left_width_600": 35,
+            "top_right": "shopify://shop_images/Rectangle_38.png",
+            "top_right_width": 420,
+            "top_right_width_768": 225,
+            "top_right_width_600": 115,
+            "bottom_left": "shopify://shop_images/Rectangle_37.png",
+            "bottom_left_width": 225,
+            "bottom_left_width_768": 125,
+            "bottom_left_width_600": 65,
+            "bottom_right": "shopify://shop_images/Rectangle_39.png",
+            "bottom_right_width": 320,
+            "bottom_right_width_768": 170,
+            "bottom_right_width_600": 85
+          }
+        },
+        "middle_image_AdABjY": {
+          "type": "middle_image",
+          "settings": {
+            "middle": "shopify://shop_images/Rectangle_40.png",
+            "middle_width": 275,
+            "middle_width_768": 145,
+            "middle_width_600": 75
+          }
+        },
+        "right_group_yfhfzM": {
+          "type": "right_group",
+          "settings": {
+            "top_left": "shopify://shop_images/Rectangle_43.png",
+            "top_left_width": 270,
+            "top_left_width_768": 145,
+            "top_left_width_600": 70,
+            "top_right": "shopify://shop_images/Rectangle_45.png",
+            "top_right_width": 275,
+            "top_right_width_768": 150,
+            "top_right_width_600": 80,
+            "bottom_left": "shopify://shop_images/Rectangle_41.png",
+            "bottom_left_width": 165,
+            "bottom_left_width_768": 90,
+            "bottom_left_width_600": 45,
+            "bottom_right": "shopify://shop_images/Rectangle_44.png",
+            "bottom_right_width": 240,
+            "bottom_right_width_768": 130,
+            "bottom_right_width_600": 150
+          }
+        }
+      },
+      "block_order": [
+        "left_group_JgjVxc",
+        "middle_image_AdABjY",
+        "right_group_yfhfzM"
+      ],
+      "name": "CC Image Gallery",
+      "settings": {
+        "heading_first": "Share your moments",
+        "heading_second": "#cafecalibre",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 50
+      }
+    }
+  },
+  "order": [
+    "main",
+    "cc_video_banner_WpcW43",
+    "cc_richtext_with_video_R8dWTi",
+    "cc_booking_contact_8VxkdL",
+    "cc_richtext_story_ptGR84",
+    "cc_review_slider_x79g6U",
+    "cc_image_gallery_hNQRcW"
+  ]
+}

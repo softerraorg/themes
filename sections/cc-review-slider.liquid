@@ -1,0 +1,694 @@
+
+{% style %}
+    .cc-custom-reviews-main-conatiner {
+      padding-top: {{ section.settings.padding_top_desktop }}px;
+      padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+      overflow: hidden;
+      width: 100vw;
+      max-width: 100%;
+    }
+    .cc-custom-reviews-inner-wrapper {
+      display: flex;
+      gap: calc(60px / 2);
+      width: 100%;
+      max-width: 100%;
+    }
+    .cc-custom-reviews-left-side {
+      padding-left: 120px;
+      width: 35%;
+      position: relative;
+      max-width: 35%;
+    }
+    .cc-custom-reviews-right-side {
+      width: 65%;
+      position: relative;
+      max-width: 65%;
+      overflow: hidden;
+    }
+    
+    /* Slider Container */
+    .cc-reviews-slider {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+    }
+    
+    .cc-reviews-slider-track {
+      display: flex;
+      align-items:center;
+      gap: 15px;
+      transition: transform 0.3s ease;
+      width: max-content;
+    }
+    
+    .cc-custom-reviews-frst-heading-container {
+        padding-top: 60px;
+    }
+    .cc-custom-reviews-scnd-heading-containercc-blk-heading-36px {
+        padding-top: 6px;
+    }
+    .cc-custom-reviews-btn-conatiner {
+      padding-top: 66px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+    
+    /* Navigation buttons styling */
+    .cc-slider-nav-buttons {
+      display: flex;
+      gap: 11px;
+      align-items: center;
+    }
+    
+    .cc-slider-btn {
+      width: 36px;
+      height: 36px;
+      background: #F2F3F7;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: none;
+    }
+    
+    .cc-slider-btn svg {
+      width: 15px;
+      height: 20px;
+    }
+    
+    .cc-slider-btn.prev img {
+      transform: rotate(180deg);
+    }
+    
+    .cc-slider-btn:disabled,
+    .cc-slider-btn.disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+    
+    .cc-custom-reviews-right-side-inner-wrapper {
+        padding: 24px;
+        background: #FDF4D8;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+        width: 266px;
+        flex-shrink: 0;
+     }
+
+    /* Active card styling */
+   .cc-custom-reviews-right-side-inner-wrapper.active {
+    background: #296B45;
+    min-height: 340px;
+        display : flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* transform: scale(1.05); */
+    transition:transform 0.3s ease; 
+}
+
+    .cc-custom-reviews-description-conatiner p {
+        max-width: 200px;
+    }
+    .cc-custom-reviews-stars-container p {
+        font-size: 15px;
+        color: #296B45;
+    }
+
+    /* Active card star color */
+    .cc-custom-reviews-right-side-inner-wrapper.active .cc-custom-reviews-stars-container p {
+        color: #FDF4D8;
+    }
+
+    .cc-custom-reviews-description-conatiner p {
+        padding-top: 24px;
+        font-family: 'Sweet Sans Pro';
+        font-size: 13.5px;
+        line-height: 150%;
+        font-weight: 400;
+        text-transform: uppercase;
+    }
+
+    /* Active card text color */
+    .cc-custom-reviews-right-side-inner-wrapper.active .cc-custom-reviews-description-conatiner p {
+        color: #FFFFFFCC;
+    }
+
+    .cc-custom-reviews-name-container {
+        padding-top: 24px;
+    }
+    .cc-custom-reviews-name-container p {
+        background: #FFFFFF;
+        color: #000000;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 13.5px;
+        line-height: 150%;
+        padding: 12px;
+        border-radius: 3px;
+    }
+
+    /* Active card button background remains white */
+    .cc-custom-reviews-right-side-inner-wrapper.active .cc-custom-reviews-name-container p {
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    .cc-green-btn-mobile {
+      display: none;
+    }
+    
+    .cc-custom-reviews-btn-conatiner-mobile {
+      display: none;
+    }
+
+    /* 1024px media query */
+    @media screen and (max-width:1024px) {
+            .cc-blk-heading-36px {
+    font-size: 19px;
+
+}
+.cc-grn-heading-21px {
+    font-size: 15.75px;
+
+}
+       .cc-custom-reviews-main-conatiner {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+      .cc-custom-reviews-right-side-inner-wrapper {
+        padding: 12.8px;
+        width: 142px;
+      }
+      .cc-custom-reviews-right-side-inner-wrapper.active {
+     min-height: 190px; 
+}
+      .cc-custom-reviews-stars-container p {
+        font-size: 8px;
+      }
+      .cc-custom-reviews-description-conatiner p {
+        font-size: 7.2px;
+        max-width: 108px;
+        padding-top: 12.8px;
+      }
+      .cc-custom-reviews-name-container {
+        padding-top: 12.4px;
+      }
+      .cc-custom-reviews-name-container p {
+        font-size: 7.2px;
+        padding: 6.4px;
+      }
+      .cc-custom-reviews-frst-heading-container {
+        padding-top: 32px;
+      }
+      .cc-custom-reviews-btn-conatiner {
+        padding-top: 38.6px;
+      }
+      .cc-custom-reviews-left-side {
+        padding-left: 64px;
+        width: 35%;
+        position: relative;
+      }
+      .cc-custom-reviews-main-conatiner .cc-blk-btn {
+        padding: 4px 8px;
+        font-size: 5.6px;
+      }
+     .cc-custom-reviews-main-conatiner .cc-green-btn {
+        padding: 6px 10px;
+        font-size: 5.6px;
+      }
+      
+     
+      
+      
+    }
+    
+    @media screen and (max-width:768px) {
+      .cc-custom-reviews-main-conatiner {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+      .cc-custom-reviews-right-side-inner-wrapper {
+        padding: 12.8px;
+        width: 142px;
+      }
+      .cc-custom-reviews-stars-container p {
+        font-size: 8px;
+      }
+      .cc-custom-reviews-description-conatiner p {
+        font-size: 7.2px;
+        max-width: 108px;
+        padding-top: 12.8px;
+      }
+      .cc-custom-reviews-name-container {
+        padding-top: 12.4px;
+      }
+      .cc-custom-reviews-name-container p {
+        font-size: 7.2px;
+        padding: 6.4px;
+      }
+      .cc-custom-reviews-frst-heading-container {
+        padding-top: 32px;
+      }
+      .cc-custom-reviews-btn-conatiner {
+        padding-top: 38.6px;
+      }
+      .cc-custom-reviews-left-side {
+        padding-left: 64px;
+        width: 35%;
+        position: relative;
+      }
+      .cc-custom-reviews-main-conatiner .cc-blk-btn {
+        padding: 4px 8px;
+        font-size: 5.6px;
+      }
+      .cc-custom-reviews-main-conatiner .cc-green-btn {
+        padding: 6px 10px;
+        font-size: 5.6px;
+      }
+      
+      .cc-slider-btn {
+        width: 19.2px;
+        height: 19.2px;
+      }
+      
+      .cc-slider-btn svg {
+        width: 10px;
+        height: 15px;
+      }
+    } 
+
+    /* <=600 Mobile rules */
+    @media screen and (max-width:600px) {
+      .cc-custom-reviews-frst-heading-container {
+        padding-top: 24px;
+      }
+      
+      .cc-custom-reviews-inner-wrapper {
+        flex-direction: column;
+        gap: 0px;
+        width: 100%;
+        max-width: 100%;
+      }
+      
+      .cc-custom-reviews-left-side {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        position: relative;
+      }
+      
+      .cc-custom-reviews-right-side {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      
+      .cc-custom-reviews-right-side-inner-wrapper {
+        width: 142px !important;
+        padding: 12.8px;
+      }
+            .cc-custom-reviews-right-side-inner-wrapper.active {
+     min-height: 190px; 
+}
+      
+      .cc-reviews-slider-track {
+        gap: 15px;
+      }
+      
+      .cc-custom-reviews-main-conatiner .cc-blk-btn {
+        padding: 4px 8px;
+        font-size: 10px;
+      }
+      
+      .cc-custom-reviews-main-conatiner .cc-green-btn {
+        display: none;
+      }
+
+      .cc-green-btn-mobile {
+        padding: 10px 18px;
+        background: #296b45;
+        color: #f4eed7;
+        font-family: Sweet Sans Pro;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 10.5px;
+        line-height: 150%;
+        text-align: center;
+        text-transform: uppercase;
+        text-decoration: none;
+        display: block;
+        
+        width: max-content;
+      }
+
+      .cc-custom-reviews-btn-conatiner {
+        display: none;
+      }
+      
+      .cc-custom-reviews-btn-conatiner-mobile {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        margin-top: 16px;
+      }
+      
+      .cc-custom-reviews-scnd-heading-containercc-blk-heading-36px {
+        padding-top: 6px;
+        padding-bottom: 16px;
+      }
+      
+      .cc-slider-btn {
+        width: 33px;
+        height: 33px;
+      }
+      
+      .cc-slider-btn img {
+        width: 10px;
+        height: 10px;
+      }
+      
+      /* Ensure text sizes match 768px */
+      .cc-custom-reviews-stars-container p {
+        font-size: 8px;
+      }
+      .cc-custom-reviews-description-conatiner p {
+        font-size: 7.2px;
+        max-width: 108px;
+        padding-top: 12.8px;
+      }
+      .cc-custom-reviews-name-container {
+        padding-top: 12.4px;
+      }
+      .cc-custom-reviews-name-container p {
+        font-size: 7.2px;
+        padding: 6.4px;
+      }
+    }
+
+{% endstyle %}
+
+<div class="cc-custom-reviews-main-conatiner">
+  <div class="cc-custom-reviews-inner-wrapper">
+    <div class="cc-custom-reviews-left-side">
+      <div class="cc-custom-reviews-feedback-conatiner">
+        <a class="cc-blk-btn" href="{{ section.settings.feedback_link }}">{{ section.settings.cc_feedback }}</a>
+      </div>
+      <div class="cc-custom-reviews-frst-heading-container">
+        <h2 class="cc-grn-heading-21px">{{ section.settings.first_heading }}</h2>
+      </div>
+      <div class="cc-custom-reviews-scnd-heading-containercc-blk-heading-36px">
+        <h2 class="cc-blk-heading-36px">{{ section.settings.second_heading }}</h2>
+      </div>
+      <div class="cc-custom-reviews-btn-conatiner">
+        <a class="cc-green-btn" href="{{ section.settings.review_link }}">{{ section.settings.review_button }}</a>
+        <div class="cc-slider-nav-buttons">
+          <button class="cc-slider-btn prev" onclick="moveSlider('prev')">
+            <svg width="7" height="6" viewBox="0 0 7 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.600099 2.90122L6.54297 2.90122" stroke="black" stroke-width="0.520001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2.99609 5.28738L0.599136 2.90072L2.99609 0.513672" stroke="black" stroke-width="0.520001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </button>
+          <button class="cc-slider-btn next" onclick="moveSlider('next')">
+            <svg width="7" height="6" viewBox="0 0 7 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.73974 2.90103L0.796875 2.90103" stroke="black" stroke-width="0.520001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.34375 0.513401L6.74071 2.90006L4.34375 5.28711" stroke="black" stroke-width="0.520001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="cc-custom-reviews-right-side">
+      <div class="cc-reviews-slider">
+        <div class="cc-reviews-slider-track" id="sliderTrack">
+          {% for block in section.blocks %}
+            <div class="cc-custom-reviews-right-side-inner-wrapper{% if forloop.first %} active{% endif %}" data-index="{{ forloop.index0 }}">
+              <div class="cc-custom-reviews-stars-container">
+                <p>{{ block.settings.reviews_stars }}</p>
+              </div>
+              <div class="cc-custom-reviews-description-conatiner">
+                <p>{{ block.settings.description }}</p>
+              </div>
+              <div class="cc-custom-reviews-name-container">
+                <p>{{ block.settings.customer_name }}</p>
+              </div>
+            </div>
+          {% endfor %}
+          <!-- Duplicate slides for infinite loop -->
+          {% for block in section.blocks %}
+            <div class="cc-custom-reviews-right-side-inner-wrapper" data-index="{{ forloop.index0 }}">
+              <div class="cc-custom-reviews-stars-container">
+                <p>{{ block.settings.reviews_stars }}</p>
+              </div>
+              <div class="cc-custom-reviews-description-conatiner">
+                <p>{{ block.settings.description }}</p>
+              </div>
+              <div class="cc-custom-reviews-name-container">
+                <p>{{ block.settings.customer_name }}</p>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    
+    <div class="cc-custom-reviews-btn-conatiner-mobile">
+      <a class="cc-green-btn-mobile" href="{{ section.settings.review_link }}">{{ section.settings.review_button }}</a>
+      <div class="cc-slider-nav-buttons">
+        <button class="cc-slider-btn prev" onclick="moveSlider('prev')">
+          <img src="https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Arrow_-_Right_1.png?v=1757587949" alt="Previous">
+        </button>
+        <button class="cc-slider-btn next" onclick="moveSlider('next')">
+          <img src="https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Arrow_-_Right_1.png?v=1757587949" alt="Next">
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  let currentIndex = 0;
+  const sliderTrack = document.getElementById('sliderTrack');
+  const slides = document.querySelectorAll('.cc-custom-reviews-right-side-inner-wrapper');
+  const originalSlides = Math.floor(slides.length / 2); // Since we duplicated slides
+  let isTransitioning = false;
+  
+  // Get slides per view based on screen size
+  function getSlidesPerView() {
+    const screenWidth = window.innerWidth;
+    if (screenWidth <= 600) return 3; // Changed to 3 like other screens
+    if (screenWidth <= 768) return 3;
+    if (screenWidth <= 1440) return 3;
+    return 3;
+  }
+  
+  // Get slide width including gap
+  function getSlideWidth() {
+    const screenWidth = window.innerWidth;
+    if (screenWidth <= 600) return 142 + 15; // Same as 768px: slide width + gap
+    if (screenWidth <= 1024) return 142 + 15; // slide width + gap
+    return 266 + 15; // slide width + gap
+  }
+  
+  // Update active slide
+  function updateActiveSlide() {
+    slides.forEach(slide => slide.classList.remove('active'));
+    
+    // Set active class on the first visible slide in both sets
+    const activeIndex = currentIndex % originalSlides;
+    slides[activeIndex].classList.add('active');
+    slides[activeIndex + originalSlides].classList.add('active');
+  }
+  
+  // Move slider function
+  function moveSlider() {
+    const slideWidth = getSlideWidth();
+    const translateX = -currentIndex * slideWidth;
+    
+    sliderTrack.style.transition = 'transform 0.3s ease';
+    sliderTrack.style.transform = `translateX(${translateX}px)`;
+    
+    updateActiveSlide();
+    
+    // Handle infinite loop
+    setTimeout(() => {
+      if (currentIndex >= originalSlides) {
+        sliderTrack.style.transition = 'none';
+        currentIndex = 0;
+        sliderTrack.style.transform = `translateX(0px)`;
+        setTimeout(() => {
+          sliderTrack.style.transition = 'transform 0.3s ease';
+          updateActiveSlide();
+        }, 50);
+      }
+    }, 300);
+  }
+  
+  // Global function for button clicks
+  window.moveSlider = function(direction) {
+    if (isTransitioning) return;
+    
+    isTransitioning = true;
+    
+    if (direction === 'next') {
+      currentIndex++;
+    } else if (direction === 'prev') {
+      if (currentIndex === 0) {
+        // Jump to the last slide of first set without animation
+        sliderTrack.style.transition = 'none';
+        currentIndex = originalSlides - 1;
+        const slideWidth = getSlideWidth();
+        sliderTrack.style.transform = `translateX(${-currentIndex * slideWidth}px)`;
+        setTimeout(() => {
+          sliderTrack.style.transition = 'transform 0.3s ease';
+          updateActiveSlide();
+          isTransitioning = false;
+        }, 50);
+        return;
+      } else {
+        currentIndex--;
+      }
+    }
+    
+    moveSlider();
+    
+    setTimeout(() => {
+      isTransitioning = false;
+    }, 350);
+  };
+  
+  // Handle window resize
+  window.addEventListener('resize', () => {
+    const slideWidth = getSlideWidth();
+    const translateX = -currentIndex * slideWidth;
+    sliderTrack.style.transition = 'none';
+    sliderTrack.style.transform = `translateX(${translateX}px)`;
+    setTimeout(() => {
+      sliderTrack.style.transition = 'transform 0.3s ease';
+    }, 50);
+  });
+  
+  // Initialize
+  updateActiveSlide();
+});
+</script>
+
+{% schema %}
+{
+  "name": "CC Review Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "cc_feedback",
+      "label": "Feedback Label"
+    },
+    {
+      "type": "url",
+      "id": "feedback_link",
+      "label": "Feedback Link"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "first_heading",
+      "label": "First Heading"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "second_heading",
+      "label": "Second Heading"
+    },
+    {
+      "type": "text",
+      "id": "review_button",
+      "label": "Button"
+    },
+    {
+      "type": "url",
+      "id": "review_link",
+      "label": "Review Link"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "blocks": [
+    {
+      "type": "reviews",
+      "name": "Reviews",
+      "settings": [
+        {
+          "type": "text",
+          "id": "reviews_stars",
+          "label": "Reviews Stars",
+          "default": "★★★★★"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Review Description"
+        },
+        {
+          "type": "text",
+          "id": "customer_name",
+          "label": "Customer Name"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Review Slider"
+    }
+  ]
+}
+{% endschema %}

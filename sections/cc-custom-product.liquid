@@ -1,0 +1,1338 @@
+{% comment %} {% schema %}
+{
+  "name": "CC Products Custom",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    },
+    {
+      "type": "collection",
+      "id": "featured_collection",
+      "label": "Featured Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "label": "Number of Products to Show",
+      "default": 4
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_image",
+      "label": "Fallback Image (if product has no image)"
+    },
+    {
+      "type": "url",
+      "id": "button-black_link",
+      "label": "btn black Link"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-black-btn-text",
+      "label": "CC PRODUCT BLACK BTN TXT"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-green",
+      "label": "CC PRODUCT HEADING GREEN"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-black",
+      "label": "CC PRODUCT HEADING BLACK"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-para",
+      "label": "CC PRODUCT PARA"
+    },
+    {
+      "type": "url",
+      "id": "button-green_link",
+      "label": "btn green Link"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-green-btn-text",
+      "label": "CC PRODUCT green BTN TXT"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Products Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="cc-product-custom-main">
+  <div class="cc-product-custom-wrapper cc-page-width">
+    <div class="cc-product-custom-container">
+         {% if section.settings.button-black_link %}
+          <a class="cc-btn-black" href="{{ section.settings.button-black_link }}">
+        {{- section.settings['cc-product-black-btn-text'] -}}
+      </a>
+    {% endif %}
+      
+      <!-- Headings Section -->
+      <div class="cc-product-custom-headings">
+        <div class="cc-product-custom-left">
+          <h3 class="cc-grn-heading-21px">{{ section.settings['cc-product-heading-green'] }}</h3>
+          <h2 class="cc-blk-heading-36px">{{ section.settings['cc-product-heading-black'] }}</h2>
+          <p class="cc-para-15px">{{ section.settings['cc-product-para'] }}</p>
+        </div>
+        <div class="cc-product-custom-button">
+             {% if section.settings.button-green_link %}
+          <a class="cc-btn-green" href="{{ section.settings.button-green_link }}">
+            {{- section.settings['cc-product-green-btn-text'] -}}
+          </a>
+        {% endif %}
+        </div>
+      </div>
+      
+      <div class="cc-product-custom-blocks">
+        {% if section.settings.featured_collection != blank %}
+          {% assign collection = collections[section.settings.featured_collection] %}
+          {% assign products_limit = section.settings.products_to_show %}
+          
+          {% for product in collection.products limit: products_limit %}
+            <div class="cc-product-custom-block">
+              
+              <!-- Product Image -->
+              <div class="cc-product-image">
+                {% comment %}First, check if product has any media{% endcomment %}
+                {% assign has_media = false %}
+                
+                {% comment %}Loop through product media to find video or image{% endcomment %}
+                {% for media in product.media limit: 1 %}
+                  {% assign has_media = true %}
+                  
+                  {% comment %}If it's a video, display video element{% endcomment %}
+                  {% if media.media_type == 'video' %}
+                    <video class="cc-product-video" muted loop preload="metadata" playsinline>
+                      {% if media.sources.size > 0 %}
+                        {% for source in media.sources %}
+                          <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                        {% endfor %}
+                      {% else %}
+                        <source src="{{ media.url }}" type="video/mp4">
+                      {% endif %}
+                    </video>
+                    
+                  {% comment %}If it's an image, display image element{% endcomment %}
+                  {% elsif media.media_type == 'image' %}
+                    <img src="{{ media | image_url: width: 400 }}" 
+                         alt="{{ media.alt | escape | default: product.title }}"
+                         loading="lazy">
+                         
+                  {% comment %}Fallback for other media types{% endcomment %}
+                  {% else %}
+                    <img src="{{ media | image_url: width: 400 }}" 
+                         alt="{{ product.title }}"
+                         loading="lazy">
+                  {% endif %}
+                {% endfor %}
+                
+                {% comment %}If no media in product.media, fallback to featured_image{% endcomment %}
+                {% unless has_media %}
+                  {% if product.featured_image %}
+                    <img src="{{ product.featured_image | image_url: width: 400 }}" 
+                         alt="{{ product.featured_image.alt | escape }}"
+                         loading="lazy">
+                  {% elsif section.settings.fallback_image %}
+                    <img src="{{ section.settings.fallback_image | image_url: width: 400 }}" 
+                         alt="Product image"
+                         loading="lazy">
+                  {% else %}
+                    <div class="cc-product-no-image">
+                      <p>No image available</p>
+                    </div>
+                  {% endif %}
+                {% endunless %}
+              </div>
+              
+              <!-- Product Headings Section -->
+              <div class="cc-product-block-headings">
+                <!-- Title - Always visible -->
+                <h3 class="cc-product-block-heading">{{ product.title }}</h3>
+                
+                <!-- Content that slides down on hover -->
+                <div class="cc-product-content-accordion">
+                  <div class="cc-product-text-content">
+                    <p class="cc-product-block-disc">{{ product.description | strip_html | truncate: 150 }}</p>
+
+                    <div class="cc-product-block-price">
+                      {% if product.compare_at_price > product.price %}
+                        <span class="cc-price-compare">{{ product.compare_at_price | money }}</span>
+                        <span class="cc-price-sale">{{ product.price | money }}</span>
+                      {% else %}
+                        <span class="cc-price-regular">{{ product.price | money }}</span>
+                      {% endif %}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          {% endfor %}
+        {% else %}
+          <div class="cc-product-custom-block">
+            <div class="cc-product-image">
+              <div class="cc-product-no-image">
+                <p>Please select a collection</p>
+              </div>
+            </div>
+          </div>
+        {% endif %}
+        
+        <a class="cc-btn-green-mobile" href="{{ section.settings.button-green_link }}">
+          {{- section.settings['cc-product-green-btn-text'] -}}
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.cc-product-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.cc-product-custom-headings h3 {
+    padding-bottom: 6px;
+}
+.cc-product-custom-headings h2 {
+    padding-bottom: 15px;
+}
+
+.cc-product-custom-blocks {
+    display: flex;
+    gap: 7.5px;
+}
+.cc-product-custom-block { 
+    position: relative;
+    justify-content: center;
+    display: flex;
+    width: 435px;
+    height: auto;
+}
+{% comment %} .cc-product-custom-wrapper{
+    padding: 0px 60px;
+} {% endcomment %}
+
+/* Product Block Headings - Updated for Reversed Accordion Effect */
+.cc-product-block-headings {
+    background: #FDF4D8D9;
+    position: absolute;
+    bottom: 0px;
+    width: 96% !important;
+    padding: 12px 7.5px;
+    margin-bottom: 7.5px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Product Title - Always visible */
+h3.cc-product-block-heading {
+    font-family: 'Sweet Sans Pro Medium';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    padding-bottom: 6px; /* Default smaller padding */
+    margin: 0;
+    transition: padding-bottom 0.4s ease;
+}
+
+/* Accordion Content Container - DEFAULT OPEN STATE */
+.cc-product-content-accordion {
+    max-height: 200px; /* Default open - shows content */
+    overflow: hidden;
+    opacity: 1; /* Visible by default */
+    transform: translateY(0); /* Normal position */
+    transition: max-height 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                opacity 0.4s ease,
+                transform 0.4s ease;
+}
+
+/* Hover State - COLLAPSE Accordion */
+.cc-product-custom-block:hover .cc-product-content-accordion {
+    max-height: 0; /* Collapse on hover */
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+/* Hover State - Increase title padding when content collapses */
+.cc-product-custom-block:hover h3.cc-product-block-heading {
+    padding-bottom: 0; /* Larger padding on hover */
+}
+
+.cc-product-custom-block:hover .cc-product-block-headings{
+      padding: 7px;
+}
+.cc-product-text-content p{
+    font-family: Sweet Sans Pro;
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    margin: 0;
+}
+.cc-product-text-content {
+    display: flex;
+    gap: 36px;
+    padding-top: 6px;
+}
+.cc-btn-black {
+    background: #000;
+    width: max-content;
+    padding: 8px 15px;
+    color: #F4EED7;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    line-height: 150%;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: flex;
+    margin-bottom: 60px;
+}
+.cc-product-block-price {
+    background: #000;
+    width: 108px;
+    padding: 8px 15px;
+    color: #fff;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 10.5px;
+     text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: flex;
+    height: 38px;
+    margin-top: auto;
+    align-items: center;
+    justify-content: center;
+}
+.cc-product-custom-button a {
+    background: #296B45;
+    border: 1px solid #296B45;
+    width: max-content;
+    padding: 10px 18px;
+    color: #ffffff !important;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.cc-product-custom-headings {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+.cc-product-custom-button {
+    padding-bottom: 0px; 
+    justify-content: flex-end;
+    display: flex;
+    margin-top: auto;
+}
+/* Dynamic Padding for Desktop */
+.cc-product-custom-main {
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  background: rgba(225, 209, 145, 0.15);
+     background-image: url("https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Patterns_3.png?v=1758126323");
+        background-repeat: no-repeat;
+  background-position: right;    
+  background-size: contain; 
+}
+ a.cc-btn-green-mobile {
+    display: none;
+}
+
+/* Tablet Media Query - Same reversed hover effects */
+@media screen and (max-width: 768px) {
+  .cc-product-custom-main {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+.cc-btn-black {
+    font-size: 5.6px;
+    margin-bottom: 32px;
+}
+a.cc-btn-green {
+    font-size: 5.6px;
+    padding: 5.6px 9.6px;
+    display: flex;
+    align-items: center;
+}
+h3.cc-product-block-heading {
+    font-size: 9.6px;
+    padding-bottom: 6px; /* Default smaller padding */
+}
+.cc-product-block-headings {
+    background: #FDF4D8D9;
+    position: absolute;
+    bottom: 0px;
+    width: 98% !important;
+    padding: 3px 7.5px;
+    margin-bottom: 4px;
+}
+
+/* Accordion adjustments for tablet - DEFAULT OPEN */
+.cc-product-content-accordion {
+    max-height: 120px; /* Open by default */
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* COLLAPSE on hover/touch for tablet */
+.cc-product-custom-block:hover .cc-product-content-accordion,
+.cc-product-custom-block:active .cc-product-content-accordion {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-5px);
+}
+
+/* Increase padding on hover/touch for tablet */
+
+
+.cc-product-text-content p {
+    font-size: 7.2px;
+}
+
+.cc-product-block-price {
+    background: #000;
+    width: max-content;
+    padding: 4.8px 11px;
+     font-size: 8.8px;
+    height: 20px;
+}
+
+.cc-product-text-content {
+    gap: 19px;
+}
+{% comment %} .cc-product-custom-wrapper{
+    padding: 0px 32px;
+} {% endcomment %}
+}
+
+/* Mobile Media Query - Same reversed hover effects */
+@media screen and (max-width: 600px)  {
+  a.cc-btn-green-mobile {
+    padding: 5.6px 9.6px;
+    display: flex;
+    align-items: center;
+    background: #296B45;
+    border: 1px solid #296B45;
+    width: max-content;
+    padding: 6px 12px;
+    color: #ffffff !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 32px !important;
+    margin: auto;
+    font-family: Sweet Sans Pro;
+}
+.cc-product-custom-blocks {
+    display: flex;
+    gap: 10px;
+}
+  a.cc-btn-green{
+    display: none;
+}
+{% comment %} .cc-product-custom-wrapper{
+    padding: 0px 24px;
+} {% endcomment %}
+.cc-product-custom-block {
+    width: 100%;
+}
+.cc-product-custom-blocks {
+  flex-direction: column;
+}
+h3.cc-product-block-heading {
+    font-size: 14.15px;
+    padding-bottom: 8px; /* Default smaller padding */
+}
+.cc-product-text-content p {
+    font-size: 10.61px;
+}
+.cc-product-text-content{
+   padding-bottom: 8px;
+   padding-top: 4px;
+}
+.cc-product-block-price {
+    font-size: 12.97px;
+}
+.cc-product-block-headings {
+    width: 96% !important;
+    margin-bottom: 5.9px;
+}
+
+/* Mobile - Content visible by default, collapses on touch/tap */
+.cc-product-content-accordion {
+    max-height: 150px; /* Open by default */
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* COLLAPSE on touch/tap for mobile */
+.cc-product-custom-block:hover .cc-product-content-accordion,
+.cc-product-custom-block:active .cc-product-content-accordion,
+.cc-product-custom-block:focus .cc-product-content-accordion {
+    max-height: 0; /* Collapse on touch */
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+/* Increase padding on touch/tap for mobile */
+.cc-product-custom-block:hover h3.cc-product-block-heading,
+.cc-product-custom-block:active h3.cc-product-block-heading,
+.cc-product-custom-block:focus h3.cc-product-block-heading {
+    padding-bottom: 15px; /* Larger padding on touch */
+}
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const productBlocks = document.querySelectorAll('.cc-product-custom-block');
+    console.log('Found product blocks:', productBlocks.length);
+    
+    productBlocks.forEach((block, index) => {
+        const video = block.querySelector('.cc-product-video');
+        const iframe = block.querySelector('iframe.cc-product-video');
+        const image = block.querySelector('img');
+        
+        console.log(`Product ${index + 1}:`, {
+            hasVideo: !!video,
+            hasIframe: !!iframe,
+            hasImage: !!image,
+            videoSrc: video ? (video.querySelector('source')?.src || 'Direct src') : 'No video',
+            imageSrc: image ? image.src : 'No image'
+        });
+        
+        // Handle HTML5 video elements
+        if (video && video.tagName === 'VIDEO') {
+            console.log(`Product ${index + 1}: Setting up HTML5 video`);
+            
+            // Ensure video is paused by default
+            video.pause();
+            video.currentTime = 0;
+            
+            // Add load event listeners
+            video.addEventListener('loadeddata', function() {
+                console.log(`Video ${index + 1} loaded successfully`);
+            });
+            
+            video.addEventListener('error', function(e) {
+                console.error(`Video ${index + 1} error:`, e);
+            });
+            
+            // Hover functionality for HTML5 video
+            block.addEventListener('mouseenter', function() {
+                console.log(`Hovering on product ${index + 1} - playing HTML5 video`);
+                video.currentTime = 0;
+                const playPromise = video.play();
+                
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        console.log(`Video ${index + 1} playing successfully`);
+                    }).catch(error => {
+                        console.error(`Video ${index + 1} play failed:`, error);
+                    });
+                }
+            });
+            
+            block.addEventListener('mouseleave', function() {
+                console.log(`Left product ${index + 1} - pausing HTML5 video`);
+                video.pause();
+                video.currentTime = 0;
+            });
+        }
+        
+        // Handle iframe videos (YouTube/Vimeo)
+        if (iframe) {
+            console.log(`Product ${index + 1}: Found iframe video`);
+            
+            block.addEventListener('mouseenter', function() {
+                console.log(`Hovering on product ${index + 1} - iframe video (limited control)`);
+            });
+            
+            block.addEventListener('mouseleave', function() {
+                console.log(`Left product ${index + 1} - iframe video`);
+            });
+        }
+    });
+});
+</script> {% endcomment %}
+
+
+
+{% schema %}
+{
+  "name": "CC Products Custom",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    },
+    {
+      "type": "radio",
+      "id": "content_type",
+      "label": "Content Type",
+      "options": [
+        {
+          "value": "collection",
+          "label": "Collection Products"
+        },
+        {
+          "value": "videos",
+          "label": "Custom Videos"
+        }
+      ],
+      "default": "collection"
+    },
+    {
+      "type": "collection",
+      "id": "featured_collection",
+      "label": "Featured Collection",
+      "info": "Only used when Content Type is 'Collection Products'"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "label": "Number of Products to Show",
+      "default": 4,
+      "info": "Only used when Content Type is 'Collection Products'"
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_image",
+      "label": "Fallback Image (if product has no image)"
+    },
+    {
+      "type": "url",
+      "id": "button-black_link",
+      "label": "btn black Link"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-black-btn-text",
+      "label": "CC PRODUCT BLACK BTN TXT"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-green",
+      "label": "CC PRODUCT HEADING GREEN"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-heading-black",
+      "label": "CC PRODUCT HEADING BLACK"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-para",
+      "label": "CC PRODUCT PARA"
+    },
+    {
+      "type": "url",
+      "id": "button-green_link",
+      "label": "btn green Link"
+    },
+    {
+      "type": "text",
+      "id": "cc-product-green-btn-text",
+      "label": "CC PRODUCT green BTN TXT"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video_block",
+      "name": "Video Block",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video_file",
+          "label": "Video File"
+        },
+        {
+          "type": "image_picker",
+          "id": "video_thumbnail",
+          "label": "Video Thumbnail (optional)"
+        },
+        {
+          "type": "text",
+          "id": "block_title",
+          "label": "Title",
+          "default": "Video Title"
+        },
+        {
+          "type": "textarea",
+          "id": "block_description",
+          "label": "Description",
+          "default": "Video description goes here"
+        },
+        {
+          "type": "text",
+          "id": "block_price",
+          "label": "Price",
+          "default": "$99.00",
+          "info": "Display text for price area"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Products Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="cc-product-custom-main">
+  <div class="cc-product-custom-wrapper cc-page-width">
+    <div class="cc-product-custom-container">
+      {% if section.settings.button-black_link %}
+        <a class="cc-btn-black" href="{{ section.settings.button-black_link }}">
+          {{- section.settings['cc-product-black-btn-text'] -}}
+        </a>
+      {% endif %}
+      
+      <!-- Headings Section -->
+      <div class="cc-product-custom-headings">
+        <div class="cc-product-custom-left">
+          <h3 class="cc-grn-heading-21px">{{ section.settings['cc-product-heading-green'] }}</h3>
+          <h2 class="cc-blk-heading-36px">{{ section.settings['cc-product-heading-black'] }}</h2>
+          <p class="cc-para-15px">{{ section.settings['cc-product-para'] }}</p>
+        </div>
+        <div class="cc-product-custom-button">
+          {% if section.settings.button-green_link %}
+            <a class="cc-btn-green" href="{{ section.settings.button-green_link }}">
+              {{- section.settings['cc-product-green-btn-text'] -}}
+            </a>
+          {% endif %}
+        </div>
+      </div>
+      
+      <div class="cc-product-custom-blocks">
+        {% if section.settings.content_type == 'videos' %}
+          
+          {% comment %} CUSTOM VIDEO BLOCKS {% endcomment %}
+          {% for block in section.blocks %}
+            {% if block.type == 'video_block' %}
+              <div class="cc-product-custom-block" {{ block.shopify_attributes }}>
+                
+                <!-- Video -->
+                <div class="cc-product-image">
+                  {% if block.settings.video_file %}
+                    <video 
+                      class="cc-product-video cc-custom-video" 
+                      muted 
+                      loop 
+                      autoplay 
+                      playsinline 
+                      preload="auto">
+                      <source src="{{ block.settings.video_file.sources[1].url }}" type="{{ block.settings.video_file.sources[1].mime_type }}">
+                    </video>
+                  {% elsif block.settings.video_thumbnail %}
+                    <img src="{{ block.settings.video_thumbnail | image_url: width: 400 }}" 
+                         alt="{{ block.settings.block_title | escape }}"
+                         loading="lazy">
+                  {% else %}
+                    <div class="cc-product-no-image">
+                      <p>No video uploaded</p>
+                    </div>
+                  {% endif %}
+                </div>
+                
+                <!-- Video Block Headings -->
+                <div class="cc-product-block-headings">
+                  <h3 class="cc-product-block-heading">{{ block.settings.block_title }}</h3>
+                  
+                  <div class="cc-product-content-accordion">
+                    <div class="cc-product-text-content">
+                      <p class="cc-product-block-disc">{{ block.settings.block_description | truncate: 150 }}</p>
+
+                      <div class="cc-product-block-price">
+                        <span class="cc-price-regular">{{ block.settings.block_price }}</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            {% endif %}
+          {% endfor %}
+          
+          {% if section.blocks.size == 0 %}
+            <div class="cc-product-custom-block">
+              <div class="cc-product-image">
+                <div class="cc-product-no-image">
+                  <p>Please add video blocks</p>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+          
+        {% else %}
+          
+          {% comment %} COLLECTION PRODUCTS {% endcomment %}
+          {% if section.settings.featured_collection != blank %}
+            {% assign collection = collections[section.settings.featured_collection] %}
+            {% assign products_limit = section.settings.products_to_show %}
+            
+            {% for product in collection.products limit: products_limit %}
+              <div class="cc-product-custom-block">
+                
+                <!-- Product Image -->
+                <div class="cc-product-image">
+                  {% assign has_media = false %}
+                  
+                  {% for media in product.media limit: 1 %}
+                    {% assign has_media = true %}
+                    
+                    {% if media.media_type == 'video' %}
+                      <video class="cc-product-video cc-collection-video" muted loop preload="metadata" playsinline>
+                        {% if media.sources.size > 0 %}
+                          {% for source in media.sources %}
+                            <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                          {% endfor %}
+                        {% else %}
+                          <source src="{{ media.url }}" type="video/mp4">
+                        {% endif %}
+                      </video>
+                      
+                    {% elsif media.media_type == 'image' %}
+                      <img src="{{ media | image_url: width: 400 }}" 
+                           alt="{{ media.alt | escape | default: product.title }}"
+                           loading="lazy">
+                           
+                    {% else %}
+                      <img src="{{ media | image_url: width: 400 }}" 
+                           alt="{{ product.title }}"
+                           loading="lazy">
+                    {% endif %}
+                  {% endfor %}
+                  
+                  {% unless has_media %}
+                    {% if product.featured_image %}
+                      <img src="{{ product.featured_image | image_url: width: 400 }}" 
+                           alt="{{ product.featured_image.alt | escape }}"
+                           loading="lazy">
+                    {% elsif section.settings.fallback_image %}
+                      <img src="{{ section.settings.fallback_image | image_url: width: 400 }}" 
+                           alt="Product image"
+                           loading="lazy">
+                    {% else %}
+                      <div class="cc-product-no-image">
+                        <p>No image available</p>
+                      </div>
+                    {% endif %}
+                  {% endunless %}
+                </div>
+                
+                <!-- Product Headings Section -->
+                <div class="cc-product-block-headings">
+                  <h3 class="cc-product-block-heading">{{ product.title }}</h3>
+                  
+                  <div class="cc-product-content-accordion">
+                    <div class="cc-product-text-content">
+                      <p class="cc-product-block-disc">{{ product.description | strip_html | truncate: 150 }}</p>
+
+                      <div class="cc-product-block-price">
+                        {% if product.compare_at_price > product.price %}
+                          <span class="cc-price-compare">{{ product.compare_at_price | money }}</span>
+                          <span class="cc-price-sale">{{ product.price | money }}</span>
+                        {% else %}
+                          <span class="cc-price-regular">{{ product.price | money }}</span>
+                        {% endif %}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            {% endfor %}
+          {% else %}
+            <div class="cc-product-custom-block">
+              <div class="cc-product-image">
+                <div class="cc-product-no-image">
+                  <p>Please select a collection</p>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+          
+        {% endif %}
+        
+        {% if section.settings.button-green_link %}
+          <a class="cc-btn-green-mobile" href="{{ section.settings.button-green_link }}">
+            {{- section.settings['cc-product-green-btn-text'] -}}
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.cc-product-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.cc-product-custom-headings h3 {
+    padding-bottom: 6px;
+}
+.cc-product-custom-headings h2 {
+    padding-bottom: 15px;
+}
+
+.cc-product-custom-blocks {
+    display: flex;
+    gap: 7.5px;
+}
+.cc-product-custom-block { 
+    position: relative;
+    justify-content: center;
+    display: flex;
+    width: 435px;
+    height: auto;
+}
+
+/* Product Block Headings - Updated for Reversed Accordion Effect */
+.cc-product-block-headings {
+    background: #FDF4D8D9;
+    position: absolute;
+    bottom: 0px;
+    width: 96% !important;
+    padding: 12px 7.5px;
+    margin-bottom: 7.5px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    min-height: 123px;
+}
+
+/* Product Title - Always visible */
+h3.cc-product-block-heading {
+    font-family: 'Sweet Sans Pro Medium';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    padding-bottom: 6px; /* Default smaller padding */
+    margin: 0;
+    transition: padding-bottom 0.4s ease;
+}
+
+/* Accordion Content Container - DEFAULT OPEN STATE */
+.cc-product-content-accordion {
+    max-height: 200px; /* Default open - shows content */
+    overflow: hidden;
+    opacity: 1; /* Visible by default */
+    transform: translateY(0); /* Normal position */
+    transition: max-height 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                opacity 0.4s ease,
+                transform 0.4s ease;
+}
+
+/* Hover State - COLLAPSE Accordion */
+.cc-product-custom-block:hover .cc-product-content-accordion {
+    max-height: 0; /* Collapse on hover */
+    opacity: 0;
+    transform: translateY(-10px);
+    min-height: 0;
+}
+
+/* Hover State - Increase title padding when content collapses */
+.cc-product-custom-block:hover h3.cc-product-block-heading {
+    padding-bottom: 0; /* Larger padding on hover */
+     min-height: 0;
+}
+
+.cc-product-custom-block:hover .cc-product-block-headings{
+    padding: 7px;
+    min-height: auto;
+}
+.cc-product-text-content p{
+    font-family: Sweet Sans Pro;
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    margin: 0;
+}
+.cc-product-text-content {
+    display: flex;
+    gap: 36px;
+    padding-top: 6px;
+}
+.cc-btn-black {
+    background: #000;
+    width: max-content;
+    padding: 8px 15px;
+    color: #F4EED7;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    line-height: 150%;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: flex;
+    margin-bottom: 60px;
+}
+.cc-product-block-price {
+    background: #000;
+    width: 108px;
+    padding: 8px 15px;
+    color: #fff;
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 10.5px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: flex;
+    height: 38px;
+    margin-top: auto;
+    align-items: center;
+    justify-content: center;
+}
+.cc-product-custom-button a {
+    background: #296B45;
+    border: 1px solid #296B45;
+    width: max-content;
+    padding: 10px 18px;
+    color: #ffffff !important;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10.5px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.cc-product-custom-headings {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+.cc-product-custom-button {
+    padding-bottom: 0px; 
+    justify-content: flex-end;
+    display: flex;
+    margin-top: auto;
+}
+/* Dynamic Padding for Desktop */
+.cc-product-custom-main {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+    background: rgba(225, 209, 145, 0.15);
+    background-image: url("https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Patterns_3.png?v=1758126323");
+    background-repeat: no-repeat;
+    background-position: right;    
+    background-size: contain; 
+}
+a.cc-btn-green-mobile {
+    display: none;
+}
+
+/* Tablet Media Query - Same reversed hover effects */
+@media screen and (max-width: 768px) {
+    .cc-product-custom-main {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .cc-btn-black {
+        font-size: 5.6px;
+        margin-bottom: 32px;
+    }
+    a.cc-btn-green {
+        font-size: 5.6px;
+        padding: 5.6px 9.6px;
+        display: flex;
+        align-items: center;
+    }
+    h3.cc-product-block-heading {
+        font-size: 9.6px;
+        padding-bottom: 6px; /* Default smaller padding */
+    }
+    .cc-product-block-headings {
+        background: #FDF4D8D9;
+        position: absolute;
+        bottom: 0px;
+        width: 98% !important;
+        padding: 3px 7.5px;
+        margin-bottom: 4px;
+        min-height: 70px;
+    }
+
+    /* Accordion adjustments for tablet - DEFAULT OPEN */
+    .cc-product-content-accordion {
+        max-height: 120px; /* Open by default */
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* COLLAPSE on hover/touch for tablet */
+    .cc-product-custom-block:hover .cc-product-content-accordion,
+    .cc-product-custom-block:active .cc-product-content-accordion {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    .cc-product-text-content p {
+        font-size: 7.2px;
+    }
+
+    .cc-product-block-price {
+        background: #000;
+        width: max-content;
+        padding: 4.8px 11px;
+        font-size: 8.8px;
+        height: 20px;
+    }
+
+    .cc-product-text-content {
+        gap: 19px;
+    }
+}
+
+/* Mobile Media Query - Same reversed hover effects */
+@media screen and (max-width: 600px) {
+    a.cc-btn-green-mobile {
+        padding: 5.6px 9.6px;
+        display: flex;
+        align-items: center;
+        background: #296B45;
+        border: 1px solid #296B45;
+        width: max-content;
+        padding: 6px 12px;
+        color: #ffffff !important;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 32px !important;
+        margin: auto;
+        font-family: Sweet Sans Pro;
+    }
+    .cc-product-custom-blocks {
+        display: flex;
+        gap: 10px;
+    }
+    a.cc-btn-green{
+        display: none;
+    }
+    .cc-product-custom-block {
+        width: 100%;
+    }
+    .cc-product-custom-blocks {
+        flex-direction: column;
+    }
+    h3.cc-product-block-heading {
+        font-size: 14.15px;
+        padding-bottom: 8px; /* Default smaller padding */
+    }
+    .cc-product-text-content p {
+        font-size: 10.61px;
+    }
+    .cc-product-text-content{
+        padding-bottom: 8px;
+        padding-top: 4px;
+    }
+    .cc-product-block-price {
+        font-size: 12.97px;
+    }
+    .cc-product-block-headings {
+        width: 96% !important;
+        margin-bottom: 5.9px;
+    }
+
+    /* Mobile - Content visible by default, collapses on touch/tap */
+    .cc-product-content-accordion {
+        max-height: 150px; /* Open by default */
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* COLLAPSE on touch/tap for mobile */
+    .cc-product-custom-block:hover .cc-product-content-accordion,
+    .cc-product-custom-block:active .cc-product-content-accordion,
+    .cc-product-custom-block:focus .cc-product-content-accordion {
+        max-height: 0; /* Collapse on touch */
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    /* Increase padding on touch/tap for mobile */
+    .cc-product-custom-block:hover h3.cc-product-block-heading,
+    .cc-product-custom-block:active h3.cc-product-block-heading,
+    .cc-product-custom-block:focus h3.cc-product-block-heading {
+        padding-bottom: 15px; /* Larger padding on touch */
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const productBlocks = document.querySelectorAll('.cc-product-custom-block');
+    console.log('Found product blocks:', productBlocks.length);
+    
+    productBlocks.forEach((block, index) => {
+        const customVideo = block.querySelector('.cc-custom-video');
+        const collectionVideo = block.querySelector('.cc-collection-video');
+        
+        // Handle custom video blocks (autoplay)
+        if (customVideo) {
+            console.log(`Block ${index + 1}: Custom video - setting up autoplay`);
+            
+            // Force autoplay
+            customVideo.muted = true;
+            customVideo.loop = true;
+            customVideo.autoplay = true;
+            
+            // Attempt to play
+            setTimeout(() => {
+                customVideo.play().then(() => {
+                    console.log(`Custom video ${index + 1} autoplaying`);
+                }).catch(error => {
+                    console.error(`Custom video ${index + 1} autoplay failed:`, error);
+                });
+            }, 100);
+            
+            // Keep it playing
+            customVideo.addEventListener('pause', function() {
+                customVideo.play();
+            });
+        }
+        
+        // Handle collection product videos (hover to play)
+        if (collectionVideo) {
+            console.log(`Block ${index + 1}: Collection video - setting up hover play`);
+            
+            // Ensure video is paused by default
+            collectionVideo.pause();
+            collectionVideo.currentTime = 0;
+            
+            // Hover functionality
+            block.addEventListener('mouseenter', function() {
+                console.log(`Hovering on block ${index + 1} - playing collection video`);
+                collectionVideo.currentTime = 0;
+                const playPromise = collectionVideo.play();
+                
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        console.log(`Collection video ${index + 1} playing`);
+                    }).catch(error => {
+                        console.error(`Collection video ${index + 1} play failed:`, error);
+                    });
+                }
+            });
+            
+            block.addEventListener('mouseleave', function() {
+                console.log(`Left block ${index + 1} - pausing collection video`);
+                collectionVideo.pause();
+                collectionVideo.currentTime = 0;
+            });
+        }
+    });
+});
+</script>

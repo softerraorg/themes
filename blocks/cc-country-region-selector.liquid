@@ -1,0 +1,377 @@
+{% liquid
+  assign block_settings = block.settings
+  assign show_country = block_settings.show_country | default: true
+  
+  # Only show if there are multiple countries available
+  if localization.available_countries.size <= 1
+    assign show_country = false
+  endif
+%}
+
+{% if show_country %}
+<div 
+  class="cc-country-region-block cc-country-region-block--{{ block_settings.alignment | default: 'left' }}" 
+  style="
+    --cc-bg-color: {{ block_settings.background_color | default: '#ffffff' }};
+    --cc-border-color: {{ block_settings.border_color | default: '#e5e5e5' }};
+    --cc-border-radius: {{ block_settings.border_radius | default: '8' }}px;
+    --cc-label-color: {{ block_settings.label_color | default: '#000000' }};
+    --cc-label-font-size: {{ block_settings.label_font_size | default: '0.875rem' }};
+    --cc-label-font-weight: {{ block_settings.label_font_weight | default: '500' }};
+    --cc-text-color: {{ block_settings.text_color | default: '#000000' }};
+    --cc-text-alignment: {{ block_settings.text_alignment | default: 'right' }};
+    --cc-text-font-size: {{ block_settings.text_font_size | default: '0.875rem' }};
+    --cc-text-font-weight: {{ block_settings.text_font_weight | default: '400' }};
+    --cc-icon-color: {{ block_settings.icon_color | default: '#000000' }};
+    --cc-hover-bg-color: {{ block_settings.hover_background_color | default: 'rgba(0,0,0,0.05)' }};
+    --cc-max-width: {{ block_settings.max_width | default: '300' }}px;
+  "
+  {{ block.shopify_attributes }}
+>
+  {% render 'localization-form',
+    show_country: true,
+    show_language: false,
+    localization_style: 'block',
+    form_style: block_settings.form_style,
+    block_id: block.id
+  %}
+</div>
+{% endif %}
+
+{% stylesheet %}
+  .cc-country-region-block {
+    width: 100%;
+  }
+  
+  .cc-country-region-block localization-form-component {
+    display: flex;
+    width: 100%;
+  }
+  
+  .cc-country-region-block.cc-country-region-block--left localization-form-component {
+    justify-content: flex-start;
+  }
+  
+  .cc-country-region-block.cc-country-region-block--center localization-form-component {
+    justify-content: center;
+  }
+  
+  .cc-country-region-block.cc-country-region-block--right localization-form-component {
+    justify-content: flex-end;
+  }
+  
+  .cc-country-region-block .country-selector {
+    display: flex;
+    gap: var(--gap-xs);
+    padding: var(--padding-sm);
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: var(--cc-max-width);
+    background-color: var(--cc-bg-color);
+    border: 1px solid var(--cc-border-color);
+    border-radius: var(--cc-border-radius);
+  }
+  
+  .cc-country-region-block .country-selector__label {
+    flex-shrink: 0;
+    color: var(--cc-label-color);
+    font-size: var(--cc-label-font-size);
+    font-weight: var(--cc-label-font-weight);
+  }
+  
+  .cc-country-region-block .localization-form__select {
+    border: none;
+    color: var(--cc-text-color);
+    appearance: none;
+    background-color: transparent;
+    padding-block: var(--padding-3xs);
+    padding-inline: var(--padding-xs) calc(var(--icon-size-xs) + var(--padding-xs));
+    text-align: var(--cc-text-alignment);
+    cursor: pointer;
+    max-width: 100%;
+    text-overflow: ellipsis;
+    font-size: var(--cc-text-font-size);
+    font-weight: var(--cc-text-font-weight);
+  }
+  
+  .cc-country-region-block .localization-form__select:focus-visible {
+    outline: var(--focus-outline-width) solid currentcolor;
+  }
+  
+  .cc-country-region-block .localization-form__select:focus {
+    outline: none;
+  }
+  
+  .cc-country-region-block .localization-form__select option {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+  
+  .cc-country-region-block .country-selector .svg-wrapper.icon-caret {
+    width: var(--icon-size-xs);
+    height: var(--icon-size-xs);
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    color: var(--cc-icon-color);
+  }
+  
+  .cc-country-region-block .country-selector:hover {
+    background-color: var(--cc-hover-bg-color);
+  }
+  
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+    .cc-country-region-block .country-selector {
+      padding: var(--padding-xs);
+    }
+    
+    .cc-country-region-block .country-selector__label {
+      font-size: 0.75rem;
+    }
+    
+    .cc-country-region-block .localization-form__select {
+      font-size: 0.75rem;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "CC Country/Region",
+  "tag": "div",
+  "class": "cc-country-region-block",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Display Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_country",
+      "label": "Show Country/Region Selector",
+      "default": true,
+      "info": "Only shows if multiple countries are available"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "alignment",
+      "label": "Alignment",
+      "options": [
+        {
+          "value": "flex-start",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "flex-end",
+          "label": "Right"
+        }
+      ],
+      "default": "flex-start"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "Maximum Width",
+      "min": 200,
+      "max": 500,
+      "step": 10,
+      "unit": "px",
+      "default": 300
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border Color",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "label": "Border Radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 8
+    },
+    {
+      "type": "color",
+      "id": "hover_background_color",
+      "label": "Hover Background Color",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "header",
+      "content": "Label Settings"
+    },
+    {
+      "type": "color",
+      "id": "label_color",
+      "label": "Label Color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "label_font_size",
+      "label": "Label Font Size",
+      "options": [
+        {
+          "value": "0.75rem",
+          "label": "12px"
+        },
+        {
+          "value": "0.875rem",
+          "label": "14px"
+        },
+        {
+          "value": "1rem",
+          "label": "16px"
+        },
+        {
+          "value": "1.125rem",
+          "label": "18px"
+        }
+      ],
+      "default": "0.875rem"
+    },
+    {
+      "type": "select",
+      "id": "label_font_weight",
+      "label": "Label Font Weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "500"
+    },
+    {
+      "type": "header",
+      "content": "Text Settings"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text Alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "right"
+    },
+    {
+      "type": "select",
+      "id": "text_font_size",
+      "label": "Text Font Size",
+      "options": [
+        {
+          "value": "0.75rem",
+          "label": "12px"
+        },
+        {
+          "value": "0.875rem",
+          "label": "14px"
+        },
+        {
+          "value": "1rem",
+          "label": "16px"
+        },
+        {
+          "value": "1.125rem",
+          "label": "18px"
+        }
+      ],
+      "default": "0.875rem"
+    },
+    {
+      "type": "select",
+      "id": "text_font_weight",
+      "label": "Text Font Weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "color",
+      "id": "icon_color",  
+      "label": "Icon Color",
+      "default": "#000000"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Country/Region",
+      "category": "Localization"
+    }
+  ]
+}
+{% endschema %}

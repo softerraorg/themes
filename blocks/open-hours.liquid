@@ -1,0 +1,314 @@
+{% liquid
+  assign block_settings = block.settings
+  assign show_dulwich = block_settings.show_dulwich
+  assign show_macquarie = block_settings.show_macquarie
+  
+  # Dulwich Hill settings
+  assign dulwich_name = block_settings.dulwich_name | default: 'DULWICH HILL'
+  assign dulwich_name_url = block_settings.dulwich_name_url | default: '#'
+  assign dulwich_address = block_settings.dulwich_address | default: '6 Constitution Rd, Dulwich Hill NSW 2203'
+  assign dulwich_phone = block_settings.dulwich_phone | default: '+61 2 9550 9830'
+  assign dulwich_email = block_settings.dulwich_email | default: 'info@cafecalibre.com.au'
+  
+  # Macquarie Park settings
+  assign macquarie_name = block_settings.macquarie_name | default: 'MACQUARIE PARK'
+  assign macquarie_address = block_settings.macquarie_address | default: 'A/2 Saunders close Macquarie Park NSW 2113'
+  assign macquarie_phone = block_settings.macquarie_phone | default: '+61 9698 4675'
+  assign macquarie_email = block_settings.macquarie_email | default: 'info@cafecalibre.com.au'
+  
+  # Hours settings (shared for both locations)
+  assign show_sunday_tuesday = block_settings.show_sunday_tuesday
+  assign show_wednesday_thursday = block_settings.show_wednesday_thursday
+  assign show_friday_saturday = block_settings.show_friday_saturday
+  assign sunday_tuesday_hours = block_settings.sunday_tuesday_hours | default: '7am - 3pm'
+  assign wednesday_thursday_hours = block_settings.wednesday_thursday_hours | default: '7am - 8pm'
+  assign friday_saturday_hours = block_settings.friday_saturday_hours | default: '7am - 9:30pm'
+%}
+
+<div class="cc-openings-container" {{ block.shopify_attributes }}>
+  {% if show_dulwich %}
+    <div class="cc-openings-location">
+      <h3 class="cc-openings-location-name">
+  <a href="{{ dulwich_name_url }}" target="_blank">{{ dulwich_name }}</a>
+</h3>
+
+      
+      {% if dulwich_address != blank %}
+        <p class="cc-openings-address">{{ dulwich_address }}</p>
+      {% endif %}
+      
+      {% if dulwich_phone != blank %}
+        <p class="cc-openings-phone">{{ dulwich_phone }}</p>
+      {% endif %}
+      
+      {% if dulwich_email != blank %}
+        <p class="cc-openings-email">{{ dulwich_email }}</p>
+      {% endif %}
+      
+      <div class="cc-openings-hours">
+        {% if show_sunday_tuesday %}
+          <p class="cc-openings-hours-item cc-openings-hours-sunday-tuesday">
+            Sunday - Tuesday: {{ sunday_tuesday_hours }}
+          </p>
+        {% endif %}
+        
+        {% if show_wednesday_thursday %}
+          <p class="cc-openings-hours-item cc-openings-hours-wednesday-thursday">
+            Wednesday - Thursday: {{ wednesday_thursday_hours }}
+          </p>
+        {% endif %}
+        
+        {% if show_friday_saturday %}
+          <p class="cc-openings-hours-item cc-openings-hours-friday-saturday">
+            Friday - Saturday: {{ friday_saturday_hours }}
+          </p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+  
+  {% if show_macquarie %}
+    <div class="cc-openings-location">
+      <h3 class="cc-openings-location-name">{{ macquarie_name }}</h3>
+      
+      {% if macquarie_address != blank %}
+        <p class="cc-openings-address">{{ macquarie_address }}</p>
+      {% endif %}
+      
+      {% if macquarie_phone != blank %}
+        <p class="cc-openings-phone">{{ macquarie_phone }}</p>
+      {% endif %}
+      
+      {% if macquarie_email != blank %}
+        <p class="cc-openings-email">{{ macquarie_email }}</p>
+      {% endif %}
+      
+      <div class="cc-openings-hours">
+        {% if show_sunday_tuesday %}
+          <p class="cc-openings-hours-item cc-openings-hours-sunday-tuesday">
+            Sunday - Tuesday: {{ sunday_tuesday_hours }}
+          </p>
+        {% endif %}
+        
+        {% if show_wednesday_thursday %}
+          <p class="cc-openings-hours-item cc-openings-hours-wednesday-thursday">
+            Wednesday - Thursday: {{ wednesday_thursday_hours }}
+          </p>
+        {% endif %}
+        
+        {% if show_friday_saturday %}
+          <p class="cc-openings-hours-item cc-openings-hours-friday-saturday">
+            Friday - Saturday: {{ friday_saturday_hours }}
+          </p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+</div>
+
+{% stylesheet %}
+  .cc-openings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px; 
+  }
+
+  .cc-openings-location {
+    flex: 1;
+  } 
+.cc-openings-location-name {
+    font-family: 'Sweet Sans Pro Medium';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #161919;
+    padding-bottom: 9px;
+}
+
+  .cc-openings-address,
+  .cc-openings-phone,
+  .cc-openings-email { 
+font-family: 'Sweet Sans Pro';
+font-style: normal;
+font-weight: 400;
+font-size: 10.5px;
+line-height: 140%; 
+color: #161919;
+ /* opacity: 0.75;  */
+     padding-bottom: 9px; 
+  }
+ 
+  .cc-openings-hours-item { 
+font-family: 'Sweet Sans Pro';
+font-style: normal;
+font-weight: 700;
+font-size: 13.5px;
+line-height: 150%; 
+color: #296B45; 
+  }
+
+  .cc-openings-hours-item:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+ .cc-openings-hours-item { 
+    font-size: 10.5px; 
+}
+  }
+    @media screen and (max-width: 600px) {
+  .cc-openings-location-name { 
+    font-size: 18px; 
+    padding-bottom: 6px;
+}
+.cc-openings-address, .cc-openings-phone, .cc-openings-email { 
+    font-size: 12.5px; 
+    padding-bottom: 6px;
+}
+.cc-openings-hours-item {
+    font-size: 16.5px;
+}
+.cc-openings-container { 
+    gap: 16px;
+}
+    }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Open Hours",
+  "tag": "div",
+  "class": "cc-openings-block",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Location Display"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dulwich",
+      "label": "Show Dulwich Hill Location",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_macquarie",
+      "label": "Show Macquarie Park Location",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Dulwich Hill Information"
+    },
+    {
+      "type": "text",
+      "id": "dulwich_name",
+      "label": "Dulwich Hill Location Name",
+      "default": "DULWICH HILL"
+    },
+    {
+      "type": "url",
+      "id": "dulwich_name_url",
+      "label": "Dulwich Hill Location Name Link"
+    },
+    {
+      "type": "textarea",
+      "id": "dulwich_address",
+      "label": "Dulwich Hill Address",
+      "default": "6 Constitution Rd, Dulwich Hill NSW 2203"
+    },
+    {
+      "type": "text",
+      "id": "dulwich_phone",
+      "label": "Dulwich Hill Phone Number",
+      "default": "+61 2 9550 9830"
+    },
+    {
+      "type": "text",
+      "id": "dulwich_email",
+      "label": "Dulwich Hill Email Address",
+      "default": "info@cafecalibre.com.au"
+    },
+    {
+      "type": "header",
+      "content": "Macquarie Park Information"
+    },
+    {
+      "type": "text",
+      "id": "macquarie_name",
+      "label": "Macquarie Park Location Name",
+      "default": "MACQUARIE PARK"
+    },
+    {
+      "type": "textarea",
+      "id": "macquarie_address",
+      "label": "Macquarie Park Address",
+      "default": "A/2 Saunders close Macquarie Park NSW 2113"
+    },
+    {
+      "type": "text",
+      "id": "macquarie_phone",
+      "label": "Macquarie Park Phone Number",
+      "default": "+61 9698 4675"
+    },
+    {
+      "type": "text",
+      "id": "macquarie_email",
+      "label": "Macquarie Park Email Address",
+      "default": "info@cafecalibre.com.au"
+    },
+    {
+      "type": "header",
+      "content": "Operating Hours"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sunday_tuesday",
+      "label": "Show Sunday - Tuesday Hours",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "sunday_tuesday_hours",
+      "label": "Sunday - Tuesday Hours",
+      "default": "7am - 3pm",
+      "visible_if": "{{ block.settings.show_sunday_tuesday == true }}"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_wednesday_thursday",
+      "label": "Show Wednesday - Thursday Hours",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "wednesday_thursday_hours",
+      "label": "Wednesday - Thursday Hours",
+      "default": "7am - 8pm",
+      "visible_if": "{{ block.settings.show_wednesday_thursday == true }}"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_friday_saturday",
+      "label": "Show Friday - Saturday Hours",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "friday_saturday_hours",
+      "label": "Friday - Saturday Hours",
+      "default": "7am - 9:30pm",
+      "visible_if": "{{ block.settings.show_friday_saturday == true }}"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Open Hours",
+      "category": "Information"
+    }
+  ]
+}
+{% endschema %}

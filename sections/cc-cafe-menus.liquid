@@ -1,0 +1,1137 @@
+
+{% style %}
+
+.cc-menus-main-container {
+            padding-top: {{section.settings.padding-top-desktop }}px;
+            padding-bottom: {{section.settings.padding-bottom-desktop }}px;
+          }
+      .cc-menus-first-block,
+      .cc-menus-second-block,
+      .cc-menus-third-block {
+        padding-top: var(--padding-top-desktop);
+        padding-bottom: var(--padding-bottom-desktop);
+      }
+
+          /* 4-column layout styles */
+          .cc-menus-blocks-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding-top: 30px;
+      padding-bottom: 60px;
+  }
+
+          .cc-menu-column {
+              flex: 1 1 calc(25% - 22.5px); /* 25% width minus gap */
+              display: flex;
+              flex-direction: column;
+              /* gap: 20px; */
+              box-sizing: border-box;
+          }
+
+          /* Original styles - unchanged */
+          .cc-menus-first-main-head {
+              display: flex;
+              max-width: 308px;
+              justify-content: space-between;
+              align-items: center;
+              padding: 9px 18px;
+              background: #D5C5A1;
+          }
+          .cc-menus-first-heading p {
+              font-style: italic;
+              font-weight: 900;
+              font-size: 18px;
+              line-height: 100%;
+              font-family: 'Sweet Sans Pro Medium';
+              color: #231F20;
+              text-transform: uppercase;
+          }
+          .cc-menus-first-timing p {
+              font-style: italic;
+              font-weight: 400;
+              font-size: 12px;
+              line-height: 100%;
+              font-family: 'Sweet Sans Pro Medium';
+              text-transform: uppercase;
+              color: #231F20;
+          }
+          .cc-menus-first-item-top {
+              display: flex;
+              max-width: 308px;
+              justify-content: space-between;
+              align-items: center;
+          }
+          .cc-menus-first-item-heading p {
+              font-size: 13.5px;
+              font-weight: 700;
+              line-height: 100%;
+              color: #8D846C;
+              font-family: 'Sweet Sans Pro Medium';
+          }
+          .cc-menus-first-item-no p {
+              font-weight: 500;
+              font-size: 13.5px;
+              line-height: 100%;
+              color: #8D846C;
+              font-family: 'Sweet Sans Pro Medium';
+          }
+          .cc-menus-first-item-description {
+              max-width: 308px;
+          }
+          .cc-menus-first-item-description p {
+              font-size: 9.75px;
+              font-weight: 400;
+              line-height: 150%;
+              color: #161919;
+              font-family: 'Sweet Sans Pro Medium';
+          }
+          .cc-menus-first-item {
+              padding-top: 9px;
+          }
+          .cc-menus-first-item-description {
+              padding-top: 3px;
+          }
+          .cc-menus-second-item-top {
+            display: flex;
+            max-width: 308px;
+            justify-content: space-between;
+            align-items: center;
+        }
+          .cc-menus-second-heading p {
+              font-size: 13.5px;
+              font-weight: 700;
+              line-height: 100%;
+              color: #8D846C;
+              font-family: 'Sweet Sans Pro Medium';
+          }
+          .cc-menus-second-item-description p {
+            font-size: 9.75px;
+              font-weight: 400;
+              line-height: 150%;
+              color: #161919;
+              font-family: 'Sweet Sans Pro Medium';
+        }
+        .cc-menus-second-item-no p {
+            font-weight: 700;
+            font-size: 9.54px;
+            line-height: 100%;
+            color: #161919;
+            font-family: 'Sweet Sans Pro Medium';
+        }
+        .cc-menus-second-block {
+            border: 1.5px solid #D5C5A1;
+            max-width: 308px;
+            padding: 7.5px;
+            margin-top: 7.5px;
+        }
+        .cc-menus-second-item-description {
+            padding-top: 3px;
+        }
+        .cc-menus-third-item-top {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding-top: 3px;
+      }
+      .cc-menus-third-item-description p {
+          font-size: 9.75px;
+          font-weight: 400;
+          line-height: 150%;
+          color: #161919;
+          font-family: 'Sweet Sans Pro Medium';
+      }
+      .cc-menus-third-item-no p {
+          font-size: 9.54px;
+          font-weight: 700;
+          line-height: 100%;
+          color: #161919;
+          font-family: 'Sweet Sans Pro Medium';
+      }
+        .cc-menus-main-description {
+        padding-top: 6px;
+    }
+
+  .below-des-one p {
+      text-align: center;
+      font-size: 18px;
+          font-weight: 700;
+          line-height: 150%;
+          color: #FFFFFF;
+          font-family: 'Sweet Sans Pro Medium';
+  }
+  .below-des-two p {
+  text-align: center;
+  font-size: 18px;
+          font-weight: 700;
+          line-height: 150%;
+          color: #FFFFFF;
+          font-family: 'Sweet Sans Pro Medium';
+  }
+  .cc-menus-below-container {
+      padding-top: 24px;
+      padding-bottom: 24px;
+      background: #296B45;
+  }
+  .below-des-two {
+      padding-top: 8.25px;
+  }
+        @media screen and (max-width: 991px) {
+      .cc-menus-blocks-container {
+          display: flex;
+          gap: 16px;
+          flex-wrap: wrap;
+          padding-top: 16px;
+          padding-bottom: 32px;
+      }
+      .cc-menus-below-container {
+      padding-top: 24px;
+      padding-bottom: 24px;
+  }
+  .below-des-one p {
+      font-size: 9.6px;
+  }
+  .below-des-two p {
+  font-size: 9.6px;
+  }
+  .below-des-two {
+      padding-top: 4.4px;
+  }
+      .cc-menus-first-heading p {
+          font-size: 9.6px;
+      }
+      .cc-menus-first-timing p {
+          font-size: 6.4px;
+      }
+      .cc-menus-first-item-heading p {
+          font-size: 7.2px;
+      }
+      .cc-menus-first-item-no p {
+          font-size: 7.2px;
+      }
+      .cc-menus-first-item-description p {
+          font-size: 5.2px;
+      }
+      .cc-menus-second-heading p {
+          font-size: 7.2px;
+      }
+      .cc-menus-second-item-description p {
+          font-size: 5.2px;
+      }
+      .cc-menus-second-item-no p {
+          font-size: 5.09px;
+      }
+      .cc-menus-third-item-description p {
+          font-size: 5.2px;
+      }
+      .cc-menus-third-item-no p {
+          font-size: 5.09px;
+      }
+      .cc-menus-second-block {
+          margin-top: 4px;
+      }
+      .cc-menus-first-item {
+          padding-top: 4.8px;
+      }
+      .cc-menus-second-item-description {
+          padding-top: 1.6px;
+      }
+      .cc-menus-second-block {
+          padding: 4.5px;
+      }
+      .cc-menus-third-item-top {
+          padding-top: 1.6px;
+      }
+      .cc-menus-first-main-head {
+          padding: 4.8px 9.6px;
+      }
+        }
+        @media screen and (max-width: 768px) {
+          .cc-menus-main-container {
+            padding-top: {{section.settings.padding-top-mobile }}px;
+            padding-bottom: {{section.settings.padding-bottom-mobile }}px;
+          }
+          .cc-menus-first-block,
+        .cc-menus-second-block,
+        .cc-menus-third-block {
+          padding-top: var(--padding-top-mobile);
+          padding-bottom: var(--padding-bottom-mobile);
+        }
+
+        }
+        @media screen and (max-width: 600px) {
+        .cc-menus-blocks-container {
+          display: flex;
+          gap: 16px;
+          flex-wrap: wrap;
+          flex-direction: column;
+      }
+      .cc-menus-first-main-head {
+          max-width: 100%;
+      }
+      .cc-menus-first-item-top {
+          max-width: 100%;
+      }
+      .cc-menus-first-item-description {
+          max-width: 100%;
+      }
+      .cc-menus-second-block {
+          max-width: 100%;
+      }
+      .cc-menus-second-item-top {
+          max-width: 100%;
+      }
+        .cc-menus-first-block,
+      .cc-menus-second-block,
+      .cc-menus-third-block {
+        padding-top: var(--padding-top-small-mobile);
+        padding-bottom: var(--padding-bottom-small-mobile);
+      }
+      .cc-menus-blocks-container {
+        gap: 0;
+    }
+    .cc-menus-below-container {
+      padding-top: 16px;
+      padding-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+  }
+  .below-des-one p {
+      font-size: 14px;
+  }
+  .below-des-two p {
+      font-size: 14px;
+  }
+  .below-des-one {
+      max-width: 310px;
+  }
+  .below-des-two {
+      max-width: 310px;
+  }
+    }
+{% endstyle %}
+
+<div class="cc-menus-main-container cc-page-width">
+  <div class="cc-menus-headings-container">
+    <div class="cc-menus-main-heading">
+      <h2 class="cc-blk-heading-36px">{{ section.settings.main_heading }}</h2>
+    </div>
+    <div class="cc-menus-main-description cc-grn-heading-21px">
+      <p>{{ section.settings.main_description }}</p>
+    </div>
+  </div>
+
+  <div class="cc-menus-blocks-container">
+    {% for col in (1..4) %}
+      <div class="cc-menu-column">
+        {% for block in section.blocks %}
+          {% if block.settings.column == col %}
+            {% case block.type %}
+              {% when 'first_block' %}
+                <div
+                  class="cc-menus-first-block"
+                  style="--padding-top-desktop: {{ block.settings.padding_top_desktop | default: 16 }}px; --padding-bottom-desktop: {{ block.settings.padding_bottom_desktop | default: 16 }}px; --padding-top-mobile: {{ block.settings.padding_top_mobile | default: 16 }}px; --padding-bottom-mobile: {{ block.settings.padding_bottom_mobile | default: 16 }}px; --padding-top-small-mobile: {{ block.settings.padding_top_small_mobile | default: 16 }}px; --padding-bottom-small-mobile: {{ block.settings.padding_bottom_small_mobile | default: 16 }}px;"
+                >
+                  <div class="cc-menus-first-main-head">
+                    <div class="cc-menus-first-heading">{{ block.settings.menu_main_heading }}</div>
+                    <div class="cc-menus-first-timing">{{ block.settings.menu_timing }}</div>
+                  </div>
+
+                  <div class="cc-menus-first-items">
+                    {% assign names = 'first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth'
+                      | split: ','
+                    %}
+                    {% for name in names %}
+                      {% assign sub_h_key = name | append: '_sub_heading' %}
+                      {% assign sub_no_key = name | append: '_subheading_no' %}
+                      {% assign sub_desc_key = name | append: '_subheading_description' %}
+
+                      {% assign sub_h = block.settings[sub_h_key] %}
+                      {% assign sub_no = block.settings[sub_no_key] %}
+                      {% assign sub_desc = block.settings[sub_desc_key] %}
+
+                      {% if sub_h != blank or sub_no != blank or sub_desc != blank %}
+                        <div class="cc-menus-first-item">
+                          <div class="cc-menus-first-item-top">
+                            <div class="cc-menus-first-item-heading">{{ sub_h }}</div>
+                            <div class="cc-menus-first-item-no">{{ sub_no }}</div>
+                          </div>
+                          <div class="cc-menus-first-item-description">{{ sub_desc }}</div>
+                        </div>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                </div>
+
+              {% when 'second_block' %}
+                <div
+                  class="cc-menus-second-block"
+                  style="--padding-top-desktop: {{ block.settings.padding_top_desktop | default: 16 }}px; --padding-bottom-desktop: {{ block.settings.padding_bottom_desktop | default: 16 }}px; --padding-top-mobile: {{ block.settings.padding_top_mobile | default: 16 }}px; --padding-bottom-mobile: {{ block.settings.padding_bottom_mobile | default: 16 }}px; --padding-top-small-mobile: {{ block.settings.padding_top_small_mobile | default: 16 }}px; --padding-bottom-small-mobile: {{ block.settings.padding_bottom_small_mobile | default: 16 }}px;"
+                >
+                  <div class="cc-menus-second-heading">{{ block.settings.extra_heading }}</div>
+
+                  <div class="cc-menus-second-items">
+                    {% assign extras = 'first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh'
+                      | split: ','
+                    %}
+                    {% for name in extras %}
+                      {% assign extra_desc_key = name | append: '_extra_description' %}
+                      {% assign extra_no_key = name | append: '_extra_no' %}
+
+                      {% assign extra_desc = block.settings[extra_desc_key] %}
+                      {% assign extra_no = block.settings[extra_no_key] %}
+
+                      {% if extra_desc != blank or extra_no != blank %}
+                        <div class="cc-menus-second-item">
+                          <div class="cc-menus-second-item-top">
+                            <div class="cc-menus-second-item-description">{{ extra_desc }}</div>
+                            <div class="cc-menus-second-item-no">{{ extra_no }}</div>
+                          </div>
+                        </div>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                </div>
+
+              {% when 'third_block' %}
+                <div
+                  class="cc-menus-third-block"
+                  style="--padding-top-desktop: {{ block.settings.padding_top_desktop | default: 16 }}px; --padding-bottom-desktop: {{ block.settings.padding_bottom_desktop | default: 16 }}px; --padding-top-mobile: {{ block.settings.padding_top_mobile | default: 16 }}px; --padding-bottom-mobile: {{ block.settings.padding_bottom_mobile | default: 16 }}px; --padding-top-small-mobile: {{ block.settings.padding_top_small_mobile | default: 16 }}px; --padding-bottom-small-mobile: {{ block.settings.padding_bottom_small_mobile | default: 16 }}px;"
+                >
+                  <div class="cc-menus-third-items">
+                    {% assign descs = 'first,second,third,fourth,fifth,sixth,seventh' | split: ',' %}
+                    {% for name in descs %}
+                      {% assign desc_key = name | append: '_description' %}
+                      {% assign no_key = name | append: '_no' %}
+
+                      {% assign desc = block.settings[desc_key] %}
+                      {% assign no = block.settings[no_key] %}
+
+                      {% if desc != blank or no != blank %}
+                        <div class="cc-menus-third-item">
+                          <div class="cc-menus-third-item-top">
+                            <div class="cc-menus-third-item-description">{{ desc }}</div>
+                            <div class="cc-menus-third-item-no">{{ no }}</div>
+                          </div>
+                        </div>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                </div>
+            {% endcase %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+  <div class="cc-menus-below-container">
+    <div class="below-des-one">
+      <p>{{ section.settings.below_frst_description }}</p>
+    </div>
+    <div class="below-des-two">
+      <p>{{ section.settings.below_scnd_description }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Cafe Menus",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "main_heading",
+      "label": "Main Heading",
+      "default": "Discover"
+    },
+    {
+      "type": "richtext",
+      "id": "main_description",
+      "label": "Main Description",
+      "default": "<p>Welcome To</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "below_frst_description",
+      "label": "Below First Description",
+      "default": "<p>Please</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "below_scnd_description",
+      "label": "Below second Description",
+      "default": "<p>Ingredients</p>"
+    },
+    {
+      "type": "range",
+      "id": "padding-top-desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding-bottom-desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding-top-mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding-bottom-mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 16
+    }
+  ],
+  "blocks": [
+    {
+      "type": "first_block",
+      "name": "First Block",
+      "settings": [
+        {
+          "type": "number",
+          "id": "column",
+          "label": "Column (1-4)",
+          "default": 1
+        },
+        {
+          "type": "range",
+          "id": "padding_top_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "richtext",
+          "id": "menu_main_heading",
+          "label": "Menu Main Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "menu_timing",
+          "label": "Menu Timing"
+        },
+        {
+          "type": "richtext",
+          "id": "first_sub_heading",
+          "label": "First Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "first_subheading_no",
+          "label": "First Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "first_subheading_description",
+          "label": "First Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "second_sub_heading",
+          "label": "Second Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "second_subheading_no",
+          "label": "Second Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "second_subheading_description",
+          "label": "Second Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "third_sub_heading",
+          "label": "Third Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "third_subheading_no",
+          "label": "Third Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "third_subheading_description",
+          "label": "Third Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fourth_sub_heading",
+          "label": "Fourth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "fourth_subheading_no",
+          "label": "Fourth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "fourth_subheading_description",
+          "label": "Fourth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fifth_sub_heading",
+          "label": "Fifth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "fifth_subheading_no",
+          "label": "Fifth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "fifth_subheading_description",
+          "label": "Fifth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "sixth_sub_heading",
+          "label": "Sixth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "sixth_subheading_no",
+          "label": "Sixth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "sixth_subheading_description",
+          "label": "Sixth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "seventh_sub_heading",
+          "label": "Seventh Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "seventh_subheading_no",
+          "label": "Seventh Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "seventh_subheading_description",
+          "label": "Seventh Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "eighth_sub_heading",
+          "label": "Eighth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "eighth_subheading_no",
+          "label": "Eighth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "eighth_subheading_description",
+          "label": "Eighth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "ninth_sub_heading",
+          "label": "Ninth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "ninth_subheading_no",
+          "label": "Ninth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "ninth_subheading_description",
+          "label": "Ninth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "tenth_sub_heading",
+          "label": "Tenth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "tenth_subheading_no",
+          "label": "Tenth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "tenth_subheading_description",
+          "label": "Tenth Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "eleventh_sub_heading",
+          "label": "Eleventh Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "eleventh_subheading_no",
+          "label": "Eleventh Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "eleventh_subheading_description",
+          "label": "Eleventh Sub Heading Description"
+        },
+
+        {
+          "type": "richtext",
+          "id": "twelfth_sub_heading",
+          "label": "Twelfth Sub Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "twelfth_subheading_no",
+          "label": "Twelfth Sub Heading Number"
+        },
+        {
+          "type": "richtext",
+          "id": "twelfth_subheading_description",
+          "label": "Twelfth Sub Heading Description"
+        }
+      ]
+    },
+    {
+      "type": "second_block",
+      "name": "Second Block",
+      "settings": [
+        {
+          "type": "number",
+          "id": "column",
+          "label": "Column (1-4)",
+          "default": 1
+        },
+        {
+          "type": "range",
+          "id": "padding_top_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "richtext",
+          "id": "extra_heading",
+          "label": "Extra Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "first_extra_description",
+          "label": "First Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "first_extra_no",
+          "label": "First Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "second_extra_description",
+          "label": "Second Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "second_extra_no",
+          "label": "Second Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "third_extra_description",
+          "label": "Third Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "third_extra_no",
+          "label": "Third Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fourth_extra_description",
+          "label": "Fourth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "fourth_extra_no",
+          "label": "Fourth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fifth_extra_description",
+          "label": "Fifth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "fifth_extra_no",
+          "label": "Fifth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "sixth_extra_description",
+          "label": "Sixth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "sixth_extra_no",
+          "label": "Sixth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "seventh_extra_description",
+          "label": "Seventh Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "seventh_extra_no",
+          "label": "Seventh Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "eighth_extra_description",
+          "label": "Eighth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "eighth_extra_no",
+          "label": "Eighth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "ninth_extra_description",
+          "label": "Ninth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "ninth_extra_no",
+          "label": "Ninth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "tenth_extra_description",
+          "label": "Tenth Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "tenth_extra_no",
+          "label": "Tenth Extra No"
+        },
+
+        {
+          "type": "richtext",
+          "id": "eleventh_extra_description",
+          "label": "Eleventh Extra Description"
+        },
+        {
+          "type": "richtext",
+          "id": "eleventh_extra_no",
+          "label": "Eleventh Extra No"
+        }
+      ]
+    },
+    {
+      "type": "third_block",
+      "name": "Third Block",
+      "settings": [
+        {
+          "type": "number",
+          "id": "column",
+          "label": "Column (1-4)",
+          "default": 1
+        },
+        {
+          "type": "range",
+          "id": "padding_top_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_desktop",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Desktop",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Mobile",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_top_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Top Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_small_mobile",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding Bottom Small Mobile (390px)",
+          "default": 16
+        },
+        {
+          "type": "richtext",
+          "id": "first_description",
+          "label": "First Description"
+        },
+        {
+          "type": "richtext",
+          "id": "first_no",
+          "label": "First Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "second_description",
+          "label": "Second Description"
+        },
+        {
+          "type": "richtext",
+          "id": "second_no",
+          "label": "Second Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "third_description",
+          "label": "Third Description"
+        },
+        {
+          "type": "richtext",
+          "id": "third_no",
+          "label": "Third Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fourth_description",
+          "label": "Fourth Description"
+        },
+        {
+          "type": "richtext",
+          "id": "fourth_no",
+          "label": "Fourth Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "fifth_description",
+          "label": "Fifth Description"
+        },
+        {
+          "type": "richtext",
+          "id": "fifth_no",
+          "label": "Fifth Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "sixth_description",
+          "label": "Sixth Description"
+        },
+        {
+          "type": "richtext",
+          "id": "sixth_no",
+          "label": "Sixth Number"
+        },
+
+        {
+          "type": "richtext",
+          "id": "seventh_description",
+          "label": "Seventh Description"
+        },
+        {
+          "type": "richtext",
+          "id": "seventh_no",
+          "label": "Seventh Number"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Cafe Menus"
+    }
+  ]
+}
+{% endschema %}  
+
+
+

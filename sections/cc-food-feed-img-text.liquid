@@ -1,0 +1,344 @@
+{% schema %}
+{
+  "name": "CC Food Feed Img Text",
+  "settings": [
+    {
+      "type": "video",
+      "id": "bg_video",
+      "label": "Background Video"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_logo",
+      "label": "Image Logo"
+    },
+    {
+        "type": "text",
+        "id": "food_heading",
+        "label": "Food Heading"
+    },
+    {
+        "type": "richtext",
+        "id": "food_subheading",
+        "label": "Food Subheading"
+    },
+    {
+        "type": "richtext",
+        "id": "know_text",
+        "label": "Know Text"
+    },
+    {
+        "type": "url",
+        "id": "btn_url",
+        "label": "Button Url"
+    },
+    {
+        "type": "richtext",
+        "id": "story_text",
+        "label": "Story Text"
+    },
+    {
+        "type": "url",
+        "id": "story_url",
+        "label": "Story Url"
+    },
+    {
+        "type": "text",
+        "id": "Calibre_title",
+        "label": "Calibre Text"
+    },
+    {
+        "type": "text",
+        "id": "discover_heading",
+        "label": "Discover Heading"
+    },
+    {
+        "type": "richtext",
+        "id": "discover_subheading",
+        "label": "Discover Subheading"
+    },
+    {
+        "type": "range",
+        "id": "padding_top_desktop",
+        "min": 0,
+        "max": 150,
+        "step": 3,
+        "unit": "px",
+        "label": "Padding Top Desktop",
+        "default": 15
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_desktop",
+        "min": 0,
+        "max": 150,
+        "step": 3,
+        "unit": "px",
+        "label": "Padding Bottom Desktop",
+        "default": 15
+    },
+    {
+        "type": "range",
+        "id": "padding_top_tablet",
+        "min": 0,
+        "max": 100,
+        "step": 2,
+        "unit": "px",
+        "label": "Padding Top Tablet",
+        "default": 16
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_tablet",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "unit": "px",
+        "label": "Padding Bottom Tablet",
+        "default": 15
+    },
+    {
+        "type": "range",
+        "id": "padding_top_mobile",
+        "min": 0,
+        "max": 150,
+        "step": 2,
+        "unit": "px",
+        "label": "Padding Top Mobile",
+        "default": 16
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom_mobile",
+        "min": 0,
+        "max": 100,
+        "step": 2,
+        "unit": "px",
+        "label": "Padding Bottom Mobile",
+        "default": 16
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Food Feed Img Text"
+    }
+  ]
+}
+{% endschema %}
+<div class="cc-food-feed-main-section">
+  <div class="cc-food-feed-wrapper cc-page-width">
+    <div class="cc-food-feed-left-column">
+      {% if section.settings.bg_video != blank %}
+        <video class="cc-food-feed-bg-video" autoplay muted loop playsinline>
+          {% for source in section.settings.bg_video.sources %}
+            <source src="{{ source.url }}" type="{{ source.mime_type }}">
+          {% endfor %}
+        </video>
+      {% endif %}
+      <div class="cc-food-feed-left-content">
+        <div class="cc-food-feed-logo">
+            {% if section.settings.image_logo != blank %}
+          <img src="{{ section.settings.image_logo | image_url}}" width="" height="">
+          {% endif %}
+        </div>
+        <div class="cc-food-feed-description">
+            <div class="cc-food-feed-heading"> <h4>{{ section.settings.food_heading }}</h4></div>
+            <div class="cc-food-feed-subheading">{{ section.settings.food_subheading  }}</div>
+            <div class="cc-food-feed-button"><a class="cc-green-btn" href="{{ section.settings.btn_url }}">{{ section.settings.know_text }}</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="cc-food-feed-right-column">
+        <div class="cc-food-feed-story-button"><a class="cc-blk-btn" href="{{ section.settings.story_url }}" >{{ section.settings.story_text }}</a></div>
+        <div class="cc-food-feed-calibre-title"> <h3 class="cc-grn-heading-21px">{{ section.settings.Calibre_title }}</h3></div>
+        <div class="cc-food-feed-discover-heading"><h2 class="cc-blk-heading-36px">{{ section.settings.discover_heading }}</h2></div>
+        <div class="cc-food-feed-discover-subheading cc-para-15px ">{{ section.settings.discover_subheading }}</div>
+    </div>
+  </div>
+</div>
+<style>
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.cc-food-feed-main-section{
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  position:relative;
+}
+.cc-food-feed-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 7.5px; 
+}
+.cc-food-feed-left-column {
+    position: relative;
+    width: 42%;
+    max-width: 535.5px;
+    overflow: hidden;
+}
+.cc-food-feed-bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cc-food-feed-logo {
+    width: 100%;
+    max-width: 106px;
+    height: auto;
+    margin: 7.5px;
+}
+.cc-food-feed-left-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.cc-food-feed-description {
+    padding: 15px; 
+    margin: 0px 7.5px 7.5px 7.5px;
+    background: rgba(253, 244, 216, 0.85);
+    backdrop-filter: blur(1.5px);
+    position: relative;
+    z-index: 2;
+}
+.cc-food-feed-heading h4 {
+    font-family: 'Sweet Sans Pro Medium';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 22.5px;
+    line-height: 150%;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    color: #161919;
+}
+.cc-food-feed-heading h4 strong {
+    color: #296B45;
+    font-style: italic;
+    margin-left: 4px;
+}
+.cc-food-feed-subheading p {
+    font-family: 'Sweet Sans Pro'; 
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 150%;
+    color: #161919;
+    padding: 7.5px 0px 18px 0px;
+}
+.cc-food-feed-button a {
+    color: #fff;
+    font-size: 13px;
+    padding: 8px 31px;
+}
+/* right side */
+.cc-food-feed-right-column {
+    background: #FDF4D8;
+    padding: 24px;
+    width: 60%;
+    max-width: 780px;
+}
+ 
+.cc-food-feed-story-button a p {
+    color: #fff;
+}
+.cc-food-feed-story-button {
+    padding-bottom: 60px;
+}
+.cc-food-feed-discover-heading h2 {
+ 
+    padding-top: 6px;
+}
+.cc-food-feed-discover-subheading p {
+ 
+    padding-top: 30px;
+}
+ @media screen and (max-width:768px) {
+.cc-food-feed-main-section {
+    padding-top: {{ section.settings.padding_top_tablet }}px;
+    padding-bottom: {{ section.settings.padding_bottom_tablet }}px;
+}
+ .cc-food-feed-wrapper { 
+    gap: 4px; 
+}
+.cc-food-feed-logo {
+    width: 100%;
+    max-width: 56px;
+    height: 30px;
+    margin: 4px;
+}
+.cc-food-feed-heading h4 { 
+    font-size: 12.5px; 
+}
+.cc-food-feed-subheading p { 
+    font-size: 8.5px; 
+}
+.cc-food-feed-subheading p {
+     padding: 4px 0px 9.6px 0px;
+}
+.cc-food-feed-description {
+    padding: 8px;
+ 
+    margin: 0px 4px 4px 4px;
+}
+.cc-food-feed-story-button {
+    padding-bottom: 32px;
+}
+.cc-food-feed-discover-heading h2 {
+    padding-top: 3.2px;
+}
+.cc-food-feed-discover-subheading p {
+    padding-top: 16px;
+}
+.cc-food-feed-button a {
+     font-size: 8px;
+    padding: 3px 12px;
+}
+.cc-food-feed-right-column {
+     padding: 12px; 
+}
+}
+ @media screen and (max-width:600px) {
+.cc-food-feed-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+}
+.cc-food-feed-right-column {
+    width: 100%;
+    padding: 12.8px;
+}
+.cc-food-feed-heading h4 { 
+    font-size: 20px; 
+}
+.cc-food-feed-subheading p{ 
+    font-size: 12px; 
+}
+.cc-food-feed-main-section {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+}
+.cc-food-feed-calibre-title p {
+        padding-top: 32px;
+}
+.cc-food-feed-left-column {
+    width: 100%;
+    max-width: 100%;
+}
+.cc-food-feed-left-column {
+    width: 100%;
+    max-width: 100%;
+    height: 334px;
+}
+.cc-food-feed-button a {
+    font-size: 12px;
+    padding: 4px 12px;
+}
+}
+</style>

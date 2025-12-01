@@ -1,0 +1,555 @@
+{% liquid
+  assign block_settings = block.settings
+  assign video = block_settings.video
+  assign background_image = block_settings.background_image
+  assign overlay_text = block_settings.overlay_text | default: 'RESERVE A TABLE'
+  assign overlay_icon = block_settings.overlay_icon
+  assign icon_type = block_settings.icon_type | default: 'theme_icon'
+  assign custom_icon = block_settings.custom_icon
+  assign overlay_position = block_settings.overlay_position | default: 'left'
+  assign icon_position = block_settings.icon_position | default: 'right'
+  assign text_color = block_settings.text_color | default: '#ffffff'
+  assign icon_color = block_settings.icon_color | default: '#ffffff'
+  assign overlay_opacity = block_settings.overlay_opacity | default: 85
+  assign overlay_style = block_settings.overlay_style | default: 'green_gradient'
+  assign video_position = block_settings.video_position | default: 'cover'
+  assign height = block_settings.height | default: 'medium'
+  assign video_autoplay = block_settings.video_autoplay | default: true
+  assign video_loop = block_settings.video_loop | default: true
+  assign video_controls = block_settings.video_controls | default: false
+%}
+
+
+<div 
+  class="cc-video-overlay-container cc-video-overlay-height-{{ height }}" 
+  {% if height == 'custom' %}style="--custom-height: {{ block_settings.custom_height }}px;"{% endif %}
+  {{ block.shopify_attributes }}
+>
+  
+ <div class="cc-video-overlay-wrapper">
+  {% if block_settings.section_link != blank %}
+    <a href="{{ block_settings.section_link }}" class="cc-video-overlay-link">
+  {% endif %}
+  
+    {% if block_settings.source == 'uploaded' and video != blank %}
+      {% render 'video',
+        video: video,
+        video_autoplay: video_autoplay,
+        video_loop: video_loop,
+        video_class: 'cc-video-overlay-video',
+        video_style: 'object-fit: ' | append: video_position | append: '; width: 100%; height: 100%; position: absolute; top: 0; left: 0; z-index: 1;',
+        additional_attributes: '',
+        section_id: section.id
+      %}
+    {% elsif block_settings.source == 'url' and block_settings.video_url != blank %}
+      {% render 'video',
+        video_from_url: true,
+        video: block_settings.video_url.id,
+        video_type: block_settings.video_url.type,
+        video_autoplay: video_autoplay,
+        video_loop: video_loop,
+        video_class: 'cc-video-overlay-video',
+        video_style: 'object-fit: ' | append: video_position | append: '; width: 100%; height: 100%; position: absolute; top: 0; left: 0; z-index: 1;',
+        additional_attributes: '',
+        section_id: section.id
+      %}
+    {% elsif background_image != blank %}
+      <div 
+        class="cc-video-overlay-background-image"
+        style="background-image: url('{{ background_image | image_url }}'); background-size: {{ video_position }}; background-position: center;"
+      ></div>
+    {% endif %}
+    
+    <div 
+      class="cc-video-overlay-overlay"
+      style="{% if overlay_style == 'green_gradient' %}background: linear-gradient(0deg, rgba(41, 107, 69, {{ overlay_opacity | divided_by: 100.0 }}), rgba(41, 107, 69, {{ overlay_opacity | divided_by: 100.0 }}));{% elsif overlay_style == 'blue_gradient' %}background: linear-gradient(0deg, rgba(135, 214, 219, {{ overlay_opacity | divided_by: 100.0 }}), rgba(135, 214, 219, {{ overlay_opacity | divided_by: 100.0 }}));{% endif %}"
+    ></div>
+    
+    <div class="cc-video-overlay-content">
+      {% if overlay_text != blank %}
+        <div class="cc-video-overlay-text cc-video-overlay-text-{{ overlay_position }}">
+          <h2 class="cc-video-overlay-text-content" style="color: {{ text_color }};">
+            {{ overlay_text }}
+          </h2>
+        </div>
+      {% endif %}
+      
+      {% if icon_type == 'theme_icon' and overlay_icon != blank %}
+        <div class="cc-video-overlay-icon cc-video-overlay-icon-{{ icon_position }}">
+          <svg 
+            class="cc-video-overlay-icon-svg" 
+            style="color: {{ icon_color }};"
+            aria-hidden="true" 
+            focusable="false" 
+            xmlns="http://www.w3.org/2000/svg" 
+            viewBox="0 0 24 24"
+          >
+            {%- render 'icon', icon: overlay_icon -%}
+          </svg>
+        </div>
+      {% elsif icon_type == 'custom_icon' and custom_icon != blank %}
+        <div class="cc-video-overlay-icon cc-video-overlay-icon-{{ icon_position }}">
+          <img 
+            class="cc-video-overlay-icon-custom" 
+            src="{{ custom_icon | image_url: width: 64 }}"
+            alt="Custom Icon"
+            width="32"
+            height="32"
+            style="color: {{ icon_color }};"
+            aria-hidden="true"
+          />
+        </div>
+      {% endif %}
+    </div>
+</div>
+  
+  {% if block_settings.section_link != blank %}
+    </a>
+  {% endif %}
+</div>
+
+
+
+{% stylesheet %}
+
+.cc-video-overlay-block {
+    width: 100%;
+}
+  .cc-video-overlay-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cc-video-overlay-height-small {
+    height: 200px;
+  }
+
+  .cc-video-overlay-height-medium {
+    height: 300px;
+  }
+
+  .cc-video-overlay-height-large {
+    height: 400px;
+  }
+
+  .cc-video-overlay-height-custom {
+    height: var(--custom-height, 300px);
+  }
+
+  .cc-video-overlay-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%; 
+  }
+
+  .cc-video-overlay-video,
+  .cc-video-overlay-background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  .cc-video-overlay-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+  }
+
+  .cc-video-overlay-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 48px;
+  }
+
+  .cc-video-overlay-text {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .cc-video-overlay-text-left {
+    justify-content: flex-start;
+  }
+
+  .cc-video-overlay-text-center {
+    justify-content: center;
+  }
+
+  .cc-video-overlay-text-right {
+    justify-content: flex-end;
+  }
+
+  .cc-video-overlay-text-content {
+font-family: 'Sweet Sans Pro Medium';
+font-style: normal;
+font-weight: 500;
+font-size: 30px;
+line-height: 120%;
+text-transform: uppercase; 
+color: #FFFFFF;
+  }
+
+  .cc-video-overlay-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .cc-video-overlay-icon-left {
+    order: -1;
+  }
+
+  .cc-video-overlay-icon-right {
+    order: 1;
+  }
+
+  .cc-video-overlay-icon-svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+    transition: transform 0.3s ease;
+  }
+
+  .cc-video-overlay-icon-custom {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1);
+  }
+
+  .cc-video-overlay-container:hover .cc-video-overlay-icon-svg,
+  .cc-video-overlay-container:hover .cc-video-overlay-icon-custom {
+    transform: translate(4px, -4px);
+  }
+
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+    .cc-video-overlay-height-small {
+      height: 150px;
+    }
+
+    .cc-video-overlay-height-medium {
+      height: 200px;
+    }
+
+    .cc-video-overlay-height-large {
+      height: 250px;
+    }
+
+    .cc-video-overlay-text-content {
+      font-size: 16px;
+    }
+
+    .cc-video-overlay-icon {
+      width: 50px;
+      height: 50px;
+    }
+
+    .cc-video-overlay-icon-svg,
+    .cc-video-overlay-icon-custom {
+      width: 11px;
+      height: 9px;
+    }
+.cc-video-overlay-content { 
+    padding: 26px;
+}
+.cc-video-overlay-container.cc-video-overlay-height-custom {
+    height: 64px;
+}
+}
+{% endstylesheet %}
+
+
+{% schema %}
+{
+  "name": "Video with Overlay",
+  "tag": "div",
+  "class": "cc-video-overlay-block",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Media"
+    },
+    {
+      "type": "select",
+      "id": "source",
+      "label": "Video Source",
+      "options": [
+        {
+          "value": "uploaded",
+          "label": "Upload Video"
+        },
+        {
+          "value": "url",
+          "label": "External URL"
+        }
+      ],
+      "default": "uploaded"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video",
+      "visible_if": "{{ block.settings.source == 'uploaded' }}"
+    },
+    {
+      "type": "url",
+      "id": "section_link",
+      "label": "Section Link"
+    },
+    {
+      "type": "video_url",
+      "id": "video_url",
+      "label": "Video URL",
+      "info": "Supports YouTube and Vimeo",
+      "accept": ["youtube", "vimeo"],
+      "visible_if": "{{ block.settings.source == 'url' }}"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image (fallback if no video)"
+    },
+    {
+      "type": "select",
+      "id": "video_position",
+      "label": "Video/Image Position",
+      "options": [
+        {
+          "value": "cover",
+          "label": "Cover"
+        },
+        {
+          "value": "contain",
+          "label": "Contain"
+        }
+      ],
+      "default": "cover"
+    },
+    {
+      "type": "checkbox",
+      "id": "video_autoplay",
+      "label": "Autoplay Video",
+      "info": "Video will autoplay on page load",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "video_loop",
+      "label": "Loop Video",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "video_controls",
+      "label": "Show Video Controls",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Overlay Settings"
+    },
+    {
+      "type": "select",
+      "id": "overlay_style",
+      "label": "Overlay Style",
+      "options": [
+        {
+          "value": "green_gradient",
+          "label": "Green Gradient (Default)"
+        },
+        {
+          "value": "blue_gradient",
+          "label": "Blue Gradient"
+        }
+      ],
+      "default": "green_gradient"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Overlay Opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 85
+    },
+    {
+      "type": "header",
+      "content": "Text Overlay"
+    },
+    {
+      "type": "text",
+      "id": "overlay_text",
+      "label": "Overlay Text",
+      "default": "RESERVE A TABLE"
+    },
+    {
+      "type": "select",
+      "id": "overlay_position",
+      "label": "Text Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Icon"
+    },
+    {
+      "type": "select",
+      "id": "icon_type",
+      "label": "Icon Type",
+      "options": [
+        {
+          "value": "theme_icon",
+          "label": "Theme Icon"
+        },
+        {
+          "value": "custom_icon",
+          "label": "Custom Icon"
+        }
+      ],
+      "default": "theme_icon"
+    },
+    {
+      "type": "select",
+      "id": "overlay_icon",
+      "label": "Theme Icon",
+      "options": [
+        {
+          "value": "arrow-up-right",
+          "label": "Arrow Up Right"
+        },
+        {
+          "value": "arrow-right",
+          "label": "Arrow Right"
+        },
+        {
+          "value": "play",
+          "label": "Play"
+        },
+        {
+          "value": "external-link",
+          "label": "External Link"
+        },
+        {
+          "value": "chevron-right",
+          "label": "Chevron Right"
+        }
+      ],
+      "default": "arrow-up-right",
+      "visible_if": "{{ block.settings.icon_type == 'theme_icon' }}"
+    },
+    {
+      "type": "image_picker",
+      "id": "custom_icon",
+      "label": "Custom Icon",
+      "info": "Upload a custom icon image (SVG recommended for best quality)",
+      "visible_if": "{{ block.settings.icon_type == 'custom_icon' }}"
+    },
+    {
+      "type": "select",
+      "id": "icon_position",
+      "label": "Icon Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "right"
+    },
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Icon Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Height",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small (200px)"
+        },
+        {
+          "value": "medium",
+          "label": "Medium (300px)"
+        },
+        {
+          "value": "large",
+          "label": "Large (400px)"
+        },
+        {
+          "value": "custom",
+          "label": "Custom"
+        }
+      ],
+      "default": "medium"
+    },
+    { 
+      "type": "range",
+      "id": "custom_height",
+      "label": "Custom Height",
+      "min": 100,
+      "max": 800,
+      "step": 10,
+      "unit": "px",
+      "default": 300,
+      "visible_if": "{{ block.settings.height == 'custom' }}"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video with Overlay",
+      "category": "Media"
+    }
+  ]
+}
+{% endschema %}

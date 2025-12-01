@@ -1,0 +1,479 @@
+<style>
+  .cc-contact-booking {
+    padding: {{ section.settings.padding_top_desktop }}px 0 {{ section.settings.padding_bottom_desktop }}px;
+  }
+  .cc-contact-booking__blocks {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 7.5px;
+    align-items: stretch; 
+  }
+  .cc-contact-booking__open-hours {
+background: rgba(225, 209, 145, 0.15);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Make it fill the grid cell */
+  }
+  .cc-contact-booking__open-hours-heading {
+    font-size: 24px;
+    font-weight: 500;
+    color: #161919;
+    margin: 0 0 24px 0;
+    text-align: center;
+    font-family: 'Sweet Sans Pro Medium';
+    text-transform: uppercase;
+    line-height: 150%;
+  }
+  .cc-contact-booking__hours-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7.5px;
+    flex: 1; /* Take up remaining space */
+  }
+  .cc-contact-booking__hours-item {
+    display: flex;
+    padding: 12px 12px 19.5px 12px;
+    flex-direction: column;
+    background-color: rgba(225, 209, 145, 0.15);
+  }
+  .cc-contact-booking__hours-item:last-child {
+    border-bottom: none;
+  }
+  .cc-contact-booking__day {
+    font-weight: 700;
+    color: #161919;
+    font-size: 13.5px;
+    text-transform: capitalize;
+    line-height: 150%;
+    font-family: 'Sweet Sans Pro Medium';
+  }
+  .cc-contact-booking__time {
+    color: #161919;
+    font-size: 13.5px;
+    line-height: 150%;
+    padding-top: 7.5px;
+  }
+  .cc-contact-booking__card {
+   background: rgba(225, 209, 145, 0.15);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Make it fill the grid cell */
+  }
+  .cc-contact-booking__card-heading {
+    font-size: 24px;
+    font-weight: 500;
+    color: #161919;
+    margin: 0 0 24px 0;
+    text-align: center;
+    line-height: 150%;
+    font-family: 'Sweet Sans Pro Medium';
+    text-transform: uppercase;
+  }
+  .cc-contact-booking__card-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .cc-image-heading-container p {
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 150%;
+    font-family: 'Sweet Sans Pro Medium';
+    margin: 0;
+  }
+  .cc-contact-booking__card-text {
+    padding-top: 7.5px;
+    flex: 1;
+  }
+  .cc-contact-booking__card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .cc-image-heading-container {
+    padding-top: 7.5px;
+  }
+  .cc-contact-booking__card-content img {
+    width: 100%;
+    height: auto;
+  }
+  .cc-contact-booking__card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background-color: rgba(225, 209, 145, 0.15);
+  }
+  .cc-contact-booking__card-text p {
+    color: #161919;
+    font-size: 13.5px;
+    line-height: 150%;
+    margin: 0;
+    font-family: 'Sweet Sans Pro Medium';
+  }
+  .cc-contact-booking__card-text p:last-child {
+    margin-bottom: 0;
+  }
+  .cc-contact-booking__card-button {
+    display: block;
+    background: #296B45;
+    color: #ffffff;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 10.5px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 11px;
+  }
+  .cc-contact-booking__card-button:hover {
+    background: #235836;
+    transition: background 0.3s ease;
+  }
+ 
+  /* Mobile Responsive - 2 columns */
+  @media (max-width: 991px) {
+    .cc-contact-booking {
+      padding: {{ section.settings.padding_top_mobile }}px 0 {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .cc-contact-booking__container {
+      padding: 0 12px;
+    }
+    .cc-contact-booking__blocks {
+      {% comment %} grid-template-columns: repeat(2, 1fr);   {% endcomment %}
+      gap: 12px;
+    }
+    .cc-contact-booking__open-hours,
+    .cc-contact-booking__card {
+      padding: 16px;
+    }
+    .cc-contact-booking__card-heading,
+    .cc-contact-booking__open-hours-heading {
+      font-size: 12.8px;
+      margin-bottom: 12.8px;
+    }
+    .cc-contact-booking__hours-item {
+      padding: 6.4px 6.4px 9.8px 6.4px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .cc-contact-booking__card-content {
+      padding: 6.4px;
+    }
+    .cc-image-heading-container p {
+      font-size: 7.2px;
+    }
+    .cc-contact-booking__card-text p {
+      font-size: 7.2px;
+    }
+    .cc-contact-booking__card-text {
+      padding-top: 4px;
+    }
+    .cc-image-heading-container {
+      padding-top: 4px;
+    }
+    .cc-contact-booking__card-button {
+      margin-top: 6.4px;
+    }
+    .cc-contact-booking__day,
+    .cc-contact-booking__time {
+      font-size: 7.2px;
+    }
+    .cc-contact-booking__hours-list {
+      gap: 4px;
+    }
+    .cc-contact-booking__card-image {
+      height: 160px;
+    }
+    .cc-contact-booking__card-text {
+      font-size: 14px;
+    }
+    .cc-contact-booking__card-button {
+      padding: 5.6px;
+      font-size: 5.6px;
+    }
+  }
+  /* Small Mobile - 1 column */
+  @media (max-width: 600px) {
+    .cc-contact-booking__blocks {
+      grid-template-columns: 1fr; /* 1 column on small mobile */
+      gap: 10px;
+    }
+  }
+</style>
+<section class="cc-contact-booking cc-page-width">
+  <div class="cc-contact-booking__container">
+    <div class="cc-contact-booking__blocks">
+      {% for block in section.blocks %}
+        {% case block.type %}
+          {% when 'cc_open_hours_block' %}
+            <div class="cc-contact-booking__open-hours" {{ block.shopify_attributes }}>
+              {% if block.settings.heading != blank %}
+                <h3 class="cc-contact-booking__open-hours-heading">{{ block.settings.heading }}</h3>
+              {% endif %}
+              <ul class="cc-contact-booking__hours-list">
+                {% if block.settings.day_1 != blank and block.settings.time_1 != blank %}
+                  <li class="cc-contact-booking__hours-item">
+                    <span class="cc-contact-booking__day">{{ block.settings.day_1 }}</span>
+                    <span class="cc-contact-booking__time">{{ block.settings.time_1 }}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.day_2 != blank and block.settings.time_2 != blank %}
+                  <li class="cc-contact-booking__hours-item">
+                    <span class="cc-contact-booking__day">{{ block.settings.day_2 }}</span>
+                    <span class="cc-contact-booking__time">{{ block.settings.time_2 }}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.day_3 != blank and block.settings.time_3 != blank %}
+                  <li class="cc-contact-booking__hours-item">
+                    <span class="cc-contact-booking__day">{{ block.settings.day_3 }}</span>
+                    <span class="cc-contact-booking__time">{{ block.settings.time_3 }}</span>
+                  </li>
+                {% endif %}
+              </ul>
+            </div>
+          {% when 'cards_with_button' %}
+            <div class="cc-contact-booking__card" {{ block.shopify_attributes }}>
+              {% if block.settings.heading != blank %}
+                <h3 class="cc-contact-booking__card-heading">{{ block.settings.heading }}</h3>
+              {% endif %}
+              <div class="cc-contact-booking__card-wrapper">
+                <div class="cc-contact-booking__card-content">
+                  {% if block.settings.image != blank %}
+                    <img
+                      class="cc-contact-booking__card-image"
+                      src="{{ block.settings.image | image_url: width: 600 }}"
+                      alt="{{ block.settings.image.alt | default: block.settings.heading }}"
+                      loading="lazy"
+                    >
+                  {% endif %}
+                  {% if block.settings.image_heading != blank %}
+                    <div class="cc-image-heading-container">
+                      <p>{{ block.settings.image_heading }}</p>
+                    </div>
+                  {% endif %}
+                  {% if block.settings.text != blank %}
+                    <div class="cc-contact-booking__card-text">
+                      {{ block.settings.text }}
+                    </div>
+                  {% endif %}
+                </div>
+                <div class="cc-button-container">
+                  {% if block.settings.button_text != blank and block.settings.button_url != blank %}
+                    <a
+                      href="{{ block.settings.button_url }}"
+                      class="cc-contact-booking__card-button"
+                      {% if block.settings.button_url contains 'http' %}
+                        target="_blank" rel="noopener"
+                      {% endif %}
+                    >
+                      {{ block.settings.button_text }}
+                    </a>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+        {% endcase %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "CC Booking Contact",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Desktop Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Top padding (Desktop)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Bottom padding (Desktop)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Tablet Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_tablet",
+      "label": "Top padding (Tablet)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_tablet",
+      "label": "Bottom padding (Tablet)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Mobile Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Top padding (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Bottom padding (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "cc_open_hours_block",
+      "name": "CC Open Hours Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Opening Hours"
+        },
+        {
+          "type": "header",
+          "content": "Day 1"
+        },
+        {
+          "type": "text",
+          "id": "day_1",
+          "label": "Day",
+          "default": "Monday - Friday"
+        },
+        {
+          "type": "text",
+          "id": "time_1",
+          "label": "Time",
+          "default": "9:00 AM - 6:00 PM"
+        },
+        {
+          "type": "header",
+          "content": "Day 2"
+        },
+        {
+          "type": "text",
+          "id": "day_2",
+          "label": "Day",
+          "default": "Saturday"
+        },
+        {
+          "type": "text",
+          "id": "time_2",
+          "label": "Time",
+          "default": "10:00 AM - 4:00 PM"
+        },
+        {
+          "type": "header",
+          "content": "Day 3"
+        },
+        {
+          "type": "text",
+          "id": "day_3",
+          "label": "Day",
+          "default": "Sunday"
+        },
+        {
+          "type": "text",
+          "id": "time_3",
+          "label": "Time",
+          "default": "Closed"
+        }
+      ]
+    },
+    {
+      "type": "cards_with_button",
+      "name": "Cards with Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Book Appointment"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "image_heading",
+          "label": "Image Heading",
+          "default": "Sydney"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Schedule your appointment today and experience our exceptional service. Our team is ready to help you with all your needs.</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Book Now"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Button URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Booking Contact",
+      "blocks": [
+        {
+          "type": "cc_open_hours_block"
+        },
+        {
+          "type": "cards_with_button"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

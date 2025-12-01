@@ -1,0 +1,220 @@
+{% style %}
+  .cc-richtext-main-conatiner {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  }
+
+  .cc-richtext-wth-img-cotent {
+    width: 100%;
+  }
+
+  .cc-richtext-frst-heading h2 {
+    font-family: 'Sweet Sans Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #296B45;
+    padding-top: 60px;
+  }
+
+  .cc-richtext-scnd-heading h2 {
+    padding-top: 6px;
+  }
+
+  .cc-richtext-description p {
+    padding-top: 9px;
+  }
+
+  .cc-richtext-video-container {
+    position: relative;
+    padding-top: 48px;
+  }
+
+  .cc-richtext-video-container video {
+    width: 100%;
+    height: 480px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .video-overlay {
+    position: absolute;
+    top: 48px;
+    left: 0;
+    width: 100%;
+    height: 480px;
+    background: black;
+    pointer-events: none;
+    opacity: {{ section.settings.video_opacity }};
+  }
+
+  .cc-overlay-image-container {
+  position: absolute;
+  top: calc(48px + 24px); /* 48px video top + 24px custom padding */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  pointer-events: none;
+}
+
+  .cc-overlay-image-container img {
+    width: 145px;
+    height: auto;
+  }
+
+  @media screen and (max-width: 768px) {
+    .cc-richtext-main-conatiner {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+
+    .cc-richtext-frst-heading h2 {
+      font-size: 8px;
+      padding-top: 32px;
+    }
+
+    .cc-richtext-scnd-heading h2 {
+      padding-top: 3.2px;
+    }
+
+    .cc-richtext-description p {
+      padding-top: 4.8px;
+    }
+    .cc-overlay-image-container img {
+    width: 77px;
+  }
+  }
+
+  @media screen and (max-width: 600px) {
+    .cc-richtext-frst-heading h2 {
+      font-size: 12px;
+    }
+  }
+{% endstyle %}
+
+<div class="cc-richtext-main-conatiner">
+  <div class="cc-richtext-ineer-wrapper cc-page-width">
+    <div class="cc-richtext-wth-img-cotent">
+      <div class="cc-richtext-frst-heading">
+        <h2>{{ section.settings.heading_first }}</h2>
+      </div>
+      <div class="cc-richtext-scnd-heading">
+        <h2 class="cc-blk-heading-36px">{{ section.settings.heading_second }}</h2>
+      </div>
+      <div class="cc-richtext-description cc-para-15px">
+        <p>{{ section.settings.description }}</p>
+      </div>
+    </div>
+
+    <div class="cc-main-inner-video">
+      <div class="cc-richtext-video-container">
+        {% if section.settings.video != blank %}
+          {{ section.settings.video 
+            | video_tag: autoplay: true, muted: true, loop: true, controls: false
+          }}
+          <div class="video-overlay"></div>
+        {% endif %}
+
+        <div class="cc-overlay-image-container">
+          {% if section.settings.overlay_iamge != blank %}
+            {{ section.settings.overlay_iamge | image_url: width: 1280 | image_tag }}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Richtext With Video",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading_first",
+      "label": "First Heading",
+      "default": "WELCOME TO CAFÉ CALIBRE"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_second",
+      "label": "Second Heading",
+      "default": "Join the Café Calibre Family"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Behind every cup of coffee</p>"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Select Video"
+    },
+    {
+      "type": "range",
+      "id": "video_opacity",
+      "label": "Video Darkness",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "default": 0
+    },
+    {
+      "type": "image_picker",
+      "id": "overlay_iamge",
+      "label": "Overlay Image"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Richtext With Video"
+    }
+  ]
+}
+{% endschema %}

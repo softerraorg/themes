@@ -1,0 +1,417 @@
+
+<!-- sections/cr-video-banner.liquid -->
+
+<div class="cr-video-banner" style="padding-top: {{ section.settings.padding_top_desktop }}px; padding-bottom: {{ section.settings.padding_bottom_desktop }}px;">
+  <div class="page-width">
+    <div class="cr-video-banner__wrapper">
+      <div class="cr-video-banner__sub-wrapper">
+        
+        {% if section.settings.video != blank %}
+          <div class="cr-video-banner__video-wrapper">
+            <video autoplay muted loop playsinline>
+              {% for source in section.settings.video.sources %}
+                <source src="{{ source.url }}" type="{{ source.mime_type }}">
+              {% endfor %}
+            </video>
+          </div>
+        {% endif %}
+
+        
+        <div class="cr-video-banner__content">
+          {% if section.settings.main_title != blank %}
+            <div class="cr-video-banner__main-title-wrapper">
+              <h1>{{ section.settings.main_title }}</h1>
+            </div>
+          {% endif %}
+
+          {% if section.settings.sub_title != blank %}
+            <div class="cr-video-banner__sub-title-wrapper">
+              <h2>{{ section.settings.sub_title }}</h2>
+            </div>
+          {% endif %}
+
+          {% if section.settings.info_text_main != blank %}
+            <div class="cr-video-banner__info-wrapper-main">
+              <p>{{ section.settings.info_text_main }}</p>
+            </div>
+          {% endif %}
+
+          {% if section.settings.info_text != blank %}
+            <div class="cr-video-banner__info-wrapper">
+              <p>{{ section.settings.info_text }}</p>
+            </div>
+          {% endif %}
+
+          {% if section.settings.button_text != blank and section.settings.button_url != blank %}
+            <div class="cr-video-banner__button-wrapper">
+              <a href="{{ section.settings.button_url }}" class="btn">{{ section.settings.button_text }}<span>→</span></a>
+            </div>
+          {% endif %}
+        </div>
+
+          {% if section.settings.button_text_2 != blank and section.settings.button_url_2 != blank %}
+            <div class="cr-video-banner__button-wrapper-2">
+              <a href="{{ section.settings.button_url_2 }}" class="btn-2">
+                {{ section.settings.button_text_2 }}
+                <span class="arrow-up">↓</span>
+              </a>
+            </div>
+          {% endif %}
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .cr-video-banner {
+    position: relative;
+    align-items: center;
+    overflow: hidden;
+    background: #000;
+  }
+
+  .cr-video-banner__wrapper {
+    position: relative;
+    width: 100%;
+    /* Dynamic height based on settings */
+    padding-top: {{ section.settings.section_height_desktop }}%;
+  }
+
+  .cr-video-banner__sub-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .cr-video-banner__video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .cr-video-banner__video-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 25%;
+  }
+
+  .cr-video-banner__content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+    padding-left: 60px;
+  }
+
+  .cr-video-banner__main-title-wrapper h1 {
+    color: #87D6DB;
+    font-style: normal;
+    font-size: 96px;
+    font-weight: bold;
+    line-height: 120%;
+    letter-spacing: normal;
+    text-transform: capitalize;
+    font-family: 'Fairwater Script Bold';
+  }
+
+  .cr-video-banner__sub-title-wrapper h2 {
+    font-size: 32.25px;
+    line-height: 120%;
+    font-weight: bold;
+    padding-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: normal;
+    color: #FFF;
+    font-family: 'Sweet Sans Pro Medium';
+}
+
+  .cr-video-banner__info-wrapper-main p {
+    font-size: 30px;
+    line-height: normal;
+    letter-spacing: normal;
+    font-weight: 300;
+    padding-bottom: 9px;
+    color: #FFF;
+    font-family: 'Sweet Sans Pro Light';
+}
+
+  .cr-video-banner__info-wrapper p {
+    font-size: 17.25px;
+    line-height: 150%;
+    font-weight: 400;
+    padding-bottom: 30px;
+    color: #FFF;
+    font-family: 'Sweet Sans Pro';
+    max-width: 510px;
+}
+
+  .cr-video-banner__button-wrapper .btn {
+    display: inline-flex;
+    gap: 10px;
+    padding: 10.5px 0px;
+    background: transparent !important;
+    color: #FFF !important;
+    text-decoration: none;
+    border-bottom: 1px solid #fff;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: normal;
+    line-height: 150%;
+    transition: all 0.3s ease;
+    font-size: 15px;
+   font-family: 'Sweet Sans Pro Medium';
+}
+
+  .cr-video-banner__button-wrapper .btn:hover {
+    background: white;
+    color: #000;
+  }
+
+  /* Second Button Styles - Center Bottom */
+.cr-video-banner__button-wrapper-2 {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.cr-video-banner__button-wrapper-2 .btn-2 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    background: transparent;
+    color: #FFF;
+    text-decoration: none;
+    border: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: normal;
+    line-height: 150%;
+    transition: all 0.3s ease;
+    font-size: 12px;
+    font-family: 'Sweet Sans Pro';
+}
+
+ 
+
+  /* Mobile Styles */
+  @media screen and (max-width: 769px) {
+    .cr-video-banner {
+      padding-top: {{ section.settings.padding_top_mobile }}px !important;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px !important;
+    }
+
+    /* Dynamic mobile height */
+    .cr-video-banner__wrapper {
+      padding-top: {{ section.settings.section_height_mobile }}%;
+    }
+
+    .cr-video-banner__content {
+      max-width: 100%;
+      text-align: left;
+      padding: 0 20px;
+    }
+
+    .cr-video-banner__info-wrapper-main p {
+    font-size: 16px;
+    padding-bottom: 5px;
+    }
+
+    .cr-video-banner__main-title-wrapper h1 {
+      font-size: 51.2px;
+    }
+
+    .cr-video-banner__sub-title-wrapper h2 {
+      font-size: 17.2px;
+      padding-bottom: 16px;
+    }
+
+    .cr-video-banner__info-wrapper p {
+    font-size: 9.2px;
+    padding-bottom: 16px;
+    max-width: 270px;
+    } 
+
+    .cr-video-banner__button-wrapper .btn {
+    padding: 5.5px 0px;
+    font-size: 8px;
+    }
+
+    .cr-video-banner__button-wrapper-2 .btn-2 {
+    font-size: 6.4px;
+    gap: 0px;
+    }
+
+    .cr-video-banner__button-wrapper-2 {
+    bottom: 16px;
+    }
+
+  }
+
+  @media screen and (max-width: 400px) {
+    /* You can adjust aspect ratio for very small screens if needed */
+    .cr-video-banner__button-wrapper-2 .btn-2 {
+    font-size: 10px;
+    gap: 0px;
+   }
+
+  }
+</style>
+
+{% schema %}
+{
+  "name": "CR Video Banner",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Spacing Settings"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Video Settings"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Background Video"
+    },
+    {
+      "type": "header",
+      "content": "Content Settings"
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "Calibre"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "COFFEE ROASTER"
+    },
+    {
+      "type": "text",
+      "id": "info_text_main",
+      "label": "Main Information Text",
+      "default": "WHERE QUALITY MEET FLAVOR."
+    },
+    {
+      "type": "richtext",
+      "id": "info_text",
+      "label": "Information Text",
+      "default": "<p>Discover our hand-picked collection of exquisite coffee, roasted to perfection for a rich, flavorful taste.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "START SHOPPING"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "text",
+      "id": "button_text_2",
+      "label": "Bottom Button Text",
+      "default": "SCROLL DOWN"
+    },
+    {
+      "type": "url",
+      "id": "button_url_2",
+      "label": "Bottom Button URL"
+    },
+    {
+      "type": "header",
+      "content": "Height Settings"
+    },
+    {
+      "type": "range",
+      "id": "section_height_desktop",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Section Height (Desktop)",
+      "default": 45,
+      "info": "Controls the height of the video section as percentage of screen width"
+    },
+    {
+      "type": "range",
+      "id": "section_height_mobile",
+      "min": 30,
+      "max": 120,
+      "step": 5,
+      "unit": "%",
+      "label": "Section Height (Mobile)",
+      "default": 45,
+      "info": "Controls the height of the video section on mobile devices"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CR Video Banner"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,264 @@
+{% schema %}
+{
+  "name": "Cr Cofee Img",
+  "settings": [
+    {
+      "type": "video",
+      "id": "horizental-video",
+      "label": "Video"
+    },
+    {
+      "type": "text",
+      "id": "cr-bullets-img-blue-heading",
+      "label": "Blue Heading"
+    },
+    {
+      "type": "text",
+      "id": "cr-bullets-img-black-heading",
+      "label": "Black Heading"
+    },
+    {
+      "type": "text",
+      "id": "cr-bullets-img-p",
+      "label": "P"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 15
+    }
+  ],
+  "blocks": [
+    {
+      "name": "bullets",
+      "type": "bullets",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "bullet-img",
+          "label": "Bullet Img"
+        },
+        {
+          "type": "text",
+          "id": "bullet-block-heading",
+          "label": "Bullet Block Heading"
+        },
+        {
+          "type": "text",
+          "id": "bullet-block-subheading",
+          "label": "Bullet Block Subheading"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cr Cofee Img"
+    }
+  ]
+}
+{% endschema %}
+<div class="cr-bullets-img-main cc-page-width">
+  <div class="cr-bullets-img-contianer">
+    <div class="cr-bullets-img-content">
+      <div class="cr-bullets-img-Headings">
+        <h3 class="cr-blue-heading-21px">{{ section.settings['cr-bullets-img-blue-heading'] }}</h3>
+        <h2 class="cr-blk-heading-36px">{{ section.settings['cr-bullets-img-black-heading'] }}</h2>
+        <p class="cr-para-15px" id="p-1">{{ section.settings['cr-bullets-img-p'] }}</p>
+      </div>
+      <div class="cr-bullets-img-blocks">
+        {% for block in section.blocks %}
+          <div class="cr-bullets-img-block">
+            <div class="cr-bullets-img-block-img">
+              <img src="{{ block.settings.bullet-img | image_url }}" width="42" height="42">
+            </div>
+            <div class="cr-bullets-img-block-content">
+              <h3>{{ block.settings['bullet-block-heading'] }}</h3>
+              <p>{{ block.settings['bullet-block-subheading'] }}</p>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="cr-bullets-img-picture">
+        {% if section.settings.horizental-video %}
+          {{ section.settings.horizental-video | video_tag: muted: true, autoplay: true }}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+    .cr-bullets-img-main {
+        padding-top: {{ section.settings.padding_top_desktop }}px;
+        padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+    }
+  .cr-bullets-img-Headings {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+  }
+
+  .cr-bullets-img-block {
+      display: flex;
+      gap: 18px;
+      justify-content: flex-start;
+  }
+ 
+  .cr-bullets-img-block:nth-child(1), .cr-bullets-img-block:nth-child(3) {
+    border-right: 1.5px solid rgba(0, 0, 0, 0.15);
+    padding-right: 24px;
+    margin-right: 24px;
+}
+  .cr-bullets-img-blocks {
+       padding-top: 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      row-gap: 24px;
+   }
+  .cr-bullets-img-block-content {
+    width: 92%;
+}
+  .cr-bullets-img-block-img img{
+  width: 42px;
+  height: auto;
+  }
+  .cr-bullets-img-block-content h3 {
+      font-family: Sweet Sans Pro;
+      font-weight: 700;
+      font-size: 13.5px;
+      line-height: 100%;
+      padding-bottom: 9px;
+  }
+  .cr-bullets-img-block-content p{
+  font-family: Sweet Sans Pro;
+  font-weight: 400;
+  font-size: 12.75px;
+  line-height: 150%;
+  }
+  .cr-bullets-img-picture video {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+      display: block;
+  }
+  .cr-bullets-img-picture {
+    margin-top: 60px;
+    height: 240px;
+}
+  @media (max-width: 768px){
+
+     .cr-bullets-img-main {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+
+  .cr-bullets-img-Headings {
+      gap: 3px;
+  }
+  .cr-bullets-img-blocks {
+      padding-top: 32px;
+  }
+
+  .cr-bullets-img-block {
+      gap: 10px;
+  }
+  .cr-bullets-img-block-content h3 {
+      padding-bottom: 4.8px;
+      font-size: 7.2px;
+  }
+  .cr-bullets-img-block-content p{
+      padding-bottom: 4.8px;
+      font-size: 6.8px;
+  }
+  .cr-bullets-img-blocks {
+   }
+.cr-bullets-img-picture {
+    margin-top: 32px;
+    height: 128px;
+}
+  .cr-bullets-img-block-img img{
+  width: 22.4px;
+  height: auto;
+  }
+  }
+  @media (max-width: 600px){
+  .cr-bullets-img-Headings {
+      gap: 3px;
+  }
+
+  .cr-bullets-img-block-content h3 {
+      padding-bottom: 4.8px;
+      font-size: 14px;
+  }
+  .cr-bullets-img-block-content p{
+      padding-bottom: 4.8px;
+      font-size:13px;
+  }
+  .cr-bullets-img-blocks {
+          padding-bottom: 11px;
+  }
+  .cr-bullets-img-block-img {
+      width: 22.4px;
+  }
+  .cr-bullets-img-block:nth-child(1), .cr-bullets-img-block:nth-child(3) {
+    border-right: 0;
+    padding-right: 0;
+    margin-right: 0;
+}
+  .cr-bullets-img-block-img img{
+      width: 100%;
+  }
+  .cr-bullets-img-blocks {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+   }
+  .cr-bullets-img-picture video {
+      object-fit: cover;
+      width: 100%;
+      height: 128px;
+      display: block;
+  }
+  .cr-bullets-img-Headings p {
+    font-size: 14px;
+}
+.cr-bullets-img-block {
+    gap: 16px;
+}
+  }
+</style>

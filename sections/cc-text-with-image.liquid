@@ -1,0 +1,242 @@
+{% style %}
+
+      .cc-txt-wth-img-main-conatiner {
+        background-color: {{ section.settings.bg_color }};
+        padding-top: {{ section.settings.padding_top_desktop }}px;
+        padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+      }
+
+    .cc-txt-wth-img-ineer-wrapper {
+    width: var(--custom-width);      /* always use your custom width */
+    max-width: 100%;                 /* but don’t overflow small screens */
+    margin: 0 auto;
+    display: flex;
+    gap: 7.5px;
+  }
+      .cc-txt-wth-img-left-side {
+        width: 60%;
+        background-color: #F4EED7;
+        padding: 24px;
+      }
+      .cc-txt-wth-img-right-side {
+        width: 40%;
+      }
+      .cc-txt-wth-img-video-container video {
+      width: 100%;
+      height: 100%;
+  }
+
+   
+    .cc-img-wth-txt-frst-heading h2 { 
+        padding-top: 60px;
+    }
+    .cc-img-wth-txt-scnd-heading h2 { 
+        padding-top: 6px; 
+    }
+    .cc-img-wth-txt-description p { 
+        padding-top: 30px;
+     }
+    .cc-txt-wth-img-video-container {
+      width: 100%;
+      height: 100%;
+  }
+   .cc-txt-wth-img-video-container video {
+      width: 100%;
+      height: 100%;
+  }
+    .cc-txt-wth-img-right-side img {
+      width: 100%;
+      height: 100%;
+  }
+
+  @media screen and (max-width:768px) {
+      .cc-txt-wth-img-main-conatiner {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+  .cc-txt-wth-img-left-side {
+      padding: 12px;
+  }
+ 
+  .cc-img-wth-txt-frst-heading h2 {
+   
+      padding-top: 32px;
+  }
+  .cc-img-wth-txt-scnd-heading h2 {
+       padding-top: 3.2px;
+  }
+  .cc-img-wth-txt-description p {
+       padding-top: 16px;
+  }
+  .cc-txt-wth-img-ineer-wrapper {
+      gap: 4px;
+  }
+  .cc-txt-wth-img-ineer-wrapper {
+      padding: 0 32px;
+  }
+  @media screen and (max-width: 600px) {
+    .cc-txt-wth-img-ineer-wrapper {
+      flex-direction: column-reverse;
+      gap: 10px;
+  }
+  .cc-txt-wth-img-right-side {
+      width: 100%;
+  }
+  .cc-txt-wth-img-left-side {
+      width: 100%;
+  }
+  
+  .cc-img-wth-txt-scnd-heading h2 {
+      font-size: 20px;
+      padding-top: 3.2px;
+  }
+   .cc-img-wth-txt-frst-heading h2 {
+      font-size: 12px;
+      padding-top: 32px;
+  }
+  }
+  }
+{% endstyle %}
+
+<div class="cc-txt-wth-img-main-conatiner">
+  <div class="cc-txt-wth-img-ineer-wrapper" style="--custom-width: {{ section.settings.page_width }}px;">
+    <div class="cc-txt-wth-img-left-side">
+      <div class="cc-carrer-container">
+        <a class="cc-blk-btn" href="{{ section.settings.career_link }}">{{ section.settings.cc_career }}</a>
+      </div>
+      <div class="cc-img-wth-txt-frst-heading">
+        <h2 class="cc-grn-heading-21px">{{ section.settings.heading_first }}</h2>
+      </div>
+      <div class="cc-img-wth-txt-scnd-heading">
+        <h2 class="cc-blk-heading-36px">{{ section.settings.heading_second }}</h2>
+      </div>
+      <div class="cc-img-wth-txt-description cc-para-15px">
+        <p>{{ section.settings.description }}</p>
+      </div>
+    </div>
+    <div class="cc-txt-wth-img-right-side">
+      <div class="cc-txt-wth-img-video-container">
+        {% if section.settings.video != blank %}
+          {{
+            section.settings.video
+            | video_tag: controls: true, autoplay: false, muted: false, loop: false, poster: section.settings.main_image
+          }}
+        {% elsif section.settings.main_image != blank %}
+          {{ section.settings.main_image | image_url: width: 1280 | image_tag }}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CC Text With Image",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#FBF8EF"
+    },
+    {
+      "type": "range",
+      "id": "page_width",
+      "min": 800,
+      "max": 1600,
+      "step": 10,
+      "unit": "px",
+      "label": "Custom Page Width",
+      "default": 1200
+    },
+    {
+      "type": "text",
+      "id": "cc_career",
+      "label": "Carrer Label"
+    },
+    {
+      "type": "url",
+      "id": "career_link",
+      "label": "Career Link"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_first",
+      "label": "First Heading",
+      "default": "WELCOME TO CAFÉ CALIBRE"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_second",
+      "label": "Second Heading",
+      "default": "Join the Café Calibre Family"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Behind every cup of coffee</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Slect Your Image"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Select Your Video"
+    },
+    {
+      "type": "image_picker",
+      "id": "vector_image",
+      "label": "Vector Image"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Text With Image"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,167 @@
+
+{% style %}
+
+      .cc-story-main-conatiner {
+        background-color: {{ section.settings.bg_color }};
+        padding-top: {{ section.settings.padding_top_desktop }}px;
+        padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+        background-image: url("https://cdn.shopify.com/s/files/1/0930/0731/5314/files/Patterns_2.png?v=1758125980");
+        background-repeat: no-repeat;
+  background-position: right;    
+  background-size: contain; 
+      }
+
+    .cc-story-ineer-wrapper {
+    display: flex;
+    gap: 7.5px;
+  }
+      .cc-story-wth-img-cotent {
+        width: 100%;
+        background: rgba(225, 209, 145, 0.25);
+backdrop-filter: blur(1.875px);
+        padding: 24px;
+      }
+
+    .cc-story-frst-heading h2 {
+        padding-top: 60px;
+    }
+    .cc-story-scnd-heading h2 {
+         padding-top: 6px;
+    }
+    .cc-story-description p {
+        padding-top: 30px;
+    }
+
+ 
+
+  @media screen and (max-width:768px) {
+      .cc-story-main-conatiner {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+  
+  .cc-story-frst-heading h2 {
+      padding-top: 32px;
+  }
+  .cc-story-scnd-heading h2 {
+      padding-top: 3.2px;
+  }
+  .cc-story-description p {
+      padding-top: 16px;
+  }
+  .cc-story-ineer-wrapper {
+      gap: 4px;
+  }
+  }
+{% endstyle %}
+
+
+
+
+<div class="cc-story-main-conatiner">
+  <div class="cc-story-ineer-wrapper cc-page-width">
+    <div class="cc-story-wth-img-cotent">
+      <div class="cc-story-container">
+        <a class="cc-blk-btn" href="{{ section.settings.career_link }}">{{ section.settings.cc_career }}</a>
+      </div>
+      <div class="cc-story-frst-heading">
+        <h2 class="cc-grn-heading-21px">{{ section.settings.heading_first }}</h2>
+      </div>
+      <div class="cc-story-scnd-heading">
+        <h2 class="cc-blk-heading-36px">{{ section.settings.heading_second }}</h2>
+      </div>
+      <div class="cc-story-description cc-para-15px">
+        <p>{{ section.settings.description }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+{% schema %}
+{
+  "name": "CC Story Richtext",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#FBF8EF"
+    },
+    {
+      "type": "text",
+      "id": "cc_career",
+      "label": "Carrer Label"
+    },
+    {
+      "type": "url",
+      "id": "career_link",
+      "label": "Career Link"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_first",
+      "label": "First Heading",
+      "default": "WELCOME TO CAFÉ CALIBRE"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_second",
+      "label": "Second Heading",
+      "default": "Join the Café Calibre Family"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Behind every cup of coffee</p>"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "CC Story Richtext"
+    }
+  ]
+}
+{% endschema %}
